@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief — Sunday, 29 November 2026 (News Bot 2.0)</title>
+<style>
+  :root { --bg:#fbfaf8; --fg:#1a1a18; --muted:#6b6a66; --rule:#e0ddd6; --link:#1c4f8a; --chip:#eeeae3; --box:#f4f1ea; --accent:#8a3324; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16161a; --fg:#e8e6e1; --muted:#96948d; --rule:#2e2e34; --link:#8ab4e8; --chip:#25252b; --box:#1e1e24; --accent:#d98b76; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif; }
+  .wrap { max-width:42rem; margin:0 auto; padding:2.25rem 1.25rem 4rem; }
+  header { border-bottom:2px solid var(--fg); padding-bottom:1rem; margin-bottom:1.5rem; }
+  h1 { margin:0; font-size:1.85rem; letter-spacing:-0.02em; line-height:1.15; }
+  .kicker { color:var(--muted); font-size:.9rem; margin-bottom:.35rem; }
+  .sub { color:var(--muted); margin-top:.45rem; font-size:.95rem; }
+  .summary { margin-top:.9rem; font-size:1rem; line-height:1.55; }
+  .prov { margin-top:.8rem; font-size:.84rem; color:var(--muted); line-height:1.55; border-left:2px solid var(--rule); padding-left:.75rem; }
+  nav { margin:0 0 2rem; padding:0 0 1rem; border-bottom:1px solid var(--rule); }
+  nav .nav-heading { margin:0 0 .55rem; font-size:1rem; }
+  nav ol { margin:0; padding-left:1.2rem; }
+  nav li { margin:.25rem 0; }
+  nav .also { margin:.6rem 0 0; padding-top:.5rem; border-top:1px solid var(--rule); font-size:.95rem; }
+  a { color:var(--link); }
+  article { margin:0 0 2.4rem; padding-bottom:1.6rem; border-bottom:1px solid var(--rule); }
+  article h3 { margin:0 0 .35rem; font-size:1.28rem; line-height:1.25; font-weight:bold; }
+  h2.section { margin:2.5rem 0 .5rem; padding-top:1rem; border-top:2px solid var(--fg); font-size:1.1rem; letter-spacing:.06em; text-transform:uppercase; }
+  .secnote { color:var(--muted); font-size:.9rem; margin:0 0 1.2rem; }
+  .meta { color:var(--muted); font-size:.86rem; margin-bottom:.7rem; }
+  .chip { display:inline-block; background:var(--chip); padding:.08rem .4rem; border-radius:3px; font-size:.78rem; margin-right:.25rem; white-space:nowrap; }
+  .chip.new { background:transparent; border:1px solid var(--link); color:var(--link); }
+  .chip.fu { background:transparent; border:1px solid var(--accent); color:var(--accent); }
+  .sources { font-size:.88rem; color:var(--muted); margin-top:.8rem; }
+  .div { background:var(--box); border-left:3px solid var(--rule); padding:.7rem .9rem; margin:1rem 0 0; font-size:.94rem; }
+  .div p { margin:.4rem 0; }
+  .div .t { font-weight:bold; font-size:.82rem; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); }
+  details { margin-top:.8rem; }
+  details summary { cursor:pointer; color:var(--link); }
+  footer { color:var(--muted); font-size:.88rem; }
+  .fb { margin-top:1rem; font-size:.9rem; }
+  .fb p { margin:.6rem 0 .2rem; }
+  .fb label { display:block; margin:.15rem 0; }
+  .src-count { font-size:.86rem; color:var(--muted); margin:.35rem 0 .6rem; }
+  .noted-list { margin:.6rem 0 0; padding-left:1.2rem; }
+  .noted-list li { margin:.45rem 0; font-size:.95rem; }
+</style></head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">The Brief &middot; News Bot 2.0 &middot; Sunday, 29 November 2026 &middot; morning edition</div>
+  <h1>Iran ran drone attacks over Starlink, the Post reports; hackers shut the College Board&rsquo;s aid form; Huang faces Congress twice this week; the Trump family token halves; OPEC+ meets as Florida gas falls</h1>
+  <p class="summary">Five leads, seven below the line. The Washington Post reports that Iran used SpaceX&rsquo;s Starlink to run drone attacks on U.S. forces, including the strike that killed six soldiers in Kuwait, and the Pentagon says it knows of no such report; hackers using AI tools got into the College Board&rsquo;s systems and the CSS Profile financial-aid form is offline in the middle of application season; Jensen Huang sits for House investigators on Tuesday and testifies in public on Thursday, as Republicans try to write chip-export limits into the defense bill; World Liberty Financial&rsquo;s token falls by more than half and the Trump-backed company blames Binance; and OPEC+ meets today as Florida&rsquo;s average gas price falls to about $3.36. Below the line: the Supreme Court&rsquo;s AR-15 argument on Wednesday, the Justice Department clearing NextEra&rsquo;s purchase of Dominion, Pakistani troops heading to Saudi Arabia, Puerto Rico&rsquo;s power-bill protest, Florida&rsquo;s bid for the Space Academy, Trump&rsquo;s &ldquo;super intelligence&rdquo; order to the SEC, and staff cuts at the bank regulator that closed United Fidelity.</p>
+  <p class="sub">Sunday morning edition, under the binding Daily method in <code>NEWSBOT_2.0.md</code>: wide net first, categories used only for weighting. The Federal Register does not publish on Sunday and its public-inspection list is offline until Monday, so there was no federal list to sweep today. Twelve stories cleared the bar. Filename: <code>2026-11-29-v2.html</code>.</p>
+  <p class="prov"><b>153 sources checked, 66 of them in the first sweep before any weighting category was consulted.</b> First sweep: the NPR text front; Al Jazeera; the BBC front, U.S., world and business feeds; CNBC top news, finance and tech; The Hill; Fox News politics and latest; Semafor; Axios; Politico; CBS, ABC, NBC and PBS NewsHour; NYT, FT, WSJ/MarketWatch headlines; the Tampa Bay Times, Fox&nbsp;13, WFLA, WUSF and Bay News&nbsp;9; the Daily Wire, the New York Post, Breitbart, Reason and the Washington Examiner; ProPublica; DW, France&nbsp;24, Le Monde, El Pa&iacute;s, CBC, ABC Australia, NHK, Nikkei Asia, the Japan Times, SCMP, Haaretz, the Times of Israel and the Kyiv Independent; trade feeds (Ars Technica, TechCrunch, The Verge, The Register, STAT, SpaceNews, Utility Dive, Banking Dive, American Banker, Breaking Defense, Defense One, OilPrice, SCOTUSblog); and X&rsquo;s U.S. trends and an X news search. The Guardian, Lawfare and Yahoo Finance refused the fetch. The Hill, Politico, Utility Dive and Banking Dive article pages refused direct fetches and The Washington Post is paywalled; where we use them we say how we read them.<br><br>
+  <b>Check for missed stories:</b> after drafting we searched for UAP disclosure news, JPMorgan, and Pasco County and New Port Richey news, and compared the candidate list with every front swept and X&rsquo;s U.S. trends (mostly college football, the death of the Beach Boys&rsquo; Mike Love, and Black Friday). UAP: only recaps of the Pentagon&rsquo;s Nov.&nbsp;20 release, plus an X summary saying lawmakers want six more files by Dec.&nbsp;4, which we could not stand up. JPMorgan: the &ldquo;software bug&rdquo; outage stories now circulating are from Nov.&nbsp;16, not new. New Port Richey&rsquo;s news was Shop Small Saturday. One item is underreported: the Justice Department&rsquo;s closing of its antitrust review of NextEra&rsquo;s $66.8&nbsp;billion purchase of Dominion, which we found on the department&rsquo;s site and in trade and Virginia outlets but on no Florida TV or newspaper front, though NextEra owns Florida Power &amp; Light. The only brief-feedback issue on file (#1, Krak&oacute;w) was applied on Nov.&nbsp;9 and its wake condition is closed. No new feedback arrived, so <code>config.md</code> needed no change.</p>
+</header>
+
+<nav>
+  <p class="nav-heading"><b>In this issue</b></p>
+  <ol>
+    <li><a href="#starlink">Iran used Starlink against U.S. forces, the Post reports</a></li>
+    <li><a href="#collegeboard">Hackers shut the College Board&rsquo;s aid form</a></li>
+    <li><a href="#huang">Huang&rsquo;s week in Congress, and the chip-export fight</a></li>
+    <li><a href="#wlfi">The Trump-backed WLFI token halves</a></li>
+    <li><a href="#opec">OPEC+ meets as Florida gas falls</a></li>
+  </ol>
+  <p class="also"><b>Also today</b></p>
+  <ol>
+    <li><a href="#ar15">The Supreme Court&rsquo;s AR-15 argument on Wednesday</a></li>
+    <li><a href="#nextera">Justice Department clears NextEra&ndash;Dominion</a></li>
+    <li><a href="#pakistan">Pakistani troops head to Saudi Arabia</a></li>
+    <li><a href="#puertorico">Puerto Rico&rsquo;s power-bill protest</a></li>
+    <li><a href="#spaceacademy">Florida&rsquo;s bid for the Space Academy</a></li>
+    <li><a href="#superintelligence">Trump&rsquo;s &ldquo;super intelligence&rdquo; order to the SEC</a></li>
+    <li><a href="#occ">Staff cuts at the bank regulator</a></li>
+  </ol>
+  <p class="also"><a href="#also-noted">Also noted</a></p>
+</nav>
+
+<h2 class="section" id="leads">Leads</h2>
+
+<article id="starlink">
+  <h3>Iran used SpaceX&rsquo;s Starlink to run drone attacks on U.S. forces, including the Kuwait strike that killed six soldiers, The Washington Post reports; the Pentagon says it knows of no such report</h3>
+  <div class="meta">
+    <span class="chip">Geopolitics</span>
+    <span class="chip">Core &mdash; AI &amp; tech industry</span>
+    <span class="chip fu">Continuing</span>
+    <span class="chip">Single-sourced</span>
+  </div>
+  <p class="meta">Continuing lead (the Iran war led on Nov.&nbsp;22, 24, 27 and 28). Trigger: new verifiable fact and a material connection. The Post&rsquo;s report ties a U.S. contractor&rsquo;s network to the deadliest attack on U.S. troops in the war, and the Pentagon has answered it on the record.</p>
+  <p class="src-count">Independent accounts compared: 1 original report (The Washington Post, read through search excerpts because it is paywalled), carried or checked by 5 newsrooms (Reuters, as carried by CNBC and the Japan Times; TechCrunch; Fortune; Al Jazeera; the Hindustan Times). None of them confirmed the core claim on its own.</p>
+  <p>The Post says Iran used Starlink as a backup way to command its forces after U.S. strikes knocked out its usual communications, including to oversee one-way drone attacks. It cites four people familiar with the operations and a classified Central Command report to Defense Secretary Pete Hegseth (<a href="https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/">Washington Post</a>; <a href="https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces">Al Jazeera</a>). In the first week of March, the Post says, SpaceX concluded that two unauthorized uses of its service were tied to Iran&rsquo;s campaign, and Elon Musk was &ldquo;enraged&rdquo; (<a href="https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html">Reuters via CNBC</a>).</p>
+  <p>The attack in question is the March&nbsp;1 drone strike on a U.S. post at Port Shuaiba, Kuwait, which killed six U.S. troops. Within hours SpaceX required identity checks for aircraft flying faster than 100&nbsp;mph, the Post&rsquo;s sources say. Weeks later it tightened its sales network and paused a program that let resellers pass terminals to sub-resellers (<a href="https://fortune.com/2026/11/28/iran-spacex-starlink-drone-attacks-elon-musk-pentagon-lucas/">Fortune</a>; <a href="https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/">TechCrunch</a>). On March&nbsp;1 Musk had posted that using a commercial terminal for weapons breaks Starlink&rsquo;s terms and is &ldquo;shut down&rdquo; when found (<a href="https://www.hindustantimes.com/world-news/us-news/iran-using-starlink-internet-to-launch-attacks-on-us-left-elon-musk-fuming-report-101795900446034.html">Hindustan Times</a>). The Army says it has finished its investigation of Port Shuaiba but has not released it (<a href="https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces">Al Jazeera</a>).</p>
+  <p>The second half of the story is about the U.S. side. The Post says Musk was also angry that the military was flying its low-cost LUCAS attack drones on Starshield, the military version of Starlink, under a cheaper plan meant for ground use. Reuters reported in May that SpaceX said the Pentagon paid about $5,000 per terminal while using a tier worth nearly $25,000, and the Pentagon replied that the higher fee was for aircraft, not one-way drones (<a href="https://fortune.com/2026/11/28/iran-spacex-starlink-drone-attacks-elon-musk-pentagon-lucas/">Fortune</a>).</p>
+  <p>We could not confirm that Starlink was used in the Port Shuaiba strike itself. The Post&rsquo;s sources are anonymous, Central Command would not comment, and the Army has not released its findings. SpaceX did not answer Reuters.</p>
+  <p><b>Why it matters to you.</b> SpaceX is one of the government&rsquo;s largest contractors, and this report puts it on both sides of the same war: the network Washington smuggled into Iran for protesters may also have helped aim drones at U.S. troops. It hands Congress a reason to look at Starshield&rsquo;s pricing and at how terminals reach adversaries. That matters more because Democrats take the House and Senate in January.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> whether a classified report exists, and what it says.</p>
+    <p><b>Each side&rsquo;s vantage:</b> The Post&rsquo;s four sources, speaking anonymously &ldquo;for fear of repercussions from Musk or other organisations&rdquo; (Al Jazeera&rsquo;s summary), describe internal SpaceX talks and a CENTCOM report. They have inside access but no names on the record. Pentagon press secretary Kingsley Wilson says the department &ldquo;is not aware of the report&rdquo; to the secretary&rsquo;s office, and would not discuss Iran&rsquo;s use of Starlink more broadly (<a href="https://fortune.com/2026/11/28/iran-spacex-starlink-drone-attacks-elon-musk-pentagon-lucas/">Fortune</a>). The Pentagon&rsquo;s interest is to avoid admitting a known gap in a war it is still fighting, and its denial covers the report&rsquo;s routing, not the underlying claim. SpaceX, which has the most to lose either way, has said nothing.</p>
+    <p><b>What it means for you:</b> read the Pentagon&rsquo;s reply as narrow. It does not say Iran did not use Starlink. The Army&rsquo;s Port Shuaiba report is the document that would settle it.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the Starlink report?</b></p>
+    <label><input type="radio" name="fb-starlink" value="army-report"> If the Army releases its Port Shuaiba investigation and it says the drone that killed six troops ran over Starlink</label>
+    <label><input type="radio" name="fb-starlink" value="starshield-money"> If Congress or the Pentagon reopens SpaceX&rsquo;s Starshield contract or its drone pricing</label>
+    <label><input type="radio" name="fb-starlink" value="on-record"> Only if Musk, SpaceX or a named official confirms Iran&rsquo;s use on the record</label>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/">Washington Post (search excerpt)</a> &middot;
+    <a href="https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html">Reuters via CNBC</a> &middot;
+    <a href="https://www.japantimes.co.jp/news/2026/11/29/world/iran-starlink-us-attacks/">Reuters via Japan Times</a> &middot;
+    <a href="https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/">TechCrunch</a> &middot;
+    <a href="https://fortune.com/2026/11/28/iran-spacex-starlink-drone-attacks-elon-musk-pentagon-lucas/">Fortune</a> &middot;
+    <a href="https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces">Al Jazeera</a> &middot;
+    <a href="https://www.hindustantimes.com/world-news/us-news/iran-using-starlink-internet-to-launch-attacks-on-us-left-elon-musk-fuming-report-101795900446034.html">Hindustan Times</a>
+  </p>
+</article>
+
+<article id="collegeboard">
+  <h3>Hackers using AI tools break into the College Board&rsquo;s account and financial-aid systems; the CSS Profile aid form is offline in the last weeks of application season, and a vendor holding aid files was hit at the same time</h3>
+  <div class="meta">
+    <span class="chip">Core &mdash; AI &amp; tech industry</span>
+    <span class="chip new">New</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p class="src-count">Independent accounts compared: 4 newsrooms (BleepingComputer, CBS News, Fox News, The Washington Post by search excerpt), plus the College Board&rsquo;s own incident page.</p>
+  <p>The College Board, which runs the SAT and AP exams, posted on Friday that intruders reached &ldquo;the systems students and professionals use to create new College Board accounts and to submit CSS Profile applications for financial aid.&rdquo; Its preliminary view is that the attack used &ldquo;sophisticated AI tools that have recently been leveraged to gain access to the systems of other major institutions worldwide.&rdquo; The intruders saw basic account details for a subset of users and reset some passwords. New accounts cannot be created and CSS Profile is &ldquo;temporarily unavailable&rdquo;; the board says it has no evidence that test scores or exam content were reached (<a href="https://newsroom.collegeboard.org/securityupdate">College Board</a>).</p>
+  <p>BleepingComputer adds two things the board&rsquo;s page does not say. The board told it the attackers used AI tools to find a flaw in the sign-up page for professional accounts. It also said a third-party vendor that stores submitted financial-aid information was breached at the same time, probably by the same attack, and that it does not yet know what was taken there. Students first reported unexplained password changes on Thanksgiving, several traced to a device in North Bergen, N.J. (<a href="https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/">BleepingComputer</a>). The board told Fox News it has notified the FBI (<a href="https://www.foxnews.com/us/college-board-hacked-cyberattack-exposes-user-data-disrupts-financial-aid-service">Fox News</a>), and told CBS that the affected group is small and that it reaches more than 7&nbsp;million students a year (<a href="https://www.cbsnews.com/news/college-board-cyberattack-financial-aid-accounts/">CBS News</a>). As of Saturday afternoon the aid form was still down (<a href="https://www.washingtonpost.com/nation/2026/11/28/college-board-says-it-is-investigating-possible-ai-hack/">Washington Post, search excerpt</a>).</p>
+  <p>We could not confirm whether any colleges will extend aid deadlines while CSS Profile is down. The board has not said when it will return, and we found no college statement.</p>
+  <p><b>Why it matters to you.</b> CSS Profile is the form many private colleges use to hand out their own aid, and it asks for family income and tax details. If anyone in your family is applying this year, watch for a password-reset email they did not request, and check aid deadlines with each college directly. It is also the latest in a run of AI-assisted break-ins, after the Air Force cloud and Treasury&rsquo;s FinCEN systems.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> how much was exposed.</p>
+    <p><b>Each side&rsquo;s vantage:</b> The College Board, which has a legal and reputational interest in keeping the incident small, describes &ldquo;basic account information&rdquo; for &ldquo;a subset&rdquo; of users and says nothing about aid data on its public page. BleepingComputer, which spoke to the board and to a parent and read student reports on Reddit, says the board also disclosed a separate vendor breach involving stored aid information, of unknown scope. Fox, citing Reuters, notes that aid forms hold family income and tax data. All accounts date from Friday and Saturday, early in a forensic investigation.</p>
+    <p><b>What it means for you:</b> &ldquo;names and emails&rdquo; is the board&rsquo;s floor, not a ceiling. The vendor breach is the part that could involve tax information, and nobody has sized it yet.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the College Board breach?</b></p>
+    <label><input type="radio" name="fb-cb" value="deadlines"> If colleges or the board push back CSS Profile or early-decision aid deadlines because of the outage</label>
+    <label><input type="radio" name="fb-cb" value="tax-data"> If the vendor breach turns out to include family income or tax returns from aid applications</label>
+    <label><input type="radio" name="fb-cb" value="same-crew"> If investigators link it to the same AI-assisted intrusions that hit the Air Force and FinCEN</label>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://newsroom.collegeboard.org/securityupdate">College Board incident page</a> &middot;
+    <a href="https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/">BleepingComputer</a> &middot;
+    <a href="https://www.cbsnews.com/news/college-board-cyberattack-financial-aid-accounts/">CBS News</a> &middot;
+    <a href="https://www.foxnews.com/us/college-board-hacked-cyberattack-exposes-user-data-disrupts-financial-aid-service">Fox News</a> &middot;
+    <a href="https://www.washingtonpost.com/nation/2026/11/28/college-board-says-it-is-investigating-possible-ai-hack/">Washington Post (search excerpt)</a>
+  </p>
+</article>
+
+<article id="huang">
+  <h3>Jensen Huang sits for three House committees on Tuesday and testifies in public on Thursday, as Republican China hawks try to put chip-export limits in the defense bill over the White House&rsquo;s go-it-alone approach; new filings place Nvidia&rsquo;s top Blackwell rack in a Shanghai data center linked to Alice Huang</h3>
+  <div class="meta">
+    <span class="chip">Core &mdash; AI &amp; tech industry</span>
+    <span class="chip">Core &mdash; US politics &amp; policy</span>
+    <span class="chip fu">Continuing</span>
+    <span class="chip">Primary source</span>
+  </div>
+  <p class="meta">Continuing lead (Nvidia led on Nov.&nbsp;23, 24 and 27). Trigger: threshold event and new verifiable fact. Huang&rsquo;s first appearances before Congress fall this week, and Chinese loan filings reported Sunday put Blackwell hardware at a site tied to Alice Huang.</p>
+  <p class="src-count">Independent accounts compared: 4 newsrooms (The Hill, by search excerpt because its pages refused our fetch; CNBC; the Japan Times; Breitbart&rsquo;s Newsmax and CNN clips), plus the House Intelligence Committee&rsquo;s statement and the Senate Banking Committee&rsquo;s hearing notice.</p>
+  <p>The schedule is set by the committees themselves. Huang will give a closed-door transcribed interview to the House Intelligence, Foreign Affairs and China select committees on Tuesday, Dec.&nbsp;1, and Nvidia&rsquo;s general counsel, Tim Teter, follows on Wednesday. The three chairmen say they want answers on &ldquo;the role of a potential Chinese intelligence asset in this scandal&rdquo; (<a href="https://intelligence.house.gov/2026/11/17/jensen-huang-and-nvidia-agree-to-appear-before-congress/">House Intelligence Committee</a>). On Thursday, Dec.&nbsp;3, at 10&nbsp;a.m., Huang is the only witness at a public Senate Banking hearing titled &ldquo;Protecting America&rsquo;s AI Advantage: Oversight of U.S. Export Controls&rdquo; (<a href="https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls">Senate Banking Committee</a>). Tuesday is also the day he was due to give the keynote at Nvidia&rsquo;s own conference in Washington. California&rsquo;s attorney general, the Justice Department and, reportedly, the SEC are investigating too (<a href="https://www.cnbc.com/2026/11/24/jensen-huang-nvidia-congress-gtc.html">CNBC</a>).</p>
+  <p>The legislative fight is the part with money behind it. The Senate&rsquo;s version of the defense bill carries three chip measures in its manager&rsquo;s amendment: the Chip Security Act, the AI Overwatch Act, which would give Congress a say over chip sales to adversaries, and the MATCH Act on chipmaking tools. Senate Majority Leader John Thune said after Huang&rsquo;s reinstatement that Congress &ldquo;will do its part.&rdquo; The Hill reports that this sets up a clash with Trump and Commerce Secretary Howard Lutnick, who guard their power to set trade policy alone, with three legislative weeks left before Democrats take over (<a href="https://thehill.com/homenews/house/6243925-trump-nvidia-ai-policy-clash/">The Hill, search excerpt</a>).</p>
+  <p>The new fact comes from China. Two Shanghai firms installed Nvidia&rsquo;s Blackwell hardware, including a GB300 NVL72 rack, among its most powerful products, at a Shanghai data center linked to Alice Huang, according to filings with Chinese regulators and lenders. One firm pledged the gear as collateral for a 96&nbsp;million yuan ($14&nbsp;million) loan; the other borrowed 90&nbsp;million yuan from a leasing firm owned by a Shanghai government agency (<a href="https://www.japantimes.co.jp/business/2026/11/29/tech/nvidia-blackwell-tech-china-alice-huang/">Japan Times</a>). Those chips are barred from sale to China. Separately, Nvidia has told Dell and Supermicro to stop shipping its servers to Malaysia, Singapore, Thailand and Indonesia while it works out Commerce&rsquo;s new remote-access rule, the FT reports (<a href="https://www.breitbart.com/tech/2026/11/28/nvidia-halts-ai-server-shipments-to-4-asian-countries-due-to-china-access/">FT via Breitbart</a>).</p>
+  <p>We could not confirm how the Blackwell gear reached Shanghai, or that it is still there; the filings show where it was described, not how it was bought.</p>
+  <p><b>Why it matters to you.</b> Nvidia is among the heaviest weights in the major U.S. stock indexes, and the defense bill is the vehicle that could limit what it sells abroad for years. For your AI and consulting work, any export rule written into law, rather than set by Commerce, is far harder for a future administration to loosen.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> who should decide Huang&rsquo;s fate. This is a split inside the Republican Party.</p>
+    <p><b>Each side&rsquo;s vantage:</b> Fred Fleitz, a former National Security Council chief of staff under Trump, told Newsmax he does not &ldquo;like seeing the U.S. government meddling in industry&rdquo; and that Nvidia&rsquo;s board should have handled it (<a href="https://www.breitbart.com/clips/2026/11/28/fmr-trump-official-fleitz-i-dont-like-government-meddling-on-huang/">Breitbart clip</a>). He speaks from outside government. Rep. Mark Alford, R-Mo., told CNN the Justice Department should have investigated before Huang was put back, and that officials &ldquo;gave some assurances to President Trump that this wasn&rsquo;t as big a deal&rdquo; (<a href="https://www.breitbart.com/clips/2026/11/27/gop-rep-alford-doj-should-have-investigated-huang-needed-questions-answered-before-he-was-reinstated/">Breitbart clip</a>). Alford is a sitting lawmaker who will help write the rules. The committee chairmen, also Republicans, call it &ldquo;a potential breach of our national security.&rdquo;</p>
+    <p><b>What it means for you:</b> the split is over process, not over China. Watch whether Thursday&rsquo;s hearing turns that into votes on the defense bill.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the Huang inquiries?</b></p>
+    <label><input type="radio" name="fb-huang" value="testimony"> If Huang&rsquo;s Thursday testimony contradicts what Nvidia&rsquo;s board or the White House said about Alice Huang</label>
+    <label><input type="radio" name="fb-huang" value="ndaa"> If the chip-export limits survive in the final defense bill over White House objections</label>
+    <label><input type="radio" name="fb-huang" value="trades"> If new reporting ties Trump&rsquo;s own Nvidia share trades to his push to reinstate Huang</label>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://intelligence.house.gov/2026/11/17/jensen-huang-and-nvidia-agree-to-appear-before-congress/">House Intelligence Committee</a> &middot;
+    <a href="https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls">Senate Banking Committee</a> &middot;
+    <a href="https://www.cnbc.com/2026/11/24/jensen-huang-nvidia-congress-gtc.html">CNBC</a> &middot;
+    <a href="https://thehill.com/homenews/house/6243925-trump-nvidia-ai-policy-clash/">The Hill (search excerpt)</a> &middot;
+    <a href="https://www.japantimes.co.jp/business/2026/11/29/tech/nvidia-blackwell-tech-china-alice-huang/">Japan Times</a> &middot;
+    <a href="https://www.breitbart.com/tech/2026/11/28/nvidia-halts-ai-server-shipments-to-4-asian-countries-due-to-china-access/">FT via Breitbart</a> &middot;
+    <a href="https://www.breitbart.com/clips/2026/11/28/fmr-trump-official-fleitz-i-dont-like-government-meddling-on-huang/">Breitbart (Fleitz)</a> &middot;
+    <a href="https://www.breitbart.com/clips/2026/11/27/gop-rep-alford-doj-should-have-investigated-huang-needed-questions-answered-before-he-was-reinstated/">Breitbart (Alford)</a>
+  </p>
+</article>
+
+<article id="wlfi">
+  <h3>The Trump family&rsquo;s World Liberty token loses more than half its value overnight; the company blames Binance, whose founder Trump pardoned, and on-chain data show it sold $20&nbsp;million of ether to prop up a loan on a platform its own technology chief co-founded</h3>
+  <div class="meta">
+    <span class="chip">Core &mdash; US financials</span>
+    <span class="chip">Core &mdash; US politics &amp; policy</span>
+    <span class="chip new">New</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p class="src-count">Independent accounts compared: 4 newsrooms (CNBC; Reuters, as carried by Investing.com in search excerpt; The Block; DexSheet), plus World Liberty&rsquo;s and Binance&rsquo;s posts as quoted by them.</p>
+  <p>WLFI, World Liberty Financial&rsquo;s governance token, traded at about $0.016 on Saturday, down from $0.037 a day earlier, by CoinMarketCap data. It was above $0.30 in September 2025. World Liberty said Binance had automatically closed WLFI perpetual futures positions, long and short, which set off the fall. Binance said it was &ldquo;actively reviewing the market activity and execution data.&rdquo; Binance&rsquo;s founder, Changpeng Zhao, was pardoned by Trump in October 2025. A Trump-affiliated entity owns about 38% of World Liberty, and Trump reported nearly $800&nbsp;million of income tied to it in his 2025 disclosure (<a href="https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html">CNBC</a>; <a href="https://www.investing.com/news/economy-news/trumpbacked-world-liberty-crypto-token-falls-around-50-overnight-5054356">Reuters via Investing.com</a>).</p>
+  <p>The Block traced what happened just before. World Liberty had borrowed $75&nbsp;million in April against about 5&nbsp;billion WLFI on Dolomite, a lending protocol co-founded by Corey Caplan, whom World Liberty lists as its technology chief and the OCC named technology chief of its proposed trust bank. On Friday afternoon its reserve wallet sold about $20&nbsp;million of ether at an estimated $19.3&nbsp;million loss and paid down the loan; hours later, heavy selling on Binance cut WLFI by nearly 40% in 15 minutes. World Liberty says &ldquo;not a single WLFI token was sold&rdquo; and its moves do not put the reserves of its USD1 stablecoin at risk (<a href="https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602">The Block</a>). Binance&rsquo;s own futures data show open interest in the WLFI contract falling about 69% between 11falling about 69% between 11&nbsp;p.m. Friday and 3&nbsp;a.m. Saturday, Eastern timenbsp;p.m. Friday and 3falling about 69% between 11&nbsp;p.m. Friday and 3&nbsp;a.m. Saturday, Eastern timenbsp;a.m. Saturday, Eastern time (<a href="https://dexsheet.com/changes/2026-11-28-binance-reviews-forced-closures-of-wlfi-perp-positions/">DexSheet</a>).</p>
+  <p>We could not confirm what caused the burst of Binance selling. Neither Binance nor World Liberty has said who sold, and Binance has not said whether it used auto-deleveraging or how it set exit prices.</p>
+  <p><b>Why it matters to you.</b> This is the president&rsquo;s largest source of crypto income, entangled with an exchange whose founder he pardoned and a trust-bank charter his own bank regulator conditionally approved. A month ago a lawsuit accused Trump and World Liberty of &ldquo;corruptly profiting&rdquo; from more than $2&nbsp;billion in deals with foreign money; the company calls it meritless. A Democratic Congress will have subpoena power in January.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> cause and blame.</p>
+    <p><b>Each side&rsquo;s vantage:</b> World Liberty, whose token and reputation are at stake, says Binance&rsquo;s automatic closures caused the crash and that it &ldquo;had no involvement.&rdquo; Binance, which runs the futures market, says only that it is reviewing. Justin Sun, a former World Liberty adviser who is suing the company, posted that the crash was &ldquo;yet another instance of insiders borrowing in a circular fashion to cash out&rdquo; and asked regulators to act (<a href="https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html">CNBC</a>); he is an adversary in litigation. The Block, with no stake, documents the loan defence and the timing but says the cause of the selling is unclear.</p>
+    <p><b>What it means for you:</b> no one with evidence has yet said who sold. Binance&rsquo;s review is the first document that could.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following World Liberty?</b></p>
+    <label><input type="radio" name="fb-wlfi" value="binance-review"> If Binance&rsquo;s review shows ordinary traders were closed out unfairly, or Binance pays compensation</label>
+    <label><input type="radio" name="fb-wlfi" value="courts"> If a court or regulator acts on Justin Sun&rsquo;s insider claims or the $2&nbsp;billion foreign-money suit</label>
+    <label><input type="radio" name="fb-wlfi" value="usd1"> If the Dolomite loan nears liquidation again or questions reach the USD1 stablecoin&rsquo;s reserves</label>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html">CNBC</a> &middot;
+    <a href="https://www.investing.com/news/economy-news/trumpbacked-world-liberty-crypto-token-falls-around-50-overnight-5054356">Reuters via Investing.com (search excerpt)</a> &middot;
+    <a href="https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602">The Block (search excerpt)</a> &middot;
+    <a href="https://dexsheet.com/changes/2026-11-28-binance-reviews-forced-closures-of-wlfi-perp-positions/">DexSheet</a>
+  </p>
+</article>
+
+<article id="opec">
+  <h3>OPEC+ meets this morning and is expected to hold output steady into 2027, as Iraq fights its quota and Reuters reports Washington urged Iraq and Venezuela to quit the cartel; Florida&rsquo;s gas average is down to about $3.36</h3>
+  <div class="meta">
+    <span class="chip">Energy &amp; grid</span>
+    <span class="chip">International with US channel</span>
+    <span class="chip new">New</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p class="src-count">Independent accounts compared: 4 newsrooms (Reuters, as carried by CNBC and by OilPrice; CNBC&rsquo;s own markets report; the Japan Times; WCJB-TV, reporting AAA&rsquo;s Florida average).</p>
+  <p>OPEC+ starts a series of virtual meetings at 8&nbsp;a.m. Eastern today. Delegates told Reuters the group has agreed in principle to keep output targets unchanged for January through March 2027. It had planned to set new 2027 targets from its first review of members&rsquo; production capacity, but Iraq and Kazakhstan said the review rated them too low. The United Arab Emirates left the group this year to pump more, and Iraq has warned it may leave if its quota is not raised (<a href="https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html">Reuters via CNBC</a>). Iraq wants credit for about 6&nbsp;million barrels a day of capacity; the review puts it under 5&nbsp;million (<a href="https://oilprice.com/Latest-Energy-News/World-News/US-Pushed-Iraq-and-Venezuela-to-Consider-Quitting-OPEC-Sources-Say.html">OilPrice</a>). We could not confirm today&rsquo;s decision: the meetings had not started when this edition closed.</p>
+  <p>The behind-the-scenes part is Washington&rsquo;s. Reuters reported on Friday that the administration encouraged Iraq and Venezuela, two of OPEC&rsquo;s five founders, to leave the cartel so they could pump more. It says the U.S. even stopped Venezuela, whose state funds sit in a U.S.-controlled account since Maduro&rsquo;s capture, from paying its OPEC dues, and that Saudi Crown Prince Mohammed bin Salman stepped in over the summer to persuade the administration to back off (<a href="https://oilprice.com/Latest-Energy-News/World-News/US-Pushed-Iraq-and-Venezuela-to-Consider-Quitting-OPEC-Sources-Say.html">Reuters via OilPrice</a>).</p>
+  <p>Prices have already turned. Brent closed Friday at $95.44, down about 20% from its late-October wartime high of $118, and U.S. crude at $83.08 (<a href="https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html">CNBC</a>). The U.S. average for gasoline was near $3.50 at Thanksgiving (<a href="https://www.japantimes.co.jp/business/2026/11/29/economy/fuel-prices-relief-drivers-central-banks/">Japan Times</a>). Florida&rsquo;s AAA average was about $3.36 on Saturday, down from about $4 a month ago (<a href="https://www.wcjb.com/2026/11/28/florida-gas-prices-down-month-ago-aaa-says/">WCJB</a>).</p>
+  <p><b>Why it matters to you.</b> This is the pump-price chain in one place: the war set the price, Gulf exports are setting it now, and OPEC+&rsquo;s quarrels decide how much slack there is next year. A U.S. push to break up OPEC is a policy you would pay for or benefit from at the pump, and it has not been debated in public.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> forecast. Is a 2027 glut coming, or is the market too relaxed?</p>
+    <p><b>Each side&rsquo;s vantage:</b> Rystad Energy sees a surplus of 5&nbsp;million barrels a day next year, Kpler 3&nbsp;million and Goldman Sachs 2&nbsp;million; the International Energy Agency forecasts a surplus from this quarter (<a href="https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html">CNBC</a>; <a href="https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html">CNBC</a>). These are analysts reading tanker data and export schedules, and they assume Gulf flows keep recovering. UBS&rsquo;s Giovanni Staunovo says the market is &ldquo;too comfortable,&rdquo; and David Goldwyn, the State Department&rsquo;s energy envoy under Obama, answered the surplus talk with &ldquo;If pigs had wings, they&rsquo;d fly.&rdquo; The skeptics point to the IEA&rsquo;s own warning that attacks on shipping undermine maritime security.</p>
+    <p><b>What it means for you:</b> both camps agree prices fall only if the Gulf stays open. Treat cheaper gas as conditional on the war staying quiet, not as a trend.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following OPEC+ and the pump price?</b></p>
+    <label><input type="radio" name="fb-opec" value="pasco-pump"> If Pasco and Tampa Bay pump prices climb back above $3.50 after today&rsquo;s decision</label>
+    <label><input type="radio" name="fb-opec" value="quit"> If Iraq or Venezuela actually leaves OPEC after the U.S. pressure Reuters describes</label>
+    <label><input type="radio" name="fb-opec" value="lane-closed"> Only if the Houthis or Iran shut a shipping lane again and the slide reverses</label>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html">Reuters via CNBC</a> &middot;
+    <a href="https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html">CNBC</a> &middot;
+    <a href="https://oilprice.com/Latest-Energy-News/World-News/US-Pushed-Iraq-and-Venezuela-to-Consider-Quitting-OPEC-Sources-Say.html">OilPrice (Reuters report)</a> &middot;
+    <a href="https://www.japantimes.co.jp/business/2026/11/29/economy/fuel-prices-relief-drivers-central-banks/">Japan Times</a> &middot;
+    <a href="https://www.wcjb.com/2026/11/28/florida-gas-prices-down-month-ago-aaa-says/">WCJB (AAA)</a>
+  </p>
+</article>
+
+<h2 class="section" id="also-today">Also today</h2>
+<p class="secnote">Shorter items below the line: each has one confidence label and its own source count.</p>
+
+<article id="ar15">
+  <h3>The Supreme Court hears argument on whether state and local bans on AR-15-style rifles violate the Second Amendment on Wednesday, Dec.&nbsp;2, with the Trump administration backing the challengers</h3>
+  <div class="meta"><span class="chip">Core &mdash; US politics &amp; policy</span><span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 2 newsrooms (the AP, as carried by PBS NewsHour; SCOTUSblog&rsquo;s case page).</p>
+  <p>About a dozen states, covering New York, Los Angeles and Chicago, ban rifles like the AR-15, and a Cook County, Ill., ban is the case before the justices. Gun-rights groups, backed by the administration, say the country&rsquo;s most widely owned rifle cannot be banned; the Second Amendment Foundation calls the case &ldquo;the Super Bowl of gun rights.&rdquo; Cook County&rsquo;s lawyers say legislatures must be able to act once a weapon &ldquo;poses an unacceptable threat to human life,&rdquo; and Sandy Hook and Highland Park families are travelling to Washington for the argument (<a href="https://www.pbs.org/newshour/politics/the-supreme-court-will-decide-whether-assault-weapons-bans-violate-the-second-amendment">AP via PBS NewsHour</a>). SCOTUSblog lists the question as whether the Second and 14th Amendments protect AR-15-platform rifles, with argument on Dec.&nbsp;2 and a consolidated companion case (<a href="https://www.scotusblog.com/cases/viramontes-v-cook-county/">SCOTUSblog</a>). Florida has no such ban, so the direct effect here is small; a broad ruling would set the national rule for every state that has one.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.pbs.org/newshour/politics/the-supreme-court-will-decide-whether-assault-weapons-bans-violate-the-second-amendment">AP via PBS NewsHour</a> &middot; <a href="https://www.scotusblog.com/cases/viramontes-v-cook-county/">SCOTUSblog</a></p>
+</article>
+
+<article id="nextera">
+  <h3>The Justice Department closes its antitrust review of NextEra&rsquo;s $66.8&nbsp;billion purchase of Dominion after the companies promise not to shut viable New England plants; Virginia regulators decide by Jan.&nbsp;11 and keep NextEra&rsquo;s &ldquo;Robo Memo&rdquo; on Florida political schemes sealed</h3>
+  <div class="meta"><span class="chip">Energy &amp; grid</span><span class="chip">Florida / Tampa Bay</span><span class="chip">Primary source</span></div>
+  <p class="src-count">Independent accounts compared: 2 newsrooms (Virginia Mercury, as carried by the Florida Phoenix; Utility Dive, headline only because its page refused our fetch), plus the Justice Department&rsquo;s statement.</p>
+  <p>NextEra, the parent of Florida Power &amp; Light, agreed to let ISO New England&rsquo;s market monitor review any plant it proposes to close for five years from the May 2028 capacity auction, and to keep running any plant the monitor finds still has economic value. The department says that commitment protects New England customers from &ldquo;potentially hundreds of millions of dollars&rdquo; in higher costs, and closed its probe (<a href="https://www.justice.gov/opa/pr/justice-departments-statement-closing-its-investigation-nexteras-acquisition-dominion">Justice Department</a>; <a href="https://www.utilitydive.com/news/doj-closes-nextera-dominion-antitrust-probe-as-state-hearings-continue/875489/">Utility Dive, headline</a>). In Richmond, hearings ended on Tuesday. Commission staff said the deal as proposed should not be approved; the companies would not quantify promised savings; and Gov. Abigail Spanberger&rsquo;s administration said a four-year bill credit does not stop rates rising afterward. Commissioners refused on Nov.&nbsp;24 to unseal the &ldquo;Robo Memo,&rdquo; an internal investigation of NextEra&rsquo;s leadership tied to the company&rsquo;s $150&nbsp;million settlement over political interference schemes in Florida (<a href="https://floridaphoenix.com/2026/11/25/repub/dominion-nextera-merger-hearings-wrap-up-at-the-scc-decision-expected-by-jan-11/">Virginia Mercury via Florida Phoenix</a>). FERC and the Carolinas still have to approve.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.justice.gov/opa/pr/justice-departments-statement-closing-its-investigation-nexteras-acquisition-dominion">Justice Department</a> &middot; <a href="https://floridaphoenix.com/2026/11/25/repub/dominion-nextera-merger-hearings-wrap-up-at-the-scc-decision-expected-by-jan-11/">Florida Phoenix</a> &middot; <a href="https://www.utilitydive.com/news/doj-closes-nextera-dominion-antitrust-probe-as-state-hearings-continue/875489/">Utility Dive</a></p>
+</article>
+
+<article id="pakistan">
+  <h3>Pakistan sends troops to Saudi Arabia to shore up its defences against the Houthis, under a mutual-defence pact with Riyadh and Turkey; Saudi-led forces strike Yemen&rsquo;s Ras Isa port</h3>
+  <div class="meta"><span class="chip">International with US channel</span><span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 3 newsrooms (the AP, as carried by ABC News; Al Jazeera with AFP; France&nbsp;24, headline only because its page refused our fetch).</p>
+  <p>Pakistan&rsquo;s military said Sunday its troops will serve inside Saudi territory &ldquo;under existing defence cooperation arrangements&rdquo;; it gave no numbers, mission or duration (<a href="https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis">Al Jazeera</a>). The AP says the Houthis, Iran&rsquo;s allies, have taken Yemen&rsquo;s Red Sea coast, blockaded Saudi shipping and, with a key Saudi pipeline closed, gained the ability to choke Saudi oil exports, which pushed up world fuel prices. The announcement came two days after Pakistani, Turkish and Saudi officials reaffirmed a pact treating an attack on one as an attack on all (<a href="https://abcnews.com/International/wireStory/pakistan-send-troops-saudi-arabia-bolster-defenses-houthi-138510541">AP via ABC News</a>). Houthi media then reported a Saudi strike on Yemen&rsquo;s Ras Isa port (<a href="https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis">Al Jazeera</a>), and France&nbsp;24 headlines Houthi threats against Red Sea ports (<a href="https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports">France&nbsp;24, headline</a>). A nuclear-armed Pakistan putting troops on Saudi soil is the Iran war widening without American forces; the Red Sea is also where the oil slide in the OPEC lead could reverse.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://abcnews.com/International/wireStory/pakistan-send-troops-saudi-arabia-bolster-defenses-houthi-138510541">AP via ABC News</a> &middot; <a href="https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis">Al Jazeera</a> &middot; <a href="https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports">France&nbsp;24</a></p>
+</article>
+
+<article id="puertorico">
+  <h3>Thousands march in San Juan over power bills of nearly 34 cents a kilowatt-hour and weekly blackouts, days after Puerto Rico&rsquo;s Supreme Court narrowly let the government cancel Luma Energy&rsquo;s grid contract</h3>
+  <div class="meta"><span class="chip">Energy &amp; grid</span><span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts compared: 1 newsroom (the AP, as carried by PBS NewsHour; Breitbart&rsquo;s version is a rewrite of the same AP report).</p>
+  <p>About 30 groups, from unions to churches, called Friday&rsquo;s &ldquo;Day of National Outrage,&rdquo; one of the largest protests since Gov. Jenniffer Gonz&aacute;lez took office in January 2025; marchers closed a main highway. Some residential bills rose about 18% recently, from $229 to $271 a month, and the new rate of 33.86 cents per kWh compares with a mainland residential average of 18.3 cents, by Energy Information Administration figures. On Wednesday the island&rsquo;s Supreme Court narrowly approved cancelling Luma&rsquo;s transmission and distribution contract; the governor welcomed it, and the island&rsquo;s industry association warned it could &ldquo;discourage private investment&rdquo; in the grid rebuild (<a href="https://www.pbs.org/newshour/nation/protesters-take-to-the-streets-in-puerto-ricos-capital-as-standard-of-living-deteriorates">AP via PBS NewsHour</a>; <a href="https://www.breitbart.com/economy/2026/11/28/watch-demonstrators-swarm-puerto-ricos-capital-protest-power-outages-electricity-">Breitbart</a>). It is the sharpest public reaction yet against a privatized grid operator on U.S. soil, over both price and reliability. We could not confirm who will run the grid after Luma; the AP says many residents are asking the same thing.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.pbs.org/newshour/nation/protesters-take-to-the-streets-in-puerto-ricos-capital-as-standard-of-living-deteriorates">AP via PBS NewsHour</a> &middot; <a href="https://www.breitbart.com/economy/2026/11/28/watch-demonstrators-swarm-puerto-ricos-capital-protest-power-outages-electricity-">Breitbart</a></p>
+</article>
+
+<article id="spaceacademy">
+  <h3>Florida bids for the new U.S. Space Academy, with a first class of 300 at UCF in 2028 and a 1,000-acre campus at Kennedy Space Center by 2031; NASA&rsquo;s Isaacman chairs the commission, which reports on a site by Dec.&nbsp;26</h3>
+  <div class="meta"><span class="chip">Florida / Tampa Bay</span><span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts compared: 1 newsroom (WUSF / Central Florida Public Media).</p>
+  <p>Trump&rsquo;s Aug.&nbsp;28 executive order set up the commission to create the academy, which would train civilian and military staff for the space industry. Florida is one of 25 states bidding. Its plan pairs UCF with Embry-Riddle in Daytona Beach for the first class, and grows to as many as 4,000 students at a campus beside the old Shuttle Landing Facility. Space Florida says the state has already spent about $680&nbsp;million on transportation that would serve it, and Gov.-elect Byron Donalds says &ldquo;Florida is where America goes to win the space race&rdquo; (<a href="https://www.wusf.org/science-space/2026-11-28/federal-commission-deciding-on-location-for-space-academy-florida-wants-it-here">WUSF</a>). WUSF notes that UCF and Embry-Riddle are financial sponsors of its partner station. We could not find which other states are finalists, because the commission has not published a list.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.wusf.org/science-space/2026-11-28/federal-commission-deciding-on-location-for-space-academy-florida-wants-it-here">WUSF</a></p>
+</article>
+
+<article id="superintelligence">
+  <h3>Trump says SEC Chairman Paul Atkins will &ldquo;soon&rdquo; make companies say &ldquo;super intelligence&rdquo; instead of AI; the SEC has announced no rule, and a binding one would need rulemaking and could meet a First Amendment challenge</h3>
+  <div class="meta"><span class="chip">AI and financial services</span><span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts compared: 1 newsroom (Bloomberg, as carried by The Straits Times and the Jefferson City News Tribune), plus The Hill&rsquo;s headline.</p>
+  <p>&ldquo;Our Great Chairman of the SEC, Paul Atkins, will soon be making that term mandatory,&rdquo; Trump posted, in a message criticizing a Fox News host for saying &ldquo;AI.&rdquo; Bloomberg says the SEC could define the term, issue staff guidance or question filings that do not use it, but a binding requirement would need a rulemaking with cost-benefit analysis and could be challenged as compelled speech. Neither the White House nor the SEC gave details (<a href="https://www.newstribune.com/news/2026/nov/29/trump-sec-plans-to-mandate-use-of-super/">Bloomberg via News Tribune</a>; <a href="https://www.straitstimes.com/world/united-states/trump-says-us-regulator-plans-to-mandate-use-of-super-intelligence-term">Straits Times</a>; <a href="https://thehill.com/homenews/administration/6246273-trump-sec-mandates-si-term/">The Hill, headline</a>). Trump already ordered federal agencies this year to say &ldquo;super intelligence&rdquo; and &ldquo;SI,&rdquo; part of an effort to repair the technology&rsquo;s image after the midterms. For anyone drafting AI disclosures for financial clients, the thing to watch is an SEC staff statement, not the post.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.newstribune.com/news/2026/nov/29/trump-sec-plans-to-mandate-use-of-super/">News Tribune</a> &middot; <a href="https://www.straitstimes.com/world/united-states/trump-says-us-regulator-plans-to-mandate-use-of-super-intelligence-term">Straits Times</a> &middot; <a href="https://thehill.com/homenews/administration/6246273-trump-sec-mandates-si-term/">The Hill</a></p>
+</article>
+
+<article id="occ">
+  <h3>The regulator that closed United Fidelity has lost more than 1,000 staff since January 2025 and is moving bank examiners onto a flood of new charter applications, including crypto firms&rsquo;</h3>
+  <div class="meta"><span class="chip">Core &mdash; US financials</span><span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 2 newsrooms (PYMNTS, which cites Bloomberg; Banking Dive, headline and search excerpt only because its page refused our fetch), plus the OCC&rsquo;s receivership release.</p>
+  <p>The Office of the Comptroller of the Currency had about 2,600 employees in August, down more than 30%. Examiners are being asked to help review charter and merger requests: at least 50 firms applied between January 2025 and October, against one application in 2024 and five in 2023. Bloomberg&rsquo;s sources say no exams have been cancelled or delayed (<a href="https://www.pymnts.com/legal/bank-regulation/2026/occ-staffing-crunch-tests-bank-charter-push/">PYMNTS</a>). Former staff tell Banking Dive the cuts hit operational-risk and policy units hardest and leave the agency vulnerable in a crisis (<a href="https://www.bankingdive.com/news/occ-job-cuts-bank-supervision-gould/875550/">Banking Dive, search excerpt</a>). The same agency closed United Fidelity on Nov.&nbsp;27 (<a href="https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-106.html">OCC</a>), and conditionally approved World Liberty&rsquo;s trust bank in August. Community bankers are suing over its crypto trust charters. We found no evidence that staffing played a part in United Fidelity&rsquo;s failure; the OCC had put the bank under a consent order in 2023, as this brief reported yesterday.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.pymnts.com/legal/bank-regulation/2026/occ-staffing-crunch-tests-bank-charter-push/">PYMNTS</a> &middot; <a href="https://www.bankingdive.com/news/occ-job-cuts-bank-supervision-gould/875550/">Banking Dive</a> &middot; <a href="https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-106.html">OCC</a></p>
+</article>
+
+<p><b>On the items below the line.</b></p>
+<div class="fb" id="also-tier-fb">
+  <p>Which of these should become a lead, and on what development?</p>
+  <label><input type="radio" name="fb-below" value="ar15-argument"> The AR-15 case, once Wednesday&rsquo;s argument shows where a majority of the justices is heading</label>
+  <label><input type="radio" name="fb-below" value="robo-memo"> NextEra&ndash;Dominion, if Virginia unseals the &ldquo;Robo Memo&rdquo; or a ruling lands on what it means for Florida Power &amp; Light customers</label>
+  <label><input type="radio" name="fb-below" value="space-site"> The Space Academy, if the commission&rsquo;s Dec.&nbsp;26 report picks Florida</label>
+</div>
+
+<footer>
+  <p><b>Provenance.</b> 153 sources checked; 66 in the first sweep before any weighting category was consulted. Five leads and seven items below the line (12 stories). Two leads carry over from earlier editions, each with a stated trigger: the Iran war (The Washington Post&rsquo;s Starlink report and the Pentagon&rsquo;s on-record reply) and Nvidia (Huang&rsquo;s Dec.&nbsp;1 and Dec.&nbsp;3 appearances before Congress, and the Shanghai Blackwell filings). Each item gives its own count of independent accounts. Pages read only through a search index, a syndicated copy or a headline are marked in the text. No comparison edition was opened; another bot&rsquo;s working folder on the shared machine showed its topic list before our sweep began, and the log records that.</p>
+  <p><b>Feedback.</b> Open a labelled <code>brief-feedback</code> issue on <a href="https://github.com/historiocity/News-Agent-v2/issues/new?labels=brief-feedback">News-Agent-v2</a>.</p>
+  <p>Published as <code>issues/2026-11-29-v2.html</code>. Audit gate: <code>scripts/audit.py</code>. Daily method: <code>NEWSBOT_2.0.md</code>.</p>
+</footer>
+<details id="also-noted">
+  <summary>Also noted</summary>
+  <h2 class="section">Also noted</h2>
+  <ul class="noted-list">
+    <li>Spain votes today in a snap election in which the far-right Vox could enter government for the first time in decades (<a href="https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues">Al Jazeera</a>). Missed: a foreign election with no result yet.</li>
+    <li>Netanyahu offers rival Gadi Eisenkot the first turn as prime minister in a rotating unity government; the two met Sunday (<a href="https://www.france24.com/en/middle-east/20261129-israel-leadership-rivals-netanyahu-and-eisenkot-meet-for-coalition-talks">France&nbsp;24</a>; <a href="https://www.dw.com/en/israel-netanyahu-eisenkot-to-meet-for-coalition-talks-after-rotating-premiership-offer/a-80088422">DW</a>). Missed: coalition talks with no deal and no change yet in U.S. policy.</li>
+    <li>Zelensky says Ukraine is ready for a ceasefire along the current front line and questions Trump calling Putin a &ldquo;friend&rdquo; (<a href="https://kyivindependent.com/ukraine-ready-for-ceasefire-along-current-front-line-zelensky-says/">Kyiv Independent</a>). Missed: a restated position with no talks scheduled; your Ukraine balance is settled.</li>
+    <li>The debt limit returns in early 2027, and Democrats see a rare chance to abolish it with a president who has backed doing so (<a href="https://www.washingtonexaminer.com/news/senate/4814495/democrats-abolish-debt-ceiling-trump/">Washington Examiner</a>; <a href="https://bipartisanpolicy.org/issue-brief/the-debt-limit-returns-in-2027-what-to-expect/">Bipartisan Policy Center</a>). Missed: no bill or vote until the new Congress sits.</li>
+    <li>The FT says Democrats will target a tax break &ldquo;beloved by US tech billionaires&rdquo; (<a href="https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408">FT, headline</a>). Missed: paywalled, and we could not find a second account naming the provision.</li>
+    <li>The New York Post reports Trump is weighing firing Homeland Security Secretary Markwayne Mullin; Mullin calls it &ldquo;fake news&rdquo; and Trump praised him (<a href="https://x.com/i/trending/2126915619279057392">X summary</a>). Missed: anonymous-source personnel story with a public denial.</li>
+    <li>The ACLU asks a court to block the administration&rsquo;s efforts to unmask online critics of ICE (<a href="https://www.pbs.org/newshour/nation/aclu-seeks-court-order-blocking-trump-administrations-efforts-to-unmask-ice-critics-on-social-media">PBS NewsHour</a>). Missed: a filing with no ruling yet.</li>
+    <li>NBC pulls a paid ad criticizing U.S. aid to Israel after it aired during an SNL special (<a href="https://thehill.com/homenews/media/6246229-nbc-fcc-pulls-gaza-ad/">The Hill, headline</a>). Missed: a network ad decision with no regulatory action.</li>
+    <li>An analysis says the U.S. is building only about a tenth of the power lines it needs to meet demand (<a href="https://oilprice.com/Energy/Energy-General/US-Builds-Just-10-of-Power-Lines-Needed-to-Meet-Demand.html">OilPrice</a>). Missed: a trend piece with no new decision; the House permitting vote this week is the dated event.</li>
+    <li>The AI data-center boom is straining construction labor, CNBC reports from Texas (<a href="https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html">CNBC</a>). Missed: no Florida figures and no policy change.</li>
+    <li>The EPA says the Army&rsquo;s detonation of lead azide in Iowa did not raise lead in local water (<a href="https://www.pbs.org/newshour/nation/epa-says-no-rise-in-contamination-after-army-detonates-lead-azide-stockpile-in-iowa">AP via PBS NewsHour</a>). Missed: confirms the early air results this brief ran on Nov.&nbsp;27.</li>
+  </ul>
+</details>
+
+</div>
+</body>
+</html>

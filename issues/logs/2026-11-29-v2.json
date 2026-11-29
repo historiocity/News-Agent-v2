@@ -1,0 +1,793 @@
+{
+ "date": "2026-11-29",
+ "edition": "2026-11-29-v2",
+ "filename": "issues/2026-11-29-v2.html",
+ "generated_at_et": "2026-11-29 ~08:00 ET",
+ "outside_watchlist_first": true,
+ "outside_watchlist_first_note": "64 RSS fronts across left, centre, right, foreign, trade and Tampa Bay outlets plus X US trends and an X 'US news' search were swept before any weighting category in config.md was consulted for topic choice. NEWSBOT_2.0.md, config.md and audit.py were read first for rules only. Earlier v2 issue headlines were opened only after the sweep, to test carry-overs against Daily method Step 2. The Federal Register does not publish on Sunday and public inspection is offline until Monday 8:45 a.m.",
+ "independence_note": "Incidental exposure: while locating reusable fetch scripts on the shared box, this run saw another bot's selection-locked.txt topic list in /workspace/nb1129 (a separate -grok edition) before its own sweep. Its drafts were not opened, and this run re-fetched every feed and article itself in /workspace/v2-1129. Overlap is acknowledged rather than hidden; selection was made on this run's own weighing.",
+ "broad_sweeps": [
+  "abc feed (https://abcnews.go.com/abcnews/topstories)",
+  "abcau feed (https://www.abc.net.au/news/feed/51120/rss.xml)",
+  "aljaz feed (https://www.aljazeera.com/xml/rss/all.xml)",
+  "americanbanker feed (https://www.americanbanker.com/feed)",
+  "arstech feed (https://feeds.arstechnica.com/arstechnica/index)",
+  "axios feed (https://api.axios.com/feed/)",
+  "bankingdive feed (https://www.bankingdive.com/feeds/news/)",
+  "baynews9 feed (https://baynews9.com/services/contentfeed.fl%7Ctampa%7Cnews.landing.rss)",
+  "bbc feed (https://feeds.bbci.co.uk/news/rss.xml)",
+  "bbcbiz feed (https://feeds.bbci.co.uk/news/business/rss.xml)",
+  "bbcus feed (https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml)",
+  "bbcworld feed (https://feeds.bbci.co.uk/news/world/rss.xml)",
+  "breakingdefense feed (https://breakingdefense.com/feed/)",
+  "breitbart feed (https://feeds.feedburner.com/breitbart)",
+  "cbc feed (https://www.cbc.ca/webfeed/rss/rss-topstories)",
+  "cbs feed (https://www.cbsnews.com/latest/rss/main)",
+  "cnbc feed (https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114)",
+  "cnbcfin feed (https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664)",
+  "cnbctech feed (https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910)",
+  "dailywire feed (https://www.dailywire.com/feeds/rss.xml)",
+  "defenseone feed (https://www.defenseone.com/rss/all/)",
+  "dw feed (https://rss.dw.com/rdf/rss-en-all)",
+  "elpais feed (https://feeds.elpais.com/mrss-s/pages/ep/site/english.elpais.com/portada)",
+  "examiner feed (https://www.washingtonexaminer.com/feed/)",
+  "fedreg feed (https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bpublication_date%5D%5Bgte%5D=2026-11-25)",
+  "fox13 feed (https://www.fox13news.com/rss/category/news)",
+  "foxlatest feed (https://moxie.foxnews.com/google-publisher/latest.xml)",
+  "foxpol feed (https://moxie.foxnews.com/google-publisher/politics.xml)",
+  "france24 feed (https://www.france24.com/en/rss)",
+  "ft feed (https://www.ft.com/rss/home)",
+  "guardianbiz feed (https://www.theguardian.com/us/business/rss)",
+  "guardianus feed (https://www.theguardian.com/us-news/rss)",
+  "haaretz feed (https://www.haaretz.com/srv/haaretz-latest-headlines)",
+  "hill feed (https://thehill.com/feed/)",
+  "japantimes feed (https://www.japantimes.co.jp/feed/)",
+  "kyiv feed (https://kyivindependent.com/news-archive/rss/)",
+  "lawfare feed (https://www.lawfaremedia.org/feeds/all)",
+  "lemonde feed (https://www.lemonde.fr/en/rss/une.xml)",
+  "marketwatch feed (https://feeds.content.dowjones.io/public/rss/mw_topstories)",
+  "nbc feed (https://feeds.nbcnews.com/nbcnews/public/news)",
+  "nhk feed (https://www3.nhk.or.jp/rj/podcast/rss/english.xml)",
+  "nikkei feed (https://asia.nikkei.com/rss/feed/nar)",
+  "npr feed (https://text.npr.org/)",
+  "nypost feed (https://nypost.com/feed/)",
+  "nyt feed (https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml)",
+  "oilprice feed (https://oilprice.com/rss/main)",
+  "pbs feed (https://www.pbs.org/newshour/feeds/rss/headlines)",
+  "politico feed (https://rss.politico.com/politics-news.xml)",
+  "propublica feed (https://www.propublica.org/feeds/propublica/main)",
+  "reason feed (https://reason.com/feed/)",
+  "scmp feed (https://www.scmp.com/rss/91/feed)",
+  "scotusblog feed (https://www.scotusblog.com/feed/)",
+  "semafor feed (https://www.semafor.com/rss.xml)",
+  "spacenews feed (https://spacenews.com/feed/)",
+  "statnews feed (https://www.statnews.com/feed/)",
+  "tbt feed (https://www.tampabay.com/arc/outboundfeeds/rss/?outputType=xml)",
+  "techcrunch feed (https://techcrunch.com/feed/)",
+  "theregister feed (https://www.theregister.com/headlines.atom)",
+  "timesofisrael feed (https://www.timesofisrael.com/feed/)",
+  "utilitydive feed (https://www.utilitydive.com/feeds/news/)",
+  "verge feed (https://www.theverge.com/rss/index.xml)",
+  "wfla feed (https://www.wfla.com/feed/)",
+  "wusf feed (https://www.wusf.org/news.rss)",
+  "yahoofin feed (https://finance.yahoo.com/news/rssindex)",
+  "X US trends (WOEID 23424977)",
+  "X news search: 'US news' (24h)"
+ ],
+ "sources_swept_before_categories": [
+  "abc feed (https://abcnews.go.com/abcnews/topstories)",
+  "abcau feed (https://www.abc.net.au/news/feed/51120/rss.xml)",
+  "aljaz feed (https://www.aljazeera.com/xml/rss/all.xml)",
+  "americanbanker feed (https://www.americanbanker.com/feed)",
+  "arstech feed (https://feeds.arstechnica.com/arstechnica/index)",
+  "axios feed (https://api.axios.com/feed/)",
+  "bankingdive feed (https://www.bankingdive.com/feeds/news/)",
+  "baynews9 feed (https://baynews9.com/services/contentfeed.fl%7Ctampa%7Cnews.landing.rss)",
+  "bbc feed (https://feeds.bbci.co.uk/news/rss.xml)",
+  "bbcbiz feed (https://feeds.bbci.co.uk/news/business/rss.xml)",
+  "bbcus feed (https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml)",
+  "bbcworld feed (https://feeds.bbci.co.uk/news/world/rss.xml)",
+  "breakingdefense feed (https://breakingdefense.com/feed/)",
+  "breitbart feed (https://feeds.feedburner.com/breitbart)",
+  "cbc feed (https://www.cbc.ca/webfeed/rss/rss-topstories)",
+  "cbs feed (https://www.cbsnews.com/latest/rss/main)",
+  "cnbc feed (https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114)",
+  "cnbcfin feed (https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664)",
+  "cnbctech feed (https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910)",
+  "dailywire feed (https://www.dailywire.com/feeds/rss.xml)",
+  "defenseone feed (https://www.defenseone.com/rss/all/)",
+  "dw feed (https://rss.dw.com/rdf/rss-en-all)",
+  "elpais feed (https://feeds.elpais.com/mrss-s/pages/ep/site/english.elpais.com/portada)",
+  "examiner feed (https://www.washingtonexaminer.com/feed/)",
+  "fedreg feed (https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bpublication_date%5D%5Bgte%5D=2026-11-25)",
+  "fox13 feed (https://www.fox13news.com/rss/category/news)",
+  "foxlatest feed (https://moxie.foxnews.com/google-publisher/latest.xml)",
+  "foxpol feed (https://moxie.foxnews.com/google-publisher/politics.xml)",
+  "france24 feed (https://www.france24.com/en/rss)",
+  "ft feed (https://www.ft.com/rss/home)",
+  "guardianbiz feed (https://www.theguardian.com/us/business/rss)",
+  "guardianus feed (https://www.theguardian.com/us-news/rss)",
+  "haaretz feed (https://www.haaretz.com/srv/haaretz-latest-headlines)",
+  "hill feed (https://thehill.com/feed/)",
+  "japantimes feed (https://www.japantimes.co.jp/feed/)",
+  "kyiv feed (https://kyivindependent.com/news-archive/rss/)",
+  "lawfare feed (https://www.lawfaremedia.org/feeds/all)",
+  "lemonde feed (https://www.lemonde.fr/en/rss/une.xml)",
+  "marketwatch feed (https://feeds.content.dowjones.io/public/rss/mw_topstories)",
+  "nbc feed (https://feeds.nbcnews.com/nbcnews/public/news)",
+  "nhk feed (https://www3.nhk.or.jp/rj/podcast/rss/english.xml)",
+  "nikkei feed (https://asia.nikkei.com/rss/feed/nar)",
+  "npr feed (https://text.npr.org/)",
+  "nypost feed (https://nypost.com/feed/)",
+  "nyt feed (https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml)",
+  "oilprice feed (https://oilprice.com/rss/main)",
+  "pbs feed (https://www.pbs.org/newshour/feeds/rss/headlines)",
+  "politico feed (https://rss.politico.com/politics-news.xml)",
+  "propublica feed (https://www.propublica.org/feeds/propublica/main)",
+  "reason feed (https://reason.com/feed/)",
+  "scmp feed (https://www.scmp.com/rss/91/feed)",
+  "scotusblog feed (https://www.scotusblog.com/feed/)",
+  "semafor feed (https://www.semafor.com/rss.xml)",
+  "spacenews feed (https://spacenews.com/feed/)",
+  "statnews feed (https://www.statnews.com/feed/)",
+  "tbt feed (https://www.tampabay.com/arc/outboundfeeds/rss/?outputType=xml)",
+  "techcrunch feed (https://techcrunch.com/feed/)",
+  "theregister feed (https://www.theregister.com/headlines.atom)",
+  "timesofisrael feed (https://www.timesofisrael.com/feed/)",
+  "utilitydive feed (https://www.utilitydive.com/feeds/news/)",
+  "verge feed (https://www.theverge.com/rss/index.xml)",
+  "wfla feed (https://www.wfla.com/feed/)",
+  "wusf feed (https://www.wusf.org/news.rss)",
+  "yahoofin feed (https://finance.yahoo.com/news/rssindex)",
+  "X US trends (WOEID 23424977)",
+  "X news search: 'US news' (24h)"
+ ],
+ "later_sweeps": [
+  "Suncoast News RSS",
+  "Florida Politics RSS",
+  "Florida Phoenix RSS",
+  "X news search: 'UAP disclosure' (48h)"
+ ],
+ "access_denied": [
+  "theguardian.com RSS (403)",
+  "lawfare RSS (403)",
+  "yahoo finance RSS (404)",
+  "thehill.com article pages (403)",
+  "politico.com articles (403)",
+  "utilitydive/bankingdive articles (403)",
+  "theblock.co, investing.com (403; search excerpts)",
+  "washingtonpost.com (no response; search excerpts)",
+  "france24.com articles (403; headline)",
+  "ft.com (paywall; headline)",
+  "gasprices.aaa.com (403)",
+  "baynews9 Huang article (500)"
+ ],
+ "candidate_list": [
+  {
+   "item": "Iran used Starlink in attacks on US forces (WaPo); Pentagon 'not aware' of report",
+   "decision": "keep-lead (continuing)",
+   "reason": "New fact on the war's deadliest attack on US troops; US contractor conflict; single-origin report labelled Single-sourced."
+  },
+  {
+   "item": "College Board breach; CSS Profile aid form offline; vendor holding aid data breached",
+   "decision": "keep-lead",
+   "reason": "Family finances/aid season; moving; AI-assisted intrusion pattern; credible accounts differ on scope."
+  },
+  {
+   "item": "Huang: Dec 1 House transcribed interview, Dec 3 Senate Banking hearing; NDAA chip-export fight; Blackwell rack at Shanghai site linked to Alice Huang",
+   "decision": "keep-lead (continuing)",
+   "reason": "Threshold events this week plus new filings; GOP-vs-White House split; Core AI."
+  },
+  {
+   "item": "World Liberty WLFI token falls >50%; blames Binance; $20M ETH sale to defend Dolomite loan",
+   "decision": "keep-lead",
+   "reason": "Trump family money, pardoned exchange founder, OCC trust charter; salacious and behind-the-scenes."
+  },
+  {
+   "item": "OPEC+ meets today; output steady into 2027; Reuters: US urged Iraq/Venezuela to quit OPEC; Florida gas ~$3.36",
+   "decision": "keep-lead",
+   "reason": "Dated decision today; pump-price chain; behind-the-scenes US pressure; forecasters disagree."
+  },
+  {
+   "item": "Supreme Court AR-15 ban argument Wed Dec 2",
+   "decision": "keep-also",
+   "reason": "Dated argument; national rule; limited Florida effect, so below the line."
+  },
+  {
+   "item": "DOJ closes NextEra-Dominion antitrust probe; Virginia SCC decision by Jan 11; Robo Memo sealed",
+   "decision": "keep-also (underreported)",
+   "reason": "FPL parent; Florida political-scandal tie; no Florida front carried it."
+  },
+  {
+   "item": "Pakistan sends troops to Saudi Arabia vs Houthis",
+   "decision": "keep-also",
+   "reason": "Iran war widening; Red Sea risk to oil chain."
+  },
+  {
+   "item": "Puerto Rico power-bill protest; PR Supreme Court lets government cancel Luma",
+   "decision": "keep-also",
+   "reason": "Public reaction to power bills on US soil; single AP origin."
+  },
+  {
+   "item": "Florida bid for US Space Academy; commission report Dec 26",
+   "decision": "keep-also",
+   "reason": "Florida local bar; dated report."
+  },
+  {
+   "item": "Trump says SEC will mandate 'super intelligence' term",
+   "decision": "keep-also",
+   "reason": "AI in financial services disclosures; no rule yet."
+  },
+  {
+   "item": "OCC staff cuts and examiners shifted to charter reviews",
+   "decision": "keep-also",
+   "reason": "Ties to United Fidelity failure and WLFI trust charter; Core US financials."
+  },
+  {
+   "item": "Spain snap election; Vox may enter government",
+   "decision": "cut-also-noted",
+   "reason": "Anti-topic: foreign election, no result."
+  },
+  {
+   "item": "Netanyahu offers Eisenkot rotation; unity talks",
+   "decision": "cut-also-noted",
+   "reason": "No deal; no US policy change."
+  },
+  {
+   "item": "Zelensky: ready for ceasefire on current line; criticizes Trump 'friend' remark",
+   "decision": "cut-also-noted",
+   "reason": "Restated position; Ukraine balance settled."
+  },
+  {
+   "item": "Debt limit returns 2027; Democrats' window to abolish it",
+   "decision": "cut-also-noted",
+   "reason": "No bill or vote this week."
+  },
+  {
+   "item": "FT: Democrats target tax loophole beloved by tech billionaires",
+   "decision": "cut-also-noted",
+   "reason": "Paywalled; no second account."
+  },
+  {
+   "item": "NY Post: Trump weighing firing DHS Sec. Mullin",
+   "decision": "cut-also-noted",
+   "reason": "Personnel churn, anonymous sources, public denial."
+  },
+  {
+   "item": "ACLU sues over unmasking ICE critics",
+   "decision": "cut-also-noted",
+   "reason": "Filing, no ruling."
+  },
+  {
+   "item": "NBC pulls Gaza aid ad after backlash",
+   "decision": "cut-also-noted",
+   "reason": "Media dispute, no regulatory action."
+  },
+  {
+   "item": "US builds 10% of needed power lines (analysis)",
+   "decision": "cut-also-noted",
+   "reason": "Trend piece; no decision."
+  },
+  {
+   "item": "AI data-center boom strains construction labor",
+   "decision": "cut-also-noted",
+   "reason": "No Florida data; no policy change."
+  },
+  {
+   "item": "EPA: Iowa lead azide detonation did not raise water lead",
+   "decision": "cut-also-noted",
+   "reason": "Confirms item run Nov 27."
+  },
+  {
+   "item": "Two million children lost SNAP (X trend)",
+   "decision": "cut",
+   "reason": "Ran as lead Nov 28; no new development."
+  },
+  {
+   "item": "USAID file release and 'media silence' claims (X)",
+   "decision": "cut",
+   "reason": "Ran as lead Nov 28; no new batch confirmed."
+  },
+  {
+   "item": "United Fidelity Bank failure",
+   "decision": "cut",
+   "reason": "Ran as lead Nov 28; new angle carried via OCC staffing item."
+  },
+  {
+   "item": "Mike Love dies at 85",
+   "decision": "cut",
+   "reason": "Anti-topic: celebrity/entertainment."
+  },
+  {
+   "item": "Los Angeles 5.0 earthquake",
+   "decision": "cut",
+   "reason": "Disruption without structural consequence."
+  },
+  {
+   "item": "Macy's parade held after postponement",
+   "decision": "cut",
+   "reason": "Anti-topic."
+  },
+  {
+   "item": "College football results (Auburn-Alabama etc.)",
+   "decision": "cut",
+   "reason": "Anti-topic: sports."
+  },
+  {
+   "item": "Russian strikes on Ukraine; 1,000+ drones",
+   "decision": "cut",
+   "reason": "No new US channel today."
+  },
+  {
+   "item": "Myanmar strikes on wedding venue",
+   "decision": "cut",
+   "reason": "No US channel."
+  },
+  {
+   "item": "Afghanistan school explosion",
+   "decision": "cut",
+   "reason": "No US channel."
+  },
+  {
+   "item": "Israeli strike kills MSF staff in Gaza",
+   "decision": "cut",
+   "reason": "No new US policy development."
+  },
+  {
+   "item": "Nvidia halts server shipments to four SE Asian countries",
+   "decision": "merged into Huang lead",
+   "reason": "Ran Nov 27; folded as context."
+  },
+  {
+   "item": "OpenAI countersues Apple",
+   "decision": "cut",
+   "reason": "Ran Nov 28."
+  },
+  {
+   "item": "SpaceX orbital data centers approved by FCC / Google renting SpaceX compute",
+   "decision": "cut",
+   "reason": "Ran Nov 27-28."
+  },
+  {
+   "item": "Anthropic denies Claude trained to sabotage work",
+   "decision": "cut",
+   "reason": "Denial of social-media claims; no document."
+  },
+  {
+   "item": "AI math breakthroughs rumors (Axios)",
+   "decision": "cut",
+   "reason": "Rumor; no publication."
+  },
+  {
+   "item": "DeepMind chief: recent AI leap from self-improvement (FT)",
+   "decision": "cut",
+   "reason": "Paywalled headline only."
+  },
+  {
+   "item": "AI disruption prompts law firms to delay PE deals (FT)",
+   "decision": "cut",
+   "reason": "Paywalled headline only."
+  },
+  {
+   "item": "Russian billionaire secret stake in Tether (FT)",
+   "decision": "cut",
+   "reason": "Paywalled; could not stand up."
+  },
+  {
+   "item": "'Excess capacity' tariffs critique (Reason/Volokh); backlash grows (Semafor)",
+   "decision": "cut",
+   "reason": "Section 301 proposal ran Nov 27; commentary only."
+  },
+  {
+   "item": "Berkshire PacifiCorp Oregon Supreme Court wildfire claims",
+   "decision": "cut",
+   "reason": "No Florida or Core channel strong enough today."
+  },
+  {
+   "item": "Trump demands probe of GDP revision",
+   "decision": "cut",
+   "reason": "Ran Nov 27."
+  },
+  {
+   "item": "Saudi Vision 2030 spending shift",
+   "decision": "cut",
+   "reason": "No direct US channel today."
+  },
+  {
+   "item": "EU budget talks fail",
+   "decision": "cut",
+   "reason": "No US channel."
+  },
+  {
+   "item": "Measles elimination status lost (Nov 17)",
+   "decision": "cut",
+   "reason": "Old news."
+  },
+  {
+   "item": "JPMorgan software-bug outage stories",
+   "decision": "cut",
+   "reason": "From Nov 16, not new (negative check)."
+  },
+  {
+   "item": "UAP: lawmakers want six more files by Dec 4 (X summary)",
+   "decision": "cut",
+   "reason": "Could not stand up beyond X summary."
+  }
+ ],
+ "candidate_count": 50,
+ "selected": {
+  "leads": [
+   "starlink",
+   "collegeboard",
+   "huang",
+   "wlfi",
+   "opec"
+  ],
+  "also_today": [
+   "ar15",
+   "nextera",
+   "pakistan",
+   "puertorico",
+   "spaceacademy",
+   "superintelligence",
+   "occ"
+  ],
+  "total_stories": 12
+ },
+ "story_floor_note": "12 stories, above the ~10 target, on a holiday-weekend Sunday dominated by sports and Black Friday.",
+ "continuing_leads": [
+  {
+   "id": "starlink",
+   "trigger": "new verifiable fact / material connection: Washington Post report (Nov 28) that Iran used Starlink in drone attacks on US forces, with the Pentagon's on-record reply"
+  },
+  {
+   "id": "huang",
+   "trigger": "threshold event: Dec 1 House transcribed interview and Dec 3 Senate Banking public hearing; new verifiable fact: Chinese filings placing a GB300 NVL72 rack at a Shanghai site linked to Alice Huang"
+  }
+ ],
+ "per_article_sources": {
+  "starlink": {
+   "independent_newsrooms": 1,
+   "names": [
+    "Washington Post (original; search excerpt)"
+   ],
+   "relaying_or_checking": [
+    "Reuters via CNBC",
+    "Reuters via Japan Times",
+    "TechCrunch",
+    "Fortune",
+    "Al Jazeera",
+    "Hindustan Times"
+   ],
+   "marker": "Single-sourced",
+   "unconfirmed": [
+    "Starlink used in Port Shuaiba strike itself"
+   ]
+  },
+  "collegeboard": {
+   "independent_newsrooms": 4,
+   "names": [
+    "BleepingComputer",
+    "CBS News",
+    "Fox News",
+    "Washington Post (search excerpt)"
+   ],
+   "primary": [
+    "College Board incident page"
+   ],
+   "marker": "Independent corroboration",
+   "unconfirmed": [
+    "whether colleges extend aid deadlines"
+   ]
+  },
+  "huang": {
+   "independent_newsrooms": 4,
+   "names": [
+    "The Hill (search excerpt)",
+    "CNBC",
+    "Japan Times",
+    "Breitbart clips (Newsmax/CNN)"
+   ],
+   "primary": [
+    "intelligence.house.gov statement",
+    "banking.senate.gov hearing notice"
+   ],
+   "marker": "Primary source",
+   "unconfirmed": [
+    "how Blackwell gear reached Shanghai"
+   ]
+  },
+  "wlfi": {
+   "independent_newsrooms": 4,
+   "names": [
+    "CNBC",
+    "Reuters via Investing.com (search excerpt)",
+    "The Block (search excerpt)",
+    "DexSheet"
+   ],
+   "marker": "Independent corroboration",
+   "unconfirmed": [
+    "cause of the Binance selling burst"
+   ]
+  },
+  "opec": {
+   "independent_newsrooms": 4,
+   "names": [
+    "Reuters via CNBC/OilPrice",
+    "CNBC markets",
+    "Japan Times",
+    "WCJB (AAA)"
+   ],
+   "marker": "Independent corroboration",
+   "unconfirmed": [
+    "today's OPEC+ decision (meeting not started at close)"
+   ]
+  },
+  "ar15": {
+   "independent_newsrooms": 2,
+   "names": [
+    "AP via PBS",
+    "SCOTUSblog"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "nextera": {
+   "independent_newsrooms": 2,
+   "names": [
+    "Virginia Mercury via Florida Phoenix",
+    "Utility Dive (headline)"
+   ],
+   "primary": [
+    "justice.gov statement"
+   ],
+   "marker": "Primary source"
+  },
+  "pakistan": {
+   "independent_newsrooms": 3,
+   "names": [
+    "AP via ABC",
+    "Al Jazeera/AFP",
+    "France 24 (headline)"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "puertorico": {
+   "independent_newsrooms": 1,
+   "names": [
+    "AP via PBS (Breitbart rewrite of AP)"
+   ],
+   "marker": "Single-sourced",
+   "unconfirmed": [
+    "who runs the grid after Luma"
+   ]
+  },
+  "spaceacademy": {
+   "independent_newsrooms": 1,
+   "names": [
+    "WUSF"
+   ],
+   "marker": "Single-sourced",
+   "unconfirmed": [
+    "finalist states"
+   ]
+  },
+  "superintelligence": {
+   "independent_newsrooms": 1,
+   "names": [
+    "Bloomberg via Straits Times and News Tribune",
+    "The Hill (headline)"
+   ],
+   "marker": "Single-sourced"
+  },
+  "occ": {
+   "independent_newsrooms": 2,
+   "names": [
+    "PYMNTS (citing Bloomberg)",
+    "Banking Dive (search excerpt)"
+   ],
+   "primary": [
+    "OCC release"
+   ],
+   "marker": "Independent corroboration"
+  }
+ },
+ "negative_check": {
+  "method": "After drafting: X news search for UAP disclosure; web searches for JPMorgan and for Pasco County/New Port Richey news; compared candidate list with every front swept and X US trends.",
+  "result": "UAP: only recaps of the Nov 20 Pentagon release and an X-only claim about six more files by Dec 4 (not stood up). JPMorgan: outage stories circulating date from Nov 16, not new. New Port Richey: Shop Small Saturday only.",
+  "underreported": "Judged underreported: DOJ's closing of its antitrust review of NextEra's $66.8B Dominion purchase and the sealed 'Robo Memo' on NextEra's Florida political schemes, found on justice.gov, Utility Dive and Virginia Mercury/Florida Phoenix but on no Tampa Bay TV or newspaper front, though NextEra owns FPL."
+ },
+ "beat_coverage": {
+  "Core - AI & tech industry": "Strongest: College Board AI-assisted breach (lead) and Huang/chip-export fight (lead). Anthropic sabotage denial and AI-math rumors cut as unsubstantiated.",
+  "Core - Macro & markets": "Nothing cleared on its own; oil/pump chain carried in OPEC lead. Salesforce earnings this week are a price story.",
+  "World economy": "OPEC+ quotas and US pressure on Iraq/Venezuela (lead). EU budget failure and Saudi Vision 2030 shifts lacked a US channel.",
+  "Core - US debt & fiscal": "Debt-limit abolition window seen (Examiner, BPC) but no bill or vote; Also noted.",
+  "Core - US financials": "WLFI crash (lead) and OCC staffing (below the line). JPMorgan: nothing new.",
+  "Core - US politics & policy": "Huang/NDAA export controls (lead); SCOTUS AR-15 argument (below the line).",
+  "Geopolitics": "Starlink/Iran report (lead); Pakistan troops to Saudi (below the line); Ukraine ceasefire remarks to Also noted.",
+  "Science & public health": "Nothing cleared: measles status loss is from Nov 17; Iowa lead results confirm Nov 27 item.",
+  "Core - UAP disclosure": "Only recaps of Nov 20 release; X-only claim of a Dec 4 deadline for more files could not be stood up.",
+  "Energy & grid": "OPEC/pump (lead); NextEra-Dominion and Puerto Rico power bills (below the line); transmission build-out analysis to Also noted.",
+  "Elections and electoral process": "Nothing material; GOP post-midterm recriminations are horse-race.",
+  "Broader domestic institutions": "OCC staffing and SEC 'super intelligence' directive (below the line).",
+  "International with US channel": "Pakistan-Saudi deployment; OPEC; Spain election to Also noted (anti-topic).",
+  "Florida / Tampa Bay": "Space Academy bid (below the line); NextEra/FPL; Florida gas average in OPEC lead. Pasco news holiday-only.",
+  "Data centers / power / AI infrastructure": "Blackwell in Shanghai data center (Huang lead); data-center labor strain to Also noted.",
+  "AI and financial services": "SEC 'super intelligence' term; OCC crypto trust charters."
+ },
+ "feedback_applied": "gh issue list --state all on News-Agent-v2 (Nov 29 ~07:30 ET): only issue #1 (brief-feedback 2026-11-08c-v2, Krakow), applied Nov 9, wake condition closed. No new or recently closed brief-feedback issues. Nov 17 topic-check weighting respected (AI debt/credit risk, dengue, banks blocking AI agents, prediction markets, Epstein Act II: no material development found).",
+ "config_change": null,
+ "also_noted_count": 11,
+ "comparison_edition": "none opened (see independence_note)",
+ "radio_format_reference": "Read original historiocity/News-Agent issues 2026-09-05 and 2026-09-12 fb blocks for per-lead, story-specific option format.",
+ "sources_checked_total": 153,
+ "first_sweep_count": 66,
+ "sources_checked_list": [
+  "abc feed (https://abcnews.go.com/abcnews/topstories)",
+  "abcau feed (https://www.abc.net.au/news/feed/51120/rss.xml)",
+  "aljaz feed (https://www.aljazeera.com/xml/rss/all.xml)",
+  "americanbanker feed (https://www.americanbanker.com/feed)",
+  "arstech feed (https://feeds.arstechnica.com/arstechnica/index)",
+  "axios feed (https://api.axios.com/feed/)",
+  "bankingdive feed (https://www.bankingdive.com/feeds/news/)",
+  "baynews9 feed (https://baynews9.com/services/contentfeed.fl%7Ctampa%7Cnews.landing.rss)",
+  "bbc feed (https://feeds.bbci.co.uk/news/rss.xml)",
+  "bbcbiz feed (https://feeds.bbci.co.uk/news/business/rss.xml)",
+  "bbcus feed (https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml)",
+  "bbcworld feed (https://feeds.bbci.co.uk/news/world/rss.xml)",
+  "breakingdefense feed (https://breakingdefense.com/feed/)",
+  "breitbart feed (https://feeds.feedburner.com/breitbart)",
+  "cbc feed (https://www.cbc.ca/webfeed/rss/rss-topstories)",
+  "cbs feed (https://www.cbsnews.com/latest/rss/main)",
+  "cnbc feed (https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114)",
+  "cnbcfin feed (https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664)",
+  "cnbctech feed (https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910)",
+  "dailywire feed (https://www.dailywire.com/feeds/rss.xml)",
+  "defenseone feed (https://www.defenseone.com/rss/all/)",
+  "dw feed (https://rss.dw.com/rdf/rss-en-all)",
+  "elpais feed (https://feeds.elpais.com/mrss-s/pages/ep/site/english.elpais.com/portada)",
+  "examiner feed (https://www.washingtonexaminer.com/feed/)",
+  "fedreg feed (https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bpublication_date%5D%5Bgte%5D=2026-11-25)",
+  "fox13 feed (https://www.fox13news.com/rss/category/news)",
+  "foxlatest feed (https://moxie.foxnews.com/google-publisher/latest.xml)",
+  "foxpol feed (https://moxie.foxnews.com/google-publisher/politics.xml)",
+  "france24 feed (https://www.france24.com/en/rss)",
+  "ft feed (https://www.ft.com/rss/home)",
+  "guardianbiz feed (https://www.theguardian.com/us/business/rss)",
+  "guardianus feed (https://www.theguardian.com/us-news/rss)",
+  "haaretz feed (https://www.haaretz.com/srv/haaretz-latest-headlines)",
+  "hill feed (https://thehill.com/feed/)",
+  "japantimes feed (https://www.japantimes.co.jp/feed/)",
+  "kyiv feed (https://kyivindependent.com/news-archive/rss/)",
+  "lawfare feed (https://www.lawfaremedia.org/feeds/all)",
+  "lemonde feed (https://www.lemonde.fr/en/rss/une.xml)",
+  "marketwatch feed (https://feeds.content.dowjones.io/public/rss/mw_topstories)",
+  "nbc feed (https://feeds.nbcnews.com/nbcnews/public/news)",
+  "nhk feed (https://www3.nhk.or.jp/rj/podcast/rss/english.xml)",
+  "nikkei feed (https://asia.nikkei.com/rss/feed/nar)",
+  "npr feed (https://text.npr.org/)",
+  "nypost feed (https://nypost.com/feed/)",
+  "nyt feed (https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml)",
+  "oilprice feed (https://oilprice.com/rss/main)",
+  "pbs feed (https://www.pbs.org/newshour/feeds/rss/headlines)",
+  "politico feed (https://rss.politico.com/politics-news.xml)",
+  "propublica feed (https://www.propublica.org/feeds/propublica/main)",
+  "reason feed (https://reason.com/feed/)",
+  "scmp feed (https://www.scmp.com/rss/91/feed)",
+  "scotusblog feed (https://www.scotusblog.com/feed/)",
+  "semafor feed (https://www.semafor.com/rss.xml)",
+  "spacenews feed (https://spacenews.com/feed/)",
+  "statnews feed (https://www.statnews.com/feed/)",
+  "tbt feed (https://www.tampabay.com/arc/outboundfeeds/rss/?outputType=xml)",
+  "techcrunch feed (https://techcrunch.com/feed/)",
+  "theregister feed (https://www.theregister.com/headlines.atom)",
+  "timesofisrael feed (https://www.timesofisrael.com/feed/)",
+  "utilitydive feed (https://www.utilitydive.com/feeds/news/)",
+  "verge feed (https://www.theverge.com/rss/index.xml)",
+  "wfla feed (https://www.wfla.com/feed/)",
+  "wusf feed (https://www.wusf.org/news.rss)",
+  "yahoofin feed (https://finance.yahoo.com/news/rssindex)",
+  "X US trends (WOEID 23424977)",
+  "X news search: 'US news' (24h)",
+  "Suncoast News RSS",
+  "Florida Politics RSS",
+  "Florida Phoenix RSS",
+  "X news search: 'UAP disclosure' (48h)",
+  "http://www.baynews9.com/fl/tampa/politics/2026/11/28/nvidia-ceo-jensen-huang-testimony-congress",
+  "https://abcnews.com/International/wireStory/pakistan-send-troops-saudi-arabia-bolster-defenses-houthi-138510541",
+  "https://bipartisanpolicy.org/issue-brief/the-debt-limit-returns-in-2027-what-to-expect/",
+  "https://cryptowatchdesk.com/news/binance-reviews-wlfi-perpetual-futures-closures-world-liberty-denies-role-auto-deleveraging",
+  "https://dexsheet.com/changes/2026-11-28-binance-reviews-forced-closures-of-wlfi-perp-positions/",
+  "https://floridaphoenix.com/2026/11/25/repub/dominion-nextera-merger-hearings-wrap-up-at-the-scc-decision-expected-by-jan-11/",
+  "https://fortune.com/2026/11/28/iran-spacex-starlink-drone-attacks-elon-musk-pentagon-lucas/",
+  "https://gasprices.aaa.com/?state=FL",
+  "https://github.com/historiocity/News-Agent-v2/issues/new?labels=brief-feedback",
+  "https://globalcompetitionreview.com/gcr-usa/article/doj-closes-nexteradominion-probe",
+  "https://intelligence.house.gov/2026/11/17/jensen-huang-and-nvidia-agree-to-appear-before-congress/",
+  "https://kyivindependent.com/ukraine-ready-for-ceasefire-along-current-front-line-zelensky-says/",
+  "https://manifest.news/stories/da587b22-4e20-4482-b925-fdac04a1561b",
+  "https://newsroom.acg.aaa.com/florida-gas-prices-decline-before-thanksgiving-trips/",
+  "https://newsroom.collegeboard.org/securityupdate",
+  "https://oilprice.com/Energy/Energy-General/US-Builds-Just-10-of-Power-Lines-Needed-to-Meet-Demand.html",
+  "https://oilprice.com/Latest-Energy-News/World-News/US-Pushed-Iraq-and-Venezuela-to-Consider-Quitting-OPEC-Sources-Say.html",
+  "https://puck.news/washington/2026/11/will-democrats-kill-the-debt-limit",
+  "https://reason.com/volokh/2026/11/28/trumps-new-excess-capacity-tariffs-may-be-his-most-egregious-yet/",
+  "https://retailwiredaily.com/article/2026-11-28-jpmorgan-chase-says-temporary-software-b/",
+  "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+  "https://thehill.com/business/6226179-chase-outage-software-bug/",
+  "https://thehill.com/homenews/administration/6246273-trump-sec-mandates-si-term/",
+  "https://thehill.com/homenews/house/6243925-trump-nvidia-ai-policy-clash/",
+  "https://thehill.com/homenews/media/6246229-nbc-fcc-pulls-gaza-ad/",
+  "https://thehill.com/homenews/senate/6238064-nvidia-ceo-ai-hearing-december/",
+  "https://thehill.com/homenews/sunday-talk-shows/6246287-nvidia-ceo-jensen-huang-reinstated/",
+  "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces",
+  "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis",
+  "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues",
+  "https://www.arabnews.com/middle-east/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports-3014440",
+  "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+  "https://www.bankingdive.com/news/occ-job-cuts-bank-supervision-gould/875550/",
+  "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+  "https://www.breitbart.com/clips/2026/11/27/gop-rep-alford-doj-should-have-investigated-huang-needed-questions-answered-before-he-was-reinstated/",
+  "https://www.breitbart.com/clips/2026/11/28/fmr-trump-official-fleitz-i-dont-like-government-meddling-on-huang/",
+  "https://www.breitbart.com/economy/2026/11/28/watch-demonstrators-swarm-puerto-ricos-capital-protest-power-outages-electricity-",
+  "https://www.breitbart.com/tech/2026/11/28/nvidia-halts-ai-server-shipments-to-4-asian-countries-due-to-china-access/",
+  "https://www.cbsnews.com/news/college-board-cyberattack-financial-aid-accounts/",
+  "https://www.cnbc.com/2026/11/04/democrats-trump-debt-ceiling-fight.html",
+  "https://www.cnbc.com/2026/11/16/jpmorgan-chase-technical-issue.html",
+  "https://www.cnbc.com/2026/11/24/jensen-huang-nvidia-congress-gtc.html",
+  "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+  "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html",
+  "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
+  "https://www.cnbc.com/2026/11/28/supreme-court-to-decide-if-assault-weapons-bans-violate-2nd-amendment.html",
+  "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
+  "https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html",
+  "https://www.congress.gov/bill/119th-congress/house-bill/2683/all-info",
+  "https://www.dw.com/en/israel-netanyahu-eisenkot-to-meet-for-coalition-talks-after-rotating-premiership-offer/a-80088422",
+  "https://www.foxnews.com/us/college-board-hacked-cyberattack-exposes-user-data-disrupts-financial-aid-service",
+  "https://www.france24.com/en/middle-east/20261129-israel-leadership-rivals-netanyahu-and-eisenkot-meet-for-coalition-talks",
+  "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports",
+  "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408",
+  "https://www.hindustantimes.com/world-news/us-news/iran-using-starlink-internet-to-launch-attacks-on-us-left-elon-musk-fuming-report-101795900446034.html",
+  "https://www.insidenewportrichey.com/p/main-street-bucks-for-50-spent-downtown",
+  "https://www.investing.com/news/economy-news/trumpbacked-world-liberty-crypto-token-falls-around-50-overnight-5054356",
+  "https://www.japantimes.co.jp/business/2026/11/29/economy/fuel-prices-relief-drivers-central-banks/",
+  "https://www.japantimes.co.jp/business/2026/11/29/tech/nvidia-blackwell-tech-china-alice-huang/",
+  "https://www.japantimes.co.jp/news/2026/11/29/world/iran-starlink-us-attacks/",
+  "https://www.justice.gov/opa/pr/justice-departments-statement-closing-its-investigation-nexteras-acquisition-dominion",
+  "https://www.newstribune.com/news/2026/nov/29/trump-sec-plans-to-mandate-use-of-super/",
+  "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-106.html",
+  "https://www.pbs.org/newshour/nation/aclu-seeks-court-order-blocking-trump-administrations-efforts-to-unmask-ice-critics-on-social-media",
+  "https://www.pbs.org/newshour/nation/epa-says-no-rise-in-contamination-after-army-detonates-lead-azide-stockpile-in-iowa",
+  "https://www.pbs.org/newshour/nation/protesters-take-to-the-streets-in-puerto-ricos-capital-as-standard-of-living-deteriorates",
+  "https://www.pbs.org/newshour/politics/the-supreme-court-will-decide-whether-assault-weapons-bans-violate-the-second-amendment",
+  "https://www.politico.com/news/2026/11/25/bessent-debt-treasury-trump-democrats-congress-01182853",
+  "https://www.pymnts.com/legal/bank-regulation/2026/occ-staffing-crunch-tests-bank-charter-push/",
+  "https://www.referandom.us/bills/hr-2683-remote-access-security-act",
+  "https://www.reuters.com/5f374b32b07b/world/former-nvidia-ceo-huang-appear-before-us-congressional-committees-december-2026-11-17/",
+  "https://www.scotusblog.com/cases/viramontes-v-cook-county/",
+  "https://www.straitstimes.com/world/united-states/trump-says-us-regulator-plans-to-mandate-use-of-super-intelligence-term",
+  "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
+  "https://www.thefloridapress.com/news/nextera-dominion-merger-hearings-end-in-virginia-as-67-billion-deal-awaits-jan-1",
+  "https://www.timesofisrael.com/iran-reportedly-used-elon-musks-starlink-system-in-attacks-on-us-forces/",
+  "https://www.utilitydive.com/news/doj-closes-nextera-dominion-antitrust-probe-as-state-hearings-continue/875489/",
+  "https://www.washingtonexaminer.com/news/senate/4814495/democrats-abolish-debt-ceiling-trump/",
+  "https://www.washingtonpost.com/nation/2026/11/28/college-board-says-it-is-investigating-possible-ai-hack/",
+  "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/",
+  "https://www.wcjb.com/2026/11/28/florida-gas-prices-down-month-ago-aaa-says/",
+  "https://www.wusf.org/science-space/2026-11-28/federal-commission-deciding-on-location-for-space-academy-florida-wants-it-here",
+  "https://x.com/i/trending/2126915619279057392"
+ ],
+ "audit_note": "Current audit.py does not enforce candidate-list shape or the 10-story floor (pending user approval).",
+ "link_check_note": "curl -L on 60 unique links (Nov 29 ET): 48 returned 200; 10 returned 403 (thehill x3, bankingdive, france24 x2, ft, investing.com, theblock, utilitydive) and 2 washingtonpost gave no response. All came from publisher feeds or search results and resolved in search; none fabricated.",
+ "audit_attempts": [
+  {
+   "attempt": 1,
+   "exit": 0,
+   "output": "Stories parsed: 12 (leads=5, also=7); Continuations: 2; Radio groups: 6; Summary present: True; Nav links: 13; Sources checked: 153; All hard gates passed."
+  },
+  {
+   "attempt": 2,
+   "exit": 0,
+   "note": "re-run after recording attempt 1 in the log"
+  }
+ ]
+}
