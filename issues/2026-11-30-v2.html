@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief — Monday, 30 November 2026 (News Bot 2.0)</title>
+<style>
+  :root { --bg:#fbfaf8; --fg:#1a1a18; --muted:#6b6a66; --rule:#e0ddd6; --link:#1c4f8a; --chip:#eeeae3; --box:#f4f1ea; --accent:#8a3324; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16161a; --fg:#e8e6e1; --muted:#96948d; --rule:#2e2e34; --link:#8ab4e8; --chip:#25252b; --box:#1e1e24; --accent:#d98b76; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif; }
+  .wrap { max-width:42rem; margin:0 auto; padding:2.25rem 1.25rem 4rem; }
+  header { border-bottom:2px solid var(--fg); padding-bottom:1rem; margin-bottom:1.5rem; }
+  h1 { margin:0; font-size:1.85rem; letter-spacing:-0.02em; line-height:1.15; }
+  .kicker { color:var(--muted); font-size:.9rem; margin-bottom:.35rem; }
+  .sub { color:var(--muted); margin-top:.45rem; font-size:.95rem; }
+  .summary { margin-top:.9rem; font-size:1rem; line-height:1.55; }
+  .prov { margin-top:.8rem; font-size:.84rem; color:var(--muted); line-height:1.55; border-left:2px solid var(--rule); padding-left:.75rem; }
+  nav { margin:0 0 2rem; padding:0 0 1rem; border-bottom:1px solid var(--rule); }
+  nav .nav-heading { margin:0 0 .55rem; font-size:1rem; }
+  nav ol { margin:0; padding-left:1.2rem; }
+  nav li { margin:.25rem 0; }
+  nav .also { margin:.6rem 0 0; padding-top:.5rem; border-top:1px solid var(--rule); font-size:.95rem; }
+  a { color:var(--link); }
+  article { margin:0 0 2.4rem; padding-bottom:1.6rem; border-bottom:1px solid var(--rule); }
+  article h3 { margin:0 0 .35rem; font-size:1.28rem; line-height:1.25; font-weight:bold; }
+  h2.section { margin:2.5rem 0 .5rem; padding-top:1rem; border-top:2px solid var(--fg); font-size:1.1rem; letter-spacing:.06em; text-transform:uppercase; }
+  .secnote { color:var(--muted); font-size:.9rem; margin:0 0 1.2rem; }
+  .meta { color:var(--muted); font-size:.86rem; margin-bottom:.7rem; }
+  .chip { display:inline-block; background:var(--chip); padding:.08rem .4rem; border-radius:3px; font-size:.78rem; margin-right:.25rem; white-space:nowrap; }
+  .chip.new { background:transparent; border:1px solid var(--link); color:var(--link); }
+  .chip.fu { background:transparent; border:1px solid var(--accent); color:var(--accent); }
+  .sources { font-size:.88rem; color:var(--muted); margin-top:.8rem; }
+  .div { background:var(--box); border-left:3px solid var(--rule); padding:.7rem .9rem; margin:1rem 0 0; font-size:.94rem; }
+  .div p { margin:.4rem 0; }
+  .div .t { font-weight:bold; font-size:.82rem; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); }
+  details { margin-top:.8rem; }
+  details summary { cursor:pointer; color:var(--link); }
+  footer { color:var(--muted); font-size:.88rem; }
+  .fb { margin-top:1rem; font-size:.9rem; }
+  .fb p { margin:.6rem 0 .2rem; }
+  .fb label { display:block; margin:.15rem 0; }
+  .src-count { font-size:.86rem; color:var(--muted); margin:.35rem 0 .6rem; }
+  .noted-list { margin:.6rem 0 0; padding-left:1.2rem; }
+  .noted-list li { margin:.45rem 0; font-size:.95rem; }
+</style></head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">The Brief &middot; News Bot 2.0 &middot; Monday, 30 November 2026 &middot; morning edition</div>
+  <h1>Congress has until Dec.&nbsp;11 to rescue or kill the hemp business; Iran claims three tanker mine strikes the U.S. says it cannot see; Huang meets investigators as Democrats tie his return to Trump&rsquo;s shares; AI hardware pushes the goods deficit to $149.5&nbsp;billion</h1>
+  <p class="summary">Four leads, seven below the line. Congress returns with an eleven-day window before a Dec.&nbsp;11 funding deadline that is also the day a federal cap ends most hemp-derived THC sales, and the money behind both sides runs through Florida; Iran says three tankers hit mines on the U.S.-watched route through Hormuz while Central Command says the main lanes are clear and Trump tells Israel to hold its fire; Jensen Huang sits for a closed-door interview on Tuesday as the incoming House Intelligence chair links his reinstatement to Trump&rsquo;s Nvidia stake; and Census figures show AI hardware imports, up 80% in a year, drove October&rsquo;s goods deficit to $149.5&nbsp;billion. Below the line: Tuesday&rsquo;s Senate Democratic leadership vote, World Liberty lenders who cannot withdraw, Spain&rsquo;s turn to the right, Kim Jong Un in Beijing, the first foreign troops cleared for Gaza, Queensland&rsquo;s freeze on Anthropic&rsquo;s data-center campus, and the fight over 604 acres of Scout land above Hernando&rsquo;s aquifer.</p>
+  <p class="sub">Monday morning edition, under the binding Daily method in <code>NEWSBOT_2.0.md</code>: wide net first, categories used only for weighting. Today&rsquo;s Federal Register was read through its API; the public-inspection list for Tuesday was not yet posted when we swept (it returns at 8:45&nbsp;a.m. ET). Eleven stories cleared the bar. Filename: <code>2026-11-30-v2.html</code>.</p>
+  <p class="prov"><b>158 sources checked, 69 of them in the first sweep before any weighting category was consulted.</b> First sweep: the NPR text front; Al Jazeera; the BBC front, U.S., world and business feeds; CNBC top news, finance and tech; The Hill; Fox News politics and latest; Semafor; Axios; Politico; CBS, ABC, NBC and PBS NewsHour; NYT, FT, WSJ/MarketWatch headlines; the Tampa Bay Times, Fox&nbsp;13, WFLA, WUSF, Bay News&nbsp;9 and the Suncoast News feed; the Florida Phoenix; the Daily Wire, the New York Post, Breitbart, Reason and the Washington Examiner; ProPublica; DW, France&nbsp;24, Le Monde, El Pa&iacute;s, CBC, ABC Australia, NHK, Nikkei Asia, the Japan Times, SCMP, Haaretz, the Times of Israel and the Kyiv Independent; trade feeds (Ars Technica, TechCrunch, The Verge, The Register, STAT, SpaceNews, Utility Dive, Banking Dive, American Banker, Breaking Defense, Defense One, OilPrice, SCOTUSblog); the Federal Register API; and X&rsquo;s U.S. trends and an X news search. The Guardian, Lawfare and Florida Politics feeds refused the fetch and Yahoo Finance returned nothing; Guardian and Florida Politics articles were read through search results. The Washington Post and the New York Times are paywalled; where we use them we say so.<br><br>
+  <b>Check for missed stories:</b> after drafting we searched for UAP disclosure news, JPMorgan, and Pasco County and New Port Richey news, and compared the candidate list with every front swept and X&rsquo;s U.S. trends (Spain&rsquo;s election, Cyber Monday and Sunday football). UAP: the latest Pentagon file release is still the Nov.&nbsp;20 batch, with no date for the next; a second X search was refused because X was rate-limiting this account. JPMorgan: only routine notes filings, an analyst rating and Asia staff appointments. New Port Richey&rsquo;s news was a fatal hit-and-run on Seven Springs Boulevard. One item is underreported: the Census Bureau&rsquo;s Friday trade release, which shows imports of computers, chips and other capital goods up 80% in a year, ran in business sections but on no general-news front we swept. The only brief-feedback issue on file (#1, Krak&oacute;w) was applied on Nov.&nbsp;9 and its wake condition is closed. No new feedback arrived, so <code>config.md</code> needed no change.</p>
+</header>
+
+<nav>
+  <p class="nav-heading"><b>In this issue</b></p>
+  <ol>
+    <li><a href="#hemp">The Dec.&nbsp;11 hemp cliff and the stopgap bill</a></li>
+    <li><a href="#hormuz">Iran&rsquo;s tanker-mine claims and Trump&rsquo;s warning to Israel</a></li>
+    <li><a href="#huang">Huang&rsquo;s interview and Trump&rsquo;s Nvidia stake</a></li>
+    <li><a href="#aiimports">AI hardware drives a $149.5&nbsp;billion goods deficit</a></li>
+  </ol>
+  <p class="also"><b>Also today</b></p>
+  <ol>
+    <li><a href="#senateleader">Schumer v. Van Hollen on Tuesday</a></li>
+    <li><a href="#wlfi">World Liberty lenders cannot withdraw</a></li>
+    <li><a href="#spain">Spain turns right, and toward Trump</a></li>
+    <li><a href="#kim">Kim Jong Un heads to Beijing</a></li>
+    <li><a href="#gaza">Israel clears the first foreign troops for Gaza</a></li>
+    <li><a href="#queensland">Queensland freezes Anthropic&rsquo;s campus</a></li>
+    <li><a href="#sandhill">The Sand Hill Scout land fight in Hernando</a></li>
+  </ol>
+  <p class="also"><a href="#also-noted">Also noted</a></p>
+</nav>
+
+<h2 class="section" id="leads">Leads</h2>
+
+<article id="hemp">
+  <h3>Eleven days to the Dec.&nbsp;11 funding deadline, the same date a federal cap ends most hemp-derived THC sales; the White House wants only CBD spared, 14 GOP senators want no change, and marijuana and alcohol money is working both sides</h3>
+  <div class="meta">
+    <span class="chip">Core &mdash; US politics &amp; policy</span>
+    <span class="chip">Florida / Tampa Bay</span>
+    <span class="chip new">New</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p class="src-count">Independent accounts compared: 5 newsrooms (CNBC, Semafor, The Hill, Fox&nbsp;13 Tampa Bay, Bay News&nbsp;9), plus the trade site Cannabis News, which quotes the White House request.</p>
+  <p>Congress is back today with government funding due to run out on Friday, Dec.&nbsp;11. Leaders in both chambers say another short-term stopgap is all but certain. The White House&rsquo;s wish list assumes it runs to March&nbsp;31; Rep. Rosa DeLauro, the top House Democrat on appropriations, wants February (<a href="https://thehill.com/newsletters/this-week-on-the-hill/6244314-congress-returns-government-funding-deadline/">The Hill</a>). The same Friday, a change to the federal definition of hemp written into last November&rsquo;s funding law takes full effect: finished products with more than 0.4&nbsp;milligrams of total THC per container stop counting as hemp. A typical 10-milligram gummy is 25 times the cap (<a href="https://www.cnbc.com/2026/11/30/trump-hemp-ban-lobbying.html">CNBC</a>).</p>
+  <p>The stopgap is now the only realistic vehicle for any change, and the Republicans are split three ways. The administration&rsquo;s list of requested changes, made public Nov.&nbsp;23, asks Congress to protect &ldquo;non intoxicating full-spectrum CBD products&rdquo; but says nothing about THC drinks and gummies, the core of the trade (<a href="https://www.cannabisnews.org/united-states-cannabis-news/white-house-full-spectrum-cbd-hemp-definition-dec-11-gop-senators-budd-letter/">Cannabis News</a>). Sens. Tim Sheehy (R-Mont.) and Amy Klobuchar (D-Minn.) filed a bill on Nov.&nbsp;17 to regulate rather than ban, with a 21-and-over age limit. Sens. Ted Budd, Pete Ricketts and Tom Cotton oppose any change, and Cotton, the No.&nbsp;3 Senate Republican, says a hemp fix &ldquo;will threaten the entire bill&rdquo; (<a href="https://www.semafor.com/article/11/30/2026/republicans-face-december-hemp-fight">Semafor</a>; <a href="https://thehill.com/homenews/senate/6241266-congress-december-funding-deadline/">The Hill</a>).</p>
+  <p>CNBC&rsquo;s reporting this morning lays out who is paying. Marijuana companies and an industry PAC have given at least $15.8&nbsp;million to two Trump-linked super PACs since he returned to office, including $2.5&nbsp;million each from Trulieve, Florida&rsquo;s largest medical-marijuana operator, and three rivals; state-licensed marijuana sellers gain if hemp THC disappears. Trulieve also hired the lobbying firms of Brian Ballard and Jeff Miller. Alcohol companies share Miller as a lobbyist, and emails CNBC obtained show alcohol-industry lobbyists circulating a draft of the letter that 39 state attorneys general later sent Congress urging tighter rules. On the other side, a hemp-industry group&rsquo;s board includes the son-in-law of White House chief of staff Susie Wiles, and Palm Beach billionaire Howard Kessler, a longtime Trump friend, owns the trademark for a CBD gummy for seniors; the CBD-only carve-out would suit him (<a href="https://www.cnbc.com/2026/11/30/trump-hemp-ban-lobbying.html">CNBC</a>). The White House told the New York Times in August that Wiles did not lobby on the issue; Kessler did not answer CNBC.</p>
+  <p>In Tampa Bay the effect is already visible. The owner of Chillum Mushroom and Hemp Dispensary in Ybor City told Fox&nbsp;13 that &ldquo;about half a shelf&rdquo; of his stock would survive and he is selling it off through DoorDash (<a href="https://www.fox13news.com/news/federal-thc-restrictions-put-tampa-bay-hemp-shops-notice-ahead-dec-11">Fox&nbsp;13</a>). A St. Petersburg shop that says THC products are about 80% of its sales has closed one store and laid off staff (<a href="https://baynews9.com/fl/tampa/news/2026/11/12/local-shop-says-hemp-derived-thc-rule-will-force-layoffs-and-store-closure">Bay News&nbsp;9</a>). Florida already bars sales to under-21s and requires lab testing and labels, so the federal cap goes further than state law.</p>
+  <p>We could not confirm the industry&rsquo;s $38.7&nbsp;billion market and 350,000-job figures. They come from Whitney Economics, a cannabis-industry consultancy, as cited by CNBC, and we found no government estimate.</p>
+  <p><b>Why it matters to you.</b> The stopgap decides whether the government stays open past Dec.&nbsp;11 and, in the same text, whether the THC drinks and gummies sold in shops and gas stations across Pasco and Pinellas stay legal. It is also a clean look at how the incoming Democratic majorities will deal with a Republican fight they did not start: they only need to wait.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> what the hemp language in the stopgap should do: nothing, a CBD-only carve-out, or a full regulatory framework.</p>
+    <p><b>Each side&rsquo;s vantage:</b> The White House&rsquo;s written request (Nov.&nbsp;23) protects CBD and is silent on THC; it has political ties to backers of both camps and did not answer CNBC. Budd, Ricketts and Cotton, on the record in a Nov.&nbsp;20 letter and on X, frame any delay as a win for sellers of products reaching children; their position matches the interests of state-licensed marijuana and alcohol companies, though no source shows those companies directing it. The industry (U.S. Hemp Roundtable, quoted by CNBC) says it faces an &ldquo;extinction-level event&rdquo; and has the most to lose. Fox&nbsp;13&rsquo;s local voices, a shop owner and Suncoast NORML, which takes hemp-industry support, want another delay.</p>
+    <p><b>What it means for you:</b> watch the stopgap text, not the statements. A CBD-only clause still ends most THC products on Dec.&nbsp;11.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the hemp fight?</b></p>
+    <label><input type="radio" name="fb-hemp" value="bill-text"> If the stopgap text released before Dec.&nbsp;11 delays the THC cap or writes in the White House&rsquo;s CBD carve-out</label>
+    <label><input type="radio" name="fb-hemp" value="money"> If new filings show Trulieve or other marijuana and alcohol donors shaping the final hemp wording</label>
+    <label><input type="radio" name="fb-hemp" value="local"> If Tampa Bay hemp shops report closures or layoffs after the cap takes effect</label>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.cnbc.com/2026/11/30/trump-hemp-ban-lobbying.html">CNBC</a> &middot;
+    <a href="https://www.semafor.com/article/11/30/2026/republicans-face-december-hemp-fight">Semafor</a> &middot;
+    <a href="https://thehill.com/newsletters/this-week-on-the-hill/6244314-congress-returns-government-funding-deadline/">The Hill (via search excerpt)</a> &middot;
+    <a href="https://thehill.com/homenews/senate/6241266-congress-december-funding-deadline/">The Hill, Nov.&nbsp;25 (via search excerpt)</a> &middot;
+    <a href="https://www.fox13news.com/news/federal-thc-restrictions-put-tampa-bay-hemp-shops-notice-ahead-dec-11">Fox&nbsp;13</a> &middot;
+    <a href="https://baynews9.com/fl/tampa/news/2026/11/12/local-shop-says-hemp-derived-thc-rule-will-force-layoffs-and-store-closure">Bay News&nbsp;9 (via search excerpt)</a> &middot;
+    <a href="https://www.cannabisnews.org/united-states-cannabis-news/white-house-full-spectrum-cbd-hemp-definition-dec-11-gop-senators-budd-letter/">Cannabis News</a>
+  </p>
+</article>
+
+<article id="hormuz">
+  <h3>Iran says three tankers hit mines on the U.S.-watched southern route through Hormuz and names none of them; Central Command says it destroyed a mine-laying sea drone and the main lanes are clear, and Trump tells Israel not to strike Iran until it has a new government</h3>
+  <div class="meta">
+    <span class="chip">Geopolitics</span>
+    <span class="chip">Energy &amp; grid</span>
+    <span class="chip fu">Continuing</span>
+    <span class="chip">Primary source</span>
+  </div>
+  <p class="meta">Continuing lead (the Iran war led on Nov.&nbsp;22, 24, 27, 28 and 29). Trigger: new verifiable fact and a reversal of tone. Central Command has gone on the record with a strike and a claim that the lanes are clear, contradicting Iran&rsquo;s mine claims, and Trump has publicly told Israel to wait.</p>
+  <p class="src-count">Independent accounts compared: Central Command&rsquo;s own release; 6 newsrooms (CNBC, Al Jazeera, Anadolu, Axios, The Times of Israel, NDTV Profit), plus Iran&rsquo;s Mehr News for the IRGC statement and AAA for pump prices.</p>
+  <p>Iran&rsquo;s Revolutionary Guard navy says that on Sunday three oil tankers struck mines and caught fire on the &ldquo;southern route,&rdquo; the passage near Omani waters that the U.S. Navy watches; the third was abandoned about 2&nbsp;km off Oman&rsquo;s Umm al-Ghanam island. It blamed the ships for trusting &ldquo;the false claims and promises of U.S. officials&rdquo; (<a href="https://en.mehrnews.com/news/249787/Another-non-compliant-oil-tanker-explodes-off-Ghannam-Island">Mehr</a>; <a href="https://www.aa.com.tr/en/middle-east/iran-says-third-oil-tanker-caught-fire-after-hitting-mine-in-strait-of-hormuz/4142383">Anadolu</a>). Central Command says U.S. forces destroyed an IRGC unmanned surface vessel before it could lay mines and that &ldquo;primary transit routes through the Strait of Hormuz remain clear of sea mines&rdquo; (<a href="https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/">CENTCOM</a>). The multinational Joint Maritime Information Center counted 109 crossings in the 72 hours to Monday, against about 138 a day in 2025 (<a href="https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html">CNBC</a>).</p>
+  <p>Diplomacy moved too. Foreign Minister Abbas Araghchi said Iran&rsquo;s offer to reopen the strait within two days if Washington meets its terms is &ldquo;still on the table,&rdquo; and that there is nothing new in talks (<a href="https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says">Al Jazeera</a>). Trump told Axios that Israel should not renew strikes on Iran before it forms a new government with a clear mandate, and that he had not given Prime Minister Netanyahu a green light (<a href="https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government">Axios</a>). Gadi Eisenkot&rsquo;s party, which is in coalition talks with Netanyahu, backed him (<a href="https://www.timesofisrael.com/liveblog_entry/backing-trump-eisenkots-party-says-iran-strike-shouldnt-happen-before-government-in-place/">Times of Israel</a>).</p>
+  <p>Markets are not pricing a new closure. OPEC+ left first-quarter output targets unchanged on Sunday and put off its fight over 2027 quotas, and Brent is on course for its first monthly fall since June (<a href="https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html">CNBC</a>), about 20% for November near $95 a barrel (<a href="https://www.ndtvprofit.com/markets/oil-prices-today-brent-crude-falls-near-95-a-barrel-slumps-20-in-november-opec-delays-2027-output-decision-12394305">NDTV Profit</a>). AAA puts Tampa&ndash;St. Petersburg regular at $3.29 this morning, down from $3.87 a month ago (<a href="https://gasprices.aaa.com/?state=FL">AAA</a>).</p>
+  <p>We could not confirm that any tanker was hit. Iran named no ship, flag or crew, and we found no UKMTO entry or shipping-registry report for Sunday.</p>
+  <p><b>Why it matters to you.</b> If the mines are real, the U.S. promise of a safe southern route is broken and the pump-price relief of the past month is at risk. If they are not, Iran is trying to scare shippers off the U.S.-escorted lane by announcement. Trump&rsquo;s message to Israel is the larger change: it ties the next round of the war to Israeli coalition politics.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> whether ships are being hit on the U.S.-watched route.</p>
+    <p><b>Each side&rsquo;s vantage:</b> The IRGC, which claims &ldquo;full intelligence and operational control&rdquo; of the strait, wants shippers to use only Iran-approved routes; it gave no names, which would let others check. Central Command, which promised the route was safe, has the radar picture but also every reason to say the lanes are clear; its statement covers &ldquo;primary&rdquo; routes and does not mention the three tankers. Both statements came Sunday, before any insurer or registry had reported.</p>
+    <p><b>What it means for you:</b> the first named ship, from a registry, insurer or UKMTO, settles it. Until then, treat both claims as positions.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the Hormuz mine claims?</b></p>
+    <label><input type="radio" name="fb-hormuz" value="named-ship"> If UKMTO, an insurer or a ship registry names a tanker damaged on the southern route</label>
+    <label><input type="radio" name="fb-hormuz" value="israel"> If Israel strikes Iran before a new Israeli government is sworn in, against Trump&rsquo;s request</label>
+    <label><input type="radio" name="fb-hormuz" value="two-day"> Only if Washington answers Araghchi&rsquo;s two-day reopening offer in public</label>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/">CENTCOM</a> &middot;
+    <a href="https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html">CNBC</a> &middot;
+    <a href="https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says">Al Jazeera</a> &middot;
+    <a href="https://www.aa.com.tr/en/middle-east/iran-says-third-oil-tanker-caught-fire-after-hitting-mine-in-strait-of-hormuz/4142383">Anadolu</a> &middot;
+    <a href="https://en.mehrnews.com/news/249787/Another-non-compliant-oil-tanker-explodes-off-Ghannam-Island">Mehr (IRGC statement)</a> &middot;
+    <a href="https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government">Axios</a> &middot;
+    <a href="https://www.timesofisrael.com/liveblog_entry/backing-trump-eisenkots-party-says-iran-strike-shouldnt-happen-before-government-in-place/">Times of Israel</a> &middot;
+    <a href="https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html">CNBC (oil)</a> &middot;
+    <a href="https://gasprices.aaa.com/?state=FL">AAA Florida</a>
+  </p>
+</article>
+
+<article id="huang">
+  <h3>Huang sits for a closed-door interview on Tuesday and Nvidia&rsquo;s top lawyer on Wednesday; the incoming House Intelligence chair says Trump&rsquo;s Nvidia stake may explain the push to reinstate him, and Trump calls Huang &ldquo;Babe Ruth&rdquo;</h3>
+  <div class="meta">
+    <span class="chip">Core &mdash; AI &amp; tech industry</span>
+    <span class="chip">Broader domestic institutions</span>
+    <span class="chip fu">Continuing</span>
+    <span class="chip">Primary source</span>
+  </div>
+  <p class="meta">Continuing lead (Nvidia ran on Nov.&nbsp;24, 27 and 29). Trigger: material connection. Rep. Jim Himes, who takes over the House Intelligence Committee in January, has publicly linked the president&rsquo;s holdings to the reinstatement, and committee chairs have asked Commerce&rsquo;s export chief to appear.</p>
+  <p class="src-count">Independent accounts compared: the House Intelligence Committee&rsquo;s own notice; 5 newsrooms (Axios, The Hill, The Washington Times, BBC Verify, The Washington Post by search excerpt), plus AP for the White House view.</p>
+  <p>Huang agreed to a closed-door, transcribed interview on Tuesday with the House Foreign Affairs, China Select and Intelligence committees (<a href="https://intelligence.house.gov/2026/11/17/jensen-huang-and-nvidia-agree-to-appear-before-congress/">House Intelligence Committee</a>). Axios reports that Nvidia general counsel Tim Teter appears Wednesday, and that the three Republican chairs have asked Commerce Under Secretary Jeff Kessler to come the same day; the Times reported that Teter emailed agents about Commerce&rsquo;s Megaspeed smuggling probe, saying Kessler had authorized it, before the case moved to Justice. Kessler&rsquo;s appearance is not confirmed. Thursday&rsquo;s Senate Banking hearing is the only public session (<a href="https://www.axios.com/2026/11/30/inside-this-weeks-jensen-palooza-on-the-hill">Axios</a>).</p>
+  <p>On CNN on Sunday, Himes offered &ldquo;two facts&rdquo;: Trump owns a great deal of Nvidia stock, and the board changed its mind after he intervened. &ldquo;Trump thinks about this from a transactional standpoint,&rdquo; he said, adding that the government&rsquo;s cut of Nvidia&rsquo;s Asian chip sales &ldquo;may very well be the explanation&rdquo; for the export approvals (<a href="https://thehill.com/homenews/house/6246593-himes-questions-trump-nvidia/">The Hill</a>; <a href="https://www.washingtontimes.com/news/2026/nov/29/incoming-house-intelligence-chair-trump-reinstated-huang-boost-stock/">Washington Times</a>). Trump&rsquo;s disclosures show 44 Nvidia trades between January and September (<a href="https://www.bbc.com/news/articles/cq772vk664yvo">BBC Verify</a>), and the Post estimates he held $6&nbsp;million to $71&nbsp;million of the stock as of Sept.&nbsp;23 (<a href="https://www.washingtonpost.com/politics/2026/11/24/see-all-trumps-nvidia-stock-trades-since-january/">Washington Post, search excerpt</a>). The White House says the portfolio is run by third parties and that neither Trump nor his family can direct it. Trump, for his part, called Huang a &ldquo;brilliant guy&rdquo; and likened his absence to taking Babe Ruth off the Yankees (<a href="https://thehill.com/policy/technology/6247818-trump-calls-jensen-huang-brilliant-guy-compares-him-to-babe-ruth/">The Hill</a>), and economic adviser Kevin Hassett played down the security risk (<a href="https://apnews.com/article/nvidia-trump-affair-congress-jensen-huang-770bcfe4050976939bccb297a14ebb4b">AP</a>).</p>
+  <p>We could not confirm how much Nvidia stock Trump holds today. His disclosures give ranges and stop at September, before Huang&rsquo;s Nov.&nbsp;12 resignation and Nov.&nbsp;23 return.</p>
+  <p><b>Why it matters to you.</b> Nvidia&rsquo;s chips sit under most of the AI work your clients are buying, and this week decides whether Congress writes export limits into the defense bill. The Kessler request is the piece to watch: it moves the inquiry from one CEO&rsquo;s private life to how Commerce handled a smuggling case.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> motive, not facts. Nobody disputes the trades or the intervention; they dispute what drove it.</p>
+    <p><b>Each side&rsquo;s vantage:</b> Himes, a Democrat who gains the committee gavel and its subpoena power in January, &ldquo;hesitates to speculate&rdquo; and then does; he has no document tying the trades to the decision. The White House, which runs the policy under question, says the portfolio is independently managed and that Huang poses no risk, but has not released who manages it or any trades after September. Republican chairs Mast, Moolenaar and Crawford say the reinstatement does not &ldquo;erase the national security threats,&rdquo; without addressing Trump&rsquo;s stake.</p>
+    <p><b>What it means for you:</b> the next periodic ethics filing, and any testimony about Commerce, are where evidence would appear. Until then this is an argument.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the Huang inquiries?</b></p>
+    <label><input type="radio" name="fb-huang" value="kessler"> If Teter&rsquo;s or Kessler&rsquo;s testimony shows Commerce eased the Megaspeed smuggling probe</label>
+    <label><input type="radio" name="fb-huang" value="ethics-filing"> If Trump&rsquo;s next ethics filing shows Nvidia trades between Nov.&nbsp;12 and Nov.&nbsp;23</label>
+    <label><input type="radio" name="fb-huang" value="warren-bill"> If Warren&rsquo;s chip-export bills make the final defense package text</label>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://intelligence.house.gov/2026/11/17/jensen-huang-and-nvidia-agree-to-appear-before-congress/">House Intelligence Committee</a> &middot;
+    <a href="https://www.axios.com/2026/11/30/inside-this-weeks-jensen-palooza-on-the-hill">Axios</a> &middot;
+    <a href="https://thehill.com/homenews/house/6246593-himes-questions-trump-nvidia/">The Hill (Himes)</a> &middot;
+    <a href="https://thehill.com/policy/technology/6247818-trump-calls-jensen-huang-brilliant-guy-compares-him-to-babe-ruth/">The Hill (Trump)</a> &middot;
+    <a href="https://www.washingtontimes.com/news/2026/nov/29/incoming-house-intelligence-chair-trump-reinstated-huang-boost-stock/">Washington Times</a> &middot;
+    <a href="https://www.bbc.com/news/articles/cq772vk664yvo">BBC Verify</a> &middot;
+    <a href="https://www.washingtonpost.com/politics/2026/11/24/see-all-trumps-nvidia-stock-trades-since-january/">Washington Post (search excerpt)</a> &middot;
+    <a href="https://apnews.com/article/nvidia-trump-affair-congress-jensen-huang-770bcfe4050976939bccb297a14ebb4b">AP</a>
+  </p>
+</article>
+
+<article id="aiimports">
+  <h3>AI hardware drives October&rsquo;s goods deficit to $149.5&nbsp;billion: imports of computers, chips and other capital goods hit a record $171.4&nbsp;billion, up 80% from a year earlier</h3>
+  <div class="meta">
+    <span class="chip">Core &mdash; Macro &amp; markets</span>
+    <span class="chip">Data centers / power / AI infrastructure</span>
+    <span class="chip new">New</span>
+    <span class="chip">Primary source</span>
+  </div>
+  <p class="src-count">Independent accounts compared: the Census Bureau&rsquo;s release and its tables; 2 newsrooms (Quartz, the New York Post), which cite Reuters, Bloomberg, RSM and Fed minutes.</p>
+  <p>The Census Bureau&rsquo;s advance report, released Friday, puts the October goods deficit at $149.5&nbsp;billion, up $14.4&nbsp;billion from September. Imports rose $21.1&nbsp;billion to $365.3&nbsp;billion; exports rose $6.7&nbsp;billion to $215.8&nbsp;billion (<a href="https://www.census.gov/econ/indicators/current/">Census Bureau</a>). In the bureau&rsquo;s table, capital-goods imports were $171.4&nbsp;billion, up 8.5% in a month and 80.0% from October 2025&rsquo;s $95.2&nbsp;billion. No other import category came close: industrial supplies rose 6.0% and consumer goods 2.6% (<a href="https://www.census.gov/econ/indicators/2026/advance_report2610.pdf">Census table&nbsp;1</a>).</p>
+  <p>The gap is the widest since March 2025, when importers rushed to beat tariffs, and has widened four months running, Quartz reports from Bloomberg; economists had expected $133&nbsp;billion to $136&nbsp;billion (<a href="https://qz.com/ai-imports-us-goods-trade-deficit-october-112726">Quartz</a>). Capital goods accounted for nearly two-thirds of the monthly rise in imports. The Fed&rsquo;s October minutes noted &ldquo;booming imports of high-tech products,&rdquo; and the full report on Dec.&nbsp;8 will break the figures down by product and country (<a href="https://nypost.com/2026/11/30/business/us-trade-gap-in-goods-balloons-to-nearly-150b-as-demand-for-ai-equipment-booms/">New York Post</a>). Trade subtracted 3.21 percentage points from third-quarter growth, which Commerce revised up to 4.3% last week (<a href="https://qz.com/ai-imports-us-goods-trade-deficit-october-112726">Quartz</a>).</p>
+  <p>We could not confirm how much of the rise is AI equipment. The advance report does not separate chips and servers from other capital goods; the product detail arrives Dec.&nbsp;8.</p>
+  <p><b>Why it matters to you.</b> This is the AI build-out showing up in national accounts: spending on data centers is large enough to move the trade balance, and most of the hardware is made abroad despite an effective tariff rate of about 10%, by the Congressional Budget Office&rsquo;s estimate. For an Accenture client conversation, it is hard evidence that buyers were still spending heavily into October, before the post-election selloff in AI stocks.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> cause and duration.</p>
+    <p><b>Each side&rsquo;s vantage:</b> Reuters and Bloomberg, as relayed by Quartz, attribute the surge to the AI build-out, which matches the category&rsquo;s makeup but is not yet proven by product data. RSM economist Tuan Nguyen, speaking to the Post, adds stockpiling ahead of possible tariffs and expects the deficit to &ldquo;narrow sharply&rdquo; as scrutiny of data centers and falling AI stocks slow spending; his firm advises mid-sized companies, not chipmakers. The Census release itself makes no attribution.</p>
+    <p><b>What it means for you:</b> the Dec.&nbsp;8 country-by-product tables will show whether this was computers from Taiwan and Mexico or a broader import rush.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the AI import surge?</b></p>
+    <label><input type="radio" name="fb-aiimports" value="dec8"> If the Dec.&nbsp;8 full report shows computers and chips from Taiwan and Mexico drove the jump</label>
+    <label><input type="radio" name="fb-aiimports" value="tariff"> If the administration answers the surge with new tariffs on servers or semiconductors</label>
+    <label><input type="radio" name="fb-aiimports" value="stats-probe"> Only if Trump&rsquo;s demanded probe of the growth figures leads to staff changes at Census or BEA</label>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.census.gov/econ/indicators/current/">Census Bureau release</a> &middot;
+    <a href="https://www.census.gov/econ/indicators/2026/advance_report2610.pdf">Census tables (PDF, read)</a> &middot;
+    <a href="https://qz.com/ai-imports-us-goods-trade-deficit-october-112726">Quartz</a> &middot;
+    <a href="https://nypost.com/2026/11/30/business/us-trade-gap-in-goods-balloons-to-nearly-150b-as-demand-for-ai-equipment-booms/">New York Post</a>
+  </p>
+</article>
+
+<h2 class="section" id="also-today">Also today</h2>
+<p class="secnote">Short items. Each carries its own marker and source count.</p>
+
+<article id="senateleader">
+  <h3>Senate Democrats pick their leader for the new majority on Tuesday: Schumer says he has the votes, Van Hollen says he has &ldquo;north of 15,&rdquo; and the winner sets the party&rsquo;s line on the stopgap and the Iran war</h3>
+  <div class="meta"><span class="chip">Core &mdash; US politics &amp; policy</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 4 newsrooms (The Baltimore Banner, MS NOW, The Guardian, The Washington Post by search excerpt).</p>
+  <p>Democrats vote by secret ballot at 9:30&nbsp;a.m. Tuesday; 55 senators and senators-elect will vote, so 28 wins (<a href="https://www.thebanner.com/politics-power/national-politics/van-hollen-schumer-majority-lead-V3D4UCNBMBHB3JUBRQQWGAIVDA/">Baltimore Banner</a>). Of 24 who have declared, 17 back Schumer and 7 back Van Hollen, who has called for changing the filibuster and for using the funding talks to end the Iran war, even at the cost of a shutdown (<a href="https://www.ms.now/news/senate-democrats-huge-decision-schumer-van-hollen">MS NOW</a>; <a href="https://www.theguardian.com/us-news/2026/nov/29/chris-van-hollen-votes-senate-election">Guardian</a>). No Senate Democratic leader has lost to a challenger (<a href="https://www.washingtonpost.com/politics/2026/11/30/schumer-seeks-fend-off-leadership-challenge-van-hollen/">Washington Post</a>). It matters because the winner&rsquo;s line on the Dec.&nbsp;11 stopgap is the line Senate Democrats negotiate on.</p>
+</article>
+
+<article id="wlfi">
+  <h3>Lenders in a $105&nbsp;million pool of the Trump-backed USD1 stablecoin could withdraw 22 cents on Monday morning, after World Liberty&rsquo;s token halved and USD1 briefly fell to 94 cents</h3>
+  <div class="meta"><span class="chip">Core &mdash; US financials</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts: 1 newsroom (CNBC), resting on blockchain data from Bitquery, whose report we also read.</p>
+  <p>Almost everything deposited in the USD1 pool on Dolomite, a lending platform co-founded by World Liberty&rsquo;s chief technology officer, had been lent out, so lenders can withdraw only as borrowers repay. Available funds fell from $39.2&nbsp;million on Nov.&nbsp;28 to zero within hours (<a href="https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html">CNBC</a>; <a href="https://bitquery.io/investigations/usd1-dolomite-pool-stuck-lenders">Bitquery</a>). World Liberty, 38% owned by a Trump-family entity, says USD1 &ldquo;remains fully backed 1:1&rdquo;; Bitquery says on-chain data cannot verify reserves held at banks, though an Oct.&nbsp;31 KPMG report shows more assets than coins. We could not confirm who controls the two wallets that hold 87% of the deposits; Bitquery attributes them to the exchange Gate, which has not said.</p>
+</article>
+
+<article id="spain">
+  <h3>Spain&rsquo;s conservatives win with the far-right Vox, ending the Sánchez government that refused NATO&rsquo;s 5% spending target; Trump calls it &ldquo;great news&rdquo;</h3>
+  <div class="meta"><span class="chip">International with US channel</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 4 newsrooms (CNBC, El País, Al Jazeera, Politico Europe).</p>
+  <p>Alberto Núñez Feijóo&rsquo;s People&rsquo;s Party and Vox won a clear majority on record turnout, and Pedro Sánchez has quit as Socialist leader (<a href="https://english.elpais.com/international/2026-11-29/spain-shifts-to-the-right-as-pp-and-vox-win-clear-majority-amid-record-turnout.html">El País</a>; <a href="https://english.elpais.com/spain/2026-11-30/spains-pedro-sanchez-resigns-as-psoe-leader-after-election-defeat.html">El País</a>; <a href="https://www.aljazeera.com/news/2026/11/30/running-out-of-road-the-rise-and-fall-of-spains-pedro-sanchez">Al Jazeera</a>). CNBC expects a less confrontational relationship with Washington, though Vox&rsquo;s role could complicate it (<a href="https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html">CNBC</a>). On defense spending, Feijóo has promised an audit first and talked of 2.3&ndash;2.4% of GDP, not the 5% NATO target Trump demands (<a href="https://www.politico.eu/article/5-takeaways-from-interview-with-spanish-election-favorite-alberto-nunez-feijoo/">Politico Europe</a>). The new government&rsquo;s first NATO budget is the test.</p>
+</article>
+
+<article id="kim">
+  <h3>Kim Jong Un makes a state visit to Beijing, two weeks before Trump and Xi could meet again at the G20 in Miami</h3>
+  <div class="meta"><span class="chip">Geopolitics</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 2 newsrooms (The Korea Herald, Aju Press), plus Reuters on Xinhua&rsquo;s announcement.</p>
+  <p>Xinhua announced the visit at Xi&rsquo;s invitation without a date (<a href="https://www.reuters.com/5f374b32b07b/world/china/north-korean-leader-kim-jong-un-will-visit-china-xinhua-reports-2026-11-30/">Reuters</a>); South Korea&rsquo;s spy agency says Kim travels today and returns Dec.&nbsp;3 (<a href="https://www.ajupress.com/view/20261130102901257">Aju Press</a>). Korean analysts expect Kim to use Xi to tell Trump there will be no denuclearization and that sanctions must go before any meeting (<a href="https://www.koreaherald.com/article/10952894">Korea Herald</a>). Miami hosts the G20 on Dec.&nbsp;14&ndash;15, so any Xi-carried message lands in Florida.</p>
+</article>
+
+<article id="gaza">
+  <h3>Under U.S. pressure, Israel&rsquo;s security cabinet clears a first pilot deployment of the international stabilization force in Gaza, with a mandate to disarm Hamas</h3>
+  <div class="meta"><span class="chip">International with US channel</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 4 newsrooms (The Times of Israel, Axios, Politico, Arab News).</p>
+  <p>Israel also signed a status-of-forces agreement, and the first troops are expected from Morocco and Uganda, possibly in January (<a href="https://www.timesofisrael.com/israel-approves-initial-deployment-of-international-force-in-gaza-after-us-pressure/">Times of Israel</a>; <a href="https://www.arabnews.com/middle-east/foreign-peacekeepers-expected-to-enter-gaza-as-soon-as-january-sources-say-3014603">Arab News</a>). Axios says the decision followed sustained pressure from Washington and Trump&rsquo;s Board of Peace (<a href="https://www.axios.com/2026/11/29/israel-approves-deployment-gaza-international-force">Axios</a>; <a href="https://www.politico.com/news/2026/11/29/israel-gaza-stabilization-netanyahu-eisenkot-01184699">Politico</a>). No U.S. troops are part of the force in any account we read.</p>
+</article>
+
+<article id="queensland">
+  <h3>Queensland freezes the A$32&nbsp;billion campus meant to host Anthropic&rsquo;s first Australian data center for 60 business days, citing power, water and 730 public objections</h3>
+  <div class="meta"><span class="chip">Data centers / power / AI infrastructure</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 2 newsrooms (Forbes Australia, the South China Morning Post), plus the Queensland government gazette.</p>
+  <p>Deputy Premier Jarrod Bleijie&rsquo;s Friday gazette told the Western Downs council to stop considering the 1.44-gigawatt project, close to Australia&rsquo;s entire current data-center capacity, and gave him the power to decide it himself (<a href="https://www.forbes.com.au/news/innovation/anthropic-western-downs-data-centre-planning-freeze/">Forbes Australia</a>; <a href="https://www.publications.qld.gov.au/ckan-publications-attachments-prod/resources/c6c53a8d-8581-40e5-8c22-4f4c5f8399c1/27.11.26-72-extra-gazette.pdf?ETag=9c590794afb5e0d2531a263ee3f27090">Queensland gazette</a>; <a href="https://www.scmp.com/news/asia/australasia/article/3376312/australia-pauses-anthropic-ai-data-centre-application-firms-first-country">SCMP</a>). Anthropic and the developer say they welcome a &ldquo;clear framework.&rdquo; The grounds are power, water and local opposition. Florida&rsquo;s regulators sent back Duke Energy Florida&rsquo;s data-center tariff on Nov.&nbsp;3 on a narrower one: other customers must not carry the cost.</p>
+</article>
+
+<article id="sandhill">
+  <h3>Scouting America&rsquo;s Tampa Bay council wants to rezone and sell 604 acres of the Sand Hill Scout Reservation in Hernando; cave divers and a USF scientist warn runoff could reach the Weeki Wachee through the aquifer</h3>
+  <div class="meta"><span class="chip">Florida / Tampa Bay</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 3 newsrooms (WUSF, Fox&nbsp;13, Bay News&nbsp;9).</p>
+  <p>The land, left to the Scouts in 1978 for preservation, sits over cave systems linked to the Floridan Aquifer; the council&rsquo;s engineer proposes commercial frontage on Cortez Boulevard, offices, apartments and public buildings, with the two cave entrances kept in the 648 acres left for scouting (<a href="https://www.wusf.org/environment/2026-11-30/developing-sand-hill-scout-reservation-spread-pollution-underground-caves">WUSF</a>). Residents have turned out against it (<a href="https://www.fox13news.com/news/hernando-county-residents-proposal-sell-acres-sand-hill-scout-reservation">Fox&nbsp;13</a>; <a href="https://baynews9.com/fl/tampa/news/2026/11/23/hernando-county-residents-speaking-out-against-potential-sale-of-sand-hill-scout-reservation">Bay News&nbsp;9</a>). The plan goes first to Hernando&rsquo;s Planning and Zoning Commission; we found no hearing date. The council did not answer WUSF.</p>
+</article>
+
+<p><b>On the items below the line.</b></p>
+<div class="fb" id="also-tier-fb">
+  <p>Which of these should become a lead, and on what development?</p>
+  <label><input type="radio" name="fb-below" value="leader-iran"> The Senate leadership race, if Tuesday&rsquo;s winner ties the stopgap to limits on the Iran war</label>
+  <label><input type="radio" name="fb-below" value="sandhill-hearing"> The Sand Hill Scout land, once Hernando&rsquo;s planning board sets a hearing date</label>
+  <label><input type="radio" name="fb-below" value="usd1-regulator"> World Liberty, if a regulator or court acts on the locked USD1 deposits</label>
+</div>
+
+<footer>
+  <p><b>Provenance.</b> 158 sources checked; 69 in the first sweep before any weighting category was consulted. Four leads and seven items below the line (11 stories). Two leads carry over from earlier editions, each with a stated trigger: the Iran war (Central Command&rsquo;s on-record strike and lane statement against Iran&rsquo;s mine claims, and Trump&rsquo;s warning to Israel) and Nvidia (the incoming Intelligence chair&rsquo;s public link to Trump&rsquo;s holdings and the request for Commerce&rsquo;s Kessler). Each item gives its own count of independent accounts. Pages read only through a search index, a syndicated copy or a headline are marked in the source lists where space allows and listed in full in the process log. No comparison edition was opened, and this run did not open any other bot&rsquo;s working folder on the shared machine.</p>
+  <p><b>Feedback.</b> Open a labelled <code>brief-feedback</code> issue on <a href="https://github.com/historiocity/News-Agent-v2/issues/new?labels=brief-feedback">News-Agent-v2</a>.</p>
+  <p>Published as <code>issues/2026-11-30-v2.html</code>. Audit gate: <code>scripts/audit.py</code>. Daily method: <code>NEWSBOT_2.0.md</code>.</p>
+</footer>
+<details id="also-noted">
+  <summary>Also noted</summary>
+  <h2 class="section">Also noted</h2>
+  <ul class="noted-list">
+    <li>Florida&rsquo;s SNAP error rate rose to 14.6% in May, and the Herald/Times notes a rate above 13.3% would delay the state&rsquo;s roughly $1&nbsp;billion cost share to 2030 (<a href="https://floridaphoenix.com/2026/11/25/florida-snap-error-rates-are-on-the-rise/">Florida Phoenix</a>). Missed: this brief ran the same figures and the 13.3% twist on Nov.&nbsp;28.</li>
+    <li>The CFTC publishes a final rule moving reporting for fully collateralized event contracts, the prediction-market product, to its large-trader rules, effective Jan.&nbsp;29 (<a href="https://www.federalregister.gov/documents/2026/11/30/2026-24209/data-reporting-requirements-for-certain-event-contracts">Federal Register</a>). Missed: a reporting change, not the enforcement step the Nov.&nbsp;17 topic check set as the bar.</li>
+    <li>Florida&rsquo;s Amendment&nbsp;2, a tax break on farm equipment, failed with 58.2% against the 60% needed, and Hillsborough farmers are tallying the cost (<a href="https://baynews9.com/fl/tampa/news/2026/11/29/hillsborough-county-farmers-weigh-costs-after-amendment-2-fails">Bay News&nbsp;9</a>). Missed: a Nov.&nbsp;3 result with a small local effect.</li>
+    <li>Florida regulators&rsquo; Nov.&nbsp;3 rejection of Duke Energy Florida&rsquo;s data-center tariff still stands, with Duke due to refile (<a href="https://www.psc.state.fl.us/news-links/12359">Florida PSC</a>). Missed: no new filing or vote today.</li>
+    <li>Trump tells Poland&rsquo;s president that Article&nbsp;5 holds, as a Russian drone hits Ukraine 7&nbsp;km from the Polish border (<a href="https://kyivindependent.com/trump-reassured-polands-president-of-article-5-commitments-warsaw-says/">Kyiv Independent</a>). Missed: a reassurance call with no policy change.</li>
+    <li>Rodrigo Duterte pleads not guilty as his trial for crimes against humanity opens at the International Criminal Court (<a href="https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial">Al Jazeera</a>). Missed: no U.S. channel.</li>
+    <li>Congo&rsquo;s Ebola outbreak passes 6,000 deaths, the worst on record, as attacks on health workers disrupt the response (<a href="https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak">France&nbsp;24</a>). Missed: no new U.S. funding, travel or case decision found.</li>
+    <li>Amazon launches AI word-processing and spreadsheet apps aimed at Microsoft&rsquo;s Office business (<a href="https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html">CNBC</a>). Missed: a product launch with no pricing or enterprise detail yet.</li>
+    <li>The Pentagon&rsquo;s eighth UAP file release on Nov.&nbsp;20 remains the latest, with the next batch undated (<a href="https://www.war.gov/UFO/">Department of War</a>). Missed: nothing new.</li>
+    <li>FHP is still looking for the pickup truck in the fatal hit-and-run that killed a 59-year-old bicyclist on Seven Springs Boulevard in New Port Richey (<a href="https://www.fox13news.com/news/pasco-county-hit-and-run-fhp-search-pickup-truck-bicyclist-killed">Fox&nbsp;13</a>). Missed: a traffic crime with no policy angle.</li>
+  </ul>
+</details>
+
+</div>
+</body>
+</html>
