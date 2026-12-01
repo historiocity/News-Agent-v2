@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief — Tuesday, 1 December 2026 (News Bot 2.0)</title>
+<style>
+  :root { --bg:#fbfaf8; --fg:#1a1a18; --muted:#6b6a66; --rule:#e0ddd6; --link:#1c4f8a; --chip:#eeeae3; --box:#f4f1ea; --accent:#8a3324; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16161a; --fg:#e8e6e1; --muted:#96948d; --rule:#2e2e34; --link:#8ab4e8; --chip:#25252b; --box:#1e1e24; --accent:#d98b76; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif; }
+  .wrap { max-width:42rem; margin:0 auto; padding:2.25rem 1.25rem 4rem; }
+  header { border-bottom:2px solid var(--fg); padding-bottom:1rem; margin-bottom:1.5rem; }
+  h1 { margin:0; font-size:1.85rem; letter-spacing:-0.02em; line-height:1.15; }
+  .kicker { color:var(--muted); font-size:.9rem; margin-bottom:.35rem; }
+  .sub { color:var(--muted); margin-top:.45rem; font-size:.95rem; }
+  .summary { margin-top:.9rem; font-size:1rem; line-height:1.55; }
+  .prov { margin-top:.8rem; font-size:.84rem; color:var(--muted); line-height:1.55; border-left:2px solid var(--rule); padding-left:.75rem; }
+  nav { margin:0 0 2rem; padding:0 0 1rem; border-bottom:1px solid var(--rule); }
+  nav .nav-heading { margin:0 0 .55rem; font-size:1rem; }
+  nav ol { margin:0; padding-left:1.2rem; }
+  nav li { margin:.25rem 0; }
+  nav .also { margin:.6rem 0 0; padding-top:.5rem; border-top:1px solid var(--rule); font-size:.95rem; }
+  a { color:var(--link); }
+  article { margin:0 0 2.4rem; padding-bottom:1.6rem; border-bottom:1px solid var(--rule); }
+  article h3 { margin:0 0 .35rem; font-size:1.28rem; line-height:1.25; font-weight:bold; }
+  h2.section { margin:2.5rem 0 .5rem; padding-top:1rem; border-top:2px solid var(--fg); font-size:1.1rem; letter-spacing:.06em; text-transform:uppercase; }
+  .secnote { color:var(--muted); font-size:.9rem; margin:0 0 1.2rem; }
+  .meta { color:var(--muted); font-size:.86rem; margin-bottom:.7rem; }
+  .chip { display:inline-block; background:var(--chip); padding:.08rem .4rem; border-radius:3px; font-size:.78rem; margin-right:.25rem; white-space:nowrap; }
+  .chip.new { background:transparent; border:1px solid var(--link); color:var(--link); }
+  .chip.fu { background:transparent; border:1px solid var(--accent); color:var(--accent); }
+  .sources { font-size:.88rem; color:var(--muted); margin-top:.8rem; }
+  .div { background:var(--box); border-left:3px solid var(--rule); padding:.7rem .9rem; margin:1rem 0 0; font-size:.94rem; }
+  .div p { margin:.4rem 0; }
+  .div .t { font-weight:bold; font-size:.82rem; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); }
+  details { margin-top:.8rem; }
+  details summary { cursor:pointer; color:var(--link); }
+  footer { color:var(--muted); font-size:.88rem; }
+  .fb { margin-top:1rem; font-size:.9rem; }
+  .fb p { margin:.6rem 0 .2rem; }
+  .fb label { display:block; margin:.15rem 0; }
+  .src-count { font-size:.86rem; color:var(--muted); margin:.35rem 0 .6rem; }
+  .noted-list { margin:.6rem 0 0; padding-left:1.2rem; }
+  .noted-list li { margin:.45rem 0; font-size:.95rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">The Brief &middot; News Bot 2.0 &middot; Tuesday, 1 December 2026 &middot; morning edition</div>
+  <h1>Huang faces House investigators behind closed doors; Senate Democrats choose between Schumer and Van Hollen; the House tests the permitting bill; Anthropic dents &ldquo;quantum-safe&rdquo; encryption; Amendment&nbsp;3&rsquo;s bill comes due in St.&nbsp;Pete and New Port Richey</h1>
+  <p class="summary">Five leads, seven below the line. Jensen Huang sits for a roughly seven-hour closed-door interview as Nvidia puts its new compliance chief under him; Senate Democrats pick the leader of their new majority by secret ballot this morning; the House votes this afternoon on the rule for BAAJA, the Senate-passed permitting bill that would speed data-center and power projects; Anthropic says unreleased Claude models found a theoretical attack on the government&rsquo;s post-quantum encryption standards, with no practical threat today; and Florida cities start pricing Amendment&nbsp;3, with St.&nbsp;Petersburg eyeing a fire fee and New Port Richey projecting a $3&nbsp;million hit to its redevelopment fund. Below the line: Washington&rsquo;s rare warning about doing business in China, a wave of AI-assisted hacks on governments, Netanyahu standing down on Iran, a new acting FDA chief, Wednesday&rsquo;s AR-15 case, the House report on the CIA and Oswald, and an early flu season.</p>
+  <p class="sub">Tuesday morning edition, under the binding Daily method in <code>NEWSBOT_2.0.md</code>: wide net first, categories used only for weighting. Twelve stories cleared the bar. Filename: <code>2026-12-01-v2.html</code>.</p>
+  <p class="prov"><b>136 sources checked, 67 of them in the first sweep before any weighting category was consulted.</b> First sweep: the NPR text front and feed; Al Jazeera; the BBC front, U.S., world and business feeds; CNBC top news, finance and tech; The Hill; Fox News politics and latest; Semafor; Axios; Politico; CBS, ABC, NBC and PBS NewsHour; NYT, FT, WSJ/MarketWatch headlines; the Tampa Bay Times, Fox&nbsp;13, WFLA, WUSF, Bay News&nbsp;9 and the Suncoast News feed; the Florida Phoenix; the Daily Wire, the New York Post, Breitbart, Reason and the Washington Examiner; ProPublica; DW, France&nbsp;24, Le Monde, El Pa&iacute;s, CBC, ABC Australia, NHK, Nikkei Asia, the Japan Times, SCMP, Haaretz, the Times of Israel and the Kyiv Independent; trade feeds (Ars Technica, TechCrunch, The Verge, The Register, STAT, SpaceNews, Utility Dive, Banking Dive, American Banker, Breaking Defense, Defense One, OilPrice, SCOTUSblog); the Federal Register; and X&rsquo;s U.S. trends and news search. The Guardian, Lawfare and Florida Politics feeds refused us (403).</p>
+</header>
+
+<nav>
+  <p class="nav-heading"><b>In this issue</b></p>
+  <ol>
+    <li><a href="#huang">Huang&rsquo;s closed-door day on the Hill</a></li>
+    <li><a href="#senate">Schumer v. Van Hollen, by secret ballot</a></li>
+    <li><a href="#baaja">The House rule vote on the permitting bill</a></li>
+    <li><a href="#lattice">Anthropic&rsquo;s attack on post-quantum encryption</a></li>
+    <li><a href="#amend3">Amendment&nbsp;3 reaches St.&nbsp;Pete and New Port Richey</a></li>
+  </ol>
+  <p class="also"><b>Also today</b></p>
+  <ol>
+    <li><a href="#chinaadv">Washington warns business about six Chinese decrees</a></li>
+    <li><a href="#aicyber">AI-assisted hacks hit Canada, Britain and the College Board</a></li>
+    <li><a href="#iranstrike">Netanyahu stands down on Iran; Trump calls Eisenkot</a></li>
+    <li><a href="#fda">A &ldquo;MAHA Mom&rdquo; takes over the FDA</a></li>
+    <li><a href="#ar15">The AR-15 case on Wednesday</a></li>
+    <li><a href="#jfk">House report: the CIA misled investigators on Oswald</a></li>
+    <li><a href="#flu">Flu arrives early</a></li>
+  </ol>
+  <p class="also"><a href="#also-noted">Also noted</a></p>
+</nav>
+
+<h2 class="section" id="leads">Leads</h2>
+
+<article id="huang">
+  <h3>Huang sits for a roughly seven-hour closed-door interview today, a day after Nvidia put its new export-compliance chief under him and ordered location tracking for GPUs sold to foreign cloud firms</h3>
+  <div class="meta">
+    <span class="chip">Core &mdash; AI &amp; tech industry</span>
+    <span class="chip">Broader domestic institutions</span>
+    <span class="chip fu">Continuing</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p class="meta">Continuing lead (Nvidia ran Nov.&nbsp;24, 27, 29 and 30). Trigger: threshold event and new verifiable fact. Today is the first time lawmakers question Huang directly, and on Monday Nvidia changed who its compliance and security chiefs report to.</p>
+  <p class="src-count">Independent accounts compared: 4 newsrooms (CBS News, CNBC, Fox News, The Register).</p>
+  <p>Huang agreed to the interview under threat of subpoena. He faces the leaders of the House Foreign Affairs and China Select committees in a transcribed session that Rep. Gregory Meeks, the top Foreign Affairs Democrat, expects to run about seven hours. Nvidia general counsel Tim Teter follows on Wednesday, and Huang testifies in public before the Senate Banking Committee on Thursday (<a href="https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/">CBS News</a>). The House Intelligence Committee dropped out on Monday. Its spokesperson says it will handle questions that can only be answered in a classified setting; its ranking Democrat, Jim Himes, says chairman Rick Crawford made the call (<a href="https://www.foxnews.com/politics/congress-turns-up-heat-huang-heads-hill-questions-swirling-over-trumps-nvidia-assurances">Fox News</a>; <a href="https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html">CNBC</a>).</p>
+  <p>The questions are about Alice Huang, a former executive of Megaspeed, a Singapore-based Nvidia customer. The New York Times has reported that U.S. intelligence suspected her of being a Chinese spy, and Commerce blacklisted Megaspeed on Nov.&nbsp;23 for possible export-control violations. Lawmakers want to know whether Nvidia&rsquo;s most advanced chips reached China (<a href="https://www.cnbc.com/2026/12/01/jensen-huang-congress-nvidia-china.html">CNBC</a>). Foreign Affairs chairman Brian Mast, a Florida Republican, told reporters that &ldquo;Alice becomes probably the spiciest name,&rdquo; but that &ldquo;a host of other names within his relationship sphere&rdquo; are &ldquo;probably far more problematic.&rdquo; China denies involvement and Megaspeed denies diverting chips (<a href="https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/">CBS News</a>). Fox News reports members also want to know what senior Trump administration officials told Nvidia&rsquo;s board before it decided Huang&rsquo;s return posed no security risk.</p>
+  <p>On Monday Nvidia said its new chief compliance officer, still being recruited, will report to Huang as well as to the board, a change from its earlier plan for the role to answer to a board committee; its chief security officer and a new vice president for global intelligence will also report to Huang (<a href="https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html">CNBC</a>). It also said foreign &ldquo;neocloud&rdquo; providers must run its Fleet Intelligence service, which verifies where its GPUs are for Commerce audits (<a href="https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464">The Register</a>).</p>
+  <p><b>Why it matters to you.</b> Nvidia&rsquo;s chips sit under much of the AI work clients are buying. If the interviews show export controls failed, the likely result is tighter licensing and tracking rules that reach cloud providers and the companies that rent from them. Thursday&rsquo;s public hearing is the first sworn, on-camera test.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> whether a closed-door interview without the Intelligence Committee is real oversight.</p>
+    <p><b>Each side&rsquo;s vantage:</b> China Select chairman John Moolenaar (R-Mich.) told CBS the session is closed to &ldquo;limit the theatrics&rdquo;; Republicans control the format for one more month and the White House has backed Huang. Meeks and Himes, whose party takes the House majority in January, want a public hearing then and object to the Intelligence panel&rsquo;s exit; they gain from a long inquiry. Nvidia&rsquo;s own changes are self-reported, and the analyst CNBC quotes, eToro&rsquo;s Josh Gilbert, notes the board&rsquo;s investigation into Huang is still running.</p>
+    <p><b>What it means for you:</b> today will produce leaks and readouts, not a record. Weight Thursday&rsquo;s sworn answers more.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the Huang inquiry?</b></p>
+    <label><input type="radio" name="fb-huang" value="sworn-contradiction"> If Thursday&rsquo;s sworn Senate Banking answers contradict readouts of today&rsquo;s House interview</label>
+    <label><input type="radio" name="fb-huang" value="board-briefing"> If members disclose what Trump officials told Nvidia&rsquo;s board before it reinstated him</label>
+    <label><input type="radio" name="fb-huang" value="other-names"> If the &ldquo;other names&rdquo; Mast hinted at in Huang&rsquo;s circle are identified</label>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/">CBS News</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/01/jensen-huang-congress-nvidia-china.html">CNBC (tightrope)</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html">CNBC (compliance chief)</a> &middot;
+    <a href="https://www.foxnews.com/politics/congress-turns-up-heat-huang-heads-hill-questions-swirling-over-trumps-nvidia-assurances">Fox News</a> &middot;
+    <a href="https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464">The Register</a>
+  </p>
+</article>
+
+<article id="senate">
+  <h3>Senate Democrats elect the leader of their new majority this morning in the first contested race in 32 years; Schumer has the public count, Van Hollen is running on filibuster changes and data-center rules</h3>
+  <div class="meta">
+    <span class="chip">Core &mdash; US politics &amp; policy</span>
+    <span class="chip">Broader domestic institutions</span>
+    <span class="chip fu">Continuing</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p class="meta">Continuing lead (below the line on Nov.&nbsp;30). Trigger: threshold event. The secret-ballot vote is this morning, and the winner runs a Senate with real power from January.</p>
+  <p class="src-count">Independent accounts compared: 4 newsrooms (CBS News, NPR, Semafor, Breitbart).</p>
+  <p>Democrats meet behind closed doors this morning. The vote is secret and 28 wins, a simple majority of the incoming caucus. Before the vote Schumer had 17 public endorsements to Van Hollen&rsquo;s 7 (<a href="https://text.npr.org/nx-s1-6058069">NPR</a>); Semafor puts Schumer&rsquo;s public edge at roughly 10 votes and says insiders expect a blowout, though about two-thirds of the caucus has not declared (<a href="https://www.semafor.com/article/11/30/2026/van-hollen-win-or-lose-may-have-changed-senate-democrats">Semafor</a>). No Senate Democratic leader has faced a real contest since Tom Daschle beat Chris Dodd 32 years ago.</p>
+  <p>The two agree on the first 100 days, Van Hollen says: undoing SNAP and Medicaid cuts and restoring Affordable Care Act tax credits. &ldquo;It&rsquo;s the next 631 days where I think there will be clear differences.&rdquo; He backs Medicare for All, wants Democrats to consider changing the filibuster, and lists regulating data centers and AI among his priorities (<a href="https://www.cbsnews.com/news/senate-democrats-schumer-van-hollen-leadership-election/">CBS News</a>). He has published a memo on how he would change the way the caucus is run (<a href="https://www.breitbart.com/politics/2026/11/30/chris-van-hollen-plans-reform-senate-democrat-leadership-schumer-showdown/">Breitbart</a>). Schumer&rsquo;s camp points to the nine-seat midterm gain; Sen. Angus King asks, &ldquo;Why would you fire the manager when you just won the World Series?&rdquo; Sen. Bernie Sanders has said he will not back Schumer.</p>
+  <p>This edition was written at about 7:30&nbsp;a.m. ET, before the vote. We could not confirm the result, because it had not happened yet.</p>
+  <p><b>Why it matters to you.</b> From January the majority leader decides which bills reach the floor: the stopgap fights, any AI and data-center rules, and whether the filibuster survives. A big Schumer win means more of the same. A close count means a caucus whose left wing can stall him.</p>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the Senate leadership fight?</b></p>
+    <label><input type="radio" name="fb-senate" value="filibuster"> If the winner commits to a filibuster change before the new Congress meets on Jan.&nbsp;3</label>
+    <label><input type="radio" name="fb-senate" value="datacenters"> If data-center and AI regulation makes the new majority&rsquo;s first-100-days list</label>
+    <label><input type="radio" name="fb-senate" value="margin"> Only if the ballot count shows a dozen or more votes against Schumer</label>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.cbsnews.com/news/senate-democrats-schumer-van-hollen-leadership-election/">CBS News</a> &middot;
+    <a href="https://text.npr.org/nx-s1-6058069">NPR</a> &middot;
+    <a href="https://www.semafor.com/article/11/30/2026/van-hollen-win-or-lose-may-have-changed-senate-democrats">Semafor</a> &middot;
+    <a href="https://www.breitbart.com/politics/2026/11/30/chris-van-hollen-plans-reform-senate-democrat-leadership-schumer-showdown/">Breitbart</a>
+  </p>
+</article>
+
+<article id="baaja">
+  <h3>The House votes this afternoon on a closed rule for BAAJA, the 500-page permitting bill that would speed power lines, pipelines and data centers; Republican absences and a handful of centrist Democrats decide it</h3>
+  <div class="meta">
+    <span class="chip">Data centers / power / AI infrastructure</span>
+    <span class="chip">Energy &amp; grid</span>
+    <span class="chip fu">Continuing</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p class="meta">Continuing lead (permitting ran Nov.&nbsp;28 and 29). Trigger: threshold event. The Rules Committee sent the bill to the floor late Monday and the rule vote is today, the step that decides whether it reaches Trump this month.</p>
+  <p class="src-count">Independent accounts compared: 4 newsrooms (NPR, Roll Call, Axios, The Hill; the last three read through search excerpts).</p>
+  <p>The Senate passed the Bipartisan American Affordability and Jobs Act 62&ndash;33 on Nov.&nbsp;19, after skipping committee markup. Its backers are Trump, major energy companies, Big Tech, some Democrats and a mix of unions and environmental groups. It would speed federal approval of energy and infrastructure projects &ldquo;from renewables to data centers,&rdquo; limit lawsuits against approved projects, and lock in &ldquo;forever permits&rdquo; that later administrations could not revoke (<a href="https://text.npr.org/nx-s1-6054091">NPR</a>). Late Monday the House Rules Committee approved a closed rule, with no amendments, 8&ndash;5. Republican Chip Roy voted against it because his amendments were shut out (<a href="https://www.rollcall.com/2026/12/01/down-to-the-wire-on-permitting-bill-as-house-vote-nears">Roll Call</a>).</p>
+  <p>Speaker Mike Johnson needs almost every Republican present for the rule, and attendance has been patchy since the midterms (<a href="https://thehill.com/homenews/house/6250074-house-permitting-reform-bill-uncertainty/">The Hill</a>). Minority Leader Hakeem Jeffries told Democrats to vote no; the party&rsquo;s Rules Committee leader, Jim McGovern, put it in profane terms to Axios. Rep. Scott Peters (D-Calif.) says abstaining is &ldquo;half a yes vote,&rdquo; and Reps. Vicente Gonzalez and Don Davis are undecided. Another Democrat told Axios a mass defection is &ldquo;a thing&rdquo; (<a href="https://www.axios.com/2026/12/01/house-democrats-permitting-baaja-rule-vote-house">Axios</a>). Opponents including Rep. Jared Huffman, the likely incoming Natural Resources chairman, want to wait and write their own bill once Democrats take the House on Jan.&nbsp;3.</p>
+  <p>Supporters say faster permits mean a more reliable grid and lower electricity bills. We could not confirm that claim: our sweep found no Congressional Budget Office or independent estimate of what the bill does to household power prices.</p>
+  <p><b>Why it matters to you.</b> This is the federal rulebook for the data-center buildout your clients are paying for, and for the power projects that feed it. If the rule fails today, the issue moves to a Democratic House with a different bill.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> whether the bill is overdue streamlining or a rushed rewrite of environmental and tribal protections.</p>
+    <p><b>Each side&rsquo;s vantage:</b> Xan Fishman of the Bipartisan Policy Center, which has pushed permitting reform for years, calls it &ldquo;a big-deal bill&rdquo; built on a decade of work. Greg Werkheiser&rsquo;s law firm runs a campaign against it and says it &ldquo;was dropped right before the election.&rdquo; Wesley Furlong of the Native American Rights Fund says there was &ldquo;absolutely no engagement with Indian Country.&rdquo; More than 100 law scholars listed 12 harmful provisions in 40 days and want more time (all via <a href="https://text.npr.org/nx-s1-6054091">NPR</a>). The energy and tech companies backing it would get faster approvals; the groups opposing it would lose leverage in court.</p>
+    <p><b>What it means for you:</b> both sides agree it is the biggest change to these laws in decades. Neither side has put a sourced number on your power bill.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the permitting bill?</b></p>
+    <label><input type="radio" name="fb-baaja" value="dem-defectors"> If centrist Democrats supply the votes or absences that pass the rule, and we can name them</label>
+    <label><input type="radio" name="fb-baaja" value="bill-estimate"> If an independent estimate shows what it does to Florida power bills or data-center grid hookups</label>
+    <label><input type="radio" name="fb-baaja" value="signed-only"> Only if Trump signs it before Jan.&nbsp;3; otherwise wait for the Democratic House&rsquo;s version</label>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://text.npr.org/nx-s1-6054091">NPR</a> &middot;
+    <a href="https://www.rollcall.com/2026/12/01/down-to-the-wire-on-permitting-bill-as-house-vote-nears">Roll Call</a> &middot;
+    <a href="https://www.axios.com/2026/12/01/house-democrats-permitting-baaja-rule-vote-house">Axios</a> &middot;
+    <a href="https://thehill.com/homenews/house/6250074-house-permitting-reform-bill-uncertainty/">The Hill</a>
+  </p>
+</article>
+
+<article id="lattice">
+  <h3>Anthropic says unreleased Claude models found a theoretical attack on the government&rsquo;s two new &ldquo;quantum-proof&rdquo; encryption standards; outside cryptographers call it impractical but say it should speed the move off older encryption, not slow it</h3>
+  <div class="meta">
+    <span class="chip">Core &mdash; AI &amp; tech industry</span>
+    <span class="chip">AI and financial services</span>
+    <span class="chip new">New</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p class="src-count">Independent accounts compared: 5 newsrooms (NPR, BBC, CNBC, CBS News, The Register).</p>
+  <p>On Monday Anthropic released four papers on lattice cryptography, the math behind ML-KEM and ML-DSA. Those are the post-quantum standards the National Institute of Standards and Technology published to protect data from future quantum computers. In Anthropic&rsquo;s words, the main result is an algorithm that &ldquo;in theory&rdquo; solves some of the underlying problems &ldquo;asymptotically faster than previously known methods,&rdquo; but only for very large key sizes. At real-world key sizes it is &ldquo;dramatically slower than the methods that already exist,&rdquo; and the company says it tested whether the attack could threaten deployed systems: &ldquo;it could not&rdquo; (<a href="https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561">The Register</a>). Anthropic says the results nonetheless &ldquo;lower our long-term confidence in structured lattices&rdquo; (<a href="https://www.bbc.co.uk/news/articles/c6y80vl349zko">BBC</a>). It shared drafts with outside cryptographers and the U.S. government in mid-November (<a href="https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html">CNBC</a>).</p>
+  <p>The attack would need a quantum computer with more qubits than there are atoms in the observable universe, three researchers who reviewed it told NPR. It does not touch RSA, the encryption most of the internet uses today, and a simple change to related lattice schemes would block it (<a href="https://text.npr.org/nx-s1-6058206">NPR</a>). The Cryptographic Incident Review Group, academics who saw the work early, called the scale of the attack &ldquo;galactic.&rdquo; They also said it is &ldquo;reasonable to expect that the attack will be improved,&rdquo; and that delaying the switch to post-quantum standards would leave systems relying on encryption that quantum machines can break far more cheaply (<a href="https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561">The Register</a>). Their advice: hybrid schemes built on different math, and systems designed so one algorithm can be swapped out quickly.</p>
+  <p>The announcement followed a week of rumor. Scott Aaronson blogged on Nov.&nbsp;25 that AI labs were &ldquo;sitting on one or more bombshells,&rdquo; though a post on Friday said the result &ldquo;will not lead to imminent danger for any currently deployed cryptosystems&rdquo; (<a href="https://www.cbsnews.com/news/anthropic-claude-theoretical-encryption-crack-internet-security/">CBS News</a>); and the Bank of England&rsquo;s Nov.&nbsp;26 stability report warned that frontier AI could be used &ldquo;to exploit cryptographic vulnerabilities.&rdquo; In separate data, a Reuters survey of 16 incident-response and insurance firms found breaches up 30% to 100% in October, which they link to AI tools (via <a href="https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html">CNBC</a>).</p>
+  <p><b>Why it matters to you.</b> Nothing breaks today. For any bank or payments client weighing a post-quantum migration, the reviewers&rsquo; message is practical: keep migrating, and build systems so algorithms can be swapped out. Expect clients to ask whether this changes their timeline. The answer from the people who read the papers is that it argues for moving faster.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> how alarmed to be, more than what was found.</p>
+    <p><b>Each side&rsquo;s vantage:</b> Anthropic, which is publicly traded and benefits when its models look both capable and responsible, sets the frame: no practical threat. NPR notes Anthropic is one of its financial supporters. The review group had the papers weeks early and wants the NIST transition to continue. Aaronson and the online rumor mill wrote before the papers were public; Aaronson himself warned of &ldquo;a game of Telephone.&rdquo; Security vendors quoted by CNBC (Tenable, AvePoint) sell protection against exactly this.</p>
+    <p><b>What it means for you:</b> trust the convergence of the reviewers and the company on &ldquo;not practical,&rdquo; and take seriously their shared point that AI is now finding new math against encryption.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following AI attacks on encryption?</b></p>
+    <label><input type="radio" name="fb-lattice" value="nist-guidance"> If NIST or a bank regulator changes post-quantum migration guidance because of these papers</label>
+    <label><input type="radio" name="fb-lattice" value="cheaper-attack"> If an outside team cuts the attack&rsquo;s cost toward real-world key sizes</label>
+    <label><input type="radio" name="fb-lattice" value="bank-roadmap"> If a major bank or card network publicly changes its encryption roadmap in response</label>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://text.npr.org/nx-s1-6058206">NPR</a> &middot;
+    <a href="https://www.bbc.co.uk/news/articles/c6y80vl349zko">BBC</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html">CNBC</a> &middot;
+    <a href="https://www.cbsnews.com/news/anthropic-claude-theoretical-encryption-crack-internet-security/">CBS News</a> &middot;
+    <a href="https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561">The Register</a>
+  </p>
+</article>
+
+<article id="amend3">
+  <h3>Amendment&nbsp;3 takes effect in a month: DeSantis says he will act &ldquo;this week&rdquo; on a special session lawmakers do not want, St.&nbsp;Petersburg schedules a Dec.&nbsp;10 vote toward a fire fee, and New Port Richey projects a $3&nbsp;million hit to its redevelopment fund</h3>
+  <div class="meta">
+    <span class="chip">Florida / Tampa Bay</span>
+    <span class="chip">Core &mdash; US debt &amp; fiscal</span>
+    <span class="chip fu">Continuing</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p class="meta">Continuing lead (Amendment&nbsp;3 last ran Nov.&nbsp;18). Trigger: new verifiable fact. The governor&rsquo;s Monday remarks, St.&nbsp;Petersburg&rsquo;s Dec.&nbsp;10 agenda item, and New Port Richey&rsquo;s first dollar estimate, with workshops tonight in Port Richey and on Dec.&nbsp;15 in New Port Richey.</p>
+  <p class="src-count">Independent accounts compared: 4 newsrooms (Florida Phoenix, WUSF, Fox&nbsp;13, Inside New Port Richey, which cites Tampa Bay Beacons).</p>
+  <p>Amendment&nbsp;3 takes effect Jan.&nbsp;1. It raises the homestead exemption from non-school property taxes to $150,000 in 2027 and $250,000 in 2028, and cuts the yearly cap on taxable-value increases for businesses, rentals and second homes from 10% to 5% (<a href="https://www.wusf.org/politics-issues/2026-12-01/facing-a-tax-shortfall-st-petersburg-eyes-a-firefighting-fee">WUSF</a>). DeSantis said Monday, &ldquo;I&rsquo;ll be doing some stuff on this this week,&rdquo; and again hinted at a special session before he leaves office in January (<a href="https://floridaphoenix.com/2026/11/30/governor-hints-hell-call-a-special-session-on-property-taxes/">Florida Phoenix</a>). He wants to stop local governments from &ldquo;robbing Peter to pay Paul&rdquo; with new fees, help the hardest-hit communities, and settle when newcomers qualify for the larger exemption (<a href="https://www.wusf.org/politics-issues/2026-12-01/amendment-3-florida-property-tax-cut-what-desantis-wants-lawmakers-to-do">WUSF</a>). Senate President Jim Boyd says the regular session in the spring is soon enough. Gov.-elect Byron Donalds says it is the governor&rsquo;s and Legislature&rsquo;s call.</p>
+  <p>The cities are not waiting. St.&nbsp;Petersburg projects $33&nbsp;million less a year from October 2027 and about $54&nbsp;million less the year after. It has hired Raftelis Financial Consultants to design a fire-protection fee, and on Dec.&nbsp;10 the council holds a public hearing on letting the city collect such a fee through tax bills, which could start in November 2027 (<a href="https://www.wusf.org/politics-issues/2026-12-01/facing-a-tax-shortfall-st-petersburg-eyes-a-firefighting-fee">WUSF</a>). Mayor-elect Charlie Crist says the city faces about $35&nbsp;million less: &ldquo;we&rsquo;d rather not look at additional fees. But, Amendment&nbsp;3 is putting a strain on us&rdquo; (<a href="https://www.fox13news.com/news/charlie-crist-transition-st-pete-mayor-elect-launches-community-meetings-ahead-amendment-3-budget-strains">Fox&nbsp;13</a>). Closer to home, New Port Richey estimates it will lose $177,500 from its general fund and just over $3&nbsp;million from its community redevelopment agency in fiscal 2027&ndash;28. Port Richey holds a workshop after tonight&rsquo;s 6&nbsp;p.m. town hall, and New Port Richey&rsquo;s is Dec.&nbsp;15 at 4&nbsp;p.m. (<a href="https://www.insidenewportrichey.com/p/new-port-richey-could-lose-over-3-million-to-amendment-3">Inside New Port Richey</a>).</p>
+  <p>The two St.&nbsp;Petersburg figures differ: $33&nbsp;million is the administrators&rsquo; projection in the council memo, and $35&nbsp;million is Fox&nbsp;13&rsquo;s summary of Crist&rsquo;s budget. We could not confirm any estimate of what Amendment&nbsp;3 does to rents. None of these sources addressed it.</p>
+  <p><b>Why it matters to you.</b> Renters get no homestead break. The 5% cap slows tax growth on your landlord&rsquo;s property, but a benefit-based fee like St.&nbsp;Pete&rsquo;s applies to rental property too, and New Port Richey&rsquo;s biggest loss is its redevelopment-district money, not its general fund.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> whether the implementing details belong in a December special session or the spring regular session.</p>
+    <p><b>Each side&rsquo;s vantage:</b> DeSantis leaves office in January and wants the rules written on his watch. Former Republican lawmaker Jeff Brandes, whose Florida Policy Project challenged the ballot wording in court, says the governor &ldquo;doesn&rsquo;t want to be blamed for the bad things that are happening.&rdquo; Legislative leaders, who control the calendar and will work with Donalds, want committee time. Cities such as St.&nbsp;Petersburg lose the revenue and are already designing fees, which is the &ldquo;tax shift&rdquo; DeSantis wants to stop.</p>
+    <p><b>What it means for you:</b> if the Legislature waits until spring, cities have months to put fees in place first.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following Amendment&nbsp;3?</b></p>
+    <label><input type="radio" name="fb-amend3" value="stpete-fee"> If St.&nbsp;Petersburg&rsquo;s Dec.&nbsp;10 vote moves the fire fee forward and Pasco cities copy it</label>
+    <label><input type="radio" name="fb-amend3" value="npr-workshop"> If New Port Richey&rsquo;s Dec.&nbsp;15 workshop names the cuts or fees to cover its redevelopment loss</label>
+    <label><input type="radio" name="fb-amend3" value="special-session"> If DeSantis formally calls a special session before Donalds is sworn in</label>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://floridaphoenix.com/2026/11/30/governor-hints-hell-call-a-special-session-on-property-taxes/">Florida Phoenix</a> &middot;
+    <a href="https://www.wusf.org/politics-issues/2026-12-01/amendment-3-florida-property-tax-cut-what-desantis-wants-lawmakers-to-do">WUSF (DeSantis)</a> &middot;
+    <a href="https://www.wusf.org/politics-issues/2026-12-01/facing-a-tax-shortfall-st-petersburg-eyes-a-firefighting-fee">WUSF (St.&nbsp;Petersburg)</a> &middot;
+    <a href="https://www.fox13news.com/news/charlie-crist-transition-st-pete-mayor-elect-launches-community-meetings-ahead-amendment-3-budget-strains">Fox&nbsp;13</a> &middot;
+    <a href="https://www.insidenewportrichey.com/p/new-port-richey-could-lose-over-3-million-to-amendment-3">Inside New Port Richey</a>
+  </p>
+</article>
+
+<h2 class="section" id="also-today">Also today</h2>
+<p class="secnote">Short items. Each carries its own marker and source count.</p>
+
+<article id="chinaadv">
+  <h3>Washington warns U.S. companies that six new Chinese decrees can punish them for obeying U.S. sanctions, and even for supply-chain due diligence; Beijing calls them routine</h3>
+  <div class="meta"><span class="chip">International with US channel</span> <span class="chip">Core &mdash; US politics &amp; policy</span> <span class="chip">Primary source</span></div>
+  <p class="src-count">Independent accounts: the State Department&rsquo;s release and the full advisory (read through search excerpts; state.gov refused our direct fetch), plus 2 newsrooms (CNBC, BBC).</p>
+  <p>State, Homeland Security and the U.S. Trade Representative jointly flagged six State Council decrees (<a href="https://www.state.gov/releases/office-of-the-spokesman/2026/11/united-states-warns-of-heightened-risks-for-american-businesses-operating-in-china/">State Department</a>). Decree&nbsp;835 lets Beijing penalize compliance with U.S. sanctions and export controls, and China has already used it twice against EU probes. Decree&nbsp;834 targets &ldquo;unlawful&rdquo; supply-chain information collection; the full advisory says routine due diligence and audits could trigger penalties (<a href="https://china.usembassy-china.org.cn/china-business-advisory-recent-china-state-council-decrees-represent-heightened-risks-for-american-businesses-operating-in-or-doing-business-with-the-peoples-republic-of-china/">U.S. Embassy Beijing</a>). Others cover outbound investment and data, critical minerals, exit bans and chip-design patents. China&rsquo;s foreign ministry called the rules a sovereign &ldquo;legitimate right&rdquo; (<a href="https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html">CNBC</a>). Separately, China will require export licenses for some military-capable humanoid robots from Dec.&nbsp;29, weeks before Xi is due at the G20 in Miami (<a href="https://www.bbc.co.uk/news/articles/cm8x012rged9o">BBC</a>). For a consulting firm, the due-diligence clause is the one to read.</p>
+</article>
+
+<article id="aicyber">
+  <h3>Canada and Britain blame AI-assisted hackers for attacks on government systems, the College Board is investigating a &ldquo;sophisticated AI&rdquo; breach, and the FBI starts a three-month defense campaign</h3>
+  <div class="meta"><span class="chip">Core &mdash; AI &amp; tech industry</span> <span class="chip">Broader domestic institutions</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 4 newsrooms (CBC carrying Reuters, The Register, Axios by feed summary, PBS NewsHour by headline).</p>
+  <p>Canada&rsquo;s chief information officer said Monday that hackers who appear to be using AI tools got into federal networks over recent weeks, and some public web pages may go offline while patches go in. It did not name the attackers or say whether data was taken (<a href="https://www.cbc.ca/news/canada/federal-government-suspected-ai-cyberattack-9.7442795">CBC</a>). In London, Work and Pensions Secretary Pat McFadden called last week&rsquo;s attack that took benefits services offline &ldquo;a deliberate and malicious attack enabled by AI tools&rdquo; and ordered three reviews; the department says it has found no evidence of customer data loss (<a href="https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605">The Register</a>). The College Board is investigating what it calls a &ldquo;sophisticated AI&rdquo; attack (<a href="https://www.pbs.org/newshour/show/news-wrap-college-board-investigating-sophisticated-ai-cyberattack">PBS NewsHour</a>). The FBI&rsquo;s &ldquo;Countershift&rdquo; campaign, running Monday through March&nbsp;1, offers help to businesses, local governments and utilities (<a href="https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks">Axios</a>).</p>
+</article>
+
+<article id="iranstrike">
+  <h3>Netanyahu backed off a planned Iran strike this week after Washington declined to support it, officials say, and Trump held his first call with Gadi Eisenkot, who is trying to replace him</h3>
+  <div class="meta"><span class="chip">International with US channel</span> <span class="chip">Geopolitics</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 3 newsrooms (Haaretz carrying AP&rsquo;s reporting, NBC News, the Times of Israel by summary).</p>
+  <p>Officials from two Middle Eastern countries told the AP that Netanyahu sought U.S. approval for a strike this week and asked Washington to defend Israel against the counterattack. The U.S. pushed back and questioned striking before a new Israeli government forms (<a href="https://www.haaretz.com/middle-east-news/iran/2026-12-01/ty-article/sources-trump-halted-netanyahu-plan-to-strike-iran-this-week/000001a2-315e-d763-a5aa-79fe1efb0000">Haaretz</a>). On Monday night Trump spoke with Eisenkot, the former military chief building a coalition to oust Netanyahu as soon as this week (<a href="https://www.nbcnews.com/world/middle-east/trump-israel-eisenkot-call-netanyahu-iran-attack-rcna612141">NBC News</a>). The Times of Israel says the White House set up the call, and Eisenkot&rsquo;s party says they discussed Iran, disarming Hamas and the Abraham Accords (<a href="https://www.timesofisrael.com/eisenkot-speaks-with-trump-for-first-time-says-he-looks-forward-to-working-with-him/">Times of Israel</a>). The U.S. channel is Netanyahu&rsquo;s own request: an Israeli strike would come with a call for American forces to defend against Iran&rsquo;s response. For now Washington is holding it back.</p>
+</article>
+
+<article id="fda">
+  <h3>RFK Jr. names Sara Brenner, a self-described &ldquo;MAHA Mom,&rdquo; acting FDA commissioner, and a Democratic Senate makes a confirmed successor unlikely</h3>
+  <div class="meta"><span class="chip">Science &amp; public health</span> <span class="chip">Broader domestic institutions</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 4 newsrooms (CBS News, AP via PBS NewsHour, The Hill, Fox News by headline).</p>
+  <p>Brenner, the FDA&rsquo;s former No.&nbsp;2 and since May a senior counselor to Kennedy, takes over two weeks after Trump withdrew Heidi Overton&rsquo;s nomination as Senate Republicans wavered over her mifepristone testimony and vaping policy (<a href="https://www.cbsnews.com/news/rfk-jr-names-ally-sara-brenner-fda/">CBS News</a>; <a href="https://www.pbs.org/newshour/politics/rfk-jr-names-ally-and-maha-supporter-dr-sara-brenner-as-temporary-head-of-fda">PBS NewsHour</a>). With Democrats taking the Senate in January, CBS reports that confirming a permanent Trump nominee is increasingly unlikely (<a href="https://www.cbsnews.com/news/rfk-jr-names-ally-sara-brenner-fda/">CBS News</a>). The Hill notes Brenner is an ally of Kennedy&rsquo;s &ldquo;Make America Healthy Again&rdquo; movement (<a href="https://thehill.com/homenews/administration/6250076-brenner-to-lead-fda/">The Hill</a>). Fox News reports Kennedy also chose an oncologist to lead the drug division (<a href="https://www.foxnews.com/politics/rfk-jr-names-acting-fda-chief-picks-oncologist-lead-drug-division-push-maha-agenda">Fox News</a>).</p>
+</article>
+
+<article id="ar15">
+  <h3>The Supreme Court hears Wednesday whether states and cities can ban AR-15-style rifles, the biggest gun case since 2022</h3>
+  <div class="meta"><span class="chip">Core &mdash; US politics &amp; policy</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 2 newsrooms (CBS News, Reason).</p>
+  <p>Reason names the case as <i>Khaya v. Cook County</i> and says the argument will turn on whether AR-15s are &ldquo;in common use&rdquo; under <i>Heller</i> and fit &ldquo;this Nation&rsquo;s historical tradition&rdquo; under <i>Bruen</i>. Challengers call the AR-15 &ldquo;the most popular rifle in the country&rdquo; (<a href="https://reason.com/2026/12/01/does-the-second-amendment-protect-the-right-to-own-an-ar-15-rifle-scotus-is-about-to-weigh-in/">Reason</a>). CBS frames the case around Connecticut&rsquo;s 2013 ban, passed after Sandy Hook, and the Court&rsquo;s 6&ndash;3 conservative majority (<a href="https://www.cbsnews.com/news/supreme-court-to-weigh-ban-ar-15-rifles-guns/">CBS News</a>). We could not confirm whether Connecticut&rsquo;s law is formally before the justices alongside Cook County&rsquo;s, because we did not reach the Court&rsquo;s docket.</p>
+</article>
+
+<article id="jfk">
+  <h3>A House task force led by Florida&rsquo;s Anna Paulina Luna says newly released files show the CIA tracked Oswald closely for four years and misled investigators, and asks Congress to rebuke the agency</h3>
+  <div class="meta"><span class="chip">Broader domestic institutions</span> <span class="chip">Primary source</span></div>
+  <p class="src-count">Independent accounts: the House Oversight task force report and release, plus 2 newsrooms (Breitbart, The Guardian by search excerpt).</p>
+  <p>The 73-page staff report says CIA officers collected at least 180 pages on Oswald before Dallas, more than 20 agency employees drafted or signed reports on him, and three senior officers (Richard Helms, James Angleton and George Joannides) gave false or misleading accounts. It calls the CIA&rsquo;s portrayal of Oswald as an unknown &ldquo;a cover story&rdquo; (<a href="https://oversight.house.gov/release/task-force-on-the-declassification-of-federal-secrets-releases-report-on-status-of-jfk-assassination-files/">House Oversight Committee</a>; <a href="https://www.breitbart.com/politics/2026/11/30/house-task-force-censure-cia-oswald-files/">Breitbart</a>). The Guardian notes that the committee says the report is not an investigation and does not try to solve the crime (<a href="https://www.theguardian.com/us-news/2026/nov/30/jfk-cia-lee-harvey-oswald-cover-up-report">The Guardian</a>). We read the report&rsquo;s text only through a search index, because the PDF was not parsed here. It matters as a test of how far declassification under Trump&rsquo;s January 2025 order, Executive Order 14176, actually reaches into the CIA&rsquo;s own record.</p>
+</article>
+
+<article id="flu">
+  <h3>Flu is &ldquo;high&rdquo; or &ldquo;very high&rdquo; in 16 states and hospitalizations are climbing, mostly in the South, one to three weeks ahead of a normal season</h3>
+  <div class="meta"><span class="chip">Science &amp; public health</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts: 1 newsroom (NBC News), drawing on CDC data whose latest week ends Nov.&nbsp;20.</p>
+  <p>A mutated H1N1 subvirus causes nearly all cases, unlike last year&rsquo;s H3N2, but experts say the vaccine still protects against severe illness. Texas, Louisiana, Tennessee and South Carolina have particularly high positive rates, and doctors expect bumps after Thanksgiving and Christmas travel (<a href="https://www.nbcnews.com/health/health-news/flu-cases-rising-2026-explained-rcna612041">NBC News</a>). NBC did not single out Florida. We did not read Florida&rsquo;s figures in CDC&rsquo;s series of record (<a href="https://www.cdc.gov/fluview/index.html">CDC FluView</a>), so we could not confirm the state&rsquo;s level.</p>
+</article>
+
+<p><b>On the items below the line.</b></p>
+<div class="fb" id="also-tier-fb">
+  <p>Which of these should become a lead, and on what development?</p>
+  <label><input type="radio" name="fb-below" value="decree-834"> The China advisory, if a consulting or audit firm is penalized under Decree&nbsp;834 for supply-chain checks</label>
+  <label><input type="radio" name="fb-below" value="us-ai-breach"> AI-assisted hacking, if a U.S. federal agency or Florida government discloses a similar breach</label>
+  <label><input type="radio" name="fb-below" value="brenner-moves"> The FDA, if Brenner changes vaccine or mifepristone policy as acting chief</label>
+</div>
+
+<footer>
+  <p><b>Provenance.</b> 136 sources checked; 67 in the first sweep before any weighting category was consulted. Five leads and seven items below the line (12 stories). Four leads carry over from earlier editions, each with a stated trigger: Nvidia (today&rsquo;s interview and Monday&rsquo;s compliance changes), the Senate leadership vote (this morning&rsquo;s ballot), the permitting bill (today&rsquo;s rule vote) and Amendment&nbsp;3 (the governor&rsquo;s remarks and the first city figures). Each item gives its own count of independent accounts. Pages read only through a search index, a feed summary or a headline are marked in the source counts and listed in full in the process log. No comparison edition was opened, and this run did not open any other bot&rsquo;s working folder on the shared machine.</p>
+  <p><b>Feedback.</b> Open a labelled <code>brief-feedback</code> issue on <a href="https://github.com/historiocity/News-Agent-v2/issues/new?labels=brief-feedback">News-Agent-v2</a>.</p>
+  <p>Published as <code>issues/2026-12-01-v2.html</code>. Audit gate: <code>scripts/audit.py</code>. Daily method: <code>NEWSBOT_2.0.md</code>.</p>
+</footer>
+<details id="also-noted">
+  <summary>Also noted</summary>
+  <h2 class="section">Also noted</h2>
+  <ul class="noted-list">
+    <li>The Pentagon is weighing a $15&nbsp;billion loan to Hadrian, a startup backed by Donald Trump Jr.&rsquo;s 1789 Capital, nearly twice the company&rsquo;s value (<a href="https://www.defenseone.com/business/2026/11/startup-trump-loan-pentagon/417466/">ProPublica via Defense One</a>). Missed: this brief ran it Nov.&nbsp;24, and there is no funding decision yet.</li>
+    <li>ProPublica reports that the benefactor of Trump Jr.&rsquo;s wedding works closely with Russia&rsquo;s security services (<a href="https://www.propublica.org/article/umar-kremlev-don-jr-wedding-putin-ties">ProPublica</a>). Missed: a personal-ties story with no government action yet.</li>
+    <li>Estonia closes its road border with Russia and says other NATO countries may follow (<a href="https://www.cnbc.com/2026/12/01/estonia-russia-border-ukraine-war-nato.html">CNBC</a>). Missed: an ally&rsquo;s move with no change in U.S. commitments.</li>
+    <li>Kim Jong Un arrives in Beijing for his first state visit (<a href="https://www.nbcnews.com/world/asia/kim-jong-un-north-korea-state-visit-china-xi-jinping-trump-rcna611927">NBC News</a>). Missed: ran below the line Nov.&nbsp;30, and no U.S. step has followed.</li>
+    <li>Settlers burn three West Bank churches and U.S. Ambassador Mike Huckabee calls the attackers &ldquo;Israeli terrorists&rdquo; (<a href="https://www.timesofisrael.com/3-west-bank-churches-attacked-by-settlers-overnight-huckabee-decries-israeli-terrorists/">Times of Israel</a>). Missed: strong words but no U.S. policy step.</li>
+    <li>Eurozone inflation eases to 3.7% while swaps price a 93% chance of a Bank of Japan hike this month (<a href="https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128">FT</a>; <a href="https://www.japantimes.co.jp/business/2026/12/01/economy/boj-officials-december-hike/">Japan Times</a>). Missed: foreign prints; the Fed&rsquo;s Dec.&nbsp;9 decision is the event, per your Fed rule.</li>
+    <li>L3Harris says a router &ldquo;incompatibility&rdquo; caused the Nov.&nbsp;13 nationwide air-traffic ground stop (<a href="https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html">CNBC</a>). Missed: an explanation of a past outage, with no fix or penalty announced.</li>
+    <li>The New York Times reports a Binance executive moved money tied to drug traffickers three years after the exchange&rsquo;s guilty plea (<a href="https://www.nytimes.com/2026/12/01/us/binance-drug-traffickers-iran-north-korea.html">NYT</a>). Missed: paywalled, and we could not find a second account.</li>
+    <li>Citizens Property Insurance requires flood coverage at renewal for nearly all home policies from Jan.&nbsp;1; tenant policies are exempt (<a href="https://www.wusf.org/politics-issues/2026-12-01/citizens-policyholders-also-have-to-get-private-flood-insurance">WUSF</a>). Missed: ran Nov.&nbsp;21 and 28, and it does not reach renters.</li>
+    <li>The Pentagon&rsquo;s eighth UAP file release on Nov.&nbsp;20 remains the latest (<a href="https://www.war.gov/UFO/">Department of War</a>). Missed: nothing new we could verify; a reported Dec.&nbsp;4 deadline for withheld DIA reports appears only on enthusiast sites.</li>
+    <li>JPMorgan launches a voluntary program that lets shareholders vote automatically with the board (<a href="https://www.businesswire.com/news/home/20261130638805/en/JPMorganChase-Launches-Voluntary-Investor-Voting-Program">Business Wire</a>). Missed: governance plumbing with no policy fight attached.</li>
+  </ul>
+</details>
+
+</div>
+</body>
+</html>
