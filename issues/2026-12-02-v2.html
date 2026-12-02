@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief — Wednesday, 2 December 2026 (News Bot 2.0)</title>
+<style>
+  :root { --bg:#fbfaf8; --fg:#1a1a18; --muted:#6b6a66; --rule:#e0ddd6; --link:#1c4f8a; --chip:#eeeae3; --box:#f4f1ea; --accent:#8a3324; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16161a; --fg:#e8e6e1; --muted:#96948d; --rule:#2e2e34; --link:#8ab4e8; --chip:#25252b; --box:#1e1e24; --accent:#d98b76; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif; }
+  .wrap { max-width:42rem; margin:0 auto; padding:2.25rem 1.25rem 4rem; }
+  header { border-bottom:2px solid var(--fg); padding-bottom:1rem; margin-bottom:1.5rem; }
+  h1 { margin:0; font-size:1.85rem; letter-spacing:-0.02em; line-height:1.15; }
+  .kicker { color:var(--muted); font-size:.9rem; margin-bottom:.35rem; }
+  .sub { color:var(--muted); margin-top:.45rem; font-size:.95rem; }
+  .summary { margin-top:.9rem; font-size:1rem; line-height:1.55; }
+  .prov { margin-top:.8rem; font-size:.84rem; color:var(--muted); line-height:1.55; border-left:2px solid var(--rule); padding-left:.75rem; }
+  nav { margin:0 0 2rem; padding:0 0 1rem; border-bottom:1px solid var(--rule); }
+  nav .nav-heading { margin:0 0 .55rem; font-size:1rem; }
+  nav ol { margin:0; padding-left:1.2rem; }
+  nav li { margin:.25rem 0; }
+  nav .also { margin:.6rem 0 0; padding-top:.5rem; border-top:1px solid var(--rule); font-size:.95rem; }
+  a { color:var(--link); }
+  article { margin:0 0 2.4rem; padding-bottom:1.6rem; border-bottom:1px solid var(--rule); }
+  article h3 { margin:0 0 .35rem; font-size:1.28rem; line-height:1.25; font-weight:bold; }
+  h2.section { margin:2.5rem 0 .5rem; padding-top:1rem; border-top:2px solid var(--fg); font-size:1.1rem; letter-spacing:.06em; text-transform:uppercase; }
+  .secnote { color:var(--muted); font-size:.9rem; margin:0 0 1.2rem; }
+  .meta { color:var(--muted); font-size:.86rem; margin-bottom:.7rem; }
+  .chip { display:inline-block; background:var(--chip); padding:.08rem .4rem; border-radius:3px; font-size:.78rem; margin-right:.25rem; white-space:nowrap; }
+  .chip.new { background:transparent; border:1px solid var(--link); color:var(--link); }
+  .chip.fu { background:transparent; border:1px solid var(--accent); color:var(--accent); }
+  .sources { font-size:.88rem; color:var(--muted); margin-top:.8rem; }
+  .div { background:var(--box); border-left:3px solid var(--rule); padding:.7rem .9rem; margin:1rem 0 0; font-size:.94rem; }
+  .div p { margin:.4rem 0; }
+  .div .t { font-weight:bold; font-size:.82rem; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); }
+  details { margin-top:.8rem; }
+  details summary { cursor:pointer; color:var(--link); }
+  footer { color:var(--muted); font-size:.88rem; }
+  .fb { margin-top:1rem; font-size:.9rem; }
+  .fb p { margin:.6rem 0 .2rem; }
+  .fb label { display:block; margin:.15rem 0; }
+  .src-count { font-size:.86rem; color:var(--muted); margin:.35rem 0 .6rem; }
+  .noted-list { margin:.6rem 0 0; padding-left:1.2rem; }
+  .noted-list li { margin:.45rem 0; font-size:.95rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">The Brief &middot; News Bot 2.0 &middot; Wednesday, 2 December 2026 &middot; morning edition</div>
+  <h1>Lawmakers say Huang conceded chips reached China after a 12-hour grilling; Warren Buffett dies at 96; the permitting bill goes to Trump; the House votes 419&ndash;4 on Epstein files; Iran war money becomes the price of the Dec.&nbsp;11 funding deal</h1>
+  <p class="summary">Five leads, seven below the line. Lawmakers say Jensen Huang conceded under oath that some Nvidia chips were diverted to China, and a Democrat says Vice President Vance called Nvidia&rsquo;s board to bring him back; Warren Buffett died at 96, leaving open who votes his Berkshire stake and how Greg Abel spends more than $350&nbsp;billion in cash; the House sent BAAJA, the permitting bill that makes data centers pay for their power, to Trump as Pasco keeps its data-center pause; the House passed a second Epstein-files law 419&ndash;4 over the Justice Department&rsquo;s objections; and Senate Democrats want Iran war limits in the stopgap due Dec.&nbsp;11. Below the line: the Supreme Court&rsquo;s AR-15 argument today, a projected first drop in U.S. population, China&rsquo;s space-weapon test, a Carlyle warning on AI debt, the first U.S. congenital measles death, Florida&rsquo;s next insurance fight, and an Ohio count that flipped a seat.</p>
+  <p class="sub">Wednesday morning edition, under the binding Daily method in <code>NEWSBOT_2.0.md</code>: wide net first, categories used only for weighting. Twelve stories cleared the bar. Filename: <code>2026-12-02-v2.html</code>.</p>
+  <p class="prov"><b>131 sources checked, 64 of them in the first sweep before any weighting category was consulted.</b> First sweep: the NPR text front; Al Jazeera; the BBC front, U.S., world and business feeds; CNBC top news, finance and tech; The Hill; Fox News politics and latest; Semafor; Axios; Politico; CBS, ABC, NBC and PBS NewsHour; NYT, FT and MarketWatch headlines; the Tampa Bay Times, Fox&nbsp;13, WFLA, WUSF, Bay News&nbsp;9 and the Suncoast News feed; the Florida Phoenix; the Daily Wire, the New York Post, Breitbart, Reason and the Washington Examiner; ProPublica; DW, France&nbsp;24, Le Monde, El Pa&iacute;s, CBC, ABC Australia, NHK, Nikkei Asia, the Japan Times, SCMP, Haaretz, the Times of Israel and the Kyiv Independent; trade feeds (Ars Technica, TechCrunch, The Verge, The Register, STAT, SpaceNews, Utility Dive, Banking Dive, American Banker, Breaking Defense, Defense One, OilPrice, SCOTUSblog); the Federal Register; and X&rsquo;s U.S. trends and news search. The Guardian, Lawfare and Florida Politics feeds refused us (403), and Yahoo Finance&rsquo;s feed returned 404.</p>
+</header>
+
+<nav>
+  <p class="nav-heading"><b>In this issue</b></p>
+  <ol>
+    <li><a href="#huang">Huang&rsquo;s 12 hours, and the Vance call</a></li>
+    <li><a href="#buffett">Buffett dies; who votes his stake</a></li>
+    <li><a href="#baaja">The permitting bill goes to Trump</a></li>
+    <li><a href="#epstein">Epstein Files Transparency Act&nbsp;II passes the House</a></li>
+    <li><a href="#funding">Iran war limits and the Dec.&nbsp;11 stopgap</a></li>
+  </ol>
+  <p class="also"><b>Also today</b></p>
+  <ol>
+    <li><a href="#ar15">The AR-15 argument, this morning</a></li>
+    <li><a href="#population">A projected first fall in U.S. population</a></li>
+    <li><a href="#spaceweapon">China&rsquo;s space-weapon test</a></li>
+    <li><a href="#aicredit">Carlyle&rsquo;s warning on AI debt</a></li>
+    <li><a href="#measles">The first U.S. congenital measles death</a></li>
+    <li><a href="#flinsurance">Donalds&rsquo; insurance plan meets the Legislature</a></li>
+    <li><a href="#ohio">An Ohio recount flips a House seat</a></li>
+  </ol>
+  <p class="also"><a href="#also-noted">Also noted</a></p>
+</nav>
+
+<h2 class="section" id="leads">Leads</h2>
+
+<article id="huang">
+  <h3>Lawmakers say Huang conceded under oath that some Nvidia chips were diverted to China, a shift from his earlier denials; a Democrat says Vance called Nvidia&rsquo;s board to bring him back, and Nvidia&rsquo;s top lawyer is questioned today</h3>
+  <div class="meta">
+    <span class="chip">Core &mdash; AI &amp; tech industry</span>
+    <span class="chip">Broader domestic institutions</span>
+    <span class="chip fu">Continuing</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p class="meta">Continuing lead (Nvidia ran Nov.&nbsp;24, 27, 29, 30 and Dec.&nbsp;1). Trigger: new verifiable fact. Lawmakers from both parties say Huang conceded under oath that chips were diverted, and NBC reports Justice Department subpoenas to Nvidia.</p>
+  <p class="src-count">Independent accounts compared: 6 newsrooms (CNBC, CBS News, NBC News, Fox News, NPR, Semafor), plus search excerpts from Axios on the Vance claim.</p>
+  <p>Huang sat for nearly 12 hours of sworn, closed-door questioning on Tuesday. Rep. Gregory Meeks, the top Democrat on Foreign Affairs, said afterward that &ldquo;Mr. Huang admitted under oath that he now agrees that some NVIDIA chips had been diverted to China.&rdquo; China committee chairman John Moolenaar (R-Mich.) said Huang &ldquo;dropped his longstanding argument that chip smuggling is &lsquo;fake news&rsquo;&rdquo; (<a href="https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html">CNBC</a>). His prepared statement still said Megaspeed, the Singapore customer once run by Alice Huang, &ldquo;did not divert chips to China, to the best of my knowledge.&rdquo; Foreign Affairs chairman Brian Mast (R-Fla.) said the phrase heard most was &ldquo;I do not recall&rdquo; and called it &ldquo;willful blindness&rdquo;; Huang brought eight lawyers into the room (<a href="https://www.cbsnews.com/news/jensen-huang-testimony-nvidia-house-foreign-affairs-megaspeed-china/">CBS News</a>; <a href="https://text.npr.org/nx-s1-6059384">NPR</a>).</p>
+  <p>Rep. Ro Khanna told CNN that Huang said Vice President JD Vance called Nvidia&rsquo;s board &ldquo;to assure them and convince them&rdquo; to reinstate him. Meeks said Huang regularly deletes his texts, likely including ones with the president, and has now agreed to keep them (<a href="https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html">CNBC</a>). Vance&rsquo;s office did not respond to Axios (<a href="https://www.axios.com/2026/12/02/vance-huang-nvidia-congress-interview-khanna">Axios</a>). We could not confirm the Vance call: it rests on one member&rsquo;s account of a closed session, and no transcript is out. Separately, NBC reports the Justice Department subpoenaed Nvidia in the past two to three weeks as a witness, not a target, in a criminal export-control probe of Megaspeed (<a href="https://www.nbcnews.com/business/corporations/justice-huang-nvidia-subpoenas-megaspeed-rcna612280">NBC News</a>).</p>
+  <p>Nvidia general counsel Tim Teter is questioned behind closed doors today. CBS reports he helped steer a roughly $10.5&nbsp;million lobbying push, much of it through the Semiconductor Industry Association, to keep chip sales to China open; Nvidia&rsquo;s own lobbying rose from $90,000 in 2022 to nearly $5&nbsp;million last year, and its lobbyists from 4 to 34 (<a href="https://www.cbsnews.com/news/nvidia-tim-teter-china-chip-sales-lobbying/">CBS News</a>). Commerce Secretary Howard Lutnick backed out of the Senate Banking hearing, then reversed after chairman Tim Scott threatened to compel him (<a href="https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html">CNBC</a>; <a href="https://www.foxnews.com/politics/lutnick-testify-nvidia-scandal-senate-gop-subpoena-threat">Fox News</a>). Semafor reports the administration itself is divided over Nvidia (<a href="https://www.semafor.com/article/12/02/2026/trump-administration-divided-on-nvidia">Semafor</a>).</p>
+  <p><b>Why it matters to you.</b> If export controls leaked through a cloud customer, the fix will land on cloud providers and the companies that rent GPUs from them, which is where AI client work runs. The Vance claim moves the story from a CEO&rsquo;s judgment to the White House&rsquo;s role.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> what Huang conceded, and when he testifies in public.</p>
+    <p><b>Each side&rsquo;s vantage:</b> Meeks and Khanna, whose party takes the House in January, describe a clear admission and point at the White House; Moolenaar and Mast, Republicans, stress naivety and evasion but not the administration; Nvidia says Huang came &ldquo;as part of NVIDIA&rsquo;s ongoing commitment to transparency.&rdquo; All of them were in the room, and none has released a transcript. On timing, CBS says Huang testifies before Senate Banking &ldquo;on Thursday,&rdquo; while Fox News puts him at the Dec.&nbsp;10 hearing, and CNBC says Scott wants the Commerce under secretary there on Dec.&nbsp;10. Both dates are Thursdays. We could not confirm which one is Huang&rsquo;s.</p>
+    <p><b>What it means for you:</b> treat &ldquo;admitted&rdquo; as a readout, not a record. The public hearing and the transcript are the tests.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the Huang inquiry?</b></p>
+    <label><input type="radio" name="fb-huang" value="vance-call"> If Vance&rsquo;s office or Nvidia&rsquo;s board confirms or denies the reinstatement call</label>
+    <label><input type="radio" name="fb-huang" value="doj-megaspeed"> If the Justice Department&rsquo;s Megaspeed probe produces charges or names Nvidia staff</label>
+    <label><input type="radio" name="fb-huang" value="teter-lobby"> If Teter&rsquo;s closed-door answers today show who at Commerce he lobbied on China licenses</label>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html">CNBC (testimony)</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html">CNBC (Lutnick)</a> &middot;
+    <a href="https://www.cbsnews.com/news/jensen-huang-testimony-nvidia-house-foreign-affairs-megaspeed-china/">CBS News (testimony)</a> &middot;
+    <a href="https://www.cbsnews.com/news/nvidia-tim-teter-china-chip-sales-lobbying/">CBS News (Teter)</a> &middot;
+    <a href="https://www.nbcnews.com/business/corporations/justice-huang-nvidia-subpoenas-megaspeed-rcna612280">NBC News</a> &middot;
+    <a href="https://www.foxnews.com/politics/lutnick-testify-nvidia-scandal-senate-gop-subpoena-threat">Fox News</a> &middot;
+    <a href="https://text.npr.org/nx-s1-6059384">NPR</a> &middot;
+    <a href="https://www.semafor.com/article/12/02/2026/trump-administration-divided-on-nvidia">Semafor</a> &middot;
+    <a href="https://www.axios.com/2026/12/02/vance-huang-nvidia-congress-interview-khanna">Axios (search excerpt)</a>
+  </p>
+</article>
+
+<article id="buffett">
+  <h3>Warren Buffett dies at 96; Berkshire&rsquo;s leadership was already handed over, but no one has said who now votes his stake, how fast the foundations sell, or how Greg Abel spends more than $350&nbsp;billion in cash</h3>
+  <div class="meta">
+    <span class="chip">Core &mdash; US financials</span>
+    <span class="chip">Core &mdash; Macro &amp; markets</span>
+    <span class="chip new">New</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p class="src-count">Independent accounts compared: 6 newsrooms (CNBC, CBS News, Al Jazeera, Fortune, the AP and Yahoo Finance; the last three read through search excerpts).</p>
+  <p>Berkshire Hathaway announced after Tuesday&rsquo;s close that Buffett had died. He had handed the CEO job to Greg Abel at the start of 2026 and the chair to his son Howard in September. Berkshire closed Tuesday worth about $1.2&nbsp;trillion; under Buffett it compounded at nearly 20% a year for six decades, almost double the S&amp;P&nbsp;500 (<a href="https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html">CNBC</a>; <a href="https://www.cbsnews.com/news/warren-buffett-berkshire-hathaway-dies-age-96/">CBS News</a>). The AP reports little is expected to change at the company right away (<a href="https://apnews.com/article/warren-buffett-berkshire-hathaway-abel-death-obituary-62e92ff252bafc006a980469b9a9f0ab">AP</a>).</p>
+  <p>The open questions are about his shares. After a Nov.&nbsp;16 gift he held 182,140 Class&nbsp;A and 1,162 Class&nbsp;B shares, worth more than $150&nbsp;billion. His children inherit control of that money, not the money: it goes to four family foundations &ldquo;one way or the other by December 31, 2034.&rdquo; It is unclear whether the shares pass through the trust first, or whether his rule that the three children agree unanimously on every grant still applies (<a href="https://www.aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death">Al Jazeera</a>). Yahoo Finance notes the stake carried about 30% of the votes in a March proxy, and Berkshire&rsquo;s statement does not say who votes it now (<a href="https://finance.yahoo.com/markets/stocks/articles/warren-buffett-dead-96-berkshire-005509928.html">Yahoo Finance</a>). Buffett had already ended his gifts to the Gates Foundation this year over Bill Gates&rsquo; ties to Jeffrey Epstein, which he called &ldquo;distasteful&rdquo; (<a href="https://www.aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death">Al Jazeera</a>).</p>
+  <p>Jamie Dimon called him &ldquo;the best of American capitalism&rdquo;; Bank of America&rsquo;s Brian Moynihan and Citi&rsquo;s Jane Fraser recalled Berkshire&rsquo;s investments in their banks at hard moments (<a href="https://www.fortune.com/2026/12/02/buffett-jamie-dimon-brian-moynihan-tribute-berkshire-hathaway/">Fortune</a>).</p>
+  <p><b>Why it matters to you.</b> Berkshire is among the biggest companies in the S&amp;P&nbsp;500, so most index-fund savers own a piece of it. What matters now is decisions, not grief: who controls 30% of the votes, how fast tens of billions in stock reach the market, and whether Abel spends the cash on deals or buybacks.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> whether Berkshire&rsquo;s &ldquo;Buffett premium&rdquo; is already gone.</p>
+    <p><b>Each side&rsquo;s vantage:</b> the Economic Times and Yahoo Finance note the Class&nbsp;A shares fell about 5% when Buffett announced his retirement in May 2025 and later recovered past that level, and both quote analysts who see little left to lose. Yahoo adds that part of this year&rsquo;s rise came from money rotating out of AI stocks, which can reverse for reasons that have nothing to do with Buffett. Sell-side and wealth-manager voices tend to play down disruption; the after-hours dip of about 1% is a single evening&rsquo;s trading (<a href="https://economictimes.indiatimes.com/markets/us-stocks/news/can-berkshire-hathaway-survive-without-buffett-premium-wall-street-faces-a-1-trillion-question/articleshow/136366650.cms">Economic Times</a>).</p>
+    <p><b>What it means for you:</b> don&rsquo;t read today&rsquo;s price as a verdict. Watch the first filing that says who votes the stake.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following Berkshire after Buffett?</b></p>
+    <label><input type="radio" name="fb-buffett" value="votes"> If a filing names who votes the 30% stake, or the foundations start selling large blocks</label>
+    <label><input type="radio" name="fb-buffett" value="cash"> If Abel puts a major part of the $350&nbsp;billion into a takeover or a first dividend</label>
+    <label><input type="radio" name="fb-buffett" value="trust-fight"> Only if the children&rsquo;s unanimous-consent trust breaks down in public or ends up in court</label>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html">CNBC</a> &middot;
+    <a href="https://www.cbsnews.com/news/warren-buffett-berkshire-hathaway-dies-age-96/">CBS News</a> &middot;
+    <a href="https://www.aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death">Al Jazeera</a> &middot;
+    <a href="https://apnews.com/article/warren-buffett-berkshire-hathaway-abel-death-obituary-62e92ff252bafc006a980469b9a9f0ab">AP (search excerpt)</a> &middot;
+    <a href="https://finance.yahoo.com/markets/stocks/articles/warren-buffett-dead-96-berkshire-005509928.html">Yahoo Finance (search excerpt)</a> &middot;
+    <a href="https://www.fortune.com/2026/12/02/buffett-jamie-dimon-brian-moynihan-tribute-berkshire-hathaway/">Fortune (search excerpt)</a> &middot;
+    <a href="https://economictimes.indiatimes.com/markets/us-stocks/news/can-berkshire-hathaway-survive-without-buffett-premium-wall-street-faces-a-1-trillion-question/articleshow/136366650.cms">Economic Times (search excerpt)</a>
+  </p>
+</article>
+
+<article id="baaja">
+  <h3>The House passes BAAJA 249&ndash;176 with 46 Democrats and sends it to Trump, who says he will sign; it limits lawsuits against energy and data-center projects and makes data centers pay for their own power</h3>
+  <div class="meta">
+    <span class="chip">Data centers / power / AI infrastructure</span>
+    <span class="chip">Energy &amp; grid</span>
+    <span class="chip fu">Continuing</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p class="meta">Continuing lead (permitting ran Nov.&nbsp;28, 29 and Dec.&nbsp;1). Trigger: threshold event. Final passage on Tuesday sends the bill to the president.</p>
+  <p class="src-count">Independent accounts compared: 6 newsrooms (CNBC, NBC News, PBS NewsHour carrying the AP, Breitbart, The Verge, Tampa Bay 28).</p>
+  <p>The vote was 249&ndash;176: 202 Republicans, 46 Democrats and one independent voted yes (<a href="https://www.nbcnews.com/politics/congress/house-passes-major-energy-projects-infrastructure-permitting-reform-rcna612247">NBC News</a>). The bill sets deadlines for environmental reviews, makes it harder to sue to block projects, eases interstate power lines and includes a provision that forces data centers to pay for the energy costs they bring (<a href="https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html">CNBC</a>). Trump wrote that &ldquo;many are saying&rdquo; it is &ldquo;the Most Significant Bipartisan Victory in decades,&rdquo; and the American Petroleum Institute praised it; Breitbart reports it writes Trump&rsquo;s &ldquo;Ratepayer Protection Pledge&rdquo; into law (<a href="https://www.breitbart.com/politics/2026/12/01/house-easily-passes-trump-backed-permitting-reform-bill/">Breitbart</a>).</p>
+  <p>Opponents were blunt. Rep. Jared Huffman called it &ldquo;the most sweeping rollback of environmental protections in modern history&rdquo;; Hakeem Jeffries said some NEPA changes &ldquo;have gone way too far&rdquo;; Rep. Brittany Pettersen said it &ldquo;greenlights Trump&rsquo;s agenda for oil and gas production and data centers on public lands&rdquo; (<a href="https://www.pbs.org/newshour/politics/house-passes-sweeping-overhaul-of-permitting-for-energy-and-infrastructure-projects">PBS NewsHour</a>). The NRDC argues it makes it harder for residents and tribes to stop projects they don&rsquo;t want; the Bipartisan Policy Center says it will cut costs and pollution by ending reviews that drag on for years (<a href="https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers">The Verge</a>).</p>
+  <p>Closer to home, Pasco County held a public workshop on data centers in Land O&rsquo; Lakes on Tuesday under its 12-month pause on new applications. Florida State University researchers are studying the electric, water and environmental effects, and commissioners expect to review the work in the spring and have a plan by summer (<a href="https://www.tampabay28.com/news/region-pasco/pasco-county-studying-potential-impacts-of-data-centers-during-12-month-moratorium">Tampa Bay 28</a>).</p>
+  <p><b>Why it matters to you.</b> The federal law speeds approval; local decisions like Pasco&rsquo;s still decide where data centers go. The &ldquo;pay their own way&rdquo; clause is the part that reaches a Duke or TECO bill, and how regulators enforce it is still open.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> whether the bill lowers bills or mainly lowers barriers for oil, gas and data centers.</p>
+    <p><b>Each side&rsquo;s vantage:</b> backers (the White House, API, the Bipartisan Policy Center, the 46 Democrats who voted yes) frame it as affordability after an election fought on power prices; Huffman, Jeffries and the NRDC, who expect to hold the House next month, argue they could have written a better bill with more power. Tribal groups object to the limits on the National Historic Preservation Act. Neither side has published a forecast of what it means for retail rates.</p>
+    <p><b>What it means for you:</b> the household-bill claim is still a promise. The rule that enforces the data-center cost clause is where to look.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following BAAJA after the signing?</b></p>
+    <label><input type="radio" name="fb-baaja" value="ratepayer-rule"> When regulators write the rule on how data centers must pay, and whether it reaches Florida utility bills</label>
+    <label><input type="radio" name="fb-baaja" value="pasco-plan"> When Pasco commissioners take up the FSU study and decide whether to end or extend the pause</label>
+    <label><input type="radio" name="fb-baaja" value="first-suit"> Only if tribes or environmental groups file the first suit against the new lawsuit limits</label>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html">CNBC</a> &middot;
+    <a href="https://www.nbcnews.com/politics/congress/house-passes-major-energy-projects-infrastructure-permitting-reform-rcna612247">NBC News</a> &middot;
+    <a href="https://www.pbs.org/newshour/politics/house-passes-sweeping-overhaul-of-permitting-for-energy-and-infrastructure-projects">PBS NewsHour (AP)</a> &middot;
+    <a href="https://www.breitbart.com/politics/2026/12/01/house-easily-passes-trump-backed-permitting-reform-bill/">Breitbart</a> &middot;
+    <a href="https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers">The Verge</a> &middot;
+    <a href="https://www.tampabay28.com/news/region-pasco/pasco-county-studying-potential-impacts-of-data-centers-during-12-month-moratorium">Tampa Bay 28</a>
+  </p>
+</article>
+
+<article id="epstein">
+  <h3>The House passes a second Epstein-files law 419&ndash;4, letting survivors, state attorneys general and members of Congress sue the Justice Department; the department calls it &ldquo;deeply flawed&rdquo;</h3>
+  <div class="meta">
+    <span class="chip">Core &mdash; US politics &amp; policy</span>
+    <span class="chip">Broader domestic institutions</span>
+    <span class="chip new">New</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p class="meta">Promoted from Also noted under your Nov.&nbsp;17 rule: the Epstein Files Transparency Act&nbsp;II was a watch item to be promoted only on a floor vote. The vote came Tuesday.</p>
+  <p class="src-count">Independent accounts compared: 2 newsrooms (NPR and PBS NewsHour carrying the AP), plus the Justice Department&rsquo;s statement as quoted by NPR.</p>
+  <p>Rep. Thomas Massie&rsquo;s bill passed 419&ndash;4 after a discharge petition signed by 214 Democrats and four Republicans forced it past Speaker Mike Johnson (<a href="https://text.npr.org/nx-s1-6060151">NPR</a>; <a href="https://www.pbs.org/newshour/politics/house-overwhelmingly-passes-bill-to-compel-the-release-of-more-epstein-records">PBS NewsHour</a>). Last year&rsquo;s law forced the release of the files. This one lets survivors, state attorneys general and members of Congress sue to make the department comply, and gives survivors unredacted files about themselves. Massie says about 3&nbsp;million files are still withheld. Seventeen attorneys general asked for the bill, and New Mexico&rsquo;s Ra&uacute;l Torrez helped write it after suing over Epstein&rsquo;s ranch near Santa Fe (<a href="https://www.pbs.org/newshour/politics/house-overwhelmingly-passes-bill-to-compel-the-release-of-more-epstein-records">PBS NewsHour</a>).</p>
+  <p>The Justice Department said the bill &ldquo;asks the Department to violate court orders and unredact victims&rsquo; names&rdquo; and that members have had full access to the unredacted files for a year (<a href="https://text.npr.org/nx-s1-6060151">NPR</a>). Johnson called it &ldquo;unnecessary&rdquo; and &ldquo;a political move&rdquo; but did not whip against it. Survivors say the released files exposed their details while blacking out names of possible co-conspirators; the department admitted redaction errors in February. The Senate must still pass it, and Massie leaves office in January after losing his primary to a Trump-backed challenger (<a href="https://www.pbs.org/newshour/politics/house-overwhelmingly-passes-bill-to-compel-the-release-of-more-epstein-records">PBS NewsHour</a>).</p>
+  <p><b>Why it matters to you.</b> The current Senate has to act before this Congress ends in January, or the bill starts over in the new one. If it becomes law, judges, not the department, would decide what stays hidden, and that is where new names would come out.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> whether the department has complied with last year&rsquo;s law.</p>
+    <p><b>Each side&rsquo;s vantage:</b> Massie, who has read the unredacted files four times and is leaving office, says millions of files are withheld; survivors such as Liz Stein want their own records. The Justice Department, which would be the defendant, says it released millions of pages and is bound by court orders protecting victims. Johnson&rsquo;s leadership lost control of the floor on this twice and calls it politics. The Republican-led Oversight Committee found in November that the department did not protect survivors&rsquo; information well.</p>
+    <p><b>What it means for you:</b> the question is the count of withheld files. Nobody outside the department can check Massie&rsquo;s 3&nbsp;million figure, and we could not.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the Epstein files?</b></p>
+    <label><input type="radio" name="fb-epstein" value="senate-vote"> If the Senate schedules a vote before Congress adjourns, or Thune blocks it</label>
+    <label><input type="radio" name="fb-epstein" value="names"> If a court-ordered release names powerful people the department had redacted</label>
+    <label><input type="radio" name="fb-epstein" value="ag-suit"> If a state attorney general, such as New Mexico&rsquo;s Torrez, sues under the new law</label>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://text.npr.org/nx-s1-6060151">NPR</a> &middot;
+    <a href="https://www.pbs.org/newshour/politics/house-overwhelmingly-passes-bill-to-compel-the-release-of-more-epstein-records">PBS NewsHour (AP)</a>
+  </p>
+</article>
+
+<article id="funding">
+  <h3>Nine days to the Dec.&nbsp;11 funding deadline, Senate Democrats offer a deal: emergency Pentagon money in exchange for barring offensive force against Iran, including the naval blockade, until Congress authorizes it</h3>
+  <div class="meta">
+    <span class="chip">Core &mdash; US debt &amp; fiscal</span>
+    <span class="chip">International with US channel</span>
+    <span class="chip fu">Continuing</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p class="meta">Continuing lead (funding deadline ran Nov.&nbsp;30). Trigger: new verifiable fact. Democrats put written Iran language on the table Tuesday, and Republican appropriators said where they stand.</p>
+  <p class="src-count">Independent accounts compared: 3 newsrooms (Breaking Defense, the Florida Phoenix/States Newsroom, Semafor).</p>
+  <p>Sens. Tammy Duckworth, Tim Kaine and Jeff Merkley unveiled an amendment barring stopgap money &ldquo;to fund the use of force in or against Iran&rdquo; until Congress authorizes it, with exceptions if Iran attacks U.S. personnel, plus readiness reports every 45 days. The trade on offer: Democratic votes for a stopgap with extra defense money for things like refilling munitions (<a href="https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/">Breaking Defense</a>). Patty Murray, the top Democratic appropriator, says the stopgap would mostly extend current funding through March. Susan Collins, the Republican chair, says any emergency Pentagon money would be &ldquo;considerably&rdquo; less than the $350&nbsp;billion the administration asked for, and she is &ldquo;open to reasonable restrictions&rdquo; on offensive use (<a href="https://floridaphoenix.com/2026/12/01/repub/us-senate-dems-in-discussions-over-how-to-curb-spending-for-trumps-war-in-iran/">Florida Phoenix</a>).</p>
+  <p>Semafor reports the amendment would also cover the U.S. naval blockade. Sen. Lisa Murkowski, who wants to be the top Republican appropriator, said &ldquo;anything that is out there now is not going to be viewed as acceptable,&rdquo; but that language could work if it makes &ldquo;clear that the president&rsquo;s hands are not tied&rdquo; (<a href="https://www.semafor.com/article/12/02/2026/iran-spending-fight-heats-up-ahead-of-shutdown-deadline">Semafor</a>). Leaders are also weighing attaching the defense policy bill to the stopgap (<a href="https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/">Breaking Defense</a>).</p>
+  <p><b>Why it matters to you.</b> The deadline gives Democrats leverage over the Iran war through spending, and the blockade affects oil flows through the Gulf. A lapse on Friday, Dec.&nbsp;11, would also stop work on many federal contracts, including consulting work.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> how close a deal is.</p>
+    <p><b>Each side&rsquo;s vantage:</b> Kaine and Jack Reed describe Democrats as &ldquo;intrigued&rdquo; and the language as a &ldquo;great start&rdquo;; they gain leverage from the deadline and from January&rsquo;s majority. Thune says Republicans are &ldquo;looking at it.&rdquo; Murkowski, who is running for the top appropriations job, signals the White House will reject the current text. Breaking Defense writes for the defense industry, which wants the supplemental; the Florida Phoenix and Semafor quote senators from both parties.</p>
+    <p><b>What it means for you:</b> watch the revised text, not the mood. A deal requires the White House to accept some limit on the blockade.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the Dec.&nbsp;11 deadline?</b></p>
+    <label><input type="radio" name="fb-funding" value="blockade-text"> If a revised amendment keeps or drops the naval blockade from the ban</label>
+    <label><input type="radio" name="fb-funding" value="supplemental-size"> If the defense supplemental is set at a number, and who in industry gets the munitions money</label>
+    <label><input type="radio" name="fb-funding" value="lapse"> Only if no stopgap passes by Friday, Dec.&nbsp;11, and agencies start shutdown notices</label>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/">Breaking Defense</a> &middot;
+    <a href="https://floridaphoenix.com/2026/12/01/repub/us-senate-dems-in-discussions-over-how-to-curb-spending-for-trumps-war-in-iran/">Florida Phoenix</a> &middot;
+    <a href="https://www.semafor.com/article/12/02/2026/iran-spending-fight-heats-up-ahead-of-shutdown-deadline">Semafor</a>
+  </p>
+</article>
+
+<h2 class="section" id="also-today">Also today</h2>
+<p class="secnote">Short items: one confidence label each, no per-item questions. One question about the whole tier follows the last item.</p>
+
+<article id="ar15">
+  <h3>The Supreme Court hears the AR-15 cases this morning; a ruling for the challengers could void bans in about ten states and D.C.</h3>
+  <div class="meta"><span class="chip">Core &mdash; US politics &amp; policy</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 4 newsrooms (NPR, CBS News, NBC News, Fox News).</p>
+  <p>The consolidated cases, Khaya v. Cook County and Grant v. Higgins, test whether AR-15s are arms &ldquo;in common use&rdquo; or &ldquo;unusually dangerous&rdquo; weapons a state can ban. Cook County&rsquo;s lead plaintiff dropped out in October, and the justices put off the county&rsquo;s request to dismiss its case until today, so the Connecticut case may carry the ruling (<a href="https://www.foxnews.com/politics/supreme-court-takes-make-or-break-gun-test-pitting-common-use-against-unusually-dangerous-ar-15s">Fox News</a>). The Trump administration backs the challengers (<a href="https://www.cbsnews.com/news/supreme-court-to-weigh-ban-ar-15-rifles-guns/">CBS News</a>). NBC counts California, New York and eight other states plus D.C. with similar bans; Fox says &ldquo;more than a dozen states&rdquo; (<a href="https://www.nbcnews.com/politics/supreme-court/supreme-court-hears-major-gun-cases-challenging-bans-ar-15s-rcna610289">NBC News</a>). Former Solicitor General Donald Verrilli warns that striking the bans would start a race to flood the market before lawmakers can act (<a href="https://text.npr.org/nx-s1-6037796">NPR</a>). Florida has no such ban, so the effect here is indirect.</p>
+</article>
+
+<article id="population">
+  <h3>Brookings projects the U.S. population will fall this year for the first time on record, as more immigrants leave than arrive</h3>
+  <div class="meta"><span class="chip">Core &mdash; Macro &amp; markets</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 4 newsrooms (NPR, Semafor, CNBC, Fox News), all reporting one Brookings/AEI study.</p>
+  <p>The study projects between 340,000 and 890,000 more people leaving than arriving in 2026, and net migration of up to &minus;1.2&nbsp;million in each of 2027 and 2028 (<a href="https://www.foxnews.com/politics/trumps-immigration-crackdown-puts-us-brink-historic-population-reversal-study">Fox News</a>). The researchers estimate it trims GDP growth by about 0.2 points this year (<a href="https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html">CNBC</a>). Co-author Tara Watson says that means &ldquo;fewer consumers&rdquo;; a White House spokeswoman told NPR the policies are working as intended (<a href="https://text.npr.org/nx-s1-6060320">NPR</a>). Semafor notes the economy now needs very little job growth to keep unemployment steady (<a href="https://www.semafor.com/article/12/01/2026/us-population-to-fall-for-first-time-amid-immigration-crackdown">Semafor</a>). Florida&rsquo;s growth has leaned on new arrivals, but the study does not break out states.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> how historic the drop is.</p>
+    <p><b>Each side&rsquo;s vantage:</b> NPR calls it the first decline since the 1790 census; Fox notes historical estimates show a drop in 1918, during World War&nbsp;I and the flu pandemic; CNBC cites World Bank data back to 1961. All three rely on the same projection, not a Census count.</p>
+    <p><b>What it means for you:</b> this is a projection. An official Census estimate is the number that would settle it.</p>
+  </div>
+</article>
+
+<article id="spaceweapon">
+  <h3>The Pentagon says China tested a weapon in orbit in late October; Trump says &ldquo;we&rsquo;re testing a lot of things in space, also&rdquo;</h3>
+  <div class="meta"><span class="chip">Geopolitics</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 2 newsrooms (BBC, the Japan Times carrying Reuters).</p>
+  <p>Reuters, citing four people, reports the test in low-Earth orbit was part of a kinetic system able to hit another satellite with a missile or projectile, and created no debris (<a href="https://www.japantimes.co.jp/news/2026/12/02/asia-pacific/china-space-weapons/">Japan Times/Reuters</a>). The Pentagon said it shows China &ldquo;is actively developing weapons capabilities that threaten US national security interests&rdquo;; China&rsquo;s foreign ministry said it opposes the &ldquo;weaponisation of outer space.&rdquo; The U.S. admitted its own on-orbit weapon test in September (<a href="https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do">BBC</a>). The administration calls space-based capabilities a crucial part of its planned Golden Dome missile defense (<a href="https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do">BBC</a>), so expect the test to come up as Congress finishes the defense bill.</p>
+</article>
+
+<article id="aicredit">
+  <h3>Carlyle&rsquo;s credit chief warns that up to $2&nbsp;trillion of the $8&nbsp;trillion investment-grade bond market may end up funding AI, tied to five or six hyperscalers</h3>
+  <div class="meta"><span class="chip">AI and financial services</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts: 1 newsroom (Semafor interview).</p>
+  <p>&ldquo;You do very well in equity by being concentrated. You get absolutely devastated by being concentrated in credit,&rdquo; Mark Jenkins, Carlyle&rsquo;s co-president, told Semafor. He says Carlyle has held back from data-center debt after this year&rsquo;s private-credit losses on software loans, because AI firms&rsquo; revenue models are still &ldquo;TBD&rdquo; (<a href="https://www.semafor.com/article/12/01/2026/carlyle-warns-concentrated-ai-credit-bets-could-leave-investors-devastated">Semafor</a>). This is the AI-debt risk you asked to weight up on Nov.&nbsp;17. It comes from a firm that benefits from saying it stayed out, and we found no second account of the $2&nbsp;trillion estimate.</p>
+</article>
+
+<article id="measles">
+  <h3>A Wisconsin newborn dies of congenital measles, the first such U.S. death in the outbreaks that began in 2025</h3>
+  <div class="meta"><span class="chip">Science &amp; public health</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts: 1 newsroom (NBC News), with background from Ars Technica.</p>
+  <p>The death was in Grant County. Wisconsin has 1,141 cases since August, the year&rsquo;s second-largest outbreak after Pennsylvania&rsquo;s 1,706. There have been six other measles deaths in children this year, and the CDC has not issued a national alert on the risk to pregnant women (<a href="https://www.nbcnews.com/health/health-news/wisconsin-congenital-measles-baby-death-pregnant-mother-rcna612255">NBC News</a>). The U.S. lost its measles elimination status last month (<a href="https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back/">Ars Technica</a>). We found no Florida outbreak in the sources we checked.</p>
+</article>
+
+<article id="flinsurance">
+  <h3>Florida&rsquo;s new legislative leaders say they are open to Byron Donalds&rsquo; plan to cut home insurance premiums 20&ndash;25%; the Senate president has warned his Cat Fund change could shift costs to consumers</h3>
+  <div class="meta"><span class="chip">Florida / Tampa Bay</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 3 newsrooms (WUSF, Live Insurance News and Newsweek, the last two through search excerpts).</p>
+  <p>Senate President Jim Boyd said Tuesday, &ldquo;If there&rsquo;s a way to reduce rates, I&rsquo;m all about it&rdquo;; Speaker Sam Garrison said insurers must stay profitable enough to remain in Florida. Both credited recent reforms, including limits on suing insurers, with steadying the market (<a href="https://www.wusf.org/politics-issues/2026-12-02/new-governor-new-legislature-florida-property-insurance-market">WUSF</a>). Donalds would cut the surcharge insurers pay into the Hurricane Catastrophe Fund, rate insurers on claim denials and payment speed, and steer My Safe Florida Home grants to the upgrades that cut premiums most (<a href="https://www.newsweek.com/how-byron-donalds-plans-to-fix-florida-home-insurance-crisis-12732696">Newsweek</a>). The Cat Fund says ending the surcharge would make it lean more on debt after a big storm, and Boyd has said the change could shift costs to consumers. Florida&rsquo;s average premium is $8,292 a year (<a href="https://www.liveinsurancenews.com/floridas-incoming-governor-says-he-can-cut-property-insurance-costs-20-to-25-percent-heres-the-plan/8578162/">Live Insurance News</a>). Landlords&rsquo; premiums feed into rents, and the session opens in March.</p>
+</article>
+
+<article id="ohio">
+  <h3>An Ohio county left days of early votes out of its first count; the recount flips a state House seat, and Secretary of State LaRose orders a review</h3>
+  <div class="meta"><span class="chip">Elections and electoral process</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts: 1 newsroom (NBC News, citing CBS affiliate WTOL).</p>
+  <p>Republican Edward Schimmel led Democrat David Fournier on election night in House District&nbsp;44, by 40 votes in one report and 56 in the state&rsquo;s unofficial tally. After the recount, in which Lucas County added more than 500 votes for Fournier, Fournier leads 27,363 to 27,051. Fournier told WTOL that officials had left out a couple of days of early voting. LaRose, a Republican, called the board&rsquo;s failures &ldquo;wholly unacceptable&rdquo; and is sending a bipartisan team to monitor it (<a href="https://www.nbcnews.com/politics/2026-election/ohio-county-ballots-state-house-seat-david-fournier-edward-schimmel-rcna612274">NBC News</a>). It does not change control of the chamber, but it is a documented count error of the kind that feeds 2028 fights over certification.</p>
+</article>
+
+<p><b>On the items below the line.</b></p>
+<div class="fb" id="also-tier-fb">
+  <p>Which of these should become a lead, and on what development?</p>
+  <label><input type="radio" name="fb-below" value="ar15-ruling"> The AR-15 case, once the justices&rsquo; questions show which way the Connecticut ban is leaning</label>
+  <label><input type="radio" name="fb-below" value="ai-credit"> Carlyle&rsquo;s AI-debt warning, if a bank or insurer reports losses on data-center loans</label>
+  <label><input type="radio" name="fb-below" value="fl-catfund"> Florida insurance, when a bill to cut the Cat Fund surcharge is filed for the March session</label>
+</div>
+
+<footer>
+  <p><b>Provenance.</b> 131 sources checked; 64 in the first sweep before any weighting category was consulted. Five leads and seven items below the line (12 stories). Three leads carry over from earlier editions, each with a stated trigger: Nvidia (Huang&rsquo;s sworn concession and the Justice Department subpoenas), the permitting bill (final House passage) and the Dec.&nbsp;11 deadline (the Iran amendment and Republican responses). The Epstein lead was promoted from a watch item under your Nov.&nbsp;17 rule after the floor vote. Each item gives its own count of independent accounts. Pages read only through a search index are marked in the source lists and logged in full. No comparison edition was opened, and this run did not open any other bot&rsquo;s working folder on the shared machine.</p>
+  <p><b>Feedback.</b> Open a labelled <code>brief-feedback</code> issue on <a href="https://github.com/historiocity/News-Agent-v2/issues/new?labels=brief-feedback">News-Agent-v2</a>.</p>
+  <p>Published as <code>issues/2026-12-02-v2.html</code>. Audit gate: <code>scripts/audit.py</code>. Daily method: <code>NEWSBOT_2.0.md</code>.</p>
+</footer>
+<details id="also-noted">
+  <summary>Also noted</summary>
+  <h2 class="section">Also noted</h2>
+  <ul class="noted-list">
+    <li>Bernie Sanders plans to declare AI a national emergency on the Senate floor today and call for a pause on advanced AI (<a href="https://www.axios.com/2026/12/02/bernie-sanders-ai-national-emergency">Axios</a>). Missed: prepared remarks for a speech not yet given; the bill itself is not due until next year.</li>
+    <li>USDA&rsquo;s proposed rule ending broad-based categorical eligibility, which it says would cut 6.3&nbsp;million people from SNAP, takes comments until Dec.&nbsp;10 (<a href="https://www.federalregister.gov/documents/2026/11/10/2026-22936/supplemental-nutrition-assistance-program-reforming-categorical-eligibility">Federal Register</a>; <a href="https://text.npr.org/nx-s1-6051338">NPR</a>). Missed: this brief covered it Nov.&nbsp;10 through 28, and nothing has changed since.</li>
+    <li>JPMorgan and Bank of America will match the $1,000 federal deposit in employees&rsquo; children&rsquo;s &ldquo;Trump accounts,&rdquo; while pushing back on Trump&rsquo;s call for a 10% credit-card rate cap (<a href="https://www.infomarine.net/en/insight/117-financial-news/60564-jpmorgan,-bank-of-america-announce-$1,000-trump-account-match-as-corporate-america-support-for-retirement-scheme-deepens.html">Infomarine</a>). Missed: an employee benefit, and the cap has no legal mechanism yet.</li>
+    <li>Five House members gave the Defense Intelligence Agency until Friday, Dec.&nbsp;4, to release six withheld UAP reports; the Pentagon&rsquo;s Nov.&nbsp;20 file release is still the latest (<a href="https://nypost.com/2026/11/28/us-news/congress-demands-pentagon-stop-stonewalling-on-release-of-ufo-files-including-mysterious-flying-triangles/">New York Post</a>; <a href="https://www.war.gov/News/Releases/Release/Article/4655441/department-of-war-publishes-eighth-release-of-unidentified-anomalous-phenomena/">Department of War</a>). Missed: the deadline is Friday; nothing new today.</li>
+    <li>CFTC chairman Michael Selig talks about taking the prediction-market fight to the Supreme Court (<a href="https://www.semafor.com/article/12/01/2026/cftcs-selig-on-taking-the-prediction-market-fight-to-the-supreme-court">Semafor</a>). Missed: a watch item under your Nov.&nbsp;17 rule, and no petition has been filed.</li>
+    <li>Job openings hit their highest since 2024, strengthening the case for a Fed rate hike on Dec.&nbsp;9 (<a href="https://www.semafor.com/article/12/01/2026/us-records-most-job-openings-since-2024">Semafor</a>). Missed: the BLS release blocked our fetch, so we could not read the official numbers; under your Fed rule the Dec.&nbsp;9 decision is the event.</li>
+    <li>Tencent, Alibaba and ByteDance are reported to be moving Nvidia budgets to Chinese chips, and DeepSeek released code to run models on Huawei hardware (<a href="https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources">SCMP</a>; <a href="https://www.scmp.com/tech/tech-trends/article/3376558/deepseek-open-sources-code-run-ai-models-huawei-chips-amid-us-nvidia-scrutiny">SCMP</a>). Missed: a Reuters report on 2027 budgets, citing unnamed sources, with no company confirmation.</li>
+    <li>Nvidia signs on to SpaceX&rsquo;s plan for data centers in orbit (<a href="https://www.semafor.com/article/12/01/2026/nvidia-spacex-plan-data-centers-in-space">Semafor</a>). Missed: a plan with no dates, permits or costs.</li>
+    <li>Kim Jong Un and Xi Jinping announce &ldquo;important&rdquo; agreements during Kim&rsquo;s state visit (<a href="https://text.npr.org/nx-s1-6061713">NPR</a>). Missed: ran below the line Nov.&nbsp;30, and no U.S. step has followed.</li>
+    <li>Trump says Turkey will give up its Russian S-400 missile system (<a href="https://thehill.com/newsletters/defense-national-security/6252897-trump-says-turkey-will-give-up-russian-missile-system/">The Hill</a>). Missed: we found no Turkish confirmation.</li>
+    <li>Major League Baseball locked out its players at midnight over a salary-cap fight (<a href="https://www.cbsnews.com/news/mlb-lockout-owners-push-salary-cap/">CBS News</a>). Missed: sports labor, one of your anti-topics.</li>
+  </ul>
+</details>
+
+</div>
+</body>
+</html>
