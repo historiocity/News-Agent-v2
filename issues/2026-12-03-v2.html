@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief — Thursday, 3 December 2026 (News Bot 2.0)</title>
+<style>
+  :root { --bg:#fbfaf8; --fg:#1a1a18; --muted:#6b6a66; --rule:#e0ddd6; --link:#1c4f8a; --chip:#eeeae3; --box:#f4f1ea; --accent:#8a3324; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16161a; --fg:#e8e6e1; --muted:#96948d; --rule:#2e2e34; --link:#8ab4e8; --chip:#25252b; --box:#1e1e24; --accent:#d98b76; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif; }
+  .wrap { max-width:42rem; margin:0 auto; padding:2.25rem 1.25rem 4rem; }
+  header { border-bottom:2px solid var(--fg); padding-bottom:1rem; margin-bottom:1.5rem; }
+  h1 { margin:0; font-size:1.85rem; letter-spacing:-0.02em; line-height:1.15; }
+  .kicker { color:var(--muted); font-size:.9rem; margin-bottom:.35rem; }
+  .sub { color:var(--muted); margin-top:.45rem; font-size:.95rem; }
+  .summary { margin-top:.9rem; font-size:1rem; line-height:1.55; }
+  .prov { margin-top:.8rem; font-size:.84rem; color:var(--muted); line-height:1.55; border-left:2px solid var(--rule); padding-left:.75rem; }
+  nav { margin:0 0 2rem; padding:0 0 1rem; border-bottom:1px solid var(--rule); }
+  nav .nav-heading { margin:0 0 .55rem; font-size:1rem; }
+  nav ol { margin:0; padding-left:1.2rem; }
+  nav li { margin:.25rem 0; }
+  nav .also { margin:.6rem 0 0; padding-top:.5rem; border-top:1px solid var(--rule); font-size:.95rem; }
+  a { color:var(--link); }
+  article { margin:0 0 2.4rem; padding-bottom:1.6rem; border-bottom:1px solid var(--rule); }
+  article h3 { margin:0 0 .35rem; font-size:1.28rem; line-height:1.25; font-weight:bold; }
+  h2.section { margin:2.5rem 0 .5rem; padding-top:1rem; border-top:2px solid var(--fg); font-size:1.1rem; letter-spacing:.06em; text-transform:uppercase; }
+  .secnote { color:var(--muted); font-size:.9rem; margin:0 0 1.2rem; }
+  .meta { color:var(--muted); font-size:.86rem; margin-bottom:.7rem; }
+  .chip { display:inline-block; background:var(--chip); padding:.08rem .4rem; border-radius:3px; font-size:.78rem; margin-right:.25rem; white-space:nowrap; }
+  .chip.new { background:transparent; border:1px solid var(--link); color:var(--link); }
+  .chip.fu { background:transparent; border:1px solid var(--accent); color:var(--accent); }
+  .sources { font-size:.88rem; color:var(--muted); margin-top:.8rem; }
+  .div { background:var(--box); border-left:3px solid var(--rule); padding:.7rem .9rem; margin:1rem 0 0; font-size:.94rem; }
+  .div p { margin:.4rem 0; }
+  .div .t { font-weight:bold; font-size:.82rem; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); }
+  details { margin-top:.8rem; }
+  details summary { cursor:pointer; color:var(--link); }
+  footer { color:var(--muted); font-size:.88rem; }
+  .fb { margin-top:1rem; font-size:.9rem; }
+  .fb p { margin:.6rem 0 .2rem; }
+  .fb label { display:block; margin:.15rem 0; }
+  .src-count { font-size:.86rem; color:var(--muted); margin:.35rem 0 .6rem; }
+  .noted-list { margin:.6rem 0 0; padding-left:1.2rem; }
+  .noted-list li { margin:.45rem 0; font-size:.95rem; }
+</style>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">The Brief &middot; News Bot 2.0 &middot; Thursday, 3 December 2026 &middot; morning edition</div>
+  <h1>The NSA and eight tech giants say move to post-quantum encryption now, after AI labs disclosed cryptographic discoveries; Nvidia&rsquo;s lawyer contradicts Huang before his first public hearing; the Epstein files bill reaches Trump; Amendment 3 cuts start to land in Pinellas and Pasco</h1>
+  <p class="summary">Four leads, eight below the line. The NSA, CISA and the White House cyber office told industry to speed up its move to post-quantum encryption after AI companies disclosed discoveries that affect some encryption in use today, and Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed the call; lawmakers say Nvidia&rsquo;s top lawyer contradicted Jensen Huang, who testifies in public at 10&nbsp;a.m.; the Senate sent the second Epstein files bill to Trump without objection; and DeSantis dropped his special session on Amendment&nbsp;3 as Dunedin weighs closing a pool and library and Pasco holds back park repairs. Below the line: the cyber-director nominee&rsquo;s Oracle trades, the permitting bill signing and an EPA rule limiting states, a sharper fight in the Strait of Hormuz, the AR-15 argument, new school-meal rules, Florida&rsquo;s SNAP bill, nurses against Palantir in Ybor City, and Kyiv&rsquo;s embassy district under fire.</p>
+  <p class="sub">Thursday morning edition, under the binding Daily method in <code>NEWSBOT_2.0.md</code>: wide net first, categories used only for weighting. Twelve stories cleared the bar. Filename: <code>2026-12-03-v2.html</code>.</p>
+  <p class="prov"><b>140 sources checked, 65 of them in the first sweep before any weighting category was consulted.</b> First sweep: the NPR text front; Al Jazeera; the BBC front, U.S., world and business feeds; CNBC top news, finance and tech; The Hill; Fox News politics and latest; Semafor; Axios; Politico; CBS, ABC, NBC and PBS NewsHour; NYT, FT, WSJ and MarketWatch headlines; the Tampa Bay Times, Fox&nbsp;13, WFLA, WUSF, Bay News&nbsp;9 and the Suncoast News feed; the Florida Phoenix; the Daily Wire, the New York Post, Breitbart, Reason and the Washington Examiner; ProPublica; DW, France&nbsp;24, Le Monde, El Pa&iacute;s, CBC, ABC Australia, NHK, Nikkei Asia, the Japan Times, SCMP, Haaretz, the Times of Israel and the Kyiv Independent; trade feeds (Ars Technica, TechCrunch, The Verge, The Register, STAT, SpaceNews, Utility Dive, Banking Dive, American Banker, Breaking Defense, Defense One, OilPrice, SCOTUSblog); the Federal Register; and X&rsquo;s U.S. trends and news search. The Guardian, Lawfare and Florida Politics feeds refused us (403), and Yahoo Finance&rsquo;s feed returned 404.</p>
+</header>
+
+<nav>
+  <p class="nav-heading"><b>In this issue</b></p>
+  <ol>
+    <li><a href="#crypto">The encryption warning</a></li>
+    <li><a href="#nvidia">Teter vs. Huang, and today&rsquo;s public hearing</a></li>
+    <li><a href="#epstein">The Epstein files bill reaches Trump</a></li>
+    <li><a href="#amend3">Amendment&nbsp;3 cuts reach Pinellas and Pasco</a></li>
+  </ol>
+  <p class="also"><b>Also today</b></p>
+  <ol>
+    <li><a href="#cyberpick">The cyber-director pick&rsquo;s Oracle trades</a></li>
+    <li><a href="#permitting">Permitting bill signing, and an EPA rule on state vetoes</a></li>
+    <li><a href="#iran">Hormuz at its worst since summer</a></li>
+    <li><a href="#ar15">How the AR-15 argument went</a></li>
+    <li><a href="#lunch">New school-meal rules</a></li>
+    <li><a href="#snap">Florida&rsquo;s SNAP error bill</a></li>
+    <li><a href="#hca">HCA nurses vs. Palantir in Ybor City</a></li>
+    <li><a href="#ukraine">Kyiv&rsquo;s embassy district hit; the Witkoff letter</a></li>
+  </ol>
+  <p class="also"><a href="#also-noted">Also noted</a></p>
+</nav>
+
+<h2 class="section" id="leads">Leads</h2>
+
+<article id="crypto">
+  <h3>The NSA, CISA and the White House cyber office tell industry to speed up its move to post-quantum encryption after AI companies disclosed discoveries that affect &ldquo;some cryptography currently in use&rdquo;; eight tech giants back the call, and Bitcoin falls 13%</h3>
+  <div class="meta">
+    <span class="chip">Core &mdash; AI &amp; tech industry</span>
+    <span class="chip">AI and financial services</span>
+    <span class="chip fu">Continuing</span>
+    <span class="chip">Primary source</span>
+  </div>
+  <p class="meta">Continuing lead (Anthropic&rsquo;s paper ran Dec.&nbsp;1). Trigger: threshold event. The NSA, CISA and the White House cyber office issued formal guidance, and eight major tech companies publicly backed it.</p>
+  <p class="src-count">Independent accounts compared: 6 newsrooms (CNBC, NBC News, The Verge, Ars Technica, The Record, Breaking Defense), plus the government statement itself.</p>
+  <p>In a <a href="https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf">joint statement</a> on Wednesday, the Office of the National Cyber Director, the NSA and CISA said the newest &ldquo;frontier&rdquo; models from U.S. companies have solved &ldquo;some of the most complex and previously unsolved problems&rdquo; in mathematics, and that &ldquo;American SI companies have disclosed discoveries that impact the security of some cryptography currently in use.&rdquo; (SI is the administration&rsquo;s term for AI.) Their assessment is that the advances &ldquo;do not present an immediate and widespread threat,&rdquo; but that industry and government must &ldquo;expeditiously upgrade&rdquo; (<a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities">CISA</a>). Separately, the NSA told operators of national security systems to &ldquo;immediately accelerate&rdquo; their move to post-quantum cryptography, warning that adversaries are &ldquo;already collecting encrypted information to decrypt once the capabilities become available&rdquo; (<a href="https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/">Breaking Defense</a>).</p>
+  <p>Late Wednesday, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle said they &ldquo;strongly support&rdquo; moving to the NIST post-quantum standards &ldquo;as soon as possible&rdquo; (<a href="https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html">CNBC</a>). Cloudflare&rsquo;s CEO, Matthew Prince, wrote: &ldquo;Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it&rsquo;s a big deal. No, we can&rsquo;t give you all the details yet.&rdquo; Asked about banks, he said he thought &ldquo;traditional banks will be ok&rdquo; (<a href="https://www.nbcnews.com/tech/tech-news/tech-giants-statement-upgrade-encryption-ai-advances-anthropic-nsa-rcna612556">NBC News</a>). Bitcoin, which relies on the elliptic-curve cryptography the NSA wants retired, was down 13% at about $51,359 at 7:13&nbsp;a.m. ET, its lowest since August 2024; cybersecurity stocks rose 6% to 10% before the open (<a href="https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html">CNBC</a>).</p>
+  <p>The only discovery made public is Anthropic&rsquo;s paper from Monday, which describes a theoretical quantum attack on MLWE, the lattice math under two of the new NIST standards (ML-KEM and ML-DSA). Anthropic says it has no &ldquo;practical, real-world consequences for today&rsquo;s security systems&rdquo; but does &ldquo;lower our long-term confidence in structured lattices.&rdquo; The NSA referred to discoveries by &ldquo;frontier SI companies,&rdquo; plural, and its guidance leaves the lattice standards in place; it also suggests larger keys, such as 3,072-bit RSA, as a stopgap (<a href="https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance">The Record</a>). We could not confirm what the other discoveries are or which companies made them; none of the agencies or companies has said.</p>
+  <p><b>Why it matters to you.</b> This is likely to turn a 2030s compliance project into a 2027 budget line for every bank, insurer and payments client: finding every place old encryption lives and replacing it, the kind of inventory-and-migration work consulting firms sell. Trump&rsquo;s June order already set 2030 and 2031 deadlines for high-value systems (<a href="https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance">The Record</a>); the question is whether regulators now pull those dates forward. For your own accounts, nothing changes today.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> how urgent the threat is, and whether something bigger than the published paper is behind it.</p>
+    <p><b>Each side&rsquo;s vantage:</b> the agencies say &ldquo;not immediate&rdquo; but want speed; they wrote the June order and have reason to push it. The eight companies were briefed and will sell much of the migration (Cloudflare shares were up about 10% before the open). Ars Technica and Google cryptographer Sophie Schmieg, who studied the published paper, call the attack &ldquo;wildly impractical&rdquo;; Schmieg says &ldquo;the paper should not have gone through the press cycle&rdquo; (<a href="https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/">Ars Technica</a>). Their view covers only what is public, while Prince says he was briefed on more. On timing: the paper came out Monday, the agencies spoke Wednesday afternoon, and the companies spoke late Wednesday.</p>
+    <p><b>What it means for you:</b> the published math is not a reason to panic, but the undisclosed briefings are the real story. Watch whether bank regulators or the SEC issue deadlines; that would turn this into contract work.</p>
+  </div>
+  <details><summary>Dig deeper</summary>
+    <p>Ars Technica explains the math: the attack runs in &ldquo;quasi-polynomial&rdquo; time, slower than the polynomial time of Shor&rsquo;s algorithm against RSA but faster than the exponential time lattices were thought to need, which is why experts call the safety margin &ldquo;thinner&rdquo; even though no real key is at risk (<a href="https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/">Ars Technica</a>). The Verge notes CISA&rsquo;s judgment was made &ldquo;in consultation with US tech companies&rdquo; (<a href="https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement">The Verge</a>).</p>
+  </details>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the encryption warning?</b></p>
+    <label><input type="radio" name="fb-crypto" value="undisclosed"> If the government or a lab names the undisclosed discovery Cloudflare&rsquo;s CEO says he was briefed on</label>
+    <label><input type="radio" name="fb-crypto" value="bank-deadline"> If bank regulators or the SEC set a post-quantum deadline for banks and payment firms</label>
+    <label><input type="radio" name="fb-crypto" value="live-attack"> Only if someone publicly shows a working break of encryption that is in use today</label>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf">ONCD/NSA/CISA joint statement (whitehouse.gov)</a> &middot;
+    <a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities">CISA</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html">CNBC (companies)</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html">CNBC (Bitcoin)</a> &middot;
+    <a href="https://www.nbcnews.com/tech/tech-news/tech-giants-statement-upgrade-encryption-ai-advances-anthropic-nsa-rcna612556">NBC News</a> &middot;
+    <a href="https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement">The Verge</a> &middot;
+    <a href="https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/">Ars Technica</a> &middot;
+    <a href="https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance">The Record</a> &middot;
+    <a href="https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/">Breaking Defense</a>
+  </p>
+</article>
+
+<article id="nvidia">
+  <h3>Lawmakers say Nvidia&rsquo;s general counsel contradicted Jensen Huang, including on a job request from Alice Huang; Huang testifies in public at 10&nbsp;a.m., and Lutnick will testify in public on Dec.&nbsp;17</h3>
+  <div class="meta">
+    <span class="chip">Core &mdash; AI &amp; tech industry</span>
+    <span class="chip">Broader domestic institutions</span>
+    <span class="chip fu">Continuing</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p class="meta">Continuing lead (Nvidia ran Nov.&nbsp;24, 27, 29, 30 and Dec.&nbsp;1&ndash;2). Trigger: new verifiable fact. Both parties&rsquo; committee leaders say Tim Teter&rsquo;s sworn interview contradicted Huang&rsquo;s, and Commerce confirmed Lutnick&rsquo;s public date.</p>
+  <p class="src-count">Independent accounts compared: 6 newsrooms (CNBC, ABC News, CBS News, The Verge, BBC, Semafor).</p>
+  <p>Teter, Nvidia&rsquo;s general counsel, sat for about nine hours on Wednesday with the leaders of the House Foreign Affairs and China committees. Rep. Gregory Meeks (D-N.Y.) said Teter told them Alice Huang, the Megaspeed executive with whom Huang had an affair, asked Huang for a government-relations job at Nvidia in China while he was visiting China with Trump; Huang had not mentioned it on Tuesday. &ldquo;I find that incredible,&rdquo; Meeks said. Chairman Brian Mast (R-Fla.) said parts of Teter&rsquo;s account contradicted Huang&rsquo;s (<a href="https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview">The Verge</a>). By Meeks&rsquo;s account, Teter urged Huang to say no because Megaspeed was &ldquo;already on the radar of doing certain things wrong.&rdquo; No transcript has been released (<a href="https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo">BBC</a>).</p>
+  <p>Huang&rsquo;s prepared statement for today&rsquo;s Senate Banking hearing again says he &ldquo;did not believe Megaspeed was diverting chips to China,&rdquo; adds &ldquo;I want to get to the bottom of this,&rdquo; and announces a new chief compliance officer and a board committee on export controls (<a href="https://www.cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee/">CBS News</a>). Sens. Elizabeth Warren and Ron Wyden, who are expected to chair Banking and Finance in January, asked why Nvidia stopped reporting Singapore-billed sales as a separate line after federal investigators began looking at Megaspeed; Singapore billings had tripled to $23.7&nbsp;billion. They want an answer by Dec.&nbsp;14 (<a href="https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html">CNBC</a>). Commerce confirmed Howard Lutnick will testify publicly on Dec.&nbsp;17, after first agreeing only to a closed-door interview, and House Intelligence has asked Huang to a closed hearing on Dec.&nbsp;9 (<a href="https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html">CNBC</a>). Semafor reports the White House had first barred Lutnick from appearing (<a href="https://www.semafor.com/article/12/03/2026/lutnick-to-testify-publicly-on-ai-chips-after-republican-backlash">Semafor</a>).</p>
+  <p><b>Why it matters to you.</b> Today is the first time Huang answers questions on camera. A tighter export regime is being written now, and it will decide which GPU clouds and countries AI client work can run on.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> whether Nvidia itself is under criminal investigation.</p>
+    <p><b>Each side&rsquo;s vantage:</b> Attorney General Todd Blanche told Fox News Nvidia is &ldquo;not a target,&rdquo; is &ldquo;cooperative,&rdquo; and that subpoenas are &ldquo;an indication of nothing,&rdquo; while adding &ldquo;I can&rsquo;t predict the future&rdquo; (<a href="https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html">CNBC</a>). ABC&rsquo;s sources say Nvidia was subpoenaed as a witness in the Megaspeed probe (<a href="https://abcnews.com/Politics/nvidia-subpoenaed-justice-department-part-investigation-alleged-china/story?id=138602407">ABC News</a>). Blanche serves a president who intervened to bring Huang back; Warren and Wyden, about to gain subpoena power, have asked whether Huang was told he is a subject or target, and CNBC cites a New York Times report that the SEC is looking at Nvidia&rsquo;s accounting.</p>
+    <p><b>What it means for you:</b> &ldquo;not a target&rdquo; describes today, not the outcome. The Dec.&nbsp;14 letter deadline and any SEC step are the next tests.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following Nvidia&rsquo;s China-chip inquiry?</b></p>
+    <label><input type="radio" name="fb-nvidia" value="transcripts"> If the House committees release the Huang and Teter transcripts showing where their accounts differ</label>
+    <label><input type="radio" name="fb-nvidia" value="lutnick-dec17"> If Lutnick&rsquo;s Dec.&nbsp;17 testimony shows who at Commerce let Megaspeed-linked sales continue</label>
+    <label><input type="radio" name="fb-nvidia" value="singapore-line"> If Nvidia&rsquo;s Dec.&nbsp;14 answer to Warren and Wyden explains dropping Singapore from its revenue table</label>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview">The Verge</a> &middot;
+    <a href="https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo">BBC</a> &middot;
+    <a href="https://www.cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee/">CBS News</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html">CNBC (Warren&ndash;Wyden)</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html">CNBC (Lutnick)</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html">CNBC (Blanche)</a> &middot;
+    <a href="https://abcnews.com/Politics/nvidia-subpoenaed-justice-department-part-investigation-alleged-china/story?id=138602407">ABC News</a> &middot;
+    <a href="https://www.semafor.com/article/12/03/2026/lutnick-to-testify-publicly-on-ai-chips-after-republican-backlash">Semafor</a>
+  </p>
+</article>
+
+<article id="epstein">
+  <h3>The Senate passes the second Epstein files bill without objection after the White House looked for a senator to block it; the bill, which lets survivors, state attorneys general and members of Congress sue the Justice Department, is on Trump&rsquo;s desk</h3>
+  <div class="meta">
+    <span class="chip">Core &mdash; US politics &amp; policy</span>
+    <span class="chip">Broader domestic institutions</span>
+    <span class="chip fu">Continuing</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p class="meta">Continuing lead (House passage ran Dec.&nbsp;2). Trigger: threshold event. Senate passage by unanimous consent sends the bill to the president.</p>
+  <p class="src-count">Independent accounts compared: 3 newsrooms (the Florida Phoenix/States Newsroom, Bloomberg via the Japan Times, Semafor).</p>
+  <p>The Senate cleared the Epstein Files Transparency Act&nbsp;II by unanimous consent Wednesday morning, a day after the House passed it 419&ndash;4. It bars Justice Department staff from redacting files on attorney-client and other common-law privilege grounds, requires a written reason for every redaction, gives victims unredacted access to their own files, including FBI agents&rsquo; handwritten interview notes, and lets victims, state attorneys general and prosecutors, and members of Congress sue in federal court, with possible criminal penalties for officials (<a href="https://floridaphoenix.com/2026/12/02/repub/trumps-doj-could-be-sued-over-handling-of-epstein-files-in-bill-passed-by-us-house/">Florida Phoenix</a>). Semafor reports the White House surveyed Republican senators for anyone willing to object and found no one; a spokesperson said Trump &ldquo;has done more for Epstein&rsquo;s victims than anyone before him&rdquo; (<a href="https://www.semafor.com/article/12/02/2026/republicans-refuse-to-block-epstein-files-bill-after-white-house-asks">Semafor</a>). Asked whether Trump will sign, the White House pointed only to his signing the 2025 law; the margins in both chambers are enough to override a veto (<a href="https://www.japantimes.co.jp/news/2026/12/03/world/politics/epstein-disclosure-bill-senate-trump/">Japan Times/Bloomberg</a>). Under the Constitution he has ten days, Sundays excepted, to sign or veto once the bill is presented to him.</p>
+  <p><b>Why it matters to you.</b> This is the outgoing Congress telling the Justice Department it does not trust its redactions. The first lawsuit could come from a state attorney general, and Epstein&rsquo;s original case began in Palm Beach County.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> whether the Justice Department is still holding files back.</p>
+    <p><b>Each side&rsquo;s vantage:</b> Speaker Mike Johnson calls the bill &ldquo;unnecessary,&rdquo; says the files have been &ldquo;fully released for 10 months&rdquo; with minor redactions, and says the unredacted set sits in a secure room for members to read (<a href="https://floridaphoenix.com/2026/12/02/repub/trumps-doj-could-be-sued-over-handling-of-epstein-files-in-bill-passed-by-us-house/">Florida Phoenix</a>). Seventeen Democratic state attorneys general wrote in October that the department &ldquo;has failed to fulfill its statutory duties,&rdquo; and Bloomberg reports critics say millions of pages are still withheld beyond the roughly 3&nbsp;million released. Johnson leads a majority that loses power in January; the attorneys general want records for their own cases; Rep. Thomas Massie, who forced the vote, lost a Trump-backed primary.</p>
+    <p><b>What it means for you:</b> the answer will come from the first court fight over a specific redaction, not from either side&rsquo;s description.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the Epstein files law?</b></p>
+    <label><input type="radio" name="fb-epstein" value="sign-veto"> If Trump signs or vetoes it within his ten-day window, and whether Congress moves to override</label>
+    <label><input type="radio" name="fb-epstein" value="first-suit"> If a state attorney general or a survivor files the first lawsuit under the new law</label>
+    <label><input type="radio" name="fb-epstein" value="new-names"> If newly unredacted pages name people who had not been disclosed before</label>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://floridaphoenix.com/2026/12/02/repub/trumps-doj-could-be-sued-over-handling-of-epstein-files-in-bill-passed-by-us-house/">Florida Phoenix</a> &middot;
+    <a href="https://www.semafor.com/article/12/02/2026/republicans-refuse-to-block-epstein-files-bill-after-white-house-asks">Semafor</a> &middot;
+    <a href="https://www.japantimes.co.jp/news/2026/12/03/world/politics/epstein-disclosure-bill-senate-trump/">Japan Times (Bloomberg)</a>
+  </p>
+</article>
+
+<article id="amend3">
+  <h3>DeSantis drops his push for a December special session on Amendment&nbsp;3, leaving the rules to the 2027 Legislature, as Dunedin weighs closing a pool and a library and Pasco puts park repairs on hold</h3>
+  <div class="meta">
+    <span class="chip">Florida / Tampa Bay</span>
+    <span class="chip">Core &mdash; US debt &amp; fiscal</span>
+    <span class="chip fu">Continuing</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p class="meta">Continuing lead (Amendment&nbsp;3 costs ran Dec.&nbsp;1). Trigger: new verifiable fact. DeSantis dropped the special session he hinted at on Monday, and Pasco and Dunedin put specific cuts on their agendas.</p>
+  <p class="src-count">Independent accounts compared: 5 newsrooms (the Florida Phoenix, Fox&nbsp;13, WUSF, Tampa Bay Beacons and the Wesley Chapel Record, the last two through search excerpts), plus Pasco County&rsquo;s own explainer.</p>
+  <p>A month after saying something &ldquo;has to be done by Jan.&nbsp;1,&rdquo; DeSantis said Wednesday, &ldquo;I don&rsquo;t need to sign the bill.&rdquo; He showed a four-point framework: protect taxpayers from local taxes and fees, help fiscally constrained counties, temporary grants for local governments, and rules for future transplants. Senate President Jim Boyd replied that the Senate looks forward to &ldquo;implementation steps in 2027&rdquo; under a new governor (<a href="https://floridaphoenix.com/2026/12/02/desantis-at-peace-with-no-special-session-on-property-taxes/">Florida Phoenix</a>). The amendment, which passed with about 62%, raises the homestead exemption on non-school taxes to as much as $150,000 from Jan.&nbsp;1, 2027, and $250,000 from 2028. Rentals and businesses are taxed as today, though yearly assessment growth on non-homestead property is capped at 5% instead of 10%. The first bills reflecting it arrive in November 2027 (<a href="https://pascocountyfl.gov/services/office_of_management_and_budget/amendment_3_education.php">Pasco County</a>).</p>
+  <p>The cuts are starting to take shape. Dunedin expects to lose $3.7&nbsp;million in 2027 and possibly $6.1&nbsp;million the next year; options include closing Highlander Pool and the community-center library, halving city money for nonprofits such as the Dunedin Cares food pantry, and a new fire assessment fee. The commission votes on a first round on Thursday, Dec.&nbsp;17 (<a href="https://www.fox13news.com/news/dunedin-commissioners-consider-closing-community-pool-library-offset-amendment-3-losses">Fox&nbsp;13</a>). Former state Sen. Jeff Brandes, who fought the ballot language in court, says Kenneth City and South Pasadena are candidates for dissolution and the Redingtons and Belleairs for consolidation (<a href="https://www.wusf.org/politics-issues/2026-12-03/are-cities-vulnerable-bankruptcy-amendment-3">WUSF</a>). Pasco&rsquo;s own projections show a first-year loss of about $128.1&nbsp;million across the general fund, fire rescue and road repair, rising to $208.6&nbsp;million in year two (<a href="https://wesleychapelrecord.com/articles/amendment-3-passes-threatening-128-million-in-pasco-revenue-mw26db9t">Wesley Chapel Record</a>). The county has parked about $8&nbsp;million in park maintenance, including a failing air-conditioning system at the Land O&rsquo; Lakes Recreation Complex, and staff are due to bring a budget amendment to the Dec.&nbsp;8 commission meeting (<a href="https://www.tampabaybeacons.com/2026/11/30/pasco-parks-projects-on-hold-as-county-weighs-impact-of-amendment-3/">Tampa Bay Beacons</a>).</p>
+  <p><b>Why it matters to you.</b> The tax break goes to homesteaded owners. Fees, service cuts and slower fire or park spending reach everyone in Pasco and Pinellas, renters included. The fight to watch is over fees, because that is where cities can take back part of the savings, and DeSantis&rsquo;s framework wants to limit them.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> whether this is right-sizing or a fiscal squeeze on small cities.</p>
+    <p><b>Each side&rsquo;s vantage:</b> DeSantis, who championed the amendment and leaves office in January, says there will be &ldquo;no tolerance for watering down&rdquo; the break. Dunedin&rsquo;s mayor, Maureen Freaney, says &ldquo;People want less government&rdquo;; downtown pub owner Jason Seibert wants the city to live within its means, while residents defend senior programs. Brandes, a longtime opponent, asks &ldquo;What is a minimally viable city?&rdquo; and warns &ldquo;they cannot outsource the bill.&rdquo; The city and county numbers are budget projections, not adopted budgets.</p>
+    <p><b>What it means for you:</b> watch the fee lines in the Dec.&nbsp;8 Pasco and Dec.&nbsp;17 Dunedin votes, and whether the 2027 Legislature caps them.</p>
+  </div>
+  <details><summary>Dig deeper</summary>
+    <p>Pasco County&rsquo;s explainer sets out which parts of its budget are restricted (clean water, flood control, solid waste) and which come mainly from property taxes and are exposed: public safety, roads, parks, libraries and courts. It says the amendment &ldquo;does not guarantee funding for any specific services&rdquo; (<a href="https://pascocountyfl.gov/services/office_of_management_and_budget/amendment_3_education.php">Pasco County</a>).</p>
+  </details>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following Amendment&nbsp;3&rsquo;s local fallout?</b></p>
+    <label><input type="radio" name="fb-amend3" value="pasco-dec8"> If Pasco commissioners vote on Dec.&nbsp;8 to pay for park repairs from tourism-tax money or the general fund, or to float a new fee</label>
+    <label><input type="radio" name="fb-amend3" value="fee-cap"> If the 2027 Legislature&rsquo;s package caps local fees, as DeSantis&rsquo;s framework demands</label>
+    <label><input type="radio" name="fb-amend3" value="dissolve"> Only if a Pinellas town such as Kenneth City or South Pasadena formally moves to dissolve</label>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://floridaphoenix.com/2026/12/02/desantis-at-peace-with-no-special-session-on-property-taxes/">Florida Phoenix</a> &middot;
+    <a href="https://www.fox13news.com/news/dunedin-commissioners-consider-closing-community-pool-library-offset-amendment-3-losses">Fox&nbsp;13</a> &middot;
+    <a href="https://www.wusf.org/politics-issues/2026-12-03/are-cities-vulnerable-bankruptcy-amendment-3">WUSF</a> &middot;
+    <a href="https://wesleychapelrecord.com/articles/amendment-3-passes-threatening-128-million-in-pasco-revenue-mw26db9t">Wesley Chapel Record (search excerpt)</a> &middot;
+    <a href="https://www.tampabaybeacons.com/2026/11/30/pasco-parks-projects-on-hold-as-county-weighs-impact-of-amendment-3/">Tampa Bay Beacons (search excerpt)</a> &middot;
+    <a href="https://pascocountyfl.gov/services/office_of_management_and_budget/amendment_3_education.php">Pasco County</a>
+  </p>
+</article>
+
+<h2 class="section" id="also-today">Also today</h2>
+<p class="secnote">Short items: one confidence label each, no per-item questions. One question about the whole tier follows the last item.</p>
+
+<article id="cyberpick">
+  <h3>Trump&rsquo;s pick to run the White House cyber office bought Oracle shares months before she announced a Pentagon&ndash;Oracle deal worth nearly $7&nbsp;billion, Al Jazeera reports</h3>
+  <div class="meta"><span class="chip">Broader domestic institutions</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts: 1 newsroom (Al Jazeera, from federal disclosures it obtained).</p>
+  <p>As Pentagon chief information officer, Kirsten Davies made about 160 stock trades between March and early September, including 84 purchases, and a Pentagon ethics official gave her &ldquo;cautionary guidance&rdquo; six times. She disclosed buying $1,001 to $15,000 of Oracle on April&nbsp;2; on July&nbsp;23 she announced a consolidated Oracle agreement of up to ten years under a program the CIO&rsquo;s office leads. Her Oracle stake falls under the $15,000 &ldquo;de minimis&rdquo; exemption, and Al Jazeera says it has no evidence she traded on inside information. Trump named her on Nov.&nbsp;20 to lead the Office of the National Cyber Director, which co-signed Wednesday&rsquo;s encryption warning; she needs Senate confirmation. Davies, the Pentagon and the White House did not respond (<a href="https://www.aljazeera.com/news/2026/12/3/trumps-cyber-chief-pick-bought-oracle-shares-before-announcing-7bn-deal">Al Jazeera</a>).</p>
+</article>
+
+<article id="permitting">
+  <h3>Trump is set to sign the BAAJA permitting overhaul today, a day after the EPA finalized a rule narrowing states&rsquo; power to block pipelines and other projects on water-quality grounds</h3>
+  <div class="meta"><span class="chip">Energy &amp; grid</span> <span class="chip">Data centers / power / AI infrastructure</span> <span class="chip">Primary source</span></div>
+  <p class="src-count">Independent accounts: 1 newsroom read in full (ABC News) plus the EPA release; The Hill and Bloomberg Law through search excerpts.</p>
+  <p>A White House energy official said Trump will sign the bill this afternoon at the Interior Department, calling it an &ldquo;early Christmas gift&rdquo; that will unlock $1.5&nbsp;trillion in energy investment; climate and environmental groups are split, and opponents cite environmental and tribal protections (<a href="https://abcnews.com/US/bipartisan-permitting-bill-reshape-energy-landscape-including-data/story?id=138595782">ABC News</a>). Separately, the <a href="https://www.epa.gov/newsreleases/epa-finalizes-commonsense-improvement-permitting-regulation-unleash-energy-and">EPA&rsquo;s final Clean Water Act Section&nbsp;401 rule</a> holds state and tribal reviews to one year with no withdraw-and-resubmit resets, limits them to whether a discharge meets water-quality requirements, and lets a certification be changed only with the developer&rsquo;s consent. Administrator Lee Zeldin says some states &ldquo;weaponized&rdquo; the process. The rule takes effect 60 days after it is published in the Federal Register. The Hill notes blue states have used this power to stop pipelines (<a href="https://thehill.com/policy/energy-environment/6255352-epa-limits-state-pipeline-authority/">The Hill</a>). Both steps aim to shorten the path from a utility&rsquo;s plan to serve new load, including data centers, to a built pipeline or power line.</p>
+</article>
+
+<article id="iran">
+  <h3>U.S.&ndash;Iran fighting around the Strait of Hormuz is the most intense since summer, and Iran threatens the region&rsquo;s energy plants; in Congress, the price of a Dec.&nbsp;11 stopgap is still an Iran limit</h3>
+  <div class="meta"><span class="chip">International with US channel</span> <span class="chip">Core &mdash; US debt &amp; fiscal</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 3 newsrooms (CNBC, citing the New York Times; CBS News; Breaking Defense).</p>
+  <p>Iranian forces targeted at least 15 commercial ships in the second half of November, and U.S. forces are intercepting about a dozen drones a day over the strait; the Times reports U.S. losses are larger than the Pentagon has said. Iran&rsquo;s armed forces chief said that if Iran&rsquo;s energy sites are hit, &ldquo;all the infrastructure in the region will be destroyed.&rdquo; The International Maritime Organization counts 150 incidents and 26 seafarers killed since February; Trump said Tuesday he is no longer seeking a deal. Brent was near $95 (<a href="https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html">CNBC</a>). Pakistan&rsquo;s prime minister visits Tehran on Friday (<a href="https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/">CBS News</a>). The Duckworth&ndash;Kaine&ndash;Merkley language barring stopgap money for force against Iran until Congress authorizes it is still the Democrats&rsquo; opening bid for the Dec.&nbsp;11 deadline (<a href="https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/">Breaking Defense</a>).</p>
+</article>
+
+<article id="ar15">
+  <h3>The Supreme Court hears the AR-15 cases; observers disagree on whether five justices are ready to strike the bans, and Justice Barrett looks like the deciding vote</h3>
+  <div class="meta"><span class="chip">Core &mdash; US politics &amp; policy</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 2 newsrooms read in full (SCOTUSblog, Reason), with CBS News&rsquo; and ABC News&rsquo; headlines as signal.</p>
+  <p>Connecticut and Cook County&rsquo;s lawyer, Elizabeth Prelogar, asked the justices to drop the &ldquo;common use&rdquo; test and allow bans on &ldquo;unusually dangerous&rdquo; weapons; the challengers&rsquo; lawyer said the bans clearly fail it (<a href="https://reason.com/2026/12/02/the-supreme-court-seems-inclined-to-overturn-ar-15-bans/">Reason</a>). SCOTUSblog&rsquo;s Amy Howe says Barrett was skeptical of both sides and seemed to suggest that even if governments cannot ban AR-15s, they may be able to regulate them heavily (<a href="https://www.scotusblog.com/2026/12/supreme-court-appears-divided-over-whether-bans-on-ar-15-style-semiautomatic-rifles-violate-the-/">SCOTUSblog</a>). Florida has no such ban.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> how the argument went.</p>
+    <p><b>Each side&rsquo;s vantage:</b> Reason, a libertarian outlet that opposes the bans, counts five justices (Thomas, Alito, Kavanaugh, Gorsuch, Barrett) &ldquo;inclined&rdquo; to strike them; ABC&rsquo;s headline says the court &ldquo;appears likely&rdquo; to. SCOTUSblog, which covers the court without taking sides on gun policy, and <a href="https://www.cbsnews.com/video/supreme-court-appears-split-on-ar-15-bans/">CBS News</a> call it divided. All heard the same argument on Wednesday.</p>
+    <p><b>What it means for you:</b> the likeliest middle outcome, bans struck but heavy regulation allowed, would still change state gun laws nationwide; a ruling is expected by the end of the term, usually late June.</p>
+  </div>
+</article>
+
+<article id="lunch">
+  <h3>USDA proposes school meals with more protein, capped sugar and no juice as fruit, and HHS issues its first definition of ultraprocessed food; Hillsborough&rsquo;s menus show what would change</h3>
+  <div class="meta"><span class="chip">Science &amp; public health</span> <span class="chip">Florida / Tampa Bay</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 2 newsrooms (CBS News, Fox&nbsp;13).</p>
+  <p>The proposal adds protein at breakfast and more at lunch, bans artificial sweeteners and deep-frying, and stops counting juice as fruit; Hillsborough&rsquo;s elementary menu lists a 100% juice slushie under fruit options. The School Nutrition Association says districts will need more money (<a href="https://www.fox13news.com/news/how-proposed-usda-rules-could-impact-hillsborough-county-lunches">Fox&nbsp;13</a>). Robert F. Kennedy Jr.&rsquo;s ultraprocessed-food definition is &ldquo;for research purposes&rdquo; for now, but CBS notes it could lay groundwork for package warnings. Last year the administration ended two pandemic-era programs that gave schools and food banks more than $1&nbsp;billion to buy local food. Each proposal has a 30-day comment period (<a href="https://www.cbsnews.com/news/school-lunch-rules-ultraprocessed-food-definition/">CBS News</a>).</p>
+</article>
+
+<article id="snap">
+  <h3>Florida&rsquo;s Senate president blames the DeSantis administration for a SNAP error rate that could cost the state about $1&nbsp;billion next year, as a federal rule to drop 6.3&nbsp;million people nears its comment deadline</h3>
+  <div class="meta"><span class="chip">Florida / Tampa Bay</span> <span class="chip">Core &mdash; US politics &amp; policy</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 2 newsrooms (the Florida Phoenix, NPR), plus the Federal Register notice.</p>
+  <p>Florida&rsquo;s final error rate for fiscal 2025 was 12.97%, against 10.62% nationally, and monthly reports show the 2026 rate rising despite $4&nbsp;million for an AI fraud-detection vendor. States with high error rates may have to pay part of SNAP food costs starting in federal fiscal 2027, so lawmakers would have to budget for it in the 2027 session. &ldquo;There&rsquo;s some work to be done&rdquo; at the Department of Children and Families, Jim Boyd said (<a href="https://floridaphoenix.com/2026/12/02/senate-president-points-to-desantis-administration-for-high-snap-error-rates/">Florida Phoenix</a>). Separately, USDA estimates its rule ending broad-based categorical eligibility would remove 6.3&nbsp;million people by 2029 (<a href="https://text.npr.org/nx-s1-6051338">NPR</a>); comments close Dec.&nbsp;10 (<a href="https://www.federalregister.gov/documents/2026/11/10/2026-22936/supplemental-nutrition-assistance-program-reforming-categorical-eligibility">Federal Register</a>).</p>
+</article>
+
+<article id="hca">
+  <h3>Nurses from HCA hospitals nationwide rallied at Palantir&rsquo;s Ybor City office against Timpani, the AI scheduling system they say is cutting staff</h3>
+  <div class="meta"><span class="chip">AI and financial services</span> <span class="chip">Florida / Tampa Bay</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 2 newsrooms (WGCU and We Are Tampa Bay, both through search excerpts; WFLA&rsquo;s report blocked our fetch), plus the union&rsquo;s own releases.</p>
+  <p>A Sarasota emergency nurse told WGCU that staffing &ldquo;got really, really bad&rdquo; after Timpani arrived and waits grew (<a href="https://www.wgcu.org/2026-12-02/protest-targets-palantir-software-at-hca-hospitals-nurses-say-app-leads-to-unsafe-staffing-levels">WGCU</a>); We Are Tampa Bay notes the claims are qualitative, with no measured wait times (<a href="https://wearetampabay.org/news/2026/12/03/tampa-nurses-protest-hca-palantir-staffing">We Are Tampa Bay</a>). National Nurses United, which is bargaining at 18 HCA hospitals in 2027, says Timpani now runs in more than 130 HCA hospitals and that in its survey of 256 nurses more than two-thirds were likelier to work understaffed shifts (<a href="https://www.nationalnursesunited.org/press/nurses-report-major-issues-with-palantir-health-care-product">NNU</a>). We did not find a response from HCA or Palantir. It is an early local test of how workers push back on AI that schedules them (WFLA&rsquo;s <a href="https://www.wfla.com/news/hillsborough-county/hca-nurses-protest-hospital-groups-investment-in-palantir-scheduling-platform/">report</a>, headline only).</p>
+</article>
+
+<article id="ukraine">
+  <h3>Russian strikes hit Kyiv&rsquo;s embassy district and a shopping center; Rubio warns the war could spread, and 38 members of Congress ask Trump to replace envoy Steve Witkoff</h3>
+  <div class="meta"><span class="chip">Geopolitics</span> <span class="chip">International with US channel</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 3 newsrooms (Semafor, SCMP/AFP, the Kyiv Independent).</p>
+  <p>Daytime strikes damaged the German embassy and the National Opera on Wednesday, and four people were killed at a Kyiv shopping center on Thursday (<a href="https://www.scmp.com/news/world/russia-central-asia/article/3376744/fresh-russian-strikes-kill-4-kyiv-shopping-centre">SCMP/AFP</a>). In Brussels, where allies debated shooting down Russian missiles over Ukraine, Secretary of State Marco Rubio said the war is &ldquo;metastasizing,&rdquo; with &ldquo;unimaginable risks&rdquo; (<a href="https://www.semafor.com/article/12/02/2026/rubio-warns-ukraine-war-could-spill-over-with-unimaginable-risks">Semafor</a>). Thirty-seven House Democrats and Republican Don Bacon asked Trump to replace Witkoff with a Senate-confirmed diplomat, citing his deference to the Kremlin and his remaining stake in World Liberty Financial, the crypto venture he co-founded with Trump family members; officials say Trump has no plans to replace him (<a href="https://kyivindependent.com/38-us-lawmakers-tell-trump-to-remove-steve-witkoff-from-ukraine-peace-talks/">Kyiv Independent</a>).</p>
+</article>
+
+<p><b>On the items below the line.</b></p>
+<div class="fb" id="also-tier-fb">
+  <p>Which of these should become a lead, and on what development?</p>
+  <label><input type="radio" name="fb-below" value="davies-hearing"> The cyber-director pick, if the Senate schedules Kirsten Davies&rsquo; confirmation hearing or the Pentagon inspector general opens a review</label>
+  <label><input type="radio" name="fb-below" value="fl-snap-share"> Florida&rsquo;s SNAP bill, once the Legislature puts the state&rsquo;s share of food costs into a budget draft</label>
+  <label><input type="radio" name="fb-below" value="timpani-contract"> HCA and Palantir, if Timpani becomes a written demand in the 2027 nurse contract talks</label>
+</div>
+
+<footer>
+  <p><b>Provenance.</b> 140 sources checked; 65 in the first sweep before any weighting category was consulted. Four leads and eight items below the line (12 stories). All four leads carry over from earlier editions, each with a stated trigger: the encryption warning (formal NSA, CISA and White House guidance), Nvidia (Teter&rsquo;s sworn interview and Lutnick&rsquo;s confirmed public date), the Epstein files bill (Senate passage) and Amendment&nbsp;3 (DeSantis dropping the special session; new local cuts). Each item gives its own count of independent accounts. Pages read only through a search index are marked in the source lists and logged in full. No brief-feedback issues were open or newly closed, so the weighting rules in <code>config.md</code> are unchanged. No comparison edition was opened, and this run did not open any other bot&rsquo;s working folder on the shared machine.</p>
+  <p><b>Feedback.</b> Open a labelled <code>brief-feedback</code> issue on <a href="https://github.com/historiocity/News-Agent-v2/issues/new?labels=brief-feedback">News-Agent-v2</a>.</p>
+  <p>Published as <code>issues/2026-12-03-v2.html</code>. Audit gate: <code>scripts/audit.py</code>. Daily method: <code>NEWSBOT_2.0.md</code>.</p>
+</footer>
+<details id="also-noted">
+  <summary>Also noted</summary>
+  <h2 class="section">Also noted</h2>
+  <ul class="noted-list">
+    <li>ADP counted 76,000 private jobs in November; markets price a quarter-point Fed hike on Dec.&nbsp;9, and the official jobs report is Friday (<a href="https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html">CNBC</a>). Missed: under your Fed rule, the BLS print and the decision are the events.</li>
+    <li>Salesforce fell about 10% before the open on a weaker revenue forecast, even as Marc Benioff described &ldquo;incredible acceleration&rdquo; in AI adoption (<a href="https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html">CNBC</a>). Missed: a stock move with mixed signals on enterprise AI demand.</li>
+    <li>The FT reports Buffett&rsquo;s family foundations face an $8&nbsp;billion annual giveaway (<a href="https://www.ft.com/content/61b954f1-fa46-4799-b941-664284e127de">FT</a>). Missed: headline only behind a paywall, and no decision on his shares has been announced.</li>
+    <li>Hillsborough keeps testing for dengue as El Ni&ntilde;o stretches the mosquito season (<a href="https://www.fox13news.com/news/hillsborough-county-continues-dengue-testing-el-nino-extends-mosquito-season">Fox&nbsp;13</a>). Missed: a watch item under your Nov.&nbsp;17 rule, and there is no local health emergency.</li>
+    <li>The UN calls this El Ni&ntilde;o the strongest on record; forecasters expect a warmer, wetter December around Tampa Bay (<a href="https://www.bbc.co.uk/news/articles/cklyexwdev96o">BBC</a>; <a href="https://www.wusf.org/weather/2026-12-03/warmer-rainy-december-expected-as-strong-el-nino-persists">WUSF</a>). Missed: no local decision or cost attached yet.</li>
+    <li>A court ordered Kalshi to stop offering sports contracts to underage users in New York (<a href="https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/">Ars Technica</a>). Missed: a watch item, and the step is state-level with no federal action.</li>
+    <li>Speaker Johnson&rsquo;s bill to stop lawmakers buying new stocks hit a wall Tuesday, as Rep. Chip Roy and others demanded a ban that also covers the president and federal judges (<a href="https://www.pbs.org/newshour/show/rep-chip-roy-pushes-for-stock-trading-ban-across-all-3-branches">PBS NewsHour</a>). Missed: stalled, with no new vote we could confirm.</li>
+    <li>Five House members&rsquo; deadline for the Defense Intelligence Agency to release six withheld UAP reports is Friday, Dec.&nbsp;4 (<a href="https://nypost.com/2026/11/28/us-news/congress-demands-pentagon-stop-stonewalling-on-release-of-ufo-files-including-mysterious-flying-triangles/">New York Post</a>). Missed: nothing new until the deadline passes.</li>
+    <li>The CDC director says a plan to win back U.S. measles elimination status is coming (<a href="https://www.statnews.com/2026/12/02/cdc-director-measles-elimination-status-remarks/">STAT</a>). Missed: the plan is not out, and the Wisconsin death ran yesterday.</li>
+    <li>A passenger ferry between Tampa and St.&nbsp;Petersburg will start in January after all (<a href="https://www.wusf.org/transportation/2026-12-03/sunshine-ferry-from-tampa-st-petersburg-starts-january">WUSF</a>). Missed: a local service change with no cost or vote for you.</li>
+    <li>Jamie Dimon previews a Reagan defense forum talk on industrial capacity and says JPMorgan is taking a more cautious stance on risk (<a href="https://www.axios.com/2026/12/03/jamie-dimon-reagan-defense-sri-california">Axios</a>). Missed: a speech preview with no policy or bank decision.</li>
+    <li>A report says Trump has discussed possible replacements for Defense Secretary Pete Hegseth (<a href="https://www.timesofisrael.com/hegseths-future-in-doubt-as-trump-discusses-potential-replacements-report/">Times of Israel</a>). Missed: a personnel report with no White House confirmation.</li>
+  </ul>
+</details>
+
+</div>
+</body>
+</html>
