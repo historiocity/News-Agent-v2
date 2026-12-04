@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief — Friday, 4 December 2026 (News Bot 2.0)</title>
+<style>
+  :root { --bg:#fbfaf8; --fg:#1a1a18; --muted:#6b6a66; --rule:#e0ddd6; --link:#1c4f8a; --chip:#eeeae3; --box:#f4f1ea; --accent:#8a3324; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16161a; --fg:#e8e6e1; --muted:#96948d; --rule:#2e2e34; --link:#8ab4e8; --chip:#25252b; --box:#1e1e24; --accent:#d98b76; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif; }
+  .wrap { max-width:42rem; margin:0 auto; padding:2.25rem 1.25rem 4rem; }
+  header { border-bottom:2px solid var(--fg); padding-bottom:1rem; margin-bottom:1.5rem; }
+  h1 { margin:0; font-size:1.85rem; letter-spacing:-0.02em; line-height:1.15; }
+  .kicker { color:var(--muted); font-size:.9rem; margin-bottom:.35rem; }
+  .sub { color:var(--muted); margin-top:.45rem; font-size:.95rem; }
+  .summary { margin-top:.9rem; font-size:1rem; line-height:1.55; }
+  .prov { margin-top:.8rem; font-size:.84rem; color:var(--muted); line-height:1.55; border-left:2px solid var(--rule); padding-left:.75rem; }
+  nav { margin:0 0 2rem; padding:0 0 1rem; border-bottom:1px solid var(--rule); }
+  nav .nav-heading { margin:0 0 .55rem; font-size:1rem; }
+  nav ol { margin:0; padding-left:1.2rem; }
+  nav li { margin:.25rem 0; }
+  nav .also { margin:.6rem 0 0; padding-top:.5rem; border-top:1px solid var(--rule); font-size:.95rem; }
+  a { color:var(--link); }
+  article { margin:0 0 2.4rem; padding-bottom:1.6rem; border-bottom:1px solid var(--rule); }
+  article h3 { margin:0 0 .35rem; font-size:1.28rem; line-height:1.25; font-weight:bold; }
+  h2.section { margin:2.5rem 0 .5rem; padding-top:1rem; border-top:2px solid var(--fg); font-size:1.1rem; letter-spacing:.06em; text-transform:uppercase; }
+  .secnote { color:var(--muted); font-size:.9rem; margin:0 0 1.2rem; }
+  .meta { color:var(--muted); font-size:.86rem; margin-bottom:.7rem; }
+  .chip { display:inline-block; background:var(--chip); padding:.08rem .4rem; border-radius:3px; font-size:.78rem; margin-right:.25rem; white-space:nowrap; }
+  .chip.new { background:transparent; border:1px solid var(--link); color:var(--link); }
+  .chip.fu { background:transparent; border:1px solid var(--accent); color:var(--accent); }
+  .sources { font-size:.88rem; color:var(--muted); margin-top:.8rem; }
+  .div { background:var(--box); border-left:3px solid var(--rule); padding:.7rem .9rem; margin:1rem 0 0; font-size:.94rem; }
+  .div p { margin:.4rem 0; }
+  .div .t { font-weight:bold; font-size:.82rem; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); }
+  details { margin-top:.8rem; }
+  details summary { cursor:pointer; color:var(--link); }
+  footer { color:var(--muted); font-size:.88rem; }
+  .fb { margin-top:1rem; font-size:.9rem; }
+  .fb p { margin:.6rem 0 .2rem; }
+  .fb label { display:block; margin:.15rem 0; }
+  .src-count { font-size:.86rem; color:var(--muted); margin:.35rem 0 .6rem; }
+  .noted-list { margin:.6rem 0 0; padding-left:1.2rem; }
+  .noted-list li { margin:.45rem 0; font-size:.95rem; }
+</style>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">The Brief &middot; News Bot 2.0 &middot; Friday, 4 December 2026 &middot; morning edition</div>
+  <h1>OpenAI misses its own revenue target as a JPMorgan strategist questions who is really buying AI; Huang admits on camera that Nvidia chips are being smuggled; crypto donors became Trump Media&rsquo;s lenders just before Bitcoin fell; Pasco weighs what data centers would do to its power bills</h1>
+  <p class="summary">Four leads, nine below the line. OpenAI is running nearly 20% behind its internal fourth-quarter revenue target, the WSJ reports, while JPMorgan&rsquo;s Michael Cembalest says venture-funded startups, not big companies, are buying most AI and a $3.1&nbsp;billion Nvidia-backed chip loan stalls with Citi and four other banks; Jensen Huang told senators under oath that Nvidia chips &ldquo;are being smuggled&rdquo; into China, and the Banking Committee&rsquo;s leaders are weighing subpoenas for Nvidia&rsquo;s whole board; Coinbase and Blockchain.com, both political donors, lent Trump Media $450&nbsp;million against Bitcoin, and Friday&rsquo;s slide has pushed one loan into the range where the lender may sell; and Pasco residents pressed planners on power bills and water halfway through the county&rsquo;s data-center moratorium. Below the line: Britain confirms the AI encryption discovery is real, the AI task force&rsquo;s auditor deadline, banks sending Social Security numbers to X and Reddit, the Dec.&nbsp;11 funding fight and Florida hemp drinks, Florida&rsquo;s DEI law reaching St.&nbsp;Petersburg and Dunedin, the CDC&rsquo;s measles plan, soldiers disputing the Army on the Kuwait strike, Microsoft&rsquo;s 60,000-person buyout, and Democrats&rsquo; 260th House seat.</p>
+  <p class="sub">Friday morning edition, under the binding Daily method in <code>NEWSBOT_2.0.md</code>: wide net first, categories used only for weighting. Thirteen stories cleared the bar. Filename: <code>2026-12-04-v2.html</code>. The November jobs report is due at 8:30&nbsp;a.m. ET, after this edition; under your Fed rule it gets space once the print is out.</p>
+  <p class="prov"><b>166 sources checked, 62 of them in the first sweep before any weighting category was consulted.</b> First sweep: the NPR text front (blocked today); Al Jazeera; the BBC front, U.S., world and business feeds; CNBC top news, finance and tech; The Hill; Fox News politics and latest; Semafor; Axios; Politico; CBS, ABC, NBC and PBS NewsHour; NYT, FT, WSJ and MarketWatch headlines; the Tampa Bay Times, Fox&nbsp;13, WFLA, WUSF and Bay News&nbsp;9; the Florida Phoenix; the Daily Wire, the New York Post, Breitbart, Reason and the Washington Examiner; ProPublica; DW, France&nbsp;24, Le Monde, El Pa&iacute;s, CBC, ABC Australia, Nikkei Asia, the Japan Times, SCMP, Haaretz, the Times of Israel and the Kyiv Independent; trade feeds (Ars Technica, TechCrunch, The Verge, The Register, STAT, SpaceNews, Utility Dive, Banking Dive, Breaking Defense, Defense One, Oilprice); SCOTUSblog; the Federal Register; and X&rsquo;s U.S. trends. Story pages, filings and search follow-ups came after.</p>
+</header>
+
+<nav>
+  <p class="nav-heading"><b>In this issue</b></p>
+  <ol>
+    <li><a href="#aimoney">OpenAI&rsquo;s revenue gap and who is paying for AI</a></li>
+    <li><a href="#nvidia">Huang under oath; board subpoenas on the table</a></li>
+    <li><a href="#trumpmedia">Trump Media&rsquo;s crypto-donor loans</a></li>
+    <li><a href="#pasco-dc">Pasco&rsquo;s data-center workshop</a></li>
+  </ol>
+  <p class="also"><b>Also today</b></p>
+  <ol>
+    <li><a href="#encryption">Britain confirms the encryption discovery; DoorDash&rsquo;s AI breach</a></li>
+    <li><a href="#aitask">AI task force sets a Dec.&nbsp;31 auditor deadline</a></li>
+    <li><a href="#bank-ssn">Banks sending Social Security numbers to X and Reddit</a></li>
+    <li><a href="#funding">The Dec.&nbsp;11 funding bill and Florida hemp drinks</a></li>
+    <li><a href="#dei">Florida&rsquo;s DEI law reaches St.&nbsp;Pete and Dunedin</a></li>
+    <li><a href="#measles">The CDC&rsquo;s measles plan; Florida&rsquo;s 149 cases</a></li>
+    <li><a href="#kuwait">Soldiers dispute the Army on the Kuwait strike</a></li>
+    <li><a href="#msbuyout">Microsoft&rsquo;s 60,000-person buyout</a></li>
+    <li><a href="#house260">Democrats reach 260 House seats</a></li>
+  </ol>
+  <p class="also"><a href="#also-noted">Also noted</a></p>
+</nav>
+
+<h2 class="section" id="leads">Leads</h2>
+
+<article id="aimoney">
+  <h3>OpenAI is running almost 20% behind its own fourth-quarter revenue target, the WSJ reports; JPMorgan&rsquo;s Michael Cembalest says venture-funded startups, not big companies, are buying most AI, and a $3.1&nbsp;billion Nvidia-backed chip loan underwritten by Citi and four other banks has stalled</h3>
+  <div class="meta">
+    <span class="chip">Core &mdash; AI &amp; tech industry</span>
+    <span class="chip">AI and financial services</span>
+    <span class="chip new">New</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p class="src-count">Independent accounts compared: 6 newsrooms (CNBC, Reuters via AOL, The Guardian, Semafor, MarketWatch, Bloomberg via Bloomberg Law), plus JPMorgan&rsquo;s own December AI tracker. The WSJ report itself is paywalled; we read it through those outlets.</p>
+  <p>OpenAI ended November with about $50&nbsp;billion in annualized revenue, roughly where it was two months earlier and almost 20% below its internal target for the quarter, according to people cited by The Wall Street Journal. The slowdown is blamed mainly on the muted debut of its latest model, GPT-6.2 (<a href="https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html">CNBC</a>; <a href="https://www.aol.com/articles/openai-trails-internal-fourth-quarter-053947000.html">Reuters</a>). Earlier this week the FT reported that OpenAI cut its fundraising goal to up to $20&nbsp;billion at a $1.25&nbsp;trillion valuation, from $30&nbsp;billion at $1.4&nbsp;trillion or more. Nasdaq futures fell about 2.6% on the report, and CoreWeave, Nebius and Iren, the &ldquo;neoclouds&rdquo; that rent out AI chips, fell 6% to 7.5% before the open (<a href="https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html">CNBC</a>). An OpenAI spokesperson told the Guardian: &ldquo;We are still in the very early stages of realising the economic potential of this technology&rdquo; (<a href="https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off">The Guardian</a>).</p>
+  <p>The same morning, Cembalest, JPMorgan Asset Management&rsquo;s chief market strategist, made the demand question explicit. &ldquo;It would be a great sign for the AI industry were the average Fortune 500 company driving the majority of token consumption. But that&rsquo;s not what&rsquo;s happening,&rdquo; he said on a podcast aired Thursday. Instead, he said, venture-backed private companies are &ldquo;spending the limited partner money that was made up front.&rdquo; He estimates Nvidia has spent 60% of its 2026 operating profit lending to and investing in its own customers (<a href="https://www.marketwatch.com/story/fortune-500-companies-arent-driving-the-ai-boom-jpmorgan-warns-whos-actually-buying-is-a-red-flag-b9ff035d">MarketWatch</a>). His <a href="https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf">December AI tracker</a> uses Ramp spending data to show the biggest AI buyers are mostly venture-funded, and finds little earnings gap so far between heavy and light AI adopters in the S&amp;P&nbsp;500.</p>
+  <p>That money chain is showing strain at the bank level. A $3.1&nbsp;billion loan to Zankore, an Indonesian AI cloud company whose customers are U.S. fintech firms, was meant to be sold on to other lenders by the end of October. It hasn&rsquo;t been. The underwriters are Citigroup, ING, Natixis, Qatar National Bank and UOB. Nvidia&rsquo;s promised backstop, a six-year contract to buy up to 100 megawatts of unsold computing, is still not final (<a href="https://news.bloomberglaw.com/artificial-intelligence/a-3-1-billion-ai-chip-loan-stalls-despite-nvidia-backstop-1">Bloomberg</a>). New U.S. rules in force since Nov.&nbsp;19 require licenses to ship advanced chips to Indonesia, Malaysia, Singapore, Thailand and Brazil, and the lenders now want to know whether the chips can legally be used there (<a href="https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5066493">Reuters</a>). Semafor calls the stalled loan a warning sign because debt like this &ldquo;had been seen as safe&rdquo; (<a href="https://www.semafor.com/article/12/04/2026/openai-revenue-concerns-drive-market-selloff">Semafor</a>).</p>
+  <p><b>Why it matters to you.</b> Your firm&rsquo;s pitch is that big companies will pay to put AI to work. Cembalest is saying that so far they mostly haven&rsquo;t, and that the boom is being paid for by venture money and by Nvidia lending to its own customers. If that is right, Fortune 500 adoption is the gap the industry needs filled, and the risk shows up first in bank loans like Zankore&rsquo;s. This matches your Nov.&nbsp;17 call to weight AI debt and credit risk.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> whether AI demand is stalling or just moving between companies.</p>
+    <p><b>Each side&rsquo;s vantage:</b> the WSJ&rsquo;s anonymous sources have access to internal numbers, and the leak lands in the middle of a fundraising round. OpenAI is pitching investors ahead of a possible 2027 listing, so &ldquo;early stages&rdquo; is what it needs people to believe. <a href="https://www.investing.com/news/stock-market-news/openai-falls-short-of-q4-revenue-targets-amid-gpt62-slowdown-wsj-5065995">Investing.com&rsquo;s account</a> of the WSJ story says competition from Anthropic, which listed last month, is part of the slowdown, so some demand may be shifting rather than shrinking. Cembalest manages client money and does not sell AI, but his bank is a customer: OpenAI&rsquo;s Greg Brockman announced a JPMorgan Chase deal for Codex and OpenAI&rsquo;s cybersecurity models on Nov.&nbsp;4 (<a href="https://www.securities.io/openais-brockman-sees-potential-2027-ipo-readiness-as-revenue-grows/">Securities.io</a>). In timing, the WSJ report, Cembalest&rsquo;s podcast and the Zankore story all landed within about 24 hours.</p>
+    <p><b>What it means for you:</b> one company missing its target says little about the whole market. The surer signal is who pays: watch whether OpenAI&rsquo;s round closes at $20&nbsp;billion, and whether bank credit committees start turning down AI loans.</p>
+  </div>
+  <details><summary>Dig deeper</summary>
+    <p>The <a href="https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf">JPMorgan tracker</a> also charts hyperscalers&rsquo; new investment-grade debt and special-purpose vehicles since 2025, and a BIS-based estimate that about a quarter of AI investment deals by value are &ldquo;circular.&rdquo; It is a PDF, and we could read its text but not every chart value, so that is the only chart figure we quote.</p>
+  </details>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following who is paying for AI?</b></p>
+    <label><input type="radio" name="fb-aimoney" value="round-close"> If OpenAI closes or shrinks its $20&nbsp;billion round, and we learn who the investors are</label>
+    <label><input type="radio" name="fb-aimoney" value="bank-pullback"> If Citi and the other Zankore underwriters drop the loan, or a U.S. bank reports losses on AI data-center lending</label>
+    <label><input type="radio" name="fb-aimoney" value="f500-cut"> Only if a named Fortune 500 company publicly cuts an AI contract because it isn&rsquo;t paying off</label>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html">CNBC</a> &middot;
+    <a href="https://www.aol.com/articles/openai-trails-internal-fourth-quarter-053947000.html">Reuters (via AOL)</a> &middot;
+    <a href="https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off">The Guardian</a> &middot;
+    <a href="https://www.semafor.com/article/12/04/2026/openai-revenue-concerns-drive-market-selloff">Semafor</a> &middot;
+    <a href="https://www.marketwatch.com/story/fortune-500-companies-arent-driving-the-ai-boom-jpmorgan-warns-whos-actually-buying-is-a-red-flag-b9ff035d">MarketWatch</a> &middot;
+    <a href="https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf">JPMorgan AI tracker</a> &middot;
+    <a href="https://news.bloomberglaw.com/artificial-intelligence/a-3-1-billion-ai-chip-loan-stalls-despite-nvidia-backstop-1">Bloomberg (via Bloomberg Law)</a> &middot;
+    <a href="https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5066493">Reuters (via Investing.com)</a>
+  </p>
+</article>
+
+<article id="nvidia">
+  <h3>Under oath and on camera, Huang says Nvidia chips &ldquo;are being smuggled&rdquo; into China; the Senate Banking Committee&rsquo;s two leaders are weighing subpoenas for Nvidia&rsquo;s whole board, and Trump says he could &ldquo;very easily&rdquo; change his mind about Huang</h3>
+  <div class="meta">
+    <span class="chip">Core &mdash; AI &amp; tech industry</span>
+    <span class="chip">Broader domestic institutions</span>
+    <span class="chip fu">Continuing</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p class="meta">Continuing lead (Nvidia ran Nov.&nbsp;24, 27, 29, 30 and Dec.&nbsp;1&ndash;3). Trigger: new verifiable fact. Huang&rsquo;s first public sworn testimony put the smuggling admission on the record, and the committee&rsquo;s chair and ranking member both said board subpoenas are under consideration.</p>
+  <p class="src-count">Independent accounts compared: 6 newsrooms (BBC, Semafor, ABC News, TechCrunch, Fox News, Breitbart).</p>
+  <p>&ldquo;Regretfully, I do believe that computers are being smuggled with our chips in it,&rdquo; Huang told the Senate Banking Committee on Thursday, in three hours of questioning. He blamed customers, not the company, and repeated that Nvidia&rsquo;s own investigation found &ldquo;no evidence&rdquo; that Megaspeed, the Southeast Asian buyer tied to Alice Huang, sent chips to China. He also said that on a 2025 site visit &ldquo;we got the impression they did not want us to look at some of the boxes.&rdquo; He confirmed a sexual relationship with Alice Huang, whom U.S. officials link to Chinese intelligence, and said he did not report it for his security clearance because lawyers told him he didn&rsquo;t have to. Sen. John Kennedy asked whether &ldquo;an attractive Chinese businesswoman, 20 years your junior&rdquo; buying billions of dollars of chips raised &ldquo;red flags.&rdquo; Huang: &ldquo;I should have been more careful&rdquo; (<a href="https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo">BBC</a>).</p>
+  <p>Committee chair Tim Scott said he and Elizabeth Warren, who takes over the panel in January, are aligned on considering subpoenas for Nvidia&rsquo;s full board, after Sen. Pete Ricketts raised the idea; Scott said the path would be decided &ldquo;in the next few weeks, under my leadership or under hers.&rdquo; Board-member subpoenas are rare; Semafor points to Enron as the main precedent (<a href="https://www.semafor.com/article/12/03/2026/senate-looking-at-subpoenas-for-nvidia-board-members">Semafor</a>). Huang testified that &ldquo;the board did not ask me to leave&rdquo; in November, but people familiar with the matter told Semafor at least one director urged him to resign or risk being fired (<a href="https://www.semafor.com/article/12/03/2026/nvidia-director-urged-huang-to-resign">Semafor</a>). Warren told MS NOW that Huang &ldquo;demonstrably lied to Congress&rdquo; and that she would talk to colleagues about a Justice Department referral (<a href="https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/">TechCrunch</a>). Sen. Jim Banks&rsquo; office confirmed Nvidia lobbyists asked to see his questions in advance; Warren called that &ldquo;outrageous&rdquo; (<a href="https://www.foxnews.com/politics/gop-senator-reveals-tech-giants-behind-the-scenes-lobbying-effort-before-huang-hearing-i-did-not-cooperate">Fox News</a>).</p>
+  <p>Trump, who pushed Nvidia&rsquo;s board to reinstate Huang, told the New York Times he still backs him but could &ldquo;very easily change my mind,&rdquo; and that Republicans &ldquo;should do whatever they want to do to feel comfortable.&rdquo; He would not say whether he would pardon Huang: &ldquo;at this moment I don&rsquo;t have to think about it&rdquo; (<a href="https://abcnews.com/Politics/trump-easily-change-mind-jensen-huang/story?id=138650085">ABC News</a>).</p>
+  <p><b>Why it matters to you.</b> Every AI project your clients run sits on Nvidia hardware, and the fight is moving from what Huang knew to how Nvidia&rsquo;s board decides things. A board subpoena in January would put Nvidia&rsquo;s governance in front of a Democratic committee, and Lutnick testifies on Dec.&nbsp;17.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> who is asking the questions, and why.</p>
+    <p><b>Each side&rsquo;s vantage:</b> Breitbart, citing writer Kevin Bass&rsquo;s reading of FEC records, reports that 19 of the 23 senators who questioned Huang received money from Anthropic employees, its PAC or its lobbyists, about $1.2&nbsp;million, mostly in the past year. Ricketts, who raised board subpoenas, leads the Senate at $234,500 from Anthropic employees (<a href="https://www.breitbart.com/politics/2026/12/03/19-of-23-senators-who-questioned-huang-have-received-money-from-anthropic/">Breitbart</a>). Breitbart is defending a president who is backing Huang, but the FEC figures can be checked. The same report notes that Warren and Kennedy, two of the toughest questioners, have no Anthropic money on record. Nvidia has its own lobbying operation, which tried to see Banks&rsquo; questions before the hearing. The senators have access to closed-door transcripts the press has not seen.</p>
+    <p><b>What it means for you:</b> rival AI money is a fair question about motive. It doesn&rsquo;t change what Huang said under oath, and it doesn&rsquo;t explain Republicans like Kennedy and Banks. Watch whether the subpoena list includes directors who pushed for Huang&rsquo;s return.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the Nvidia inquiry after the hearing?</b></p>
+    <label><input type="radio" name="fb-nvidia" value="board-subpoena"> If Scott or Warren issues subpoenas to Nvidia directors, or a director contradicts Huang about why he resigned</label>
+    <label><input type="radio" name="fb-nvidia" value="doj-referral"> If Warren files the perjury referral and Attorney General Blanche responds to it</label>
+    <label><input type="radio" name="fb-nvidia" value="anthropic-money"> If FEC or lobbying filings show Anthropic or Nvidia money changing how the committee runs its inquiry</label>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo">BBC</a> &middot;
+    <a href="https://www.semafor.com/article/12/03/2026/senate-looking-at-subpoenas-for-nvidia-board-members">Semafor (subpoenas)</a> &middot;
+    <a href="https://www.semafor.com/article/12/03/2026/nvidia-director-urged-huang-to-resign">Semafor (resignation)</a> &middot;
+    <a href="https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/">TechCrunch</a> &middot;
+    <a href="https://abcnews.com/Politics/trump-easily-change-mind-jensen-huang/story?id=138650085">ABC News</a> &middot;
+    <a href="https://www.foxnews.com/politics/gop-senator-reveals-tech-giants-behind-the-scenes-lobbying-effort-before-huang-hearing-i-did-not-cooperate">Fox News</a> &middot;
+    <a href="https://www.breitbart.com/politics/2026/12/03/19-of-23-senators-who-questioned-huang-have-received-money-from-anthropic/">Breitbart</a>
+  </p>
+</article>
+
+<article id="trumpmedia">
+  <h3>Two crypto companies that are major political donors lent Trump Media $450&nbsp;million against Bitcoin last weekend; after Friday&rsquo;s fall to about $50,000, CNBC estimates one lender can now sell the collateral without a margin call</h3>
+  <div class="meta">
+    <span class="chip">Core &mdash; US financials</span>
+    <span class="chip">Broader domestic institutions</span>
+    <span class="chip">Florida / Tampa Bay</span>
+    <span class="chip new">New</span>
+    <span class="chip">Primary source</span>
+  </div>
+  <p class="src-count">Independent accounts compared: 3 newsrooms (CNBC, CoinDesk, The Block), plus Trump Media&rsquo;s SEC filing. Sec.gov refused our direct fetch, so we read the filing&rsquo;s loan section through a search-index copy.</p>
+  <p>In an <a href="https://www.sec.gov/Archives/edgar/data/1849635/000143774926038691/djt20261201_8k.htm">8-K filing</a>, Trump Media &amp; Technology Group, the Florida-incorporated parent of Truth Social, says it signed loan agreements on Nov.&nbsp;29 with Coinbase Credit and Blockchain.com (BVI) II. On Nov.&nbsp;30 it borrowed $250&nbsp;million from Coinbase and $200&nbsp;million from Blockchain.com, with Bitcoin as collateral. It used the money and cash on hand to buy back all of its zero-interest convertible notes. CNBC puts the repayment at $883.5&nbsp;million. Every remaining noteholder asked for their money back once Bitcoin had fallen about 30% below the value Trump Media had put on its holdings (<a href="https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html">CNBC</a>).</p>
+  <p>The lenders are also political players. The administration gave Coinbase final conditional approval for a national trust bank on Nov.&nbsp;6, 24 days before the loan. Coinbase gave $57.8&nbsp;million to candidates in the 2026 cycle, and Blockchain.com gave $5&nbsp;million to MAGA&nbsp;Inc. in 2025, according to FEC records cited by CNBC. Both companies say the loans are routine; Blockchain.com calls this its &ldquo;standard over-collateralized BTC-backed lending program&rdquo; (<a href="https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html">CNBC</a>). The terms differ. Blockchain.com took outright title to its Bitcoin and can sell, lend or stake it without telling Trump Media (<a href="https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan">CoinDesk</a>). Its loan opened at 74% of the collateral&rsquo;s value, at 8.15% interest, and it can liquidate at 87% without a margin call. Coinbase&rsquo;s loan opened at 70% and includes a hedge (<a href="https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html">CNBC</a>).</p>
+  <p>Bitcoin hit $50,018 on Friday, its lowest in nearly three years, on fears about AI and encryption. CNBC estimates Blockchain.com could sell the collateral at roughly $49,200 to $51,500. Trump Media shares closed Thursday at $4.34, down 7.6% on the day and almost 70% this year (<a href="https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html">CNBC</a>). We could not confirm whether Blockchain.com has sold any collateral, issued a margin call or received more Bitcoin. The margin-call trigger is redacted in the filing, and neither company answered CNBC.</p>
+  <p><b>Why it matters to you.</b> This is the president&rsquo;s company owing money to two firms whose rules his administration is now writing, including a bank charter approved weeks earlier. It is the kind of record a Democratic House with subpoena power will ask for in January. If the lender sells, it will show up in an SEC filing.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> ordinary lending or a conflict of interest.</p>
+    <p><b>Each side&rsquo;s vantage:</b> Coinbase says it has made &ldquo;hundreds of loans in the last year,&rdquo; with about $2&nbsp;billion outstanding, all fully collateralized; Blockchain.com says the deal is &ldquo;commercially aligned with our normal course of business.&rdquo; Both depend on federal regulators, and Coinbase&rsquo;s trust charter is conditional. CNBC built its case from FEC and SEC records rather than unnamed sources. The OCC said it &ldquo;does not comment on specific banks or applications,&rdquo; and Trump Media and the White House did not respond. Trump Media disclosed the $450&nbsp;million on Nov.&nbsp;30 without naming the lenders (<a href="https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605">The Block</a>) and named them only on Wednesday.</p>
+    <p><b>What it means for you:</b> the loan terms can be checked and the politics can&rsquo;t, yet. What matters next is whether any regulator, or the incoming House, asks how the trust-bank approval and the loan line up in time.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following Trump Media&rsquo;s crypto loans?</b></p>
+    <label><input type="radio" name="fb-djt" value="collateral-sold"> If a new Trump Media filing shows Blockchain.com sold its Bitcoin collateral or called for more</label>
+    <label><input type="radio" name="fb-djt" value="house-oversight"> If the incoming House Oversight Committee demands the loan papers or Coinbase&rsquo;s trust-charter file in January</label>
+    <label><input type="radio" name="fb-djt" value="other-lenders"> If another company the administration regulates turns up as a Trump Media lender or investor</label>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.sec.gov/Archives/edgar/data/1849635/000143774926038691/djt20261201_8k.htm">Trump Media 8-K (sec.gov)</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html">CNBC (lenders)</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html">CNBC (liquidation range)</a> &middot;
+    <a href="https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan">CoinDesk</a> &middot;
+    <a href="https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605">The Block</a>
+  </p>
+</article>
+
+<article id="pasco-dc">
+  <h3>Pasco residents press county planners on power bills, water and jobs at a data-center workshop, about halfway through the county&rsquo;s 12-month moratorium; Tampa Bay legislators preview a 2027 fight in Tallahassee, and New Jersey neighbors sue Microsoft over a gas-powered campus</h3>
+  <div class="meta">
+    <span class="chip">Florida / Tampa Bay</span>
+    <span class="chip">Data centers / power / AI infrastructure</span>
+    <span class="chip">Energy &amp; grid</span>
+    <span class="chip new">New</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p class="src-count">Independent accounts compared: 4 newsrooms (WMNF, WFLA via AOL, Ars Technica, Florida Trend), plus the Florida Senate&rsquo;s bill page for SB&nbsp;484.</p>
+  <p>At a public workshop in Land O&rsquo; Lakes on Tuesday, residents told Pasco planners their worries: what data centers would do to electric rates, water during dry spells, wildlife and privacy, and whether they would bring fewer jobs than the land was cleared for. Pasco is working with Florida State University&rsquo;s Barnebey Planning &amp; Development Lab on the research. It will go to the County Commission, which writes the rules, while a 12-month freeze on new data-center applications runs from last May. &ldquo;AI data centers are optional. This is a choice, and it&rsquo;s a choice that the people should be making,&rdquo; said Alicia Zelay of the civic group Sister Resister. County planner Vasilios Savopoulos said whether data centers can pay for their own electricity will be part of the study (<a href="https://www.wmnf.org/data-centers-in-pasco-county/">WMNF</a>).</p>
+  <p>State law already points in that direction. <a href="https://www.flsenate.gov/Session/Bill/2026/484">SB&nbsp;484</a>, signed in May, requires the Public Service Commission to keep the cost of serving large data centers off other customers&rsquo; bills and leaves siting decisions to local governments. Utilities had to file their rate plans by Oct.&nbsp;1 (<a href="https://www.wmnf.org/data-centers-in-pasco-county/">WMNF</a>). In Tallahassee, Rep. Luis Salazar (D-Tampa) says &ldquo;the majority of the constituents in my community are saying no to data centers,&rdquo; and Rep. Michael Owen (R-Apollo Beach) asks whether they will &ldquo;make people&rsquo;s electricity go up.&rdquo; Both say AI rules are getting more urgent after the House killed DeSantis&rsquo;s AI Bill of Rights; DeSantis leaves office in January (<a href="https://www.aol.com/articles/debate-grows-over-florida-data-232229000.html">WFLA</a>). We could not confirm whether the PSC has approved any utility&rsquo;s large-load rate plan under the new law; the reports we read do not say.</p>
+  <p>The fight elsewhere shows what Pasco residents are worried about. In Vineland, New Jersey, families have filed a proposed class action against Microsoft and its partners over a DataOne campus whose 62 gas generators, exhaust systems and fans run around the clock. The suit claims more than 10,000 residents are affected, says home values have fallen, and says plaintiffs&rsquo; utility bills &ldquo;skyrocketed&rdquo; once construction began (<a href="https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/">Ars Technica</a>).</p>
+  <p><b>Why it matters to you.</b> This is your county, and the moratorium ends around May. The rules Pasco writes and the PSC&rsquo;s rate decisions will decide whether a hyperscale campus near New Port Richey shows up on your power bill or only on the tax roll.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> whether fears about local costs will hold up once projects are built.</p>
+    <p><b>Each side&rsquo;s vantage:</b> a spokesman for a nonprofit energy-industry alliance told Florida Trend in March that worries about bills, water and health will fade once &ldquo;a project or two&rdquo; is built, and that secrecy agreements protect proprietary plans (<a href="https://www.floridatrend.com/articles/2026/03/18/data-center-compromise/">Florida Trend</a>). His members want projects approved. The Pasco residents and the New Jersey plaintiffs speak from what they see, or fear, next door, and the plaintiffs want damages. Neither side has yet seen a Florida utility&rsquo;s large-load rates in effect.</p>
+    <p><b>What it means for you:</b> the PSC rate plans are the hard evidence. Until they are public and approved, the bill question in Pasco has no answer.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following data centers in Pasco?</b></p>
+    <label><input type="radio" name="fb-pasco" value="psc-rates"> If the PSC rules on the Oct.&nbsp;1 large-load rate plans, showing whether households or data centers pay for new grid costs</label>
+    <label><input type="radio" name="fb-pasco" value="named-developer"> If a named developer, land deal or tax break for a Pasco data center surfaces before the moratorium ends</label>
+    <label><input type="radio" name="fb-pasco" value="commission-vote"> If Pasco commissioners vote to extend the moratorium or adopt zoning rules from the FSU study</label>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.wmnf.org/data-centers-in-pasco-county/">WMNF</a> &middot;
+    <a href="https://www.aol.com/articles/debate-grows-over-florida-data-232229000.html">WFLA (via AOL)</a> &middot;
+    <a href="https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/">Ars Technica</a> &middot;
+    <a href="https://www.floridatrend.com/articles/2026/03/18/data-center-compromise/">Florida Trend</a> &middot;
+    <a href="https://www.flsenate.gov/Session/Bill/2026/484">Florida Senate, SB&nbsp;484</a>
+  </p>
+</article>
+
+<h2 class="section" id="also-today">Also today</h2>
+<p class="secnote">Shorter items that cleared the bar. No per-item questions; one question on the whole tier follows the last item.</p>
+
+<article id="encryption">
+  <h3>Britain&rsquo;s cyber agency says the AI labs&rsquo; encryption discovery is &ldquo;new&rdquo; and &ldquo;valid&rdquo; but not an immediate threat; the FT says OpenAI and Anthropic disclosures set off the U.S. warning, and DoorDash says hackers used AI tools to reach user data</h3>
+  <div class="meta"><span class="chip">Core &mdash; AI &amp; tech industry</span> <span class="chip">AI and financial services</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 4 newsrooms (The Register, BBC, CBC, FT headline).</p>
+  <p>&ldquo;There has been a discovery, and that discovery is new, and that discovery is valid,&rdquo; said Ollie Whitehouse, chief technology officer of Britain&rsquo;s National Cyber Security Centre. He would not say which algorithms are affected, and he said the agency&rsquo;s 2031 migration deadline still stands; about 70% of U.K. web traffic is already post-quantum protected (<a href="https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346">The Register</a>). The FT reports the U.S. warning was triggered by OpenAI and Anthropic disclosures (<a href="https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39">FT</a>, headline only; paywalled). Bitcoin is down more than 14% since Thursday morning (<a href="https://www.bbc.co.uk/news/articles/cw5y12262y5no">BBC</a>). Separately, DoorDash told customers that &ldquo;unauthorized actors used AI tools&rdquo; to get user information between Oct.&nbsp;22 and Nov.&nbsp;25; it says no ID, bank or card data was taken (<a href="https://www.cbc.ca/news/canada/doordash-cyberattack-personal-info-accessed-9.7447175">CBC</a>). For your clients, the British view lowers the panic, but the deadline arguments haven&rsquo;t moved.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> how urgent the move off today&rsquo;s encryption is.</p>
+    <p><b>Each side&rsquo;s vantage:</b> the NSA urged an &ldquo;immediate transition&rdquo; for national-security systems; Britain&rsquo;s NCSC, which has seen the same discovery, says there is no immediate threat and keeps its 2031 deadline, in line with the joint CISA and White House statement (<a href="https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346">The Register</a>). The NSA protects classified systems against adversaries who may store data now and decrypt it later, so it plans for the worst case. The NCSC is speaking to the whole British economy. Neither has said which algorithms are affected.</p>
+    <p><b>What it means for you:</b> for banks and payment clients, the governing dates are still the 2030&ndash;2031 deadlines unless a regulator moves them.</p>
+  </div>
+</article>
+
+<article id="aitask">
+  <h3>The White House AI task force gives six frontier labs until Dec.&nbsp;31 to set up internal safety teams and hire outside auditors, with compliance committees due Jan.&nbsp;31</h3>
+  <div class="meta"><span class="chip">Core &mdash; AI &amp; tech industry</span> <span class="chip">Core &mdash; US politics &amp; policy</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 2 newsrooms (Semafor, BBC).</p>
+  <p>At a meeting led by Director of National Intelligence Jay Clayton, SpaceX, Google, Meta, Nvidia, OpenAI and Anthropic agreed to firm dates for the voluntary White House accord. Internal safety teams and outside auditors are due by Dec.&nbsp;31; independent compliance committees and standards for internal controls by the end of January. The accord still has no penalties, and the &ldquo;critical areas&rdquo; the controls will cover are not fully defined (<a href="https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs">Semafor</a>; <a href="https://www.bbc.co.uk/news/articles/cw5y12262y5no">BBC</a>). Outside AI safety auditing is a new line of work, and consulting firms are obvious bidders.</p>
+</article>
+
+<article id="bank-ssn">
+  <h3>Researchers say at least eight U.S. banks sent account applicants&rsquo; data to tech companies, including Social Security numbers sent to X by First Citizens&rsquo; CIT Bank; only one bank fixed it after being told</h3>
+  <div class="meta"><span class="chip">Core &mdash; US financials</span> <span class="chip">AI and financial services</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts: 1 newsroom (TechCrunch, which repeated part of the test itself).</p>
+  <p>Melurna researchers Sam Jadali and Subham Chatterjee found tracking code on online account applications that sent applicants&rsquo; email addresses, phone numbers, Social Security numbers and sometimes driver&rsquo;s license numbers to outside companies, even when the form was never submitted. Northwest Bank sent data to Reddit and has paused the campaign. TechCrunch confirmed that CIT Bank&rsquo;s form sent a hashed dummy SSN to X; First Citizens did not reply. The FTC has long warned that hashing does not make data anonymous (<a href="https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/">TechCrunch</a>). This is an underreported item: no regulator has commented yet, and the other six banks were not named.</p>
+</article>
+
+<article id="funding">
+  <h3>A week before the Dec.&nbsp;11 shutdown deadline, Thune wants to attach the defense and farm bills to the funding deal; Iran, defense money and hemp are still open, and Florida stores selling hemp drinks are waiting on the result</h3>
+  <div class="meta"><span class="chip">Core &mdash; US debt &amp; fiscal</span> <span class="chip">Florida / Tampa Bay</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 3 newsrooms (Semafor, Washington Examiner, WUSF).</p>
+  <p>Senate Majority Leader John Thune says he hopes to have spending text this weekend and wants to add the annual defense authorization and a farm bill to a measure funding the government into spring (<a href="https://www.semafor.com/article/12/03/2026/congress-contemplates-a-year-end-megabill">Semafor</a>). House leaders and appropriators worry the extra pieces could sink it (<a href="https://www.washingtonexaminer.com/news/senate/4822444/congress-megabill-government-funding-ndaa-farm-bill-shutdown-deadline/">Washington Examiner</a>). Under the new federal hemp limit of 0.4&nbsp;milligrams of THC per container, a typical 5-milligram hemp drink would be illegal. Florida House Speaker Sam Garrison says the state will respond &ldquo;once we know what the lay of the land is on the 12th&rdquo; (<a href="https://www.wusf.org/politics-issues/2026-12-03/retailers-and-florida-lawmakers-are-watching-congress-as-hemp-drink-restrictions-near">WUSF</a>).</p>
+</article>
+
+<article id="dei">
+  <h3>Florida&rsquo;s local-government DEI ban takes effect Jan.&nbsp;1: St.&nbsp;Petersburg moves to scrap its minority- and women-owned business program, and Dunedin&rsquo;s lawyer says even its Scottish heritage could draw a lawsuit</h3>
+  <div class="meta"><span class="chip">Florida / Tampa Bay</span> <span class="chip">Broader domestic institutions</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 3 newsrooms (WUSF, Bay News&nbsp;9, Florida Politics).</p>
+  <p>SB&nbsp;1134 bars cities and counties from funding or promoting programs designed around race, sex, ethnicity or similar traits. Residents can sue, and officials who break it commit misfeasance in office. St.&nbsp;Petersburg&rsquo;s council advanced an ordinance on Thursday ending its MWBE program and advisory committee; a public hearing and final vote are set for Dec.&nbsp;10 (<a href="https://baynews9.com/fl/tampa/news/2026/12/03/st--pete-discusses-changes-to-dei-business-program-to-comply-with-state-law">Bay News&nbsp;9</a>; <a href="https://floridapolitics.com/archives/835313-st-petersburg-set-to-dismantle-business-equity-program-ahead-of-state-dei-ban/">Florida Politics</a>). Dunedin&rsquo;s city attorney thinks the city can keep its Scottish name, flag and Highland Games, but &ldquo;I can never stop somebody from suing the city&rdquo; (<a href="https://www.wusf.org/politics-issues/2026-12-04/dunedin-scottish-roots-run-into-florida-dei-law">WUSF</a>).</p>
+</article>
+
+<article id="measles">
+  <h3>The CDC director lays out a five-point plan to win back measles elimination and warns it may take years, as Florida&rsquo;s count reaches 149 cases this year after eight in 2025</h3>
+  <div class="meta"><span class="chip">Science &amp; public health</span> <span class="chip">Florida / Tampa Bay</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 3 newsrooms (Reuters via Investing.com, The Hill, WUSF).</p>
+  <p>Erica Schwartz&rsquo;s plan covers wastewater surveillance, outreach through trusted local leaders, a stronger outbreak workforce, MMR vaccination and work with other countries on imported cases. The full strategy is due by early January, and she said regaining elimination status in 2027 or 2028 is unlikely (<a href="https://www.investing.com/news/world-news/cdc-head-outlines-fivepoint-plan-to-restore-us-measles-elimination-status-5062899">Reuters</a>; <a href="https://thehill.com/newsletters/healthcare/6258628-cdc-director-measles-plan/">The Hill</a>). Florida had 149 CDC-reported cases as of Nov.&nbsp;16, including Duval and St.&nbsp;Johns counties, and a Jacksonville specialist urges adults with fewer than two MMR doses to get caught up (<a href="https://www.wusf.org/health-news-florida/2026-12-03/as-measles-spreads-across-florida-are-you-protected">WUSF</a>).</p>
+</article>
+
+<article id="kuwait">
+  <h3>Soldiers&rsquo; sworn statements contradict the Army&rsquo;s still-secret review of the March&nbsp;1 Iranian drone strike that killed six at a Kuwaiti port, the AP reports, as Iran says Hormuz stays shut until its seven conditions are met</h3>
+  <div class="meta"><span class="chip">Geopolitics</span> <span class="chip">Broader domestic institutions</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 2 newsrooms (CNBC reporting the AP account, Al Jazeera).</p>
+  <p>Survivors told the AP the port was &ldquo;poorly fortified&rdquo; and leaders &ldquo;did not take Iranian threats seriously enough.&rdquo; They also describe a disorganized medical response, where the Army says it made &ldquo;every effort&rdquo; and the evacuation worked. The review has not been published more than nine months later (<a href="https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html">CNBC</a>). In the war&rsquo;s tenth month, Iran&rsquo;s Mohsen Rezaei says the Strait of Hormuz &ldquo;will remain closed until Iran&rsquo;s seven conditions are fully met,&rdquo; while Trump calls the U.S. blockade &ldquo;the best blockade in naval history&rdquo; (<a href="https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next">Al Jazeera</a>). It matters for the Iran limits being bargained over in the Dec.&nbsp;11 funding deal.</p>
+</article>
+
+<article id="msbuyout">
+  <h3>Microsoft&rsquo;s exit offer to about 60,000 employees, more than a quarter of its workforce, closes for U.S. staff on Dec.&nbsp;9, and other companies are watching to see how many take it</h3>
+  <div class="meta"><span class="chip">Core &mdash; AI &amp; tech industry</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts: 1 newsroom (CNBC).</p>
+  <p>The offer, which pays standard severance to staff who choose to leave, aims to move money and people toward AI. Microsoft expects fewer than 5% to accept. Gartner calls it &ldquo;continuous rebalancing,&rdquo; and HR adviser Josh Bersin says 80% to 90% of the companies he talks to are asking how to cut or reshape headcount as they spend more on AI (<a href="https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html">CNBC</a>). That is the restructuring conversation your clients are having.</p>
+</article>
+
+<article id="house260">
+  <h3>Democrat Jake Johnson wins Minnesota&rsquo;s 1st District after a recount, giving Democrats 260 House seats, the largest majority for either party this century</h3>
+  <div class="meta"><span class="chip">Elections and electoral process</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 4 newsrooms (NBC News, Politico, CBS News, NYT headline).</p>
+  <p>Johnson held a 324-vote lead in a district Trump won by about 12 points. NBC counts him as one of 48 Democrats who flipped Republican seats; CBS counts 49 flips (<a href="https://www.cbsnews.com/news/jake-johnson-democrat-first-congressional-district/">CBS News</a>). The majority is the party&rsquo;s largest since 1992 (<a href="https://www.nbcnews.com/politics/2026-election/democrat-wins-house-recount-minnesota-pushing-partys-majority-260-seat-rcna612407">NBC News</a>; <a href="https://www.politico.com/news/2026/12/03/minnesotas-jake-johnson-becomes-the-260th-house-democrat-after-recount-confirms-his-victory-01192813">Politico</a>). The NYT reports that Trump&rsquo;s super PAC spent nearly all its cash, $471&nbsp;million, on midterm losses (<a href="https://www.nytimes.com/2026/12/03/us/politics/trump-maga-inc-midterm-elections-republican-party.html">NYT</a>, headline only; paywalled). That majority is what makes the January oversight triggers in this issue real.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> a count difference over how many seats Democrats flipped.</p>
+    <p><b>Each side&rsquo;s vantage:</b> NBC News counts Johnson as one of 48 flips; CBS News counts 49. Both work from certified results, but they may treat redrawn or open seats differently, and neither explains its method in the pieces we read.</p>
+    <p><b>What it means for you:</b> nothing practical; the 260-seat total, which both accept, is the figure that matters for January.</p>
+  </div>
+</article>
+
+<p><b>On the items below the line.</b></p>
+<div class="fb" id="also-tier-fb">
+  <p>Which of these should become a lead, and on what development?</p>
+  <label><input type="radio" name="fb-below" value="bank-ssn-regulator"> The banks sending Social Security numbers, if a regulator acts or the other six banks are named</label>
+  <label><input type="radio" name="fb-below" value="hemp-text"> The Dec.&nbsp;11 funding bill, if the final text keeps the hemp limit that would empty Florida shelves</label>
+  <label><input type="radio" name="fb-below" value="stpete-dec10"> Florida&rsquo;s DEI law, if St.&nbsp;Petersburg&rsquo;s Dec.&nbsp;10 vote or a resident lawsuit tests it in Pinellas</label>
+</div>
+
+<footer>
+  <h2 class="section">About this edition</h2>
+  <p><b>Provenance.</b> 166 sources checked; 62 in the first sweep before any weighting category was consulted. Four leads and nine items below the line (13 stories). One lead carries over from earlier editions with a stated trigger: Nvidia (Huang&rsquo;s public sworn testimony and the committee leaders&rsquo; board-subpoena talk). The other three leads are new today. The encryption item below the line returns because Britain&rsquo;s cyber agency confirmed the discovery and the FT named the labs behind it. Wire stories were read through syndicating outlets, paywalled outlets as headlines only, and SEC and some news pages were reached through search copies where direct fetches were refused; each case is flagged in the story.</p>
+  <p><b>Feedback.</b> Open a labelled <code>brief-feedback</code> issue on <a href="https://github.com/historiocity/News-Agent-v2/issues/new?labels=brief-feedback">News-Agent-v2</a>.</p>
+  <p>Published as <code>issues/2026-12-04-v2.html</code>. Audit gate: <code>scripts/audit.py</code>. Daily method: <code>NEWSBOT_2.0.md</code>.</p>
+</footer>
+<details id="also-noted">
+  <summary>Also noted</summary>
+  <h2 class="section">Also noted</h2>
+  <ul class="noted-list">
+    <li>The November jobs report is due at 8:30&nbsp;a.m. ET. Economists expect about 86,000 jobs, and weekly jobless claims just fell to 181,000, the lowest since 1969 (<a href="https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html">CNBC</a>; <a href="https://www.pbs.org/newshour/economy/u-s-unemployment-claims-tumble-to-181000-lowest-since-1969-as-layoffs-remain-scarce">PBS NewsHour</a>). Missed: the print comes after this edition, and your Fed rule covers prints and decisions only.</li>
+    <li>Trump signed the BAAJA permitting overhaul at the Interior Department; the Senate passed tribal-consultation fixes that still need the House (<a href="https://floridaphoenix.com/2026/12/03/repub/trump-signs-measure-to-speed-federal-environmental-reviews/">Florida Phoenix</a>). Missed: the signing was expected and ran here yesterday.</li>
+    <li>The EPA denied two petitions to reconsider its January gas-turbine emission standards; challenges are due by Feb.&nbsp;2 (<a href="https://www.federalregister.gov/documents/2026/12/04/2026-24693/new-source-performance-standards-review-for-stationary-combustion-turbines-and-stationary-gas">Federal Register</a>). Missed: procedural, though it matters to gas-fired data-center power.</li>
+    <li>A fire at Russia&rsquo;s Sarov nuclear-weapons research center killed five staff; officials say radiation is normal (<a href="https://www.cbsnews.com/news/russia-sarov-nuclear-facility-fire-five-deaths/">CBS News</a>). Missed: no cause and no U.S. channel yet.</li>
+    <li>Trump issued 63 pardons and commutations, including several for Clean Air Act emissions tampering backed by a lobbyist (<a href="https://www.cbsnews.com/news/trump-to-announce-new-pardons/">CBS News</a>). Missed: no policy change beyond the individual cases.</li>
+    <li>Judge Tanya Chutkan blocked Trump&rsquo;s triumphal arch near Arlington, saying Congress never authorized it (<a href="https://www.cbsnews.com/news/judge-extends-block-trump-triumphal-arch-veterans-kennedy-family/">CBS News</a>). Missed: a second injunction on a project already halted.</li>
+    <li>The CFTC proposed rules on prediction markets&rsquo; incentive programs and marketing (<a href="https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html">CNBC</a>). Missed: a watch item under your Nov.&nbsp;17 rule; a proposal, not enforcement.</li>
+    <li>John Bolton is sentenced today; prosecutors want five years, his lawyer probation (<a href="https://www.cbsnews.com/news/john-bolton-sentencing-classified-info-book-trump-critic/">CBS News</a>). Missed: the sentence comes after this edition.</li>
+    <li>St.&nbsp;Petersburg expects to lose about $33&nbsp;million in property tax next year under Amendment&nbsp;3, and St.&nbsp;Pete Beach will stop funding the Suncoast Beach Trolley (<a href="https://floridaphoenix.com/2026/12/03/local-governments-start-prioritizing-services-as-they-prep-for-amendment-3/">Florida Phoenix</a>). Missed: ran as a lead yesterday, with no new decision since.</li>
+    <li>Lawmakers say Trump&rsquo;s November order telling federal contractors to check with the White House before answering Congress breaks laws protecting inquiries (<a href="https://reason.com/2026/12/03/trump-says-contractors-should-check-with-him-before-answering-congressional-inquiries/">Reason</a>). Missed: no test case until the new Congress sends a request.</li>
+    <li>Tampa General plans new campuses in Charlotte and Citrus counties, including a 25,000-square-foot facility in Babcock Ranch, and statewide virtual care (<a href="https://www.wusf.org/health-news-florida/2026-12-04/tampa-general-plans-new-campuses-charlotte-citrus-statewide-virtual-care">WUSF</a>). Missed: construction starts next year, outside Pasco.</li>
+    <li>Five House members&rsquo; deadline for the Defense Intelligence Agency to respond on six withheld UAP reports is today; it calls for a response, not necessarily a release (<a href="https://nypost.com/2026/11/28/us-news/congress-demands-pentagon-stop-stonewalling-on-release-of-ufo-files-including-mysterious-flying-triangles/">New York Post</a>). Missed: nothing has been filed or released yet.</li>
+  </ul>
+</details>
+
+</div>
+</body>
+</html>

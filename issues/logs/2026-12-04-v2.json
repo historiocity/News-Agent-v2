@@ -1,0 +1,861 @@
+{
+ "date": "2026-12-04",
+ "edition": "2026-12-04-v2",
+ "filename": "issues/2026-12-04-v2.html",
+ "generated_at_et": "2026-12-04 ~08:00 ET",
+ "outside_watchlist_first": true,
+ "outside_watchlist_first_note": "61 reachable RSS/front feeds (67 unique feed URLs, duplicates counted once; 6 refused) plus X US trends were swept in /workspace/v2-1204 before any weighting category in config.md was consulted for topic choice. NEWSBOT_2.0.md, config.md and audit.py were read first for rules only; earlier v2 issues were checked afterwards only for carry-overs and triggers.",
+ "independence_note": "Worked only in /workspace/v2-1204 (copied this bot's own fetch/parse scripts from /workspace/v2-1203). Did not open any other bot's working files (another edition's folder exists on the box and was not read). No comparison edition opened.",
+ "broad_sweeps": [
+  "abc feed (https://abcnews.go.com/abcnews/topstories)",
+  "abcau feed (https://www.abc.net.au/news/feed/51120/rss.xml)",
+  "aljaz feed (https://www.aljazeera.com/xml/rss/all.xml)",
+  "americanbanker feed (https://www.americanbanker.com/feed)",
+  "arstech feed (https://feeds.arstechnica.com/arstechnica/index)",
+  "axios feed (https://api.axios.com/feed/)",
+  "bankingdive feed (https://www.bankingdive.com/feeds/news/)",
+  "baynews9 feed (https://baynews9.com/services/contentfeed.fl%7Ctampa%7Cnews.landing.rss)",
+  "bbc feed (https://feeds.bbci.co.uk/news/rss.xml)",
+  "bbcbiz feed (https://feeds.bbci.co.uk/news/business/rss.xml)",
+  "bbcus feed (https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml)",
+  "bbcworld feed (https://feeds.bbci.co.uk/news/world/rss.xml)",
+  "breakingdefense feed (https://breakingdefense.com/feed/)",
+  "breitbart feed (https://feeds.feedburner.com/breitbart)",
+  "cbc feed (https://www.cbc.ca/webfeed/rss/rss-topstories)",
+  "cbs feed (https://www.cbsnews.com/latest/rss/main)",
+  "cnbc feed (https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114)",
+  "cnbcfin feed (https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664)",
+  "cnbctech feed (https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910)",
+  "dailywire feed (https://www.dailywire.com/feeds/rss.xml)",
+  "defenseone feed (https://www.defenseone.com/rss/all/)",
+  "dw feed (https://rss.dw.com/rdf/rss-en-all)",
+  "elpais feed (https://feeds.elpais.com/mrss-s/pages/ep/site/english.elpais.com/portada)",
+  "examiner feed (https://www.washingtonexaminer.com/feed/)",
+  "fedreg feed (https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bpublication_date%5D%5Bgte%5D=2026-11-27)",
+  "fox13 feed (https://www.fox13news.com/rss/category/news)",
+  "foxlatest feed (https://moxie.foxnews.com/google-publisher/latest.xml)",
+  "foxpol feed (https://moxie.foxnews.com/google-publisher/politics.xml)",
+  "france24 feed (https://www.france24.com/en/rss)",
+  "ft feed (https://www.ft.com/rss/home)",
+  "haaretz feed (https://www.haaretz.com/srv/haaretz-latest-headlines)",
+  "hill feed (https://thehill.com/feed/)",
+  "japantimes feed (https://www.japantimes.co.jp/feed/)",
+  "kyiv feed (https://kyivindependent.com/news-archive/rss/)",
+  "lemonde feed (https://www.lemonde.fr/en/rss/une.xml)",
+  "marketwatch feed (https://feeds.content.dowjones.io/public/rss/mw_topstories)",
+  "nbc feed (https://feeds.nbcnews.com/nbcnews/public/news)",
+  "nhk feed (https://www3.nhk.or.jp/rj/podcast/rss/english.xml)",
+  "nikkei feed (https://asia.nikkei.com/rss/feed/nar)",
+  "nypost feed (https://nypost.com/feed/)",
+  "nyt feed (https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml)",
+  "oilprice feed (https://oilprice.com/rss/main)",
+  "pbs feed (https://www.pbs.org/newshour/feeds/rss/headlines)",
+  "politico feed (https://rss.politico.com/politics-news.xml)",
+  "propublica feed (https://www.propublica.org/feeds/propublica/main)",
+  "reason feed (https://reason.com/feed/)",
+  "scmp feed (https://www.scmp.com/rss/91/feed)",
+  "scotusblog feed (https://www.scotusblog.com/feed/)",
+  "semafor feed (https://www.semafor.com/rss.xml)",
+  "spacenews feed (https://spacenews.com/feed/)",
+  "statnews feed (https://www.statnews.com/feed/)",
+  "tbt feed (https://www.tampabay.com/arc/outboundfeeds/rss/?outputType=xml)",
+  "techcrunch feed (https://techcrunch.com/feed/)",
+  "theregister feed (https://www.theregister.com/headlines.atom)",
+  "timesofisrael feed (https://www.timesofisrael.com/feed/)",
+  "utilitydive feed (https://www.utilitydive.com/feeds/news/)",
+  "verge feed (https://www.theverge.com/rss/index.xml)",
+  "wfla feed (https://www.wfla.com/feed/)",
+  "wusf feed (https://www.wusf.org/news.rss)",
+  "fphx feed (https://floridaphoenix.com/feed/)",
+  "suncoast feed (https://www.suncoastnews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc)",
+  "X US trends (get_trends_by_woeid 23424977)"
+ ],
+ "sources_swept_before_categories": [
+  "abc feed (https://abcnews.go.com/abcnews/topstories)",
+  "abcau feed (https://www.abc.net.au/news/feed/51120/rss.xml)",
+  "aljaz feed (https://www.aljazeera.com/xml/rss/all.xml)",
+  "americanbanker feed (https://www.americanbanker.com/feed)",
+  "arstech feed (https://feeds.arstechnica.com/arstechnica/index)",
+  "axios feed (https://api.axios.com/feed/)",
+  "bankingdive feed (https://www.bankingdive.com/feeds/news/)",
+  "baynews9 feed (https://baynews9.com/services/contentfeed.fl%7Ctampa%7Cnews.landing.rss)",
+  "bbc feed (https://feeds.bbci.co.uk/news/rss.xml)",
+  "bbcbiz feed (https://feeds.bbci.co.uk/news/business/rss.xml)",
+  "bbcus feed (https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml)",
+  "bbcworld feed (https://feeds.bbci.co.uk/news/world/rss.xml)",
+  "breakingdefense feed (https://breakingdefense.com/feed/)",
+  "breitbart feed (https://feeds.feedburner.com/breitbart)",
+  "cbc feed (https://www.cbc.ca/webfeed/rss/rss-topstories)",
+  "cbs feed (https://www.cbsnews.com/latest/rss/main)",
+  "cnbc feed (https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114)",
+  "cnbcfin feed (https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664)",
+  "cnbctech feed (https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910)",
+  "dailywire feed (https://www.dailywire.com/feeds/rss.xml)",
+  "defenseone feed (https://www.defenseone.com/rss/all/)",
+  "dw feed (https://rss.dw.com/rdf/rss-en-all)",
+  "elpais feed (https://feeds.elpais.com/mrss-s/pages/ep/site/english.elpais.com/portada)",
+  "examiner feed (https://www.washingtonexaminer.com/feed/)",
+  "fedreg feed (https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bpublication_date%5D%5Bgte%5D=2026-11-27)",
+  "fox13 feed (https://www.fox13news.com/rss/category/news)",
+  "foxlatest feed (https://moxie.foxnews.com/google-publisher/latest.xml)",
+  "foxpol feed (https://moxie.foxnews.com/google-publisher/politics.xml)",
+  "france24 feed (https://www.france24.com/en/rss)",
+  "ft feed (https://www.ft.com/rss/home)",
+  "haaretz feed (https://www.haaretz.com/srv/haaretz-latest-headlines)",
+  "hill feed (https://thehill.com/feed/)",
+  "japantimes feed (https://www.japantimes.co.jp/feed/)",
+  "kyiv feed (https://kyivindependent.com/news-archive/rss/)",
+  "lemonde feed (https://www.lemonde.fr/en/rss/une.xml)",
+  "marketwatch feed (https://feeds.content.dowjones.io/public/rss/mw_topstories)",
+  "nbc feed (https://feeds.nbcnews.com/nbcnews/public/news)",
+  "nhk feed (https://www3.nhk.or.jp/rj/podcast/rss/english.xml)",
+  "nikkei feed (https://asia.nikkei.com/rss/feed/nar)",
+  "nypost feed (https://nypost.com/feed/)",
+  "nyt feed (https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml)",
+  "oilprice feed (https://oilprice.com/rss/main)",
+  "pbs feed (https://www.pbs.org/newshour/feeds/rss/headlines)",
+  "politico feed (https://rss.politico.com/politics-news.xml)",
+  "propublica feed (https://www.propublica.org/feeds/propublica/main)",
+  "reason feed (https://reason.com/feed/)",
+  "scmp feed (https://www.scmp.com/rss/91/feed)",
+  "scotusblog feed (https://www.scotusblog.com/feed/)",
+  "semafor feed (https://www.semafor.com/rss.xml)",
+  "spacenews feed (https://spacenews.com/feed/)",
+  "statnews feed (https://www.statnews.com/feed/)",
+  "tbt feed (https://www.tampabay.com/arc/outboundfeeds/rss/?outputType=xml)",
+  "techcrunch feed (https://techcrunch.com/feed/)",
+  "theregister feed (https://www.theregister.com/headlines.atom)",
+  "timesofisrael feed (https://www.timesofisrael.com/feed/)",
+  "utilitydive feed (https://www.utilitydive.com/feeds/news/)",
+  "verge feed (https://www.theverge.com/rss/index.xml)",
+  "wfla feed (https://www.wfla.com/feed/)",
+  "wusf feed (https://www.wusf.org/news.rss)",
+  "fphx feed (https://floridaphoenix.com/feed/)",
+  "suncoast feed (https://www.suncoastnews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc)",
+  "X US trends (get_trends_by_woeid 23424977)"
+ ],
+ "later_sweeps": [
+  "https://abcnews.com/Health/trump-administration-announce-school-meals-guidelines-definition-ultra/story?id=138596434",
+  "https://abcnews.com/Politics/trump-easily-change-mind-jensen-huang/story?id=138650085",
+  "https://abcnews.com/US/artex-ai-powered-hacking-tool-threat/story?id=138653403",
+  "https://abcnews.com/US/former-trump-adviser-john-bolton-sentenced-handling-classified/story?id=138644253",
+  "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
+  "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+  "https://baynews9.com/fl/tampa/news/2026/12/03/st--pete-discusses-changes-to-dei-business-program-to-comply-with-state-law",
+  "https://ceofrontier.com/articles/jpmorgan-s-cembalest-questions-how-much-ai-demand-is-real",
+  "https://floridaphoenix.com/2026/12/03/local-governments-start-prioritizing-services-as-they-prep-for-amendment-3/",
+  "https://floridaphoenix.com/2026/12/03/repub/trump-signs-measure-to-speed-federal-environmental-reviews/",
+  "https://kyivindependent.com/breaking-5-dead-after-serious-incident-at-russian-nuclear-research-facility/",
+  "https://news.bloomberglaw.com/artificial-intelligence/a-3-1-billion-ai-chip-loan-stalls-despite-nvidia-backstop-1",
+  "https://nypost.com/2026/12/04/world-news/russia-nuclear-research-center-emergency-kills-five-in-sarov/",
+  "https://reason.com/2026/12/03/california-joins-kalshi-lawsuit-to-protect-its-tax-paying-gambling-industry/",
+  "https://reason.com/2026/12/03/congress-permitting-bill-adds-to-a-general-rollback-of-federal-housing-regulations/",
+  "https://reason.com/2026/12/03/trump-says-contractors-should-check-with-him-before-answering-congressional-inquiries/",
+  "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+  "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+  "https://www.abc.net.au/news/2026-12-04/emergency-incident-at-russian-nuclear-research-centre-in-sarov/107464422",
+  "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss",
+  "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next?traffic_source=rss",
+  "https://www.aljazeera.com/opinions/2026/12/4/iraqs-prime-minister-has-authority-but-he-is-still-searching-for-control?traffic_source=rss",
+  "https://www.aol.com/articles/debate-grows-over-florida-data-232229000.html",
+  "https://www.aol.com/articles/openai-trails-internal-fourth-quarter-053947000.html",
+  "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+  "https://www.breitbart.com/politics/2026/12/03/19-of-23-senators-who-questioned-huang-have-received-money-from-anthropic/",
+  "https://www.breitbart.com/politics/2026/12/03/trump-rips-washington-post-over-false-report-about-replacing-hegseth/",
+  "https://www.cbc.ca/news/canada/doordash-cyberattack-personal-info-accessed-9.7447175?cmp=rss",
+  "https://www.cbc.ca/news/world/russia-nuclear-accident-workers-killed-9.7447695?cmp=rss",
+  "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
+  "https://www.cbsnews.com/news/john-bolton-sentencing-classified-info-book-trump-critic/",
+  "https://www.cbsnews.com/news/judge-extends-block-trump-triumphal-arch-veterans-kennedy-family/",
+  "https://www.cbsnews.com/news/russia-sarov-nuclear-facility-fire-five-deaths/",
+  "https://www.cbsnews.com/news/trump-to-announce-new-pardons/",
+  "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
+  "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+  "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html",
+  "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+  "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
+  "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+  "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
+  "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html",
+  "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+  "https://www.dailywire.com/news/doordash-says-hackers-used-ai-heres-what-they-were-after",
+  "https://www.dw.com/en/explosion-at-russian-nuclear-research-center-kills-5-employees/a-80138476?maca=en-rss-en-all-1573-rdf",
+  "https://www.federalregister.gov/api/v1/documents/2026-24693.json",
+  "https://www.federalregister.gov/documents/2026/12/04/2026-24677/notice-of-the-rescission-of-guidance-documents",
+  "https://www.federalregister.gov/documents/2026/12/04/2026-24680/supplement-to-commission-guidance-regarding-proxy-voting-responsibilities-of-investment-advisers",
+  "https://www.federalregister.gov/documents/2026/12/04/2026-24693/new-source-performance-standards-review-for-stationary-combustion-turbines-and-stationary-gas",
+  "https://www.federalregister.gov/documents/2026/12/04/2026-24698/ap1000-design-certification-renewal-withdrawal",
+  "https://www.floridatrend.com/articles/2026/03/18/data-center-compromise/",
+  "https://www.flsenate.gov/Session/Bill/2026/484",
+  "https://www.foxnews.com/health/dietary-supplement-unexpected-brain-health-benefit-new-research-suggests",
+  "https://www.foxnews.com/politics/gop-senator-reveals-tech-giants-behind-the-scenes-lobbying-effort-before-huang-hearing-i-did-not-cooperate",
+  "https://www.foxnews.com/politics/judge-blocks-trumps-massive-triumphal-arch-says-project-likely-violates-federal-law",
+  "https://www.japantimes.co.jp/news/2026/12/04/world/russia-nuclear-arms-facility-incident/",
+  "https://www.nbcnews.com/news/us-news/takeaways-jensen-huang-hearing-november-jobs-report-morning-rundown-rcna612767",
+  "https://www.nbcnews.com/politics/2026-election/democrat-wins-house-recount-minnesota-pushing-partys-majority-260-seat-rcna612407",
+  "https://www.nbcnews.com/world/russia/russian-nuclear-research-center-sarov-nizhny-novgorod-emergency-fire-rcna612771",
+  "https://www.pbs.org/newshour/politics/watch-trump-signs-energy-and-infrastructure-permitting-reform-bill-at-interior-department",
+  "https://www.scmp.com/news/world/russia-central-asia/article/3376893/5-dead-after-fire-russian-nuclear-research-centre",
+  "https://www.semafor.com/article/12/03/2026/congress-contemplates-a-year-end-megabill",
+  "https://www.semafor.com/article/12/03/2026/nvidia-director-urged-huang-to-resign",
+  "https://www.semafor.com/article/12/03/2026/senate-looking-at-subpoenas-for-nvidia-board-members",
+  "https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs",
+  "https://www.semafor.com/article/12/04/2026/openai-revenue-concerns-drive-market-selloff",
+  "https://www.statnews.com/2026/12/04/omb-uniform-guidance-science-advocates-lobby-against-political-control/?utm_campaign=rss",
+  "https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/?utm_campaign=rss",
+  "https://www.statnews.com/2026/12/04/school-lunch-rules-upf-definition-analysis-new-regulations-impact/?utm_campaign=rss",
+  "https://www.tampabay.com/news/florida-politics/2026/12/03/brandes-amendment-3-property-taxes-desantis-revenue/",
+  "https://www.tampabay.com/viewpoints/2026/12/04/forever-chemicals-pfas-florida-waterways/",
+  "https://www.tampabay.com/viewpoints/2026/12/04/offshore-wind-buybacks-reveal-larger-permitting-problem-column/",
+  "https://www.theregister.com/paas-and-iaas/2026/12/04/partner-content-partner-content-aws-european-sovereign-cloud-architecture-assurance-and-compliance/5312386",
+  "https://www.theregister.com/public-sector/2026/12/04/nhs-england-faces-tax-bill-over-ir35-failings-involving-4500-contractors/5314351",
+  "https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115",
+  "https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346",
+  "https://www.washingtonexaminer.com/news/senate/4822444/congress-megabill-government-funding-ndaa-farm-bill-shutdown-deadline/",
+  "https://www.washingtonexaminer.com/policy/energy-and-environment/4822548/california-environmental-review-law-spotlight-trump-federal-permitting/",
+  "https://www.wmnf.org/data-centers-in-pasco-county/",
+  "https://www.wusf.org/environment/2026-12-04/gaps-found-water-quality-monitoring-nationwide-florida-researchers",
+  "https://www.wusf.org/health-news-florida/2026-12-03/as-measles-spreads-across-florida-are-you-protected",
+  "https://www.wusf.org/health-news-florida/2026-12-04/tampa-general-plans-new-campuses-charlotte-citrus-statewide-virtual-care",
+  "https://www.wusf.org/politics-issues/2026-12-03/retailers-and-florida-lawmakers-are-watching-congress-as-hemp-drink-restrictions-near",
+  "https://www.wusf.org/politics-issues/2026-12-04/dunedin-scottish-roots-run-into-florida-dei-law",
+  "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off (search copy; direct fetch 403)",
+  "https://www.marketwatch.com/story/fortune-500-companies-arent-driving-the-ai-boom-jpmorgan-warns-whos-actually-buying-is-a-red-flag-b9ff035d (search copy; 401)",
+  "https://www.itiger.com/news/2688896072 (Dow Jones syndication of the MarketWatch piece, search copy)",
+  "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5066493 (Reuters, search copy)",
+  "https://www.investing.com/news/stock-market-news/openai-falls-short-of-q4-revenue-targets-amid-gpt62-slowdown-wsj-5065995 (search copy)",
+  "https://www.securities.io/openais-brockman-sees-potential-2027-ipo-readiness-as-revenue-grows/ (search copy)",
+  "https://stockanalysis.com/news/nvidia-backed-zankore-chip-loan-stalls/ (search copy)",
+  "https://cryptobriefing.com/nvidia-backed-zankore-chip-loan-syndication-stalls/ (search copy)",
+  "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038691/djt20261201_8k.htm (search copy; direct fetch 403)",
+  "https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605 (search copy; 403)",
+  "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan (search copy; 429)",
+  "https://breitbart.news/19-of-23-senators-at-huang-hearing-received-anthropic-money/ (search result)",
+  "https://www.investing.com/news/world-news/cdc-head-outlines-fivepoint-plan-to-restore-us-measles-elimination-status-5062899 (Reuters, search copy)",
+  "https://www.washingtonpost.com/health/2026/12/03/cdc-director-says-us-may-need-years-regain-measles-elimination/ (search summary only)",
+  "https://floridapolitics.com/archives/835313-st-petersburg-set-to-dismantle-business-equity-program-ahead-of-state-dei-ban/ (search copy; 403)",
+  "https://www.wfla.com/news/pinellas-county/st-petersburg-votes-to-repeal-minority-and-women-business-program/amp/ (search result)",
+  "https://www.flsenate.gov/Session/Bill/2026/482 (search result)",
+  "https://law.fsu.edu/article/floridas-ai-policy-framework-what-became-law (search copy)"
+ ],
+ "access_denied": [
+  "guardianbiz feed (HTTP 403)",
+  "guardianus2 feed (HTTP 403)",
+  "guardianus feed (HTTP 403)",
+  "flpol feed (HTTP 403)",
+  "lawfare feed (HTTP 403)",
+  "npr feed (HTTP 403)",
+  "yahoofin feed (HTTP 404)",
+  "text.npr.org front (HTTP 403 today)",
+  "sec.gov direct fetch (403; filing read via search copy)",
+  "bls.gov direct fetch (403)"
+ ],
+ "candidate_list": [
+  {
+   "item": "OpenAI ~20% behind Q4 revenue target (WSJ); fundraising cut; neocloud selloff",
+   "decision": "keep-lead",
+   "reason": "New; moves AI-demand picture; AI debt/credit risk weighted up per Nov 17 settled preference; consulting relevance."
+  },
+  {
+   "item": "JPMorgan's Cembalest: VC-backed startups, not Fortune 500, drive AI token demand",
+   "decision": "keep-lead (merged into aimoney)",
+   "reason": "Direct read on enterprise AI demand that Accenture sells into; JPMorgan is a Core financial."
+  },
+  {
+   "item": "$3.1B Nvidia-backed Zankore loan stalls; banks tighten Asia data-center lending after Nov 19 chip rule",
+   "decision": "keep-lead (merged into aimoney)",
+   "reason": "Bank-level credit signal (Citi underwriter); underreported outside Bloomberg/Reuters."
+  },
+  {
+   "item": "Huang public Senate hearing: admits chips smuggled; board subpoenas weighed; Trump wavers; Warren referral",
+   "decision": "keep-lead (continuing)",
+   "reason": "New verifiable facts and institutional escalation; trigger stated."
+  },
+  {
+   "item": "19 of 23 senators took Anthropic-linked money (Breitbart/Kevin Bass)",
+   "decision": "keep (divergence in nvidia)",
+   "reason": "Credible-but-interested counter-narrative; FEC-checkable."
+  },
+  {
+   "item": "Nvidia lobbyists sought senators' questions in advance (Fox)",
+   "decision": "keep (in nvidia)",
+   "reason": "Behind-the-scenes influence."
+  },
+  {
+   "item": "Trump Media's $450M bitcoin-backed loans from Coinbase and Blockchain.com; liquidation range",
+   "decision": "keep-lead",
+   "reason": "Political money behind the scenes; primary 8-K; Florida corporation; moving with bitcoin."
+  },
+  {
+   "item": "Pasco data-center workshop during moratorium; FL lawmakers on data centers; NJ Microsoft noise suit",
+   "decision": "keep-lead",
+   "reason": "Reader's county; power bills; public reaction; SB 484 rate plans pending."
+  },
+  {
+   "item": "UK NCSC confirms encryption discovery valid; FT says OpenAI/Anthropic disclosures triggered warning",
+   "decision": "keep-also",
+   "reason": "New facts on a thread that led yesterday; does not clear lead bar today."
+  },
+  {
+   "item": "Bitcoin near $50k, 2-3 year low",
+   "decision": "cut (folded)",
+   "reason": "Price move for its own sake; used only as context in encryption and Trump Media items."
+  },
+  {
+   "item": "DoorDash AI-assisted breach; ARTEX hacking tool; Amazon honeypot 94-action AI intrusion",
+   "decision": "keep-also (DoorDash in encryption item)",
+   "reason": "AI-cyber context; ARTEX/Amazon research cut for space."
+  },
+  {
+   "item": "AI task force deadlines: auditors by Dec 31",
+   "decision": "keep-also",
+   "reason": "Concrete dated policy step; consulting relevance."
+  },
+  {
+   "item": "Banks sending SSNs to X/Reddit via trackers (TechCrunch)",
+   "decision": "keep-also",
+   "reason": "Underreported; financial-services privacy risk."
+  },
+  {
+   "item": "Dec 11 funding megabill; hemp drink limit and Florida retailers",
+   "decision": "keep-also",
+   "reason": "Dated deadline; Florida channel."
+  },
+  {
+   "item": "Florida SB 1134 DEI ban: St. Pete MWBE repeal, Dunedin heritage, Tampa cultural funding",
+   "decision": "keep-also",
+   "reason": "Local, dated Dec 10 vote, Jan 1 effective."
+  },
+  {
+   "item": "CDC five-point measles plan; Florida 149 cases",
+   "decision": "keep-also",
+   "reason": "Public health with Florida numbers."
+  },
+  {
+   "item": "AP: soldiers dispute Army review of Kuwait drone strike; Hormuz still shut",
+   "decision": "keep-also",
+   "reason": "US channel (troops, Iran limits in funding deal)."
+  },
+  {
+   "item": "Microsoft 60,000-person buyout deadline Dec 9",
+   "decision": "keep-also",
+   "reason": "AI workforce restructuring relevant to consulting."
+  },
+  {
+   "item": "Democrats 260 House seats; Trump super PAC spent $471M",
+   "decision": "keep-also",
+   "reason": "Sets up January oversight; elections category."
+  },
+  {
+   "item": "November jobs report (8:30 a.m.)",
+   "decision": "cut (Also noted)",
+   "reason": "Not released at publication; Fed rule: prints and decisions only."
+  },
+  {
+   "item": "Jobless claims 181k, lowest since 1969",
+   "decision": "cut (Also noted)",
+   "reason": "Folded into jobs-report pointer."
+  },
+  {
+   "item": "BAAJA permitting law signed; Senate tribal fix",
+   "decision": "cut (Also noted)",
+   "reason": "Expected; ran yesterday."
+  },
+  {
+   "item": "EPA denies petitions on gas-turbine NSPS (Federal Register)",
+   "decision": "cut (Also noted)",
+   "reason": "Procedural."
+  },
+  {
+   "item": "Sarov nuclear center fire kills 5",
+   "decision": "cut (Also noted)",
+   "reason": "No US channel; trending on X."
+  },
+  {
+   "item": "Trump 63 pardons incl. Clean Air Act tampering",
+   "decision": "cut (Also noted)",
+   "reason": "Individual cases."
+  },
+  {
+   "item": "Judge Chutkan blocks triumphal arch",
+   "decision": "cut (Also noted)",
+   "reason": "Second injunction; project already halted."
+  },
+  {
+   "item": "CFTC proposes prediction-market marketing/incentive rules; California joins Kalshi suit",
+   "decision": "cut (Also noted)",
+   "reason": "Watch item per Nov 17 settled preference; proposal not enforcement."
+  },
+  {
+   "item": "Bolton sentencing today",
+   "decision": "cut (Also noted)",
+   "reason": "Outcome after publication."
+  },
+  {
+   "item": "Amendment 3: St. Pete $33M loss; Brandes interview",
+   "decision": "cut (Also noted)",
+   "reason": "Ran as lead yesterday; no new decision."
+  },
+  {
+   "item": "Contractors-must-check-with-White-House EO challenged by lawmakers",
+   "decision": "cut (Also noted)",
+   "reason": "No test case yet."
+  },
+  {
+   "item": "Tampa General campuses in Charlotte/Citrus",
+   "decision": "cut (Also noted)",
+   "reason": "Outside Pasco; construction next year."
+  },
+  {
+   "item": "DIA UAP deadline Dec 4",
+   "decision": "cut (Also noted)",
+   "reason": "Nothing filed yet."
+  },
+  {
+   "item": "Israel: Eisenkot nears coalition after Bennett revolt",
+   "decision": "cut",
+   "reason": "US channel thin today; no government formed."
+  },
+  {
+   "item": "Saudi civilian nuclear deal faces Senate vote",
+   "decision": "cut",
+   "reason": "No vote scheduled date confirmed; article blocked."
+  },
+  {
+   "item": "Hegseth replacement report; Panetta calls him liability",
+   "decision": "cut",
+   "reason": "Personnel churn, White House denies."
+  },
+  {
+   "item": "Lutnick subpoena authorized if he skips hearing; GOP push to remove",
+   "decision": "cut (context in nvidia)",
+   "reason": "Dec 17 is the event."
+  },
+  {
+   "item": "Venezuela: Gonzalez Urrutia returns from exile",
+   "decision": "cut",
+   "reason": "No US policy move today."
+  },
+  {
+   "item": "Russia summons UK/France envoys over 'fake' call; Kaliningrad flashpoint",
+   "decision": "cut",
+   "reason": "No US channel."
+  },
+  {
+   "item": "India raises rates 50bp; Bessent-Katayama yen call",
+   "decision": "cut",
+   "reason": "Weak US channel today."
+  },
+  {
+   "item": "UBS: billionaires pass 3,000",
+   "decision": "cut",
+   "reason": "No decision attached."
+  },
+  {
+   "item": "RFK ultra-processed food definition / school meals",
+   "decision": "cut",
+   "reason": "Ran yesterday."
+  },
+  {
+   "item": "Gallup: 1 in 3 skip care over cost",
+   "decision": "cut",
+   "reason": "Survey, no policy step."
+  },
+  {
+   "item": "ICE training standards loosened (watchdog); Mullin accused",
+   "decision": "cut",
+   "reason": "Strong but national-only; space."
+  },
+  {
+   "item": "Indonesia Papua riots kill 62",
+   "decision": "cut",
+   "reason": "No US channel."
+  },
+  {
+   "item": "Tesla-SpaceX merger talks",
+   "decision": "cut",
+   "reason": "Corporate speculation."
+  },
+  {
+   "item": "Anthropic joins Nasdaq-100 Dec 21",
+   "decision": "cut",
+   "reason": "Index mechanics."
+  },
+  {
+   "item": "Ohio Ten Commandments bill; Mississippi court maps",
+   "decision": "cut",
+   "reason": "State-level, not reader's state."
+  },
+  {
+   "item": "New Port Richey tree lighting; Port Richey murder-suicide",
+   "decision": "cut",
+   "reason": "Event listing / crime blotter (anti-topic)."
+  }
+ ],
+ "candidate_count": 48,
+ "selected": {
+  "leads": [
+   "aimoney",
+   "nvidia",
+   "trumpmedia",
+   "pasco-dc"
+  ],
+  "also_today": [
+   "encryption",
+   "aitask",
+   "bank-ssn",
+   "funding",
+   "dei",
+   "measles",
+   "kuwait",
+   "msbuyout",
+   "house260"
+  ]
+ },
+ "story_floor_note": "13 stories (4 leads + 9 below the line), above the 10-story floor.",
+ "continuing_leads": [
+  {
+   "id": "nvidia",
+   "trigger": "New verifiable fact: Huang's first public sworn testimony admitting chips are being smuggled; committee chair Scott and ranking member Warren both say board subpoenas are under consideration; Trump says he could change his mind."
+  }
+ ],
+ "per_article_sources": {
+  "aimoney": {
+   "independent_newsrooms": 6,
+   "names": [
+    "CNBC",
+    "Reuters (via AOL/Investing.com)",
+    "The Guardian",
+    "Semafor",
+    "MarketWatch",
+    "Bloomberg (via Bloomberg Law)"
+   ],
+   "primary": [
+    "am.jpmorgan.com AI tracker"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "nvidia": {
+   "independent_newsrooms": 6,
+   "names": [
+    "BBC",
+    "Semafor",
+    "ABC News",
+    "TechCrunch",
+    "Fox News",
+    "Breitbart"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "trumpmedia": {
+   "independent_newsrooms": 3,
+   "names": [
+    "CNBC",
+    "CoinDesk",
+    "The Block"
+   ],
+   "primary": [
+    "sec.gov 8-K (read via search copy)"
+   ],
+   "marker": "Primary source"
+  },
+  "pasco-dc": {
+   "independent_newsrooms": 4,
+   "names": [
+    "WMNF",
+    "WFLA (via AOL)",
+    "Ars Technica",
+    "Florida Trend"
+   ],
+   "primary": [
+    "flsenate.gov SB 484"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "encryption": {
+   "independent_newsrooms": 4,
+   "names": [
+    "The Register",
+    "BBC",
+    "CBC",
+    "FT (headline)"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "aitask": {
+   "independent_newsrooms": 2,
+   "names": [
+    "Semafor",
+    "BBC"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "bank-ssn": {
+   "independent_newsrooms": 1,
+   "names": [
+    "TechCrunch"
+   ],
+   "marker": "Single-sourced"
+  },
+  "funding": {
+   "independent_newsrooms": 3,
+   "names": [
+    "Semafor",
+    "Washington Examiner",
+    "WUSF"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "dei": {
+   "independent_newsrooms": 3,
+   "names": [
+    "WUSF",
+    "Bay News 9",
+    "Florida Politics"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "measles": {
+   "independent_newsrooms": 3,
+   "names": [
+    "Reuters (via Investing.com)",
+    "The Hill",
+    "WUSF"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "kuwait": {
+   "independent_newsrooms": 2,
+   "names": [
+    "CNBC (AP account)",
+    "Al Jazeera"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "msbuyout": {
+   "independent_newsrooms": 1,
+   "names": [
+    "CNBC"
+   ],
+   "marker": "Single-sourced"
+  },
+  "house260": {
+   "independent_newsrooms": 4,
+   "names": [
+    "NBC News",
+    "Politico",
+    "CBS News",
+    "NYT (headline)"
+   ],
+   "marker": "Independent corroboration"
+  }
+ },
+ "negative_check": {
+  "method": "After drafting: searches for JPMorgan news, New Port Richey/Pasco news and the DIA UAP deadline; compared candidates against every feed and X US trends (Sarov, Joe Kent, sports/holiday trends).",
+  "result": "JPMorgan: Cembalest AI-demand warning promoted into the aimoney lead. Local: Pasco data-center workshop promoted to lead; New Port Richey tree lighting and a Port Richey murder-suicide cut. UAP: DIA response deadline is today, nothing filed (Also noted). Underreported but significant items included: banks sending Social Security numbers to X and Reddit (TechCrunch only), the stalled Nvidia-backed Zankore loan (Bloomberg/Reuters only), and Pasco's data-center workshop (local outlets only)."
+ },
+ "beat_coverage": {
+  "Core - AI & tech industry": "aimoney and nvidia leads; encryption, AI task force and Microsoft buyout below the line; ARTEX and Amazon honeypot research cut for space.",
+  "Core - Macro & markets": "Jobs report due 8:30 a.m. after publication (Also noted under the Fed rule); jobless claims 181k folded in; OpenAI-driven futures drop as context only.",
+  "World economy": "India 50bp hike, yen call, Europe gas reserves: no strong US channel today, cut.",
+  "Core - US debt & fiscal": "Dec 11 funding/megabill item (Also today).",
+  "Core - US financials": "Trump Media lenders (Coinbase trust charter), Citi-underwritten Zankore loan, banks' SSN sharing; Warren on Indiana bank failure cut (blocked page).",
+  "Core - US politics & policy": "Nvidia inquiry, AI task force, funding bill; contractors EO and pardons in Also noted.",
+  "Geopolitics": "Kuwait strike review and Hormuz (Also today); Sarov fire and Russia-UK-France spat cut.",
+  "Science & public health": "CDC measles plan with Florida counts (Also today); Gallup care-cost survey cut.",
+  "Core - UAP disclosure": "DIA Dec 4 response deadline, nothing filed (Also noted).",
+  "Energy & grid": "Pasco data-center power bills and SB 484 rate plans (lead); EPA turbine petitions and BAAJA in Also noted.",
+  "Elections and electoral process": "Democrats reach 260 seats; Trump super PAC spending (Also today). Ohio recount cut.",
+  "Broader domestic institutions": "Board subpoenas, Florida DEI law, Army review dispute; arch injunction and contractors EO in Also noted.",
+  "International with US channel": "Zankore/Asia chip-licence lending and Hormuz carried; Israel coalition and Venezuela cut.",
+  "Florida / Tampa Bay": "Pasco data centers (lead), DEI law in St. Pete/Dunedin, hemp drinks, measles; Amendment 3 St. Pete numbers and Tampa General in Also noted.",
+  "Data centers and power": "Pasco workshop, Florida lawmakers, Vineland NJ Microsoft suit (lead); Zankore financing.",
+  "AI in financial services": "Banks' SSN trackers, Zankore lenders, encryption and banks; JPMorgan-OpenAI deal noted in divergence."
+ },
+ "feedback_applied": "Checked GitHub issues on News-Agent-v2 on 2026-12-04: only issue #1 (open, applied Nov 9); no new or recently closed brief-feedback issues. No config.md change.",
+ "config_change": null,
+ "also_noted_count": 12,
+ "comparison_edition": "none opened",
+ "radio_format_reference": "original historiocity/News-Agent issues/2026-09-05.html and issues/2026-10-01.html read via gh api (read-only), today; user's Nov 8 condition-question rule applied.",
+ "first_sweep_count": 62,
+ "sources_checked_list": [
+  "abc feed (https://abcnews.go.com/abcnews/topstories)",
+  "abcau feed (https://www.abc.net.au/news/feed/51120/rss.xml)",
+  "aljaz feed (https://www.aljazeera.com/xml/rss/all.xml)",
+  "americanbanker feed (https://www.americanbanker.com/feed)",
+  "arstech feed (https://feeds.arstechnica.com/arstechnica/index)",
+  "axios feed (https://api.axios.com/feed/)",
+  "bankingdive feed (https://www.bankingdive.com/feeds/news/)",
+  "baynews9 feed (https://baynews9.com/services/contentfeed.fl%7Ctampa%7Cnews.landing.rss)",
+  "bbc feed (https://feeds.bbci.co.uk/news/rss.xml)",
+  "bbcbiz feed (https://feeds.bbci.co.uk/news/business/rss.xml)",
+  "bbcus feed (https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml)",
+  "bbcworld feed (https://feeds.bbci.co.uk/news/world/rss.xml)",
+  "breakingdefense feed (https://breakingdefense.com/feed/)",
+  "breitbart feed (https://feeds.feedburner.com/breitbart)",
+  "cbc feed (https://www.cbc.ca/webfeed/rss/rss-topstories)",
+  "cbs feed (https://www.cbsnews.com/latest/rss/main)",
+  "cnbc feed (https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114)",
+  "cnbcfin feed (https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664)",
+  "cnbctech feed (https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910)",
+  "dailywire feed (https://www.dailywire.com/feeds/rss.xml)",
+  "defenseone feed (https://www.defenseone.com/rss/all/)",
+  "dw feed (https://rss.dw.com/rdf/rss-en-all)",
+  "elpais feed (https://feeds.elpais.com/mrss-s/pages/ep/site/english.elpais.com/portada)",
+  "examiner feed (https://www.washingtonexaminer.com/feed/)",
+  "fedreg feed (https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bpublication_date%5D%5Bgte%5D=2026-11-27)",
+  "fox13 feed (https://www.fox13news.com/rss/category/news)",
+  "foxlatest feed (https://moxie.foxnews.com/google-publisher/latest.xml)",
+  "foxpol feed (https://moxie.foxnews.com/google-publisher/politics.xml)",
+  "france24 feed (https://www.france24.com/en/rss)",
+  "ft feed (https://www.ft.com/rss/home)",
+  "haaretz feed (https://www.haaretz.com/srv/haaretz-latest-headlines)",
+  "hill feed (https://thehill.com/feed/)",
+  "japantimes feed (https://www.japantimes.co.jp/feed/)",
+  "kyiv feed (https://kyivindependent.com/news-archive/rss/)",
+  "lemonde feed (https://www.lemonde.fr/en/rss/une.xml)",
+  "marketwatch feed (https://feeds.content.dowjones.io/public/rss/mw_topstories)",
+  "nbc feed (https://feeds.nbcnews.com/nbcnews/public/news)",
+  "nhk feed (https://www3.nhk.or.jp/rj/podcast/rss/english.xml)",
+  "nikkei feed (https://asia.nikkei.com/rss/feed/nar)",
+  "nypost feed (https://nypost.com/feed/)",
+  "nyt feed (https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml)",
+  "oilprice feed (https://oilprice.com/rss/main)",
+  "pbs feed (https://www.pbs.org/newshour/feeds/rss/headlines)",
+  "politico feed (https://rss.politico.com/politics-news.xml)",
+  "propublica feed (https://www.propublica.org/feeds/propublica/main)",
+  "reason feed (https://reason.com/feed/)",
+  "scmp feed (https://www.scmp.com/rss/91/feed)",
+  "scotusblog feed (https://www.scotusblog.com/feed/)",
+  "semafor feed (https://www.semafor.com/rss.xml)",
+  "spacenews feed (https://spacenews.com/feed/)",
+  "statnews feed (https://www.statnews.com/feed/)",
+  "tbt feed (https://www.tampabay.com/arc/outboundfeeds/rss/?outputType=xml)",
+  "techcrunch feed (https://techcrunch.com/feed/)",
+  "theregister feed (https://www.theregister.com/headlines.atom)",
+  "timesofisrael feed (https://www.timesofisrael.com/feed/)",
+  "utilitydive feed (https://www.utilitydive.com/feeds/news/)",
+  "verge feed (https://www.theverge.com/rss/index.xml)",
+  "wfla feed (https://www.wfla.com/feed/)",
+  "wusf feed (https://www.wusf.org/news.rss)",
+  "fphx feed (https://floridaphoenix.com/feed/)",
+  "suncoast feed (https://www.suncoastnews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc)",
+  "X US trends (get_trends_by_woeid 23424977)",
+  "https://abcnews.com/Health/trump-administration-announce-school-meals-guidelines-definition-ultra/story?id=138596434",
+  "https://abcnews.com/Politics/trump-easily-change-mind-jensen-huang/story?id=138650085",
+  "https://abcnews.com/US/artex-ai-powered-hacking-tool-threat/story?id=138653403",
+  "https://abcnews.com/US/former-trump-adviser-john-bolton-sentenced-handling-classified/story?id=138644253",
+  "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
+  "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+  "https://baynews9.com/fl/tampa/news/2026/12/03/st--pete-discusses-changes-to-dei-business-program-to-comply-with-state-law",
+  "https://ceofrontier.com/articles/jpmorgan-s-cembalest-questions-how-much-ai-demand-is-real",
+  "https://floridaphoenix.com/2026/12/03/local-governments-start-prioritizing-services-as-they-prep-for-amendment-3/",
+  "https://floridaphoenix.com/2026/12/03/repub/trump-signs-measure-to-speed-federal-environmental-reviews/",
+  "https://kyivindependent.com/breaking-5-dead-after-serious-incident-at-russian-nuclear-research-facility/",
+  "https://news.bloomberglaw.com/artificial-intelligence/a-3-1-billion-ai-chip-loan-stalls-despite-nvidia-backstop-1",
+  "https://nypost.com/2026/12/04/world-news/russia-nuclear-research-center-emergency-kills-five-in-sarov/",
+  "https://reason.com/2026/12/03/california-joins-kalshi-lawsuit-to-protect-its-tax-paying-gambling-industry/",
+  "https://reason.com/2026/12/03/congress-permitting-bill-adds-to-a-general-rollback-of-federal-housing-regulations/",
+  "https://reason.com/2026/12/03/trump-says-contractors-should-check-with-him-before-answering-congressional-inquiries/",
+  "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+  "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+  "https://www.abc.net.au/news/2026-12-04/emergency-incident-at-russian-nuclear-research-centre-in-sarov/107464422",
+  "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss",
+  "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next?traffic_source=rss",
+  "https://www.aljazeera.com/opinions/2026/12/4/iraqs-prime-minister-has-authority-but-he-is-still-searching-for-control?traffic_source=rss",
+  "https://www.aol.com/articles/debate-grows-over-florida-data-232229000.html",
+  "https://www.aol.com/articles/openai-trails-internal-fourth-quarter-053947000.html",
+  "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+  "https://www.breitbart.com/politics/2026/12/03/19-of-23-senators-who-questioned-huang-have-received-money-from-anthropic/",
+  "https://www.breitbart.com/politics/2026/12/03/trump-rips-washington-post-over-false-report-about-replacing-hegseth/",
+  "https://www.cbc.ca/news/canada/doordash-cyberattack-personal-info-accessed-9.7447175?cmp=rss",
+  "https://www.cbc.ca/news/world/russia-nuclear-accident-workers-killed-9.7447695?cmp=rss",
+  "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
+  "https://www.cbsnews.com/news/john-bolton-sentencing-classified-info-book-trump-critic/",
+  "https://www.cbsnews.com/news/judge-extends-block-trump-triumphal-arch-veterans-kennedy-family/",
+  "https://www.cbsnews.com/news/russia-sarov-nuclear-facility-fire-five-deaths/",
+  "https://www.cbsnews.com/news/trump-to-announce-new-pardons/",
+  "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
+  "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+  "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html",
+  "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+  "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
+  "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+  "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
+  "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html",
+  "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+  "https://www.dailywire.com/news/doordash-says-hackers-used-ai-heres-what-they-were-after",
+  "https://www.dw.com/en/explosion-at-russian-nuclear-research-center-kills-5-employees/a-80138476?maca=en-rss-en-all-1573-rdf",
+  "https://www.federalregister.gov/api/v1/documents/2026-24693.json",
+  "https://www.federalregister.gov/documents/2026/12/04/2026-24677/notice-of-the-rescission-of-guidance-documents",
+  "https://www.federalregister.gov/documents/2026/12/04/2026-24680/supplement-to-commission-guidance-regarding-proxy-voting-responsibilities-of-investment-advisers",
+  "https://www.federalregister.gov/documents/2026/12/04/2026-24693/new-source-performance-standards-review-for-stationary-combustion-turbines-and-stationary-gas",
+  "https://www.federalregister.gov/documents/2026/12/04/2026-24698/ap1000-design-certification-renewal-withdrawal",
+  "https://www.floridatrend.com/articles/2026/03/18/data-center-compromise/",
+  "https://www.flsenate.gov/Session/Bill/2026/484",
+  "https://www.foxnews.com/health/dietary-supplement-unexpected-brain-health-benefit-new-research-suggests",
+  "https://www.foxnews.com/politics/gop-senator-reveals-tech-giants-behind-the-scenes-lobbying-effort-before-huang-hearing-i-did-not-cooperate",
+  "https://www.foxnews.com/politics/judge-blocks-trumps-massive-triumphal-arch-says-project-likely-violates-federal-law",
+  "https://www.japantimes.co.jp/news/2026/12/04/world/russia-nuclear-arms-facility-incident/",
+  "https://www.nbcnews.com/news/us-news/takeaways-jensen-huang-hearing-november-jobs-report-morning-rundown-rcna612767",
+  "https://www.nbcnews.com/politics/2026-election/democrat-wins-house-recount-minnesota-pushing-partys-majority-260-seat-rcna612407",
+  "https://www.nbcnews.com/world/russia/russian-nuclear-research-center-sarov-nizhny-novgorod-emergency-fire-rcna612771",
+  "https://www.pbs.org/newshour/politics/watch-trump-signs-energy-and-infrastructure-permitting-reform-bill-at-interior-department",
+  "https://www.scmp.com/news/world/russia-central-asia/article/3376893/5-dead-after-fire-russian-nuclear-research-centre",
+  "https://www.semafor.com/article/12/03/2026/congress-contemplates-a-year-end-megabill",
+  "https://www.semafor.com/article/12/03/2026/nvidia-director-urged-huang-to-resign",
+  "https://www.semafor.com/article/12/03/2026/senate-looking-at-subpoenas-for-nvidia-board-members",
+  "https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs",
+  "https://www.semafor.com/article/12/04/2026/openai-revenue-concerns-drive-market-selloff",
+  "https://www.statnews.com/2026/12/04/omb-uniform-guidance-science-advocates-lobby-against-political-control/?utm_campaign=rss",
+  "https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/?utm_campaign=rss",
+  "https://www.statnews.com/2026/12/04/school-lunch-rules-upf-definition-analysis-new-regulations-impact/?utm_campaign=rss",
+  "https://www.tampabay.com/news/florida-politics/2026/12/03/brandes-amendment-3-property-taxes-desantis-revenue/",
+  "https://www.tampabay.com/viewpoints/2026/12/04/forever-chemicals-pfas-florida-waterways/",
+  "https://www.tampabay.com/viewpoints/2026/12/04/offshore-wind-buybacks-reveal-larger-permitting-problem-column/",
+  "https://www.theregister.com/paas-and-iaas/2026/12/04/partner-content-partner-content-aws-european-sovereign-cloud-architecture-assurance-and-compliance/5312386",
+  "https://www.theregister.com/public-sector/2026/12/04/nhs-england-faces-tax-bill-over-ir35-failings-involving-4500-contractors/5314351",
+  "https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115",
+  "https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346",
+  "https://www.washingtonexaminer.com/news/senate/4822444/congress-megabill-government-funding-ndaa-farm-bill-shutdown-deadline/",
+  "https://www.washingtonexaminer.com/policy/energy-and-environment/4822548/california-environmental-review-law-spotlight-trump-federal-permitting/",
+  "https://www.wmnf.org/data-centers-in-pasco-county/",
+  "https://www.wusf.org/environment/2026-12-04/gaps-found-water-quality-monitoring-nationwide-florida-researchers",
+  "https://www.wusf.org/health-news-florida/2026-12-03/as-measles-spreads-across-florida-are-you-protected",
+  "https://www.wusf.org/health-news-florida/2026-12-04/tampa-general-plans-new-campuses-charlotte-citrus-statewide-virtual-care",
+  "https://www.wusf.org/politics-issues/2026-12-03/retailers-and-florida-lawmakers-are-watching-congress-as-hemp-drink-restrictions-near",
+  "https://www.wusf.org/politics-issues/2026-12-04/dunedin-scottish-roots-run-into-florida-dei-law",
+  "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off (search copy; direct fetch 403)",
+  "https://www.marketwatch.com/story/fortune-500-companies-arent-driving-the-ai-boom-jpmorgan-warns-whos-actually-buying-is-a-red-flag-b9ff035d (search copy; 401)",
+  "https://www.itiger.com/news/2688896072 (Dow Jones syndication of the MarketWatch piece, search copy)",
+  "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5066493 (Reuters, search copy)",
+  "https://www.investing.com/news/stock-market-news/openai-falls-short-of-q4-revenue-targets-amid-gpt62-slowdown-wsj-5065995 (search copy)",
+  "https://www.securities.io/openais-brockman-sees-potential-2027-ipo-readiness-as-revenue-grows/ (search copy)",
+  "https://stockanalysis.com/news/nvidia-backed-zankore-chip-loan-stalls/ (search copy)",
+  "https://cryptobriefing.com/nvidia-backed-zankore-chip-loan-syndication-stalls/ (search copy)",
+  "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038691/djt20261201_8k.htm (search copy; direct fetch 403)",
+  "https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605 (search copy; 403)",
+  "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan (search copy; 429)",
+  "https://breitbart.news/19-of-23-senators-at-huang-hearing-received-anthropic-money/ (search result)",
+  "https://www.investing.com/news/world-news/cdc-head-outlines-fivepoint-plan-to-restore-us-measles-elimination-status-5062899 (Reuters, search copy)",
+  "https://www.washingtonpost.com/health/2026/12/03/cdc-director-says-us-may-need-years-regain-measles-elimination/ (search summary only)",
+  "https://floridapolitics.com/archives/835313-st-petersburg-set-to-dismantle-business-equity-program-ahead-of-state-dei-ban/ (search copy; 403)",
+  "https://www.wfla.com/news/pinellas-county/st-petersburg-votes-to-repeal-minority-and-women-business-program/amp/ (search result)",
+  "https://www.flsenate.gov/Session/Bill/2026/482 (search result)",
+  "https://law.fsu.edu/article/floridas-ai-policy-framework-what-became-law (search copy)"
+ ],
+ "sources_checked_total": 166,
+ "unconfirmed_claims": [
+  "Whether Blockchain.com sold Trump Media collateral or issued a margin call (threshold redacted; no comment).",
+  "Whether the PSC has approved any large-load rate plan under SB 484 (reports silent).",
+  "FT's report that OpenAI/Anthropic disclosures triggered the warning (paywalled headline only)."
+ ],
+ "audit_note": "scripts/audit.py run unmodified.",
+ "audit_attempts": 4,
+ "audit_attempts_note": "All four runs exited 0. Run 1: first draft. Run 2: after adding divergence boxes to the encryption and House items. Run 3: after adding index entry and log fields. Run 4: final pre-commit run on the committed files.",
+ "link_check_note": "All 62 hrefs checked with curl before adding the final divergence boxes (which reuse a checked Register URL) and the NY Post UAP link: 48 returned 200; 14 returned 401/403/429 bot blocks on real URLs taken from feeds or search results (Florida Politics, The Hill, Breitbart, CoinDesk, FT, Investing.com x3, MarketWatch, NYT, Politico, sec.gov, The Block, The Guardian)."
+}
