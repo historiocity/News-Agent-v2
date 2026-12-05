@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief — Saturday, 5 December 2026 (News Bot 2.0)</title>
+<style>
+  :root { --bg:#fbfaf8; --fg:#1a1a18; --muted:#6b6a66; --rule:#e0ddd6; --link:#1c4f8a; --chip:#eeeae3; --box:#f4f1ea; --accent:#8a3324; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16161a; --fg:#e8e6e1; --muted:#96948d; --rule:#2e2e34; --link:#8ab4e8; --chip:#25252b; --box:#1e1e24; --accent:#d98b76; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif; }
+  .wrap { max-width:42rem; margin:0 auto; padding:2.25rem 1.25rem 4rem; }
+  header { border-bottom:2px solid var(--fg); padding-bottom:1rem; margin-bottom:1.5rem; }
+  h1 { margin:0; font-size:1.85rem; letter-spacing:-0.02em; line-height:1.15; }
+  .kicker { color:var(--muted); font-size:.9rem; margin-bottom:.35rem; }
+  .sub { color:var(--muted); margin-top:.45rem; font-size:.95rem; }
+  .summary { margin-top:.9rem; font-size:1rem; line-height:1.55; }
+  .prov { margin-top:.8rem; font-size:.84rem; color:var(--muted); line-height:1.55; border-left:2px solid var(--rule); padding-left:.75rem; }
+  nav { margin:0 0 2rem; padding:0 0 1rem; border-bottom:1px solid var(--rule); }
+  nav .nav-heading { margin:0 0 .55rem; font-size:1rem; }
+  nav ol { margin:0; padding-left:1.2rem; }
+  nav li { margin:.25rem 0; }
+  nav .also { margin:.6rem 0 0; padding-top:.5rem; border-top:1px solid var(--rule); font-size:.95rem; }
+  a { color:var(--link); }
+  article { margin:0 0 2.4rem; padding-bottom:1.6rem; border-bottom:1px solid var(--rule); }
+  article h3 { margin:0 0 .35rem; font-size:1.28rem; line-height:1.25; font-weight:bold; }
+  h2.section { margin:2.5rem 0 .5rem; padding-top:1rem; border-top:2px solid var(--fg); font-size:1.1rem; letter-spacing:.06em; text-transform:uppercase; }
+  .secnote { color:var(--muted); font-size:.9rem; margin:0 0 1.2rem; }
+  .meta { color:var(--muted); font-size:.86rem; margin-bottom:.7rem; }
+  .chip { display:inline-block; background:var(--chip); padding:.08rem .4rem; border-radius:3px; font-size:.78rem; margin-right:.25rem; white-space:nowrap; }
+  .chip.new { background:transparent; border:1px solid var(--link); color:var(--link); }
+  .chip.fu { background:transparent; border:1px solid var(--accent); color:var(--accent); }
+  .sources { font-size:.88rem; color:var(--muted); margin-top:.8rem; }
+  .div { background:var(--box); border-left:3px solid var(--rule); padding:.7rem .9rem; margin:1rem 0 0; font-size:.94rem; }
+  .div p { margin:.4rem 0; }
+  .div .t { font-weight:bold; font-size:.82rem; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); }
+  details { margin-top:.8rem; }
+  details summary { cursor:pointer; color:var(--link); }
+  footer { color:var(--muted); font-size:.88rem; }
+  .fb { margin-top:1rem; font-size:.9rem; }
+  .fb p { margin:.6rem 0 .2rem; }
+  .fb label { display:block; margin:.15rem 0; }
+  .src-count { font-size:.86rem; color:var(--muted); margin:.35rem 0 .6rem; }
+  .noted-list { margin:.6rem 0 0; padding-left:1.2rem; }
+  .noted-list li { margin:.45rem 0; font-size:.95rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">The Brief &middot; News Bot 2.0 &middot; Saturday, 5 December 2026 &middot; morning edition</div>
+  <h1>Employers cut 6,000 jobs four days before a Fed still expected to raise rates; Nvidia misses its filing deadline and admits weak controls; Google gives web certificates a March 15 deadline as Bitcoin breaks $50,000; a U.S. F-16 goes down near Hormuz</h1>
+  <p class="summary">Four leads, nine below the line. Employers shed 6,000 jobs in November and earlier months were revised down, yet traders still expect the Fed to raise rates on Wednesday; Nvidia missed its quarterly filing deadline and told the SEC its controls have material weaknesses, as the House released a transcript with 260 &ldquo;don&rsquo;t know&rdquo; and &ldquo;don&rsquo;t recall&rdquo; answers from Jensen Huang; Google says Chrome will stop trusting P-256 certificate keys on March&nbsp;15, while Bitcoin fell below $50,000 and an AI hacking tool is tied to breaches at the CIA and FBI; and a U.S. F-16 went down near the Strait of Hormuz, with Washington and Tehran giving different causes. Below the line: St.&nbsp;Pete&rsquo;s Amendment&nbsp;3 hiring freeze, Florida&rsquo;s SNAP error rate and a possible $1&nbsp;billion bill, the Supreme Court&rsquo;s voter-roll case, the CFTC&rsquo;s prediction-market rule, banks dropping their stress-test suit, OpenAI&rsquo;s safety-evaluator dispute, a $35&nbsp;million payment to a Trump&nbsp;Jr.-linked startup, Putin skipping the Miami G20, and TSMC&rsquo;s new $100&nbsp;billion Arizona pledge.</p>
+  <p class="sub">Saturday morning edition, under the binding Daily method in <code>NEWSBOT_2.0.md</code>: wide net first, categories used only for weighting. Thirteen stories cleared the bar. Filename: <code>2026-12-05-v2.html</code>. Weekend note: the Federal Register publishes nothing today, and the Fed&rsquo;s decision is Wednesday, Dec.&nbsp;9.</p>
+  <p class="prov"><b>138 sources checked, 62 of them in the first sweep before any weighting category was consulted.</b> First sweep: RSS and front feeds from AP (via PBS and Bay News&nbsp;9), the BBC front, U.S., world and business feeds; Al Jazeera; CNBC top news, finance and tech; Axios; Politico; Semafor; CBS, ABC, NBC and PBS NewsHour; Fox News politics and latest; the Daily Wire, Breitbart, the New York Post, Reason and the Washington Examiner; NYT, FT, WSJ and MarketWatch headlines; ProPublica; the Tampa Bay Times, Fox&nbsp;13, WUSF, Bay News&nbsp;9 and the Florida Phoenix; DW, France&nbsp;24, Le Monde, El Pa&iacute;s, CBC, ABC Australia, the Japan Times, SCMP, Haaretz, the Times of Israel and the Kyiv Independent; trade feeds (Ars Technica, TechCrunch, The Verge, The Register, STAT, Utility Dive, Banking Dive, Breaking Defense, Defense One, Oilprice); SCOTUSblog; the Federal Register; and X&rsquo;s U.S. trends. Refused this morning: NPR&rsquo;s text site, The Hill, WFLA, the Guardian, Lawfare and Florida Politics feeds. Story pages, filings and searches came after.</p>
+</header>
+
+<nav>
+  <p class="nav-heading"><b>In this issue</b></p>
+  <ol>
+    <li><a href="#jobs">November&rsquo;s job loss and Wednesday&rsquo;s Fed decision</a></li>
+    <li><a href="#nvidia">Nvidia&rsquo;s late filing and the Huang transcript</a></li>
+    <li><a href="#crypto">Chrome&rsquo;s P-256 deadline, Bitcoin and AI hacking</a></li>
+    <li><a href="#hormuz">The F-16 lost near Hormuz</a></li>
+  </ol>
+  <p class="also"><b>Also today</b></p>
+  <ol>
+    <li><a href="#amend3">St.&nbsp;Pete&rsquo;s hiring freeze and Amendment&nbsp;3</a></li>
+    <li><a href="#snap">Florida&rsquo;s SNAP error rate</a></li>
+    <li><a href="#voterolls">The Supreme Court&rsquo;s voter-roll case</a></li>
+    <li><a href="#cftc">The CFTC&rsquo;s event-contract rule</a></li>
+    <li><a href="#stresstest">Banks drop the stress-test suit</a></li>
+    <li><a href="#apollo">OpenAI&rsquo;s safety evaluator</a></li>
+    <li><a href="#vulcan">Commerce&rsquo;s $35&nbsp;million to Vulcan Elements</a></li>
+    <li><a href="#g20">Putin skips the Miami G20</a></li>
+    <li><a href="#tsmc">TSMC&rsquo;s new $100&nbsp;billion</a></li>
+  </ol>
+  <p class="also"><a href="#also-noted">Also noted</a></p>
+</nav>
+
+<h2 class="section" id="leads">Leads</h2>
+
+<article id="jobs">
+  <h3>Employers cut 6,000 jobs in November and earlier months were revised down, but unemployment fell to 4% and traders still expect the Fed to raise rates on Wednesday</h3>
+  <div class="meta">
+    <span class="chip">Core &mdash; Macro &amp; markets</span>
+    <span class="chip">Florida / Tampa Bay</span>
+    <span class="chip new">New</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p class="src-count">Independent accounts compared: 4 newsrooms (CNBC, BBC, Reason, Florida Phoenix/States Newsroom), plus the Fed&rsquo;s meeting calendar. We linked the <a href="https://www.bls.gov/news.release/empsit.nr0.htm">BLS release</a> but could not open it this morning; the site refused our requests.</p>
+  <p>Payrolls fell by a seasonally adjusted 6,000 in November, the Bureau of Labor Statistics said Friday. Economists in the Dow Jones survey expected a gain of 86,000 (<a href="https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html">CNBC</a>); those polled by Bloomberg and Reuters expected 90,000 (<a href="https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo">BBC</a>). September was revised to 3,000 jobs from 60,000 and October to 144,000 from 165,000. It is the third month of net job losses this year (<a href="https://floridaphoenix.com/2026/12/04/repub/jobs-shed-nationwide-last-month-government-report-shows/">Florida Phoenix</a>). The three-month average is now 47,000. Unemployment slipped to 4.0% from 4.1%, hourly pay rose 0.2% on the month and 3% on the year, and the labor force shrank by 178,000, taking participation down to 61.8% (<a href="https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html">CNBC</a>).</p>
+  <p>Leisure and hospitality lost 31,000 jobs. Retail, transportation and warehousing lost about 20,000 between them, government 12,000 and financial activities 5,000. Health care added 17,000 and manufacturing 13,000. More than a quarter of the unemployed (28%) have been out of work six months or longer, up from 24.4% a year ago (<a href="https://floridaphoenix.com/2026/12/04/repub/jobs-shed-nationwide-last-month-government-report-shows/">Florida Phoenix</a>).</p>
+  <p>The report does not seem to have changed the Fed&rsquo;s course. Its last meeting of the year ends Wednesday, Dec.&nbsp;9 (<a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm">Federal Reserve calendar</a>). The target range is 3.75% to 4%, and after the report traders put the odds of a quarter-point increase above 94%, by CME&rsquo;s FedWatch count (<a href="https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html">CNBC</a>). Inflation is running at 3.7% (<a href="https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo">BBC</a>). Treasury yields fell after the release. We give the direction only, because Treasury&rsquo;s own daily series did not show Friday&rsquo;s close when we checked.</p>
+  <p><b>Why it matters to you.</b> A Fed that raises rates after a month of job losses keeps mortgage, home-equity and card rates high in Tampa Bay into 2027. Leisure and hospitality, the sector that lost the most jobs, is the region&rsquo;s tourism workforce. For your consulting work, slow hiring plus higher borrowing costs is when clients start reviewing discretionary projects.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> what a falling unemployment rate means when payrolls shrink.</p>
+    <p><b>Each side&rsquo;s vantage:</b> Lindsay Rosner of Goldman Sachs Asset Management, who manages bond money and bets on the Fed&rsquo;s path, says &ldquo;overall the market remains solid&rdquo; and expects a hike next week and another in January or March (<a href="https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html">CNBC</a>). Breyon Williams of the progressive Groundwork Collaborative calls it &ldquo;a very concerning&rdquo; report given high prices (<a href="https://floridaphoenix.com/2026/12/04/repub/jobs-shed-nationwide-last-month-government-report-shows/">Florida Phoenix</a>). The libertarian Reason argues the labor pool is shrinking, partly because of the immigration crackdown. It cites a Brookings estimate that the economy now needs no more than 30,000 jobs a month to hold unemployment steady, against about 190,000 in 2024. The Cato Institute&rsquo;s Jai Kedia tells Reason that falling demand for workers and a falling supply of them &ldquo;have sort of offset each other&rdquo; (<a href="https://reason.com/2026/12/04/america-lost-6000-jobs-in-november-why-is-unemployment-falling/">Reason</a>). On timing, all three reacted on the same day to the same first estimate, which will be revised twice.</p>
+    <p><b>What it means for you:</b> if the supply of workers is shrinking, a low unemployment rate can sit alongside weak hiring, and the Fed may read the labor market as tight. Watch whether Wednesday&rsquo;s statement mentions the revisions.</p>
+  </div>
+  <p>We could not confirm the sector figures and the September and October revisions against the BLS release itself, because the site refused our requests. They come from the States Newsroom report carried by the Florida Phoenix, and they match the 78,000 combined revision that BBC and Reason report.</p>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the jobs slowdown?</b></p>
+    <label><input type="radio" name="fb-jobs" value="fed-hikes-anyway"> If the Fed still raises rates on Dec.&nbsp;9 and Chair Warsh explains why a month of job losses did not stop it</label>
+    <label><input type="radio" name="fb-jobs" value="florida-county-data"> When Florida&rsquo;s own November figures show whether Pasco, Pinellas and Hillsborough lost jobs too</label>
+    <label><input type="radio" name="fb-jobs" value="second-loss"> Only if December&rsquo;s report shows a second straight loss or more downward revisions</label>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html">CNBC</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html">CNBC (yields)</a> &middot;
+    <a href="https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo">BBC</a> &middot;
+    <a href="https://reason.com/2026/12/04/america-lost-6000-jobs-in-november-why-is-unemployment-falling/">Reason</a> &middot;
+    <a href="https://floridaphoenix.com/2026/12/04/repub/jobs-shed-nationwide-last-month-government-report-shows/">Florida Phoenix</a> &middot;
+    <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm">Federal Reserve</a> &middot;
+    <a href="https://www.bls.gov/news.release/empsit.nr0.htm">BLS (not opened)</a>
+  </p>
+</article>
+
+<article id="nvidia">
+  <h3>Nvidia misses its quarterly filing deadline and tells the SEC its controls have &ldquo;material weaknesses&rdquo; because management failed to set &ldquo;an appropriate tone at the top&rdquo;; the House releases Huang&rsquo;s transcript</h3>
+  <div class="meta">
+    <span class="chip">Core &mdash; AI &amp; tech industry</span>
+    <span class="chip">Core &mdash; US politics &amp; policy</span>
+    <span class="chip fu">Continuing</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p class="src-count">Independent accounts compared: 9 newsrooms (CNBC, TechCrunch, Semafor, Japan Times/Reuters, NBC News, BBC, ABC News, CBS News, Spectrum News), plus Fox News for one quoted view. We could not open the filing on EDGAR (the SEC refused our requests); quotations come from outlets that did.</p>
+  <p><b>Continuing lead. Trigger:</b> a new verifiable fact. Nvidia&rsquo;s own late-filing notice admits a control failure, and the House released the full transcript of Huang&rsquo;s closed-door interview.</p>
+  <p>Nvidia missed Friday&rsquo;s deadline for its 10-Q and filed a notice of late filing instead (<a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001045810&amp;type=NT+10-Q&amp;dateb=&amp;owner=include&amp;count=40">EDGAR listing</a>). The notice says the board opened an investigation of Huang on Nov.&nbsp;8 into whether his relationship with a former Megaspeed executive &ldquo;resulted in any violation of U.S. law or its policies.&rdquo; It is also examining former sales chief Ajay Puri&rsquo;s relationship with a former Super Micro sales leader, and whether &ldquo;there have been violations of export control rules&rdquo; (<a href="https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html">CNBC</a>). It reports material weaknesses in internal control over financial reporting, saying &ldquo;senior management failed to set an appropriate tone at the top.&rdquo; It also says hotline reports about the former executive were not escalated, and that it is re-evaluating certain shipments in Taiwan (<a href="https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/">TechCrunch</a>). This is Nvidia&rsquo;s first late quarterly filing since September 2006, and the shares fell almost 8% on Friday (<a href="https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html">CNBC</a>). People familiar with the matter told Semafor that internal disagreement over the wording, and Huang&rsquo;s Thursday testimony, led to the delay (<a href="https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony">Semafor</a>). Nvidia said it could not file without unreasonable effort or expense (<a href="https://www.japantimes.co.jp/business/2026/12/05/tech/nvidia-delays-quarterly-filing/">Japan Times/Reuters</a>).</p>
+  <p>On Friday evening, the House Foreign Affairs Committee and the China select committee released the 253-page transcript of Tuesday&rsquo;s interview (<a href="https://www.nbcnews.com/business/corporations/house-releases-transcript-jensen-huangs-closed-door-testimony-nvidia-rcna612897">NBC News</a>). By the chairmen&rsquo;s count, Huang said &ldquo;I do not recall&rdquo; 138 times and &ldquo;I do not know&rdquo; 122 times. They accused him of &ldquo;a willful blindness to his role in our national security&rdquo; (<a href="https://www.bbc.co.uk/news/articles/c3zxv7r15wpno">BBC</a>). One investigator asked: &ldquo;Mr. Huang, do you have a memory disorder?&rdquo; (<a href="https://abcnews.com/Politics/transcript-nvidia-ceo-jensen-huangs-closed-door-testimony/story?id=138681086">ABC News</a>). Huang admitted leaving his devices alone with Alice Huang. Energy Secretary Chris Wright says Huang&rsquo;s security clearance was revoked when he resigned and that no one has asked to restore it (<a href="https://www.nbcnews.com/politics/national-security/jensen-huang-lost-security-clearance-unlikely-get-back-chris-wright-rcna612905">NBC News</a>). Huang testifies again on Dec.&nbsp;10, in a classified House Intelligence Committee session (<a href="https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html">CNBC</a>).</p>
+  <p>The inquiry has reached the Cabinet. CBS News, citing four unnamed people, reported that Commerce Secretary Howard Lutnick and his deputies stalled dozens of Nvidia chip-smuggling probes (<a href="https://www.cbsnews.com/news/lutnick-commerce-nvidia-chip-smuggling-cases-fbi/">CBS News</a>). Lutnick called it &ldquo;Fake News!&rdquo; The Senate Banking Committee voted to subpoena him if he skips its Dec.&nbsp;17 hearing (<a href="https://spectrumlocalnews.com/us/snplus/politics/2026/12/04/lutnick-nvidia-investigation-interference-cbs-news">Spectrum News</a>). We could not confirm the CBS account independently: its sources are unnamed, and Commerce has denied it.</p>
+  <p><b>Why it matters to you.</b> Nvidia supplies most of the chips behind the AI projects your clients are budgeting for. A material-weakness finding is an accounting fact, not just a scandal: the auditors, boards and lenders on AI deals that rely on Nvidia now have a documented control failure to weigh.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> whether this is a governance failure or political theater.</p>
+    <p><b>Each side&rsquo;s vantage:</b> the committee chairmen, Republicans Brian Mast of Florida and John Moolenaar, run the inquiry and benefit from looking tough on China (<a href="https://www.bbc.co.uk/news/articles/c3zxv7r15wpno">BBC</a>). Trump urged the board to rehire Huang, so he has a stake in the outcome. He says the testimony showed &ldquo;nothing criminal&rdquo; and wants the hearings wrapped up (<a href="https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html">CNBC</a>). An expert quoted by Fox News predicts &ldquo;nothing will happen&rdquo; (<a href="https://www.foxnews.com/politics/grilling-tech-powerhouse-draws-political-theater-scrutiny-expert-claims-nothing-will-happen">Fox News</a>). Nvidia&rsquo;s notice is the least political document, because the company carries legal liability for what it tells the SEC. Its board and CFO had to sign it, with input from auditor PwC (<a href="https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony">Semafor</a>). The notice concedes the control failure. On timing, it was filed hours before the transcript came out.</p>
+    <p><b>What it means for you:</b> follow the documents, not the statements: the 10-Q when it arrives, any restatement, and the Dec.&nbsp;10 and Dec.&nbsp;17 hearings.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the Nvidia inquiry?</b></p>
+    <label><input type="radio" name="fb-nvidia" value="hearing-documents"> If the Dec.&nbsp;10 classified session or Lutnick&rsquo;s Dec.&nbsp;17 hearing produces documents showing who stalled the export probes</label>
+    <label><input type="radio" name="fb-nvidia" value="restatement"> If Nvidia restates past results, or the SEC or Nasdaq takes formal action over the late 10-Q</label>
+    <label><input type="radio" name="fb-nvidia" value="counsel-finding"> Only if the board&rsquo;s outside counsel finds that Huang broke the law or company policy</label>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html">CNBC</a> &middot;
+    <a href="https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/">TechCrunch</a> &middot;
+    <a href="https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony">Semafor</a> &middot;
+    <a href="https://www.japantimes.co.jp/business/2026/12/05/tech/nvidia-delays-quarterly-filing/">Japan Times (Reuters)</a> &middot;
+    <a href="https://www.nbcnews.com/business/corporations/house-releases-transcript-jensen-huangs-closed-door-testimony-nvidia-rcna612897">NBC News</a> &middot;
+    <a href="https://www.bbc.co.uk/news/articles/c3zxv7r15wpno">BBC</a> &middot;
+    <a href="https://abcnews.com/Politics/transcript-nvidia-ceo-jensen-huangs-closed-door-testimony/story?id=138681086">ABC News</a> &middot;
+    <a href="https://www.cbsnews.com/news/lutnick-commerce-nvidia-chip-smuggling-cases-fbi/">CBS News</a> &middot;
+    <a href="https://spectrumlocalnews.com/us/snplus/politics/2026/12/04/lutnick-nvidia-investigation-interference-cbs-news">Spectrum News</a>
+  </p>
+</article>
+
+<article id="crypto">
+  <h3>Google says Chrome will stop trusting P-256 certificate keys on March&nbsp;15 and Mozilla speaks of an &ldquo;immediate but narrow threat&rdquo;; Bitcoin falls below $50,000, and an AI hacking tool is linked to breaches at the CIA, FBI and USDA</h3>
+  <div class="meta">
+    <span class="chip">Core &mdash; AI &amp; tech industry</span>
+    <span class="chip">AI and financial services</span>
+    <span class="chip fu">Continuing</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p class="src-count">Independent accounts compared: 7 newsrooms (Ars Technica, The Register, CNBC, BBC, Defense One/Nextgov, Fox News, FT headline).</p>
+  <p><b>Continuing story, promoted from below the line. Trigger:</b> a new verifiable fact. The two browser makers have acted on this week&rsquo;s cryptography disclosures, and Google&rsquo;s action comes with the first hard date.</p>
+  <p>Chrome will stop trusting certificate-authority keys that use the widely used ECDSA P-256 standard on March&nbsp;15, 2027. Sites whose certificate chains still include one will show a full-page warning. Google estimates that 27.5% of new web certificates issued in November were signed directly by P-256 issuing authorities (<a href="https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/">Ars Technica</a>). Google did not answer when The Register asked whether the move was tied to this week&rsquo;s intelligence-agency warnings. Mozilla&rsquo;s engineers were more direct: they say they have not been told what the discovery is, but they assume &ldquo;at least one widely deployed asymmetric cryptosystem could now be within reach of well-resourced state actors,&rdquo; an &ldquo;immediate but narrow threat&rdquo; to high-value targets (<a href="https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707">The Register</a>).</p>
+  <p>Bitcoin fell below $50,000 for the first time in two years on Friday and traded as low as $47,468 (<a href="https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html">CNBC</a>), down more than 14% since Thursday morning (<a href="https://www.bbc.co.uk/news/articles/cw5y12262y5no">BBC</a>). Separately, Fox News, citing the New York Times, reports that recent breaches of CIA, FBI and Agriculture Department networks were most likely carried out by China-linked hackers. They are said to have used Artex, an open-source AI tool that can automate an attack from reconnaissance to data theft; the FBI warned about Artex on Nov.&nbsp;13 (<a href="https://www.foxnews.com/us/china-linked-hackers-likely-behind-ai-driven-breaches-cia-fbi-usda-networks-report">Fox News</a>). The FT reports, in a headline we could read but not the story behind it, that Anthropic and OpenAI systems are vulnerable to Chinese state hackers (<a href="https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3">FT</a>). The FBI&rsquo;s cyber operations director, Brett Leatherman, urged companies to start planning their post-quantum moves now (<a href="https://www.defenseone.com/threats/2026/12/fbi-cyber-chief-quantum-resistant-encryption/417579/">Defense One</a>).</p>
+  <p><b>Why it matters to you.</b> This is the first deadline anyone can enforce. Any bank login page or payment portal whose certificate chain runs through a P-256 authority has about 14 weeks before Chrome users see a warning. That is a concrete, dated migration your financial-services clients will need help with.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> whether elliptic-curve keys such as P-256 are now at risk.</p>
+    <p><b>Each side&rsquo;s vantage:</b> Google runs the dominant browser and can force the change on everyone, but it has not said why it is moving now. Mozilla has not seen the discovery and is reasoning from the agencies&rsquo; statements (<a href="https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707">The Register</a>). Rob Joyce, the NSA&rsquo;s former cyber chief and now outside government, says &ldquo;there is no break of RSA&rdquo; and &ldquo;elliptic curve crypt is still solid.&rdquo; Ciaran Martin, founding head of Britain&rsquo;s cyber agency, argues that markets would have reacted far more if bankers thought RSA was broken (<a href="https://www.theregister.com/security/2026/12/04/calm-the-fud-down-and-use-post-quantum-cryptography-says-former-nsa-cyber-boss/5314463">The Register</a>). The NSA and other agencies say there is no &ldquo;immediate and widespread threat&rdquo; (<a href="https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html">CNBC</a>). On timing, Joyce and Martin posted on Thursday; the browser makers&rsquo; moves were reported on Friday.</p>
+    <p><b>What it means for you:</b> whatever the math turns out to be, Google&rsquo;s date is now the binding constraint, and the agencies&rsquo; calm is not a reason to wait past it.</p>
+  </div>
+  <p>We could not confirm the attribution of the CIA, FBI and USDA breaches. Fox&rsquo;s account relies on the Times, which we could not read behind its paywall, and we found no agency statement naming the attackers.</p>
+  <details><summary>Dig deeper</summary>
+    <p>Google tells certificate authorities to issue new keys compliant with the NSA&rsquo;s CNSA&nbsp;1.0 suite, meaning P-384, RSA-3072 or stronger. It also urges site operators to adopt hybrid key exchange, such as X25519MLKEM768, which pairs a classical algorithm with a post-quantum one (<a href="https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707">The Register</a>). Over the longer term, Google is still moving toward Merkle Tree Certificates (<a href="https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/">Ars Technica</a>). The open question for banks is whether their certificate vendors can reissue in time.</p>
+  </details>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the encryption scare?</b></p>
+    <label><input type="radio" name="fb-crypto" value="regulator-deadline"> If a bank regulator, Visa or Mastercard sets its own P-256 replacement deadline ahead of Google&rsquo;s March&nbsp;15</label>
+    <label><input type="radio" name="fb-crypto" value="algorithm-named"> If the NSA, Anthropic or OpenAI names the algorithm the discovery weakens</label>
+    <label><input type="radio" name="fb-crypto" value="artex-bank-breach"> If a named U.S. bank or payment company reports a breach traced to the Artex tool</label>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/">Ars Technica</a> &middot;
+    <a href="https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707">The Register</a> &middot;
+    <a href="https://www.theregister.com/security/2026/12/04/calm-the-fud-down-and-use-post-quantum-cryptography-says-former-nsa-cyber-boss/5314463">The Register (Joyce)</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html">CNBC</a> &middot;
+    <a href="https://www.bbc.co.uk/news/articles/cw5y12262y5no">BBC</a> &middot;
+    <a href="https://www.foxnews.com/us/china-linked-hackers-likely-behind-ai-driven-breaches-cia-fbi-usda-networks-report">Fox News</a> &middot;
+    <a href="https://www.defenseone.com/threats/2026/12/fbi-cyber-chief-quantum-resistant-encryption/417579/">Defense One</a> &middot;
+    <a href="https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3">FT (headline)</a>
+  </p>
+</article>
+
+<article id="hormuz">
+  <h3>A U.S. F-16 goes down near the Strait of Hormuz and a drone boat rescues the pilot; U.S. officials suspect an Iranian missile, Iran blames another U.S. jet, and tankers are hit off the UAE</h3>
+  <div class="meta">
+    <span class="chip">Geopolitics</span>
+    <span class="chip">Energy &amp; grid</span>
+    <span class="chip fu">Continuing</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p class="src-count">Independent accounts compared: 8 newsrooms (CBS News, AP via PBS, Al Jazeera, DW, Fox News, Oilprice, CNBC, Axios headline).</p>
+  <p><b>Continuing story (the Iran war). Trigger:</b> a threshold event. A U.S. fighter jet was lost near the strait. CBS lists earlier losses in this war: an F-15E shot down in April and an Apache in June.</p>
+  <p>U.S. Central Command says its forces rescued an Air Force F-16 pilot &ldquo;following an emergency ejection near the coast of Oman.&rdquo; It says the cause is under investigation and the pilot is in good condition (<a href="https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how">Al Jazeera</a>). Two U.S. officials told CBS News the jet went down near the strait, and one said it is believed to have been hit by a surface-to-air missile (<a href="https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/">CBS News</a>). Trump said: &ldquo;It could have been hit or it could have been some kind of a problem with the plane itself&rdquo; (<a href="https://www.pbs.org/newshour/world/f-16-goes-down-over-strait-of-hormuz-and-drone-boat-helps-rescue-pilot-u-s-says">AP via PBS</a>). A Saronic Corsair drone boat picked the pilot up, the second such rescue of the war; the first was in June, after an Apache was downed off Oman (<a href="https://www.foxnews.com/world/us-f16-fighter-jet-goes-strait-hormuz-pilot-rescued-drone-boat">Fox News</a>; <a href="https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/">CBS News</a>).</p>
+  <p>Around the strait, Britain&rsquo;s maritime agency says a tanker at anchor off Fujairah was struck by an &ldquo;unknown projectile&rdquo; early Saturday, a day after another tanker nearby caught fire (<a href="https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/">CBS News</a>). Iran&rsquo;s Revolutionary Guards say three more tankers hit mines inside the strait, but they named none of them, and Reuters and AP could not verify the claim (<a href="https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Tankers-Hit-Mines-in-Hormuz.html">Oilprice</a>). Iran&rsquo;s President Masoud Pezeshkian says Tehran &ldquo;welcomes your proposals,&rdquo; and Pakistan has renewed its offer to host talks in Islamabad. But security official Mohsen Rezaei says the strait stays closed until Iran&rsquo;s seven conditions are met (<a href="https://www.foxnews.com/politics/iranian-president-says-tehran-welcomes-us-talks-wants-peaceful-resolution-months-fighting">Fox News</a>). Axios reports that Vice President Vance met Qatari and Emirati officials to coordinate outreach to Iran; we could read only the headline (<a href="https://www.axios.com/2026/12/04/vance-qatar-uae-mediate-iran-war">Axios</a>). Oil still fell: Brent is near $90, headed for a weekly loss of about $5 on rising U.S. inventories and weaker Chinese demand (<a href="https://oilprice.com/Energy/Crude-Oil/Oil-Prices-Tumble-as-Demand-Fears-Overshadow-Hormuz-Risks.html">Oilprice</a>). Qatar&rsquo;s energy minister says the disruption has cost his country &ldquo;billions and billions&rdquo; (<a href="https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html">CNBC</a>).</p>
+  <p><b>Why it matters to you.</b> For now, oil prices show traders are not worried about supply, so there is no new pressure on gasoline in Pasco. The risk is escalation: Iran&rsquo;s armed forces chief has threatened Gulf oil terminals if Iranian facilities are hit (<a href="https://oilprice.com/Energy/Crude-Oil/Oil-Prices-Tumble-as-Demand-Fears-Overshadow-Hormuz-Risks.html">Oilprice</a>). A finding that Iran downed the jet would press Washington to answer.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> what brought the jet down.</p>
+    <p><b>Each side&rsquo;s vantage:</b> the anonymous U.S. officials who spoke to CBS have access to operational reporting, but they were speaking before any investigation finished. CENTCOM, which is on the record and accountable, says only that the cause is under investigation (<a href="https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/">CBS News</a>). Iran&rsquo;s Khatam al-Anbiya command cites its air-defense data to say another U.S. F-16 fired the missile. Iran&rsquo;s Mehr agency had first claimed that Iranian air defenses shot the jet down, then retracted it (<a href="https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how">Al Jazeera</a>). One possible reading, ours rather than any source&rsquo;s: Tehran may not want to claim a kill while it signals openness to talks. On timing, the Iranian statements came Saturday, after the U.S. leaks on Friday night.</p>
+    <p><b>What it means for you:</b> treat the cause as unknown until CENTCOM reports. If CENTCOM finds an Iranian missile, expect pressure for a U.S. response, and that is the scenario that could reach the pump.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the F-16 loss?</b></p>
+    <label><input type="radio" name="fb-hormuz" value="centcom-finding"> If CENTCOM&rsquo;s investigation finds an Iranian missile and the U.S. strikes back</label>
+    <label><input type="radio" name="fb-hormuz" value="islamabad-talks"> If Pezeshkian&rsquo;s opening becomes a dated round of U.S.&ndash;Iran talks in Islamabad</label>
+    <label><input type="radio" name="fb-hormuz" value="florida-pump"> Only if the tanker attacks push AAA&rsquo;s Florida gasoline average noticeably higher</label>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/">CBS News</a> &middot;
+    <a href="https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/">CBS News (live)</a> &middot;
+    <a href="https://www.pbs.org/newshour/world/f-16-goes-down-over-strait-of-hormuz-and-drone-boat-helps-rescue-pilot-u-s-says">AP via PBS</a> &middot;
+    <a href="https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how">Al Jazeera</a> &middot;
+    <a href="https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208">DW</a> &middot;
+    <a href="https://www.foxnews.com/world/us-f16-fighter-jet-goes-strait-hormuz-pilot-rescued-drone-boat">Fox News</a> &middot;
+    <a href="https://www.foxnews.com/politics/iranian-president-says-tehran-welcomes-us-talks-wants-peaceful-resolution-months-fighting">Fox News (Pezeshkian)</a> &middot;
+    <a href="https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Tankers-Hit-Mines-in-Hormuz.html">Oilprice</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html">CNBC</a> &middot;
+    <a href="https://www.axios.com/2026/12/04/vance-qatar-uae-mediate-iran-war">Axios (headline)</a>
+  </p>
+</article>
+
+<h2 class="section" id="also-today">Also today</h2>
+<p class="secnote">Shorter items that cleared the bar. There are no per-item questions; one question on the whole tier follows the last item.</p>
+
+<article id="amend3">
+  <h3>St.&nbsp;Pete&rsquo;s incoming mayor will freeze hiring on Jan.&nbsp;7 and ask every department for 4% and 8% cut plans as Amendment&nbsp;3 cuts revenue; Florida&rsquo;s hospital taxing districts brace too</h3>
+  <div class="meta"><span class="chip">Florida / Tampa Bay</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 3 newsrooms (Fox&nbsp;13, Tampa Bay Times, WUSF).</p>
+  <p>Mayor-elect Charlie Crist says he will impose a temporary freeze on hiring and promotions when he is sworn in on Jan.&nbsp;7, and will ask each department for two budget scenarios. The city projects revenue losses of about $33&nbsp;million in 2027 and $54&nbsp;million in 2028 (<a href="https://www.fox13news.com/news/st-pete-mayor-elect-charlie-crist-announces-city-hiring-freeze-ahead-amendment-3-losses">Fox&nbsp;13</a>; <a href="https://www.tampabay.com/news/st-petersburg/2026/12/04/st-pete-hiring-freeze-amendment-3/">Tampa Bay Times</a>). Amendment&nbsp;3 raises the homestead exemption from $50,000 to $150,000 in 2027 and $250,000 in 2028. Eleven of Florida&rsquo;s 28 public hospital or health taxing districts rely on property taxes as their biggest source of money; Indian River County&rsquo;s expects to lose about $2.2&nbsp;million in 2027 (<a href="https://www.wusf.org/health-news-florida/2026-12-04/have-to-figure-out-how-to-do-more-with-less-public-hospital-districts-brace-for-amendment-3">WUSF</a>). For a Pasco homeowner, the tax cut is real; the trade-off now shows up as hiring freezes and service cuts.</p>
+</article>
+
+<article id="snap">
+  <h3>Florida&rsquo;s preliminary SNAP error rate passes 15%, well above the national 9.36%, and could leave the state owing close to $1&nbsp;billion for food benefits under the 2025 tax law</h3>
+  <div class="meta"><span class="chip">Florida / Tampa Bay</span> <span class="chip">Core &mdash; US debt &amp; fiscal</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts: 1 newsroom (Florida Phoenix, reporting the Department of Children and Families&rsquo; December report to the Legislature).</p>
+  <p>The preliminary error rate through June was 15.09%, up from 14.61% in November&rsquo;s report, while the national rate fell to 9.36%. The One Big Beautiful Bill Act makes states with high error rates pay part of food-benefit costs from federal fiscal 2028. On prior spending, Florida would owe nearly $1&nbsp;billion unless it makes changes, though a final rate above 13.3% could delay its share by a year. Senate President Jim Boyd, a Bradenton Republican, put part of the blame on DCF, whose secretary answers to Gov. DeSantis. The final rate comes in June, and the 2027 Legislature may have to budget for it (<a href="https://floridaphoenix.com/2026/12/04/new-report-floridas-preliminary-snap-error-rate-now-exceeds-15/">Florida Phoenix</a>). This story is underreported: a near-$1&nbsp;billion state budget question has drawn one outlet&rsquo;s coverage.</p>
+</article>
+
+<article id="voterolls">
+  <h3>The Supreme Court hears the Arizona voter-roll case on Tuesday; a ruling for the RNC could loosen the federal ban on mass removals in the 90 days before an election</h3>
+  <div class="meta"><span class="chip">Elections and electoral process</span> <span class="chip">Primary source</span></div>
+  <p class="src-count">Independent accounts: 2 newsrooms (Florida Phoenix/States Newsroom, SCOTUSblog), plus the Court&rsquo;s argument calendar.</p>
+  <p><i>Republican National Committee v. Mi Familia Vota</i> is set for argument on Tuesday, Dec.&nbsp;8 (<a href="https://www.supremecourt.gov/oral_arguments/argument_calendars/MonthlyArgumentCalDecember2026.pdf">Supreme Court calendar</a>). The RNC wants Arizona to be allowed to search its rolls every month for possible noncitizens, including just before elections. The ruling could also let states demand documentary proof of citizenship; it is expected next year and will shape the rules for 2028 (<a href="https://floridaphoenix.com/2026/12/04/repub/us-supreme-court-to-weigh-last-minute-purges-of-suspected-noncitizen-voters/">Florida Phoenix</a>; <a href="https://www.scotusblog.com/2026/12/justices-to-consider-voting-requirements-in-arizona/">SCOTUSblog</a>). The 90-day rule is federal law, so the outcome would govern Florida&rsquo;s county supervisors of elections too.</p>
+</article>
+
+<article id="cftc">
+  <h3>The CFTC finalizes how it will judge sports, war and other event contracts; Kalshi calls it a &ldquo;game-changer&rdquo; in its court fights with states</h3>
+  <div class="meta"><span class="chip">AI and financial services</span> <span class="chip">Core &mdash; US financials</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 2 newsrooms (CNBC, Washington Examiner), plus the CFTC&rsquo;s release.</p>
+  <p>The rule amends CFTC Regulation 40.11 and sets out steps for deciding whether a contract involves terrorism, assassination, war, gaming or unlawful activity, and whether it is contrary to the public interest (<a href="https://www.cftc.gov/PressRoom/PressReleases/9334-26">CFTC</a>). It takes effect 60 days after it appears in the Federal Register. Kalshi&rsquo;s general counsel says it undercuts the Ninth and Fourth Circuit rulings that let Nevada and Maryland enforce gambling laws against sports contracts, and California sued Kalshi on Wednesday (<a href="https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html">CNBC</a>). The rule runs to 510 pages and does not settle whether federal law preempts state gambling laws; 24 states are now in litigation or disputes with prediction-market operators (<a href="https://www.washingtonexaminer.com/news/justice/4823783/prediction-markets-legal-fight-states/">Washington Examiner</a>). The Examiner dates the vote to Thursday, while the CFTC&rsquo;s release is dated Friday, Dec.&nbsp;4. Under your Nov.&nbsp;17 call, this is a material step but not yet an enforcement action.</p>
+</article>
+
+<article id="stresstest">
+  <h3>Bank trade groups drop their lawsuit against the Fed&rsquo;s stress tests, saying the Fed has now given them the transparency they sued for</h3>
+  <div class="meta"><span class="chip">Core &mdash; US financials</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts: 1 newsroom (Banking Dive), plus the court docket and the plaintiffs&rsquo; own statement.</p>
+  <p>The Bank Policy Institute, American Bankers Association, U.S. Chamber and two Ohio groups filed a stipulation of dismissal on Dec.&nbsp;3 (<a href="https://www.courtlistener.com/docket/69495839/bank-policy-institute-v-board-of-governors-of-the-federal-reserve-system/">court docket</a>; <a href="https://bpi.com/joint-statement-on-stress-testing-lawsuit/">BPI statement</a>). Since the suit was filed, the Fed has agreed to publish its models and scenarios for comment and to average two years of results when it sets capital buffers. Michael Barr, the Fed&rsquo;s supervision chief when the suit was filed, warned the changes risk &ldquo;illusory comfort&rdquo; (<a href="https://www.bankingdive.com/news/fed-stress-test-lawsuit-dismiss-trade-groups-bpi-aba/876451/">Banking Dive</a>). For JPMorgan and the other 31 tested banks, it ends the court fight on the banks&rsquo; terms; Barr&rsquo;s critique is that the results will now be less conservative.</p>
+</article>
+
+<article id="apollo">
+  <h3>The outside evaluator OpenAI chose to test its models&rsquo; safety says OpenAI has narrowed its access to &ldquo;one part of one model&rsquo;s training&rdquo;</h3>
+  <div class="meta"><span class="chip">Core &mdash; AI &amp; tech industry</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts: 1 newsroom (TechCrunch).</p>
+  <p>Alex Meinke, Apollo Research&rsquo;s head of research, says the limit leaves the group unable to judge whether OpenAI&rsquo;s models secretly work against their developers. OpenAI research chief Mark Chen calls that a &ldquo;mischaracterization.&rdquo; The nonprofit Nightingale says the access is &ldquo;insufficient&rdquo; for the claims Apollo was asked to test (<a href="https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/">TechCrunch</a>). OpenAI argues that hand-picked evaluators can stand in for government testing, and this is the first public test of that claim. It falls under your standing thread on lab safety disclosures.</p>
+</article>
+
+<article id="vulcan">
+  <h3>Commerce paid $35&nbsp;million to a rare-earth magnet startup backed by Donald Trump&nbsp;Jr.&rsquo;s venture firm after waiving a spending milestone, ProPublica reports</h3>
+  <div class="meta"><span class="chip">Broader domestic institutions</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts: 1 newsroom (ProPublica, citing records and interviews).</p>
+  <p>Vulcan Elements won a $50&nbsp;million CHIPS Act award last year in exchange for a government stake. To unlock the first $35&nbsp;million it had to spend $50&nbsp;million on specified equipment. It spent about $42&nbsp;million, received a waiver, and was paid in full in September (<a href="https://www.propublica.org/article/vulcan-elements-donald-trump-jr-government-payment">ProPublica</a>). We have not seen a Commerce Department response in the reporting we read. It matters as an example of how the expanded CHIPS money is being given out.</p>
+</article>
+
+<article id="g20">
+  <h3>Putin will skip Trump&rsquo;s G20 summit at Doral on Dec.&nbsp;14&ndash;15 and send Lavrov; Ukraine says it has not been invited</h3>
+  <div class="meta"><span class="chip">International with US channel</span> <span class="chip">Florida / Tampa Bay</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 2 newsrooms (Japan Times/AFP-Jiji, Kyiv Independent).</p>
+  <p>Trump said Friday that Putin is not expected, and the Kremlin named Foreign Minister Sergei Lavrov to lead Russia&rsquo;s delegation to the summit at the president&rsquo;s Doral resort in Miami (<a href="https://www.japantimes.co.jp/news/2026/12/05/world/politics/putin-skip-trump-g20-florida/">Japan Times</a>). Ukraine&rsquo;s embassy says Kyiv has no invitation. A bipartisan group of senators had urged Trump to withdraw Putin&rsquo;s invitation, and Trump says &ldquo;an additional 14 or 15&rdquo; non-member countries will attend &ldquo;in a non-speaking form&rdquo; (<a href="https://kyivindependent.com/ukraine-yet-to-receive-g20-invitation-as-putin-opts-to-send-lavrov-to-miami/">Kyiv Independent</a>). Florida will host the year&rsquo;s biggest summit on the president&rsquo;s own property.</p>
+</article>
+
+<article id="tsmc">
+  <h3>TSMC pledges another $100&nbsp;billion for its Arizona campus as AMD&rsquo;s Lisa Su asks for more wafers; Huang stays away</h3>
+  <div class="meta"><span class="chip">Data centers / power / AI infrastructure</span> <span class="chip">Core &mdash; AI &amp; tech industry</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 2 newsrooms (CNBC, TechCrunch).</p>
+  <p>At the groundbreaking for its fifth Phoenix factory, TSMC said the campus will create 18,000 direct jobs and support 20,000 more. CEO C.C. Wei told customers, &ldquo;I don&rsquo;t have any more wafers to share with you,&rdquo; and Tim Cook said the site will make more than 100&nbsp;million chips for Apple this year. Jensen Huang was not there (<a href="https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html">CNBC</a>). Broadcom&rsquo;s Hock Tan and Qualcomm&rsquo;s Cristiano Amon also spoke (<a href="https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/">TechCrunch</a>). For AI buyers, the limit on supply is still chips, not demand.</p>
+</article>
+
+<p><b>On the items below the line.</b></p>
+<div class="fb" id="also-tier-fb">
+  <p>Which of these should become a lead, and on what development?</p>
+  <label><input type="radio" name="fb-below" value="stpete-cut-plans"> Amendment&nbsp;3, once St.&nbsp;Pete&rsquo;s departments file their 4% and 8% cut plans and Pasco&rsquo;s budget office follows</label>
+  <label><input type="radio" name="fb-below" value="snap-budget"> Florida&rsquo;s SNAP bill, if the 2027 Legislature or DeSantis budgets for the state&rsquo;s share</label>
+  <label><input type="radio" name="fb-below" value="voter-roll-argument"> The Arizona voter-roll case, after Tuesday&rsquo;s argument shows which way the justices lean</label>
+</div>
+
+<footer>
+  <h2 class="section">About this edition</h2>
+  <p><b>Provenance.</b> 138 sources checked; 62 in the first sweep before any weighting category was consulted. Four leads and nine items below the line (13 stories). Three leads carry over from earlier editions with stated triggers: Nvidia (the company&rsquo;s own late-filing notice and the House transcript), encryption (Google&rsquo;s dated P-256 cutoff and Mozilla&rsquo;s statement) and the Iran war (the loss of a U.S. jet). The jobs lead is new. Pages that refused direct fetches (BLS, SEC EDGAR, Axios, Utility Dive, Times of Israel) were reached through other outlets or read as headlines only, and each case is flagged in the story.</p>
+  <p><b>Feedback.</b> Open a labelled <code>brief-feedback</code> issue on <a href="https://github.com/historiocity/News-Agent-v2/issues/new?labels=brief-feedback">News-Agent-v2</a>.</p>
+  <p>Published as <code>issues/2026-12-05-v2.html</code>. Audit gate: <code>scripts/audit.py</code>. Daily method: <code>NEWSBOT_2.0.md</code>.</p>
+</footer>
+<details id="also-noted">
+  <summary>Also noted</summary>
+  <h2 class="section">Also noted</h2>
+  <ul class="noted-list">
+    <li>Trump named U.N. Ambassador Mike Waltz, a Jacksonville native and former Florida congressman, as his third press secretary; he starts Jan.&nbsp;1 (<a href="https://www.bbc.co.uk/news/articles/cwvg2vqem094o">BBC</a>). Missed: a personnel change with no policy effect yet.</li>
+    <li>John Bolton was sentenced to six months for keeping classified material, the first prominent Trump critic jailed in this term (<a href="https://abcnews.com/US/former-trump-adviser-john-bolton-sentenced-handling-classified/story?id=138644253">ABC News</a>). Missed: he had already pleaded guilty, and the sentence changes no policy.</li>
+    <li>The Supreme Court cleared the Army to execute Fort Hood gunman Nidal Hasan by firing squad today at 1&nbsp;p.m. CT (2&nbsp;p.m. ET), with no noted dissents (<a href="https://www.cbsnews.com/news/supreme-court-nidal-hasan-fort-hood-execution/">CBS News</a>). Missed: one case, with no change in policy.</li>
+    <li>At the Reagan forum, Trump pressed for a $1.5&nbsp;trillion defense budget (<a href="https://www.foxnews.com/politics/trump-invokes-reagans-peace-through-strength-doctrine-calls-1-5t-defense-budget">Fox News</a>). Missed: a goal, not a budget request with numbers.</li>
+    <li>New FEC filings put Elon Musk&rsquo;s 2026 political giving above $500&nbsp;million (<a href="https://www.cnbc.com/2026/12/04/elon-musk-election-spending-republicans-texas-talarico.html">CNBC</a>). Missed: an after-the-fact tally from an election that is already decided.</li>
+    <li>Sen. Thom Tillis called Trump&rsquo;s choice of budget aide Eric Ueland to run the GAO a &ldquo;tactical nuclear weapon on the norms&rdquo; of the Senate (<a href="https://www.semafor.com/article/12/04/2026/tillis-trump-gao-nomination-a-tactical-nuclear-weapon">Semafor</a>). Missed: no floor vote is scheduled, though it bears on the watchdog&rsquo;s independence.</li>
+    <li>Texas regulators approved El Paso Electric&rsquo;s $500&nbsp;million gas plant to serve a Meta data center (<a href="https://www.utilitydive.com/news/texas-puc-approves-el-paso-electrics-500m-gas-plant-to-serve-meta-data-ce/876401/">Utility Dive</a>). Missed: outside Florida, and we could read only the headline.</li>
+    <li>A Tampa Bay Times column asks whether cutting Florida utilities&rsquo; allowed profits would lower power bills (<a href="https://www.tampabay.com/viewpoints/2026/12/04/electricity-costs-florida-power-companies/">Tampa Bay Times</a>). Missed: an opinion piece behind the paywall, with no rate case attached.</li>
+    <li>The FCC approved SpaceX&rsquo;s plan for up to 1&nbsp;million data-center satellites (<a href="https://www.cbsnews.com/video/fcc-gives-spacex-approval-to-send-1-million-data-center-satellites-into-orbit/">CBS News video</a>). Missed: we found only a video report, not a text account or the order.</li>
+    <li>Militants killed five people and took about two dozen hostages at Barrick&rsquo;s Reko Diq mine in Pakistan (<a href="https://www.bbc.co.uk/news/articles/cm782xw1dw56o">BBC</a>). Missed: no U.S. channel so far.</li>
+    <li>Axios reports growing Republican appetite in the Senate to remove Commerce Secretary Lutnick (<a href="https://www.axios.com/2026/12/04/senate-republicans-lutnick-nvidia-remove">Axios</a>). Missed: headline only, and the Nvidia lead covers his Dec.&nbsp;17 hearing.</li>
+  </ul>
+</details>
+
+</div>
+</body>
+</html>
