@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief — Sunday, 6 December 2026 (News Bot 2.0)</title>
+<style>
+  :root { --bg:#fbfaf8; --fg:#1a1a18; --muted:#6b6a66; --rule:#e0ddd6; --link:#1c4f8a; --chip:#eeeae3; --box:#f4f1ea; --accent:#8a3324; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16161a; --fg:#e8e6e1; --muted:#96948d; --rule:#2e2e34; --link:#8ab4e8; --chip:#25252b; --box:#1e1e24; --accent:#d98b76; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif; }
+  .wrap { max-width:42rem; margin:0 auto; padding:2.25rem 1.25rem 4rem; }
+  header { border-bottom:2px solid var(--fg); padding-bottom:1rem; margin-bottom:1.5rem; }
+  h1 { margin:0; font-size:1.85rem; letter-spacing:-0.02em; line-height:1.15; }
+  .kicker { color:var(--muted); font-size:.9rem; margin-bottom:.35rem; }
+  .sub { color:var(--muted); margin-top:.45rem; font-size:.95rem; }
+  .summary { margin-top:.9rem; font-size:1rem; line-height:1.55; }
+  .prov { margin-top:.8rem; font-size:.84rem; color:var(--muted); line-height:1.55; border-left:2px solid var(--rule); padding-left:.75rem; }
+  nav { margin:0 0 2rem; padding:0 0 1rem; border-bottom:1px solid var(--rule); }
+  nav .nav-heading { margin:0 0 .55rem; font-size:1rem; }
+  nav ol { margin:0; padding-left:1.2rem; }
+  nav li { margin:.25rem 0; }
+  nav .also { margin:.6rem 0 0; padding-top:.5rem; border-top:1px solid var(--rule); font-size:.95rem; }
+  a { color:var(--link); }
+  article { margin:0 0 2.4rem; padding-bottom:1.6rem; border-bottom:1px solid var(--rule); }
+  article h3 { margin:0 0 .35rem; font-size:1.28rem; line-height:1.25; font-weight:bold; }
+  h2.section { margin:2.5rem 0 .5rem; padding-top:1rem; border-top:2px solid var(--fg); font-size:1.1rem; letter-spacing:.06em; text-transform:uppercase; }
+  .secnote { color:var(--muted); font-size:.9rem; margin:0 0 1.2rem; }
+  .meta { color:var(--muted); font-size:.86rem; margin-bottom:.7rem; }
+  .chip { display:inline-block; background:var(--chip); padding:.08rem .4rem; border-radius:3px; font-size:.78rem; margin-right:.25rem; white-space:nowrap; }
+  .chip.new { background:transparent; border:1px solid var(--link); color:var(--link); }
+  .chip.fu { background:transparent; border:1px solid var(--accent); color:var(--accent); }
+  .sources { font-size:.88rem; color:var(--muted); margin-top:.8rem; }
+  .div { background:var(--box); border-left:3px solid var(--rule); padding:.7rem .9rem; margin:1rem 0 0; font-size:.94rem; }
+  .div p { margin:.4rem 0; }
+  .div .t { font-weight:bold; font-size:.82rem; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); }
+  details { margin-top:.8rem; }
+  details summary { cursor:pointer; color:var(--link); }
+  footer { color:var(--muted); font-size:.88rem; }
+  .fb { margin-top:1rem; font-size:.9rem; }
+  .fb p { margin:.6rem 0 .2rem; }
+  .fb label { display:block; margin:.15rem 0; }
+  .src-count { font-size:.86rem; color:var(--muted); margin:.35rem 0 .6rem; }
+  .noted-list { margin:.6rem 0 0; padding-left:1.2rem; }
+  .noted-list li { margin:.45rem 0; font-size:.95rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">The Brief &middot; News Bot 2.0 &middot; Sunday, 6 December 2026 &middot; morning edition</div>
+  <h1>Schumer says he won&rsquo;t run again; OpenAI and Anthropic pull their encryption upgrades forward as Bitcoin halves; the U.S. probes friendly fire in the F-16 loss as Democrats tie Friday&rsquo;s funding deadline to the Iran war; Amendment&nbsp;3&rsquo;s next bill is borrowing</h1>
+  <p class="summary">Four leads, seven below the line. Chuck Schumer says he will not run again in 2028, days after keeping his job as leader of a 56-seat Democratic majority; OpenAI and Anthropic pull their own encryption upgrades forward to the first half of 2027 as Bitcoin falls below $41,000; the U.S. now investigates the Hormuz F-16 loss as possible friendly fire while Democrats tie Friday&rsquo;s funding deadline to limits on the Iran war; and Amendment&nbsp;3 costs Florida local governments $4.9&nbsp;billion, with Pasco park repairs on hold and rating agencies watching. Below the line: the permitting law&rsquo;s data-center cost rule and the fight over bill savings, federal lenders weighing data centers in El Salvador, Huang&rsquo;s House transcript, China&rsquo;s weapon fired from orbit, a Head Start overhaul, a court loss for refugee detention, and a forecast that the U.S. population will shrink.</p>
+  <p class="sub">Sunday morning edition, under the binding Daily method in <code>NEWSBOT_2.0.md</code>: wide net first, categories used only for weighting. 11 stories cleared the bar. Filename: <code>2026-12-06-v2.html</code>. Weekend note: the Federal Register&rsquo;s public-inspection list is offline until Monday at 8:45&nbsp;a.m. ET, so we have no view of Monday&rsquo;s documents.</p>
+  <p class="prov"><b>144 sources checked, 72 of them in the first sweep before any weighting category was consulted (63 returned content).</b> First sweep: RSS and front feeds from ABC, the BBC front, U.S., world and business feeds, Al Jazeera, CNBC top, finance and tech, Axios, Politico, The Hill, Semafor, CBS, NBC and PBS NewsHour, Fox News politics and latest, the Daily Wire, Breitbart, the New York Post, Reason and the Washington Examiner, NYT, FT, WSJ and MarketWatch headlines, ProPublica, the Tampa Bay Times, Fox&nbsp;13, WFLA, WUSF, Bay News&nbsp;9, Suncoast News and the Florida Phoenix, DW, France&nbsp;24, Le Monde, El Pa&iacute;s, CBC, ABC Australia, NHK, Nikkei Asia, the Japan Times, SCMP, Haaretz, the Times of Israel and the Kyiv Independent, trade feeds (Ars Technica, TechCrunch, The Verge, STAT, Utility Dive, Banking Dive, American Banker, Breaking Defense, Defense One, SpaceNews, Oilprice), SCOTUSblog, the Federal Register, and X&rsquo;s U.S. trends. Refused this morning: NPR&rsquo;s text site, the Guardian, Lawfare, Florida Politics and The Register feeds. Story pages, X news searches and two web searches came after.</p>
+</header>
+
+<nav>
+  <p class="nav-heading"><b>In this issue</b></p>
+  <ol>
+    <li><a href="#schumer">Schumer won&rsquo;t run again in 2028</a></li>
+    <li><a href="#crypto">The labs&rsquo; encryption deadline and Bitcoin below $41,000</a></li>
+    <li><a href="#iran">The F-16 probe, tanker strikes and the Dec.&nbsp;11 war-funding fight</a></li>
+    <li><a href="#amend3">Amendment&nbsp;3&rsquo;s $4.9&nbsp;billion and the borrowing risk</a></li>
+  </ol>
+  <p class="also"><b>Also today</b></p>
+  <ol>
+    <li><a href="#permitting">The permitting law and your power bill</a></li>
+    <li><a href="#dcabroad">Data centers abroad, after all</a></li>
+    <li><a href="#nvidia">Huang&rsquo;s transcript</a></li>
+    <li><a href="#space">China&rsquo;s weapon in orbit</a></li>
+    <li><a href="#headstart">Head Start&rsquo;s overhaul</a></li>
+    <li><a href="#refugees">The refugee-detention ruling</a></li>
+    <li><a href="#population">A shrinking U.S. population</a></li>
+  </ol>
+  <p class="also"><a href="#also-noted">Also noted</a></p>
+</nav>
+
+<h2 class="section" id="leads">Leads</h2>
+
+<article id="schumer">
+  <h3>Chuck Schumer says he will not seek a sixth term in 2028, five days after his caucus kept him as leader of the incoming 56-seat Democratic majority</h3>
+  <div class="meta">
+    <span class="chip">Core &mdash; US politics &amp; policy</span>
+    <span class="chip">Elections and electoral process</span>
+    <span class="chip new">New</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p class="src-count">Independent accounts compared: 5 newsrooms (NBC News, CNBC, CBS News, Fox News, New York Post). All of them trace the news to Schumer&rsquo;s interview with The New York Times and to his office, so this is one announcement with five separate write-ups.</p>
+  <p>Sen. Chuck Schumer, 76, will not run for reelection in 2028, his office confirmed on Sunday. &ldquo;It&rsquo;s time to pass the torch,&rdquo; he told The New York Times before a public speech, adding that he wanted to leave &ldquo;on my own terms&rdquo; (<a href="https://www.nbcnews.com/politics/politics-news/chuck-schumer-not-seek-re-election-2028-rcna613058">NBC News</a>). Fox News says the formal announcement was set for late Sunday morning at the World Trade Center (<a href="https://www.foxnews.com/politics/chuck-schumer-retire-2028-nearly-50-years-congress">Fox News</a>).</p>
+  <p>The timing matters. On Tuesday, Senate Democrats voted 38&ndash;12 by secret ballot to keep Schumer as their leader, turning back Sen. Chris Van Hollen of Maryland (<a href="https://www.nbcnews.com/politics/politics-news/chuck-schumer-not-seek-re-election-2028-rcna613058">NBC News</a>). It was the caucus&rsquo;s first contested leadership election since 1994 (<a href="https://www.foxnews.com/politics/chuck-schumer-retire-2028-nearly-50-years-congress">Fox News</a>). He will lead a 56-seat majority after Democrats flipped nine seats in November (<a href="https://www.cbsnews.com/news/chuck-schumer-retiring-2028-senate-democrats/">CBS News</a>). His current term runs to Jan.&nbsp;3, 2029. After the caucus vote, President Trump said Schumer &ldquo;did a good job and I think he deserves it,&rdquo; and that &ldquo;we have the power of veto and they want to make deals&rdquo; (<a href="https://www.cnbc.com/2026/12/06/chuck-schumer-will-not-seek-reelection-2028.html">CNBC</a>).</p>
+  <p>The announcement sets up two contests: who leads Senate Democrats after him, and who wins his New York seat. Rep. Alexandria Ocasio-Cortez had not ruled out challenging him in a primary. She was the first to pay tribute and did not say whether she will run. Schumer named no successor, but told the Times that he and Ocasio-Cortez &ldquo;get along&rdquo; (<a href="https://www.nbcnews.com/politics/politics-news/chuck-schumer-not-seek-re-election-2028-rcna613058">NBC News</a>; <a href="https://nypost.com/2026/12/06/us-news/new-york-sen-chuck-schumer-to-retire-in-2028-its-time-to-pass-the-torch/">New York Post</a>).</p>
+  <p><b>Why it matters to you.</b> For two years, the Senate leader who sets the floor schedule on AI rules, bank regulation and Iran war money will be someone who is not running again. Schumer says that frees him to push harder: &ldquo;When I push it, I don&rsquo;t want anyone to think I&rsquo;m doing it for my re-election&rdquo; (<a href="https://www.nbcnews.com/politics/politics-news/chuck-schumer-not-seek-re-election-2028-rcna613058">NBC News</a>). His first test is the Dec.&nbsp;11 funding deadline (see the Iran lead below).</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> what drove the decision. This is about how to read the facts; nobody disputes the facts themselves.</p>
+    <p><b>Each side&rsquo;s vantage:</b> Schumer&rsquo;s own account, given first to the Times and timed for after his leadership vote, is that he chose to step aside from strength. Fox reports that he says watching his retired brother in Florida, and retired friends, changed his long-held plan to stay in the Senate for life (<a href="https://www.foxnews.com/politics/chuck-schumer-retire-2028-nearly-50-years-congress">Fox News</a>). NBC, which had two sources inside the caucus room, points instead to the primary he faced: a progressive challenger was likely, and polling had heavily favored even an unnamed challenger (<a href="https://www.nbcnews.com/politics/politics-news/chuck-schumer-not-seek-re-election-2028-rcna613058">NBC News</a>). Fox&rsquo;s framing stresses an Ocasio-Cortez succession fight and party unrest. CNBC recalls that progressive groups called for his removal in 2025 after he voted with Republicans to keep the government open (<a href="https://www.cnbc.com/2026/12/06/chuck-schumer-will-not-seek-reelection-2028.html">CNBC</a>). All of these accounts appeared within hours of each other on Sunday.</p>
+    <p><b>What it means for you:</b> both readings can be true. He kept the job, then left a race he might have lost. The practical test is whether the 12 senators who backed Van Hollen start openly campaigning for leader in 2029. If they do, his leverage in the Iran and funding talks shrinks. Watch the first public declarations for his Senate seat and for the caucus leadership.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following Schumer&rsquo;s exit?</b></p>
+    <label><input type="radio" name="fb-schumer" value="ny-seat-filing"> If Ocasio-Cortez or another named New York Democrat formally declares for his Senate seat</label>
+    <label><input type="radio" name="fb-schumer" value="leader-race"> When a senator openly declares for Democratic leader in 2029, especially one of the 12 Van Hollen backers</label>
+    <label><input type="radio" name="fb-schumer" value="lame-duck-vote"> Only if his lame-duck status visibly changes the Dec.&nbsp;11 funding deal or an Iran war vote</label>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.nbcnews.com/politics/politics-news/chuck-schumer-not-seek-re-election-2028-rcna613058">NBC News</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/06/chuck-schumer-will-not-seek-reelection-2028.html">CNBC</a> &middot;
+    <a href="https://www.cbsnews.com/news/chuck-schumer-retiring-2028-senate-democrats/">CBS News</a> &middot;
+    <a href="https://www.foxnews.com/politics/chuck-schumer-retire-2028-nearly-50-years-congress">Fox News</a> &middot;
+    <a href="https://nypost.com/2026/12/06/us-news/new-york-sen-chuck-schumer-to-retire-in-2028-its-time-to-pass-the-torch/">New York Post</a>
+  </p>
+</article>
+
+<article id="crypto">
+  <h3>OpenAI and Anthropic move their own encryption upgrades up to the first half of 2027 and say the weaknesses they found are &ldquo;not an immediate threat&rdquo;; Bitcoin falls below $41,000, half its level a month ago</h3>
+  <div class="meta">
+    <span class="chip">Core &mdash; AI &amp; tech industry</span>
+    <span class="chip">AI and financial services</span>
+    <span class="chip fu">Continuing</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p class="src-count">Independent accounts compared: 5 newsrooms (CNBC, TechCrunch, Al Jazeera with AP and Reuters, Japan Times carrying AFP-Jiji, South China Morning Post). <b>Trigger for continuing:</b> a new verifiable fact (the labs&rsquo; joint statement, with a dated migration window) and a threshold event (Bitcoin&rsquo;s lowest level since January 2024).</p>
+  <p>In a rare joint statement on Saturday, OpenAI and Anthropic said they are &ldquo;aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier&rdquo; (<a href="https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html">CNBC</a>; <a href="https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems">Al Jazeera</a>). Both companies found the weaknesses separately, while testing unreleased models. They say the flaws &ldquo;are in the underlying mathematics and have always existed&rdquo; and &ldquo;aren&rsquo;t an immediate threat to the public&rdquo; (<a href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/">TechCrunch</a>). They also say the flaws are unrelated to Anthropic&rsquo;s earlier lattice-cryptography work. They have restricted access to the findings and will not publish their methods or exact timelines (<a href="https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html">CNBC</a>).</p>
+  <p>According to The New York Times, the NSA asked both companies to suspend their cryptography research. Their statement suggests they are carrying on: &ldquo;Slowing legitimate research will not prevent adversaries from making similar discoveries&rdquo; (<a href="https://www.japantimes.co.jp/business/2026/12/06/tech/anthropic-openai-cryptography-weakness/">Japan Times/AFP-Jiji</a>). We could not confirm the NSA request ourselves: the Times story is paywalled, and the NSA has not commented in anything we could read. U.S. and British cyber agencies have set the start of 2031 as their goal for moving to quantum-resistant encryption (<a href="https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems">Al Jazeera</a>).</p>
+  <p>Bitcoin fell as low as $40,906.74 early Saturday, according to Coin Metrics. That is its lowest since January 2024 and about 50% below its level on Nov.&nbsp;4. Standard Chartered halved its 2027 forecast to $100,000 (<a href="https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html">CNBC</a>). Its analyst Geoff Kendrick argued that Bitcoin&rsquo;s decentralized governance makes a network-wide upgrade harder than for most blockchains. Strategy, the leveraged Bitcoin holding company, is down 50% in a month (<a href="https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html">CNBC</a>). In Hong Kong, on a separate track, Manulife&rsquo;s local arm reported a breach exposing data on more than 75,000 clients and agents. About 300 institutions have asked the government for emergency system checks amid what the SCMP calls a wave of AI-driven cyberattacks, and Standard Chartered suspended online banking there on Sunday (<a href="https://www.scmp.com/news/hong-kong/article/3377007/manulife-latest-victim-ai-driven-cyberattacks-300-institutions-seek-scans">SCMP</a>). Nothing we read ties the Hong Kong breaches to the labs&rsquo; cryptography findings.</p>
+  <p><b>Why it matters to you.</b> Every bank, insurer and government client now has a reason to pull its post-quantum migration forward, and consultancies will be asked to run those migrations. The labs set their own deadline at mid-2027, four years ahead of the government&rsquo;s 2031 goal. Any client still planning for 2031 will be asked why it is behind the AI companies.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> how serious the threat is. The labs&rsquo; statement is not in question; the reaction to it is.</p>
+    <p><b>Each side&rsquo;s vantage:</b> the labs, whose models made the discoveries and who face pressure to slow down, say the danger is not immediate and argue for continued research. Cloudflare CEO Matthew Prince, whose company sells encryption services, earlier told people to assume &ldquo;anything that uses RSA or Elliptic Curve cryptography&rdquo; could be affected. In a since-deleted post he said &ldquo;there are things worse than&rdquo; RSA-2048 being cracked. The sociologist Zeynep Tufekci, an outside critic of the industry, called the episode a &ldquo;fake&rdquo; freakout built on &ldquo;a maybe of a maybe of a maybe squared,&rdquo; while still calling for liability and standards (<a href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/">TechCrunch</a>). The NSA, which has the classified details, urged urgent upgrades earlier in the week (<a href="https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html">CNBC</a>).</p>
+    <p><b>What it means for you:</b> the actions tell you more than the words. The two companies with the most information are moving their own systems within about 18 months, which suggests the risk is real but not immediate. Bitcoin&rsquo;s fall prices in the harder upgrade a decentralized network faces. It is not evidence that keys are being broken today. The settling fact would be the NSA or NIST naming which algorithms are affected.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the encryption scare?</b></p>
+    <label><input type="radio" name="fb-crypto2" value="nist-names-algos"> If the NSA or NIST publicly names which algorithms the labs&rsquo; findings weaken</label>
+    <label><input type="radio" name="fb-crypto2" value="bank-pqc-deadline"> When a major U.S. bank, JPMorgan or a rival, announces a dated post-quantum migration deadline</label>
+    <label><input type="radio" name="fb-crypto2" value="nsa-pause-order"> Only if the NSA&rsquo;s reported request to pause research becomes a formal order or a congressional inquiry</label>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html">CNBC</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html">CNBC (Bitcoin)</a> &middot;
+    <a href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/">TechCrunch</a> &middot;
+    <a href="https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems">Al Jazeera</a> &middot;
+    <a href="https://www.japantimes.co.jp/business/2026/12/06/tech/anthropic-openai-cryptography-weakness/">Japan Times (AFP-Jiji)</a> &middot;
+    <a href="https://www.scmp.com/news/hong-kong/article/3377007/manulife-latest-victim-ai-driven-cyberattacks-300-institutions-seek-scans">SCMP</a>
+  </p>
+</article>
+
+<article id="iran">
+  <h3>The U.S. now investigates the Hormuz F-16 loss as possible friendly fire, Iran claims five tankers hit, and the CIA says Iran&rsquo;s oil income ends this month, as Democrats tie the Dec.&nbsp;11 funding bill to limits on the war</h3>
+  <div class="meta">
+    <span class="chip">Geopolitics</span>
+    <span class="chip">Core &mdash; US debt &amp; fiscal</span>
+    <span class="chip fu">Continuing</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p class="src-count">Independent accounts compared: 6 newsrooms (CBS News, NBC News, DW with AFP and AP, Al Jazeera, The Washington Sun, plus an FT headline). <b>Trigger for continuing:</b> a reversal (U.S. officials now investigating friendly fire; our <a href="https://historiocity.github.io/News-Agent-v2/issues/2026-12-05-v2.html#hormuz">Dec.&nbsp;5 edition</a> reported that officials suspected an Iranian missile) and a threshold event (the Friday, Dec.&nbsp;11 funding deadline).</p>
+  <p>The U.S. military is now investigating Friday&rsquo;s loss of an F-16 near the Strait of Hormuz as possible friendly fire, U.S. officials told CBS News on Saturday. One official said a surface-to-air missile has not been ruled out. Iran&rsquo;s Khatam al-Anbiya command said, citing its air-defense data, that another U.S. F-16 shot the jet down. Foreign Minister Abbas Araghchi suggested &ldquo;the hand of God&rdquo; may have been involved. A drone boat built by Saronic Technologies picked up the pilot, and Central Command says the cause is under investigation (<a href="https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/">CBS News</a>). Iran now says it has seized that drone boat (<a href="https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot">Al Jazeera video</a>). We could not confirm the seizure: the only report we found is a video clip quoting Iran, and no U.S. official has addressed it.</p>
+  <p>On Saturday the Revolutionary Guard said five tankers that had tried to slip past its blockade were &ldquo;struck by explosions and intense fires.&rdquo; Britain&rsquo;s UKMTO reported three vessels hit, at least two of them burning near the UAE port of Fujairah (<a href="https://www.dw.com/en/iran-says-5-tankers-struck-by-explosions-in-strait-of-hormuz/a-80151330">DW</a>). At the Reagan forum, CIA Director John Ratcliffe said that by the end of December &ldquo;the last drops of Iranian oil that were outside the blockade will be gone,&rdquo; leaving Tehran with no oil income for the first time in 47 years. He said that is why &ldquo;the president doesn&rsquo;t need a deal&rdquo; (<a href="https://www.nbcnews.com/politics/national-security/cia-director-end-month-iran-will-no-oil-revenue-rcna613046">NBC News</a>).</p>
+  <p>In Washington, the war sits at the center of the funding fight. Government money runs out after Friday, Dec.&nbsp;11. As of Saturday morning NBC reported that no bill had been released and that a short-term deal looked likely (<a href="https://www.nbcnews.com/politics/congress/government-shutdown-deadline-nears-congress-two-paths-iran-war-rcna611985">NBC News</a>). Sens. Tim Kaine, Tammy Duckworth and Jeff Merkley want to bar money for &ldquo;offensive&rdquo; operations in Iran without congressional approval. Republicans want money to replenish munitions. Thune said text was needed this weekend and allowed for a one-week stopgap (<a href="https://www.washingtonsun.com/congress/senate-leaders-government-funding-shutdown-weeklong-stopgap-iran-war">Washington Sun</a>). The FT&rsquo;s Sunday headline says Trump &ldquo;is running out of time in Iran as Democrats vow to defund his war&rdquo; (<a href="https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094">FT, headline only</a>). We could not read the FT piece.</p>
+  <p><b>Why it matters to you.</b> Whether Congress limits the war through a must-pass bill decides how long the blockade, and the risk premium on fuel, lasts. A shutdown would also stall federal agencies and contracts, including the government consulting work Accenture&rsquo;s federal arm depends on.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> facts. What brought down the F-16, and how many tankers were hit.</p>
+    <p><b>Each side&rsquo;s vantage:</b> Iran&rsquo;s military has an interest in blaming U.S. error and cites its own radar data, which outsiders cannot check. The U.S. officials who spoke to CBS have access to the flight data but are speaking before an investigation, and they have not ruled out an Iranian missile. Their move toward friendly fire on Saturday reverses the accounts officials gave on Friday. On the tankers, the Revolutionary Guard claims five strikes, framed as enforcing its blockade. UKMTO, a British maritime agency that relies on reports from ships, counts three and does not say they are the same incidents (<a href="https://www.dw.com/en/iran-says-5-tankers-struck-by-explosions-in-strait-of-hormuz/a-80151330">DW</a>).</p>
+    <p><b>What it means for you:</b> for now, believe the smaller verified number: three ships hit and a cause under investigation. An official finding from Central Command would settle the F-16 question. If the cause was friendly fire, the case for an immediate escalation weakens just as Congress debates limiting the war.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the Iran war at this length?</b></p>
+    <label><input type="radio" name="fb-iran" value="centcom-finding"> When Central Command releases its finding on what downed the F-16</label>
+    <label><input type="radio" name="fb-iran" value="kaine-duckworth-text"> If the Dec.&nbsp;11 funding text includes the Kaine&ndash;Duckworth limit on offensive operations</label>
+    <label><input type="radio" name="fb-iran" value="tehran-offer"> Only if Iran makes a negotiating offer after its oil income dries up, as Ratcliffe predicts</label>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/">CBS News</a> &middot;
+    <a href="https://www.nbcnews.com/politics/national-security/cia-director-end-month-iran-will-no-oil-revenue-rcna613046">NBC News (Ratcliffe)</a> &middot;
+    <a href="https://www.nbcnews.com/politics/congress/government-shutdown-deadline-nears-congress-two-paths-iran-war-rcna611985">NBC News (funding)</a> &middot;
+    <a href="https://www.dw.com/en/iran-says-5-tankers-struck-by-explosions-in-strait-of-hormuz/a-80151330">DW</a> &middot;
+    <a href="https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot">Al Jazeera (video)</a> &middot;
+    <a href="https://www.washingtonsun.com/congress/senate-leaders-government-funding-shutdown-weeklong-stopgap-iran-war">Washington Sun</a> &middot;
+    <a href="https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094">FT (headline)</a>
+  </p>
+</article>
+
+<article id="amend3">
+  <h3>Amendment&nbsp;3 will cost Florida local governments $4.9&nbsp;billion, the Times tallies, and rating agencies are now looking at their borrowing; Pasco puts Wesley Chapel park repairs on hold</h3>
+  <div class="meta">
+    <span class="chip">Florida / Tampa Bay</span>
+    <span class="chip fu">Continuing</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p class="src-count">Independent accounts compared: 3 newsrooms (Tampa Bay Times, Suncoast Searchlight via WUSF, Florida Phoenix). <b>Trigger for continuing:</b> a new verifiable fact (the first statewide revenue tally, and Fitch&rsquo;s review of the Florida governments it rates).</p>
+  <p>The Tampa Bay Times puts the cost of Amendment&nbsp;3 at $4.9&nbsp;billion in lost local revenue. It says Hillsborough County alone loses access to more than $341&nbsp;million in property-tax revenue next year (<a href="https://www.tampabay.com/news/florida-politics/elections/2026/12/06/florida-amendment-3-tampa-st-petersburg-hillsborough-pinellas-pasco/">Tampa Bay Times</a>). We could read only the headline and summary; the city-by-city table is behind the paywall, so we cannot give Pasco&rsquo;s or New Port Richey&rsquo;s figure. In Pasco, two 81,000-square-foot artificial-turf fields at Wesley Chapel District Park are due for replacement, along with an air-conditioning system, and both projects are on hold while commissioners weigh the amendment&rsquo;s impact (<a href="https://www.tampabay.com/news/pasco/2026/12/05/wesley-chapel-land-o-lakes-parks-amendment-3-property-tax-budget/">Tampa Bay Times</a>).</p>
+  <p>The amendment raises the homestead exemption on non-school property taxes to $150,000 in 2027 and $250,000 in 2028. Suncoast Searchlight reports a second cost few have discussed: borrowing. Fitch Ratings has gathered preliminary figures from most of the Florida governments it rates and plans to look harder at those under the most strain. &ldquo;If you don&rsquo;t have a quick ability to raise revenues &hellip; then we want them to have more liquidity set aside,&rdquo; said Fitch&rsquo;s Kevin Dolan. Its worked example: Sarasota County plans to borrow $125&nbsp;million for four road projects. At 4% over 20 years that costs about $59&nbsp;million in interest; at 5% it is nearly $76&nbsp;million, or $16.6&nbsp;million more (<a href="https://www.wusf.org/politics-issues/2026-12-06/amendment-3-could-add-millions-to-local-governments-borrowing-costs">WUSF/Suncoast Searchlight</a>).</p>
+  <p>In Pinellas, St.&nbsp;Petersburg expects to lose about $33&nbsp;million next year and $54&nbsp;million in 2028. City officials project a cut of nearly 25% in public-safety funding by fiscal 2029. The Florida Phoenix reported on Dec.&nbsp;3 that the council would hold a public hearing the following week on a separate fire-protection assessment on property owners. Pinellas voters backed the amendment 57% to 43% (<a href="https://floridaphoenix.com/2026/12/03/local-governments-start-prioritizing-services-as-they-prep-for-amendment-3/">Florida Phoenix</a>).</p>
+  <p><b>Why it matters to you.</b> As a renter you get none of the exemption, but you will feel the cuts in parks and services, and possibly new fees. Local governments that lose taxes tend to replace them with assessments and charges, and part of those costs can reach renters.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> how much the borrowing risk matters.</p>
+    <p><b>Each side&rsquo;s vantage:</b> Sarasota&rsquo;s finance director, Kimberli Radtke, whose job is to reassure bond buyers, says the county &ldquo;will be bringing in less revenue&rdquo; but that this &ldquo;would not impact our ability to pay our debt service back.&rdquo; Former state Sen. Jeff Brandes, now at the Florida Policy Project and a long-standing critic of the amendment, warns that small communities have few ways to replace the money, and says lawmakers never examined the borrowing effects. Fitch, which sets the ratings, is reserving judgment pending its review (<a href="https://www.wusf.org/politics-issues/2026-12-06/amendment-3-could-add-millions-to-local-governments-borrowing-costs">WUSF/Suncoast Searchlight</a>).</p>
+    <p><b>What it means for you:</b> existing fixed-rate debt does not get more expensive. The risk is to new projects, such as roads, fire stations and park rebuilds. Watch for a Fitch, Moody&rsquo;s or S&amp;P outlook change on a Tampa Bay county or city. That would settle whether the warnings were overdone.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following Amendment&nbsp;3&rsquo;s fallout?</b></p>
+    <label><input type="radio" name="fb-amend3" value="pasco-vote"> When Pasco commissioners vote on the Wesley Chapel fields and other deferred park work</label>
+    <label><input type="radio" name="fb-amend3" value="rating-downgrade"> If Fitch, Moody&rsquo;s or S&amp;P downgrades or changes the outlook on a Tampa Bay government because of the amendment</label>
+    <label><input type="radio" name="fb-amend3" value="stpete-fire-fee"> Only if St.&nbsp;Petersburg adopts a fire-protection assessment on property owners</label>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.tampabay.com/news/florida-politics/elections/2026/12/06/florida-amendment-3-tampa-st-petersburg-hillsborough-pinellas-pasco/">Tampa Bay Times (headline and summary)</a> &middot;
+    <a href="https://www.tampabay.com/news/pasco/2026/12/05/wesley-chapel-land-o-lakes-parks-amendment-3-property-tax-budget/">Tampa Bay Times (Pasco)</a> &middot;
+    <a href="https://www.wusf.org/politics-issues/2026-12-06/amendment-3-could-add-millions-to-local-governments-borrowing-costs">WUSF/Suncoast Searchlight</a> &middot;
+    <a href="https://floridaphoenix.com/2026/12/03/local-governments-start-prioritizing-services-as-they-prep-for-amendment-3/">Florida Phoenix</a>
+  </p>
+</article>
+
+
+<h2 class="section" id="also-today">Also today</h2>
+<p class="secnote">Shorter items that cleared the bar. There are no per-item questions; one question on the whole tier follows the last item.</p>
+
+<article id="permitting">
+  <h3>The new permitting law makes data centers pay for their own grid hookups; the White House says it cuts household power bills by $178&ndash;$251 a year, and Rhodium Group says $50&ndash;$78, by 2040</h3>
+  <div class="meta"><span class="chip">Energy &amp; grid</span> <span class="chip">Data centers / power / AI infrastructure</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 3 newsrooms (CNBC, TechCrunch, ABC News).</p>
+  <p>Trump signed the Bipartisan American Affordability and Jobs Act (BAAJA) on Thursday. It shortens federal environmental reviews, sharply limits Washington&rsquo;s power to revoke permits already issued, and shortens the window for lawsuits (<a href="https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html">CNBC</a>). The provision closest to home: data centers may no longer push the cost of grid connections and new generation onto other ratepayers (<a href="https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/">TechCrunch</a>). Energy Secretary Chris Wright put it this way: a new large load must &ldquo;bring capital upfront and make sure that &hellip; the community around you does not see an increase in electricity prices&rdquo; (<a href="https://abcnews.com/US/bipartisan-permitting-bill-reshape-energy-landscape-including-data/story?id=138595782">ABC News</a>). Grid Strategies estimates that data centers could pay $55&nbsp;billion in transmission costs, $35&nbsp;billion of it because of that provision. The Sierra Club calls the law &ldquo;deeply flawed&rdquo; (<a href="https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html">CNBC</a>).</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> facts. The size and timing of household savings.</p>
+    <p><b>Each side&rsquo;s vantage:</b> the White House, which championed the law, said in October that it would cut the average household&rsquo;s electricity bill by $178 to $251 a year. Rhodium Group, an independent energy research firm, expects $50 to $78 a year, and only by 2040 (<a href="https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html">CNBC</a>).</p>
+    <p><b>What it means for you:</b> do not expect a lower Duke Energy or Withlacoochee River Electric bill soon. For Pasco, the ratepayer rule matters sooner. It gives the county a federal standard to point to when its data-center moratorium review sets terms.</p>
+  </div>
+</article>
+
+<article id="dcabroad">
+  <h3>Two weeks after Trump said U.S. companies would not be allowed to build data centers abroad, federal lenders are weighing Dell and Nvidia projects in El Salvador, the Washington Sun reports</h3>
+  <div class="meta"><span class="chip">Data centers / power / AI infrastructure</span> <span class="chip">International with US channel</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts: 1 (the Washington Sun&rsquo;s reporting, carried by the Washington Examiner).</p>
+  <p>The Export-Import Bank and the U.S. International Development Finance Corporation (DFC) are considering El Salvador data-center projects led by Dell and Nvidia. The DFC is also looking at a project in Turkey, according to two Salvadoran officials and three other sources. One of the people involved is Ginger Luckey Gaetz, Matt Gaetz&rsquo;s wife, who advises President Nayib Bukele on AI. On Nov.&nbsp;20 Trump said, &ldquo;We&rsquo;re not going to allow our companies to build data centers outside of our country,&rdquo; and threatened a &ldquo;tremendous tax&rdquo; (<a href="https://www.washingtonexaminer.com/news/white-house/4823981/trump-administration-backtracking-data-centers-abroad-pledge/">Washington Examiner</a>). We could not confirm the financing with Ex-Im or the DFC. Neither agency has posted an approval that we could find.</p>
+</article>
+
+<article id="nvidia">
+  <h3>Huang&rsquo;s House transcript: &ldquo;I do not recall&rdquo; 138 times, no memory of why Nvidia stopped selling to Megaspeed, and an admission that chips were smuggled into China</h3>
+  <div class="meta"><span class="chip">Core &mdash; AI &amp; tech industry</span> <span class="chip">Core &mdash; US politics &amp; policy</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 3 newsrooms (CNBC, TechCrunch, Defense One), plus a Hill headline.</p>
+  <p>The 253-page transcript of Jensen Huang&rsquo;s closed-door session with House Foreign Affairs and China committee leaders came out Friday. In it he said &ldquo;I do not recall&rdquo; 138 times and &ldquo;I don&rsquo;t know&rdquo; 122 times (<a href="https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/">TechCrunch</a>). He could not say why Nvidia put Megaspeed, the Singapore customer where Alice Huang was an executive, on its no-sell list: &ldquo;nobody asked me.&rdquo; He acknowledged &ldquo;chip diversion and smuggling&rdquo; into China, saying he knew of it in early 2026 (<a href="https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html">CNBC</a>). Under oath on Thursday he told senators he never reported the affair to the government. U.S. officials disagree over whether intelligence shows she worked for Beijing, which denies it (<a href="https://www.defenseone.com/business/2026/12/nvidia-ceo-says-he-never-reported-affair-raised-chinese-spying-concerns/417561/">Defense One</a>). A Hill headline says he is next set to appear before the House Intelligence Committee (<a href="https://thehill.com/policy/technology/6261352-nvidia-ceo-huang-house-intelligence-hearing/">The Hill</a>). We could not open the story to confirm a date.</p>
+</article>
+
+<article id="space">
+  <h3>The top U.S. commander in the Pacific confirms China fired a weapon from orbit at a missile, a first; the Golden Dome debate shifts to catching up</h3>
+  <div class="meta"><span class="chip">Geopolitics</span> <span class="chip">Core &mdash; US debt &amp; fiscal</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 3 newsrooms (Ars Technica, which also cites Reuters&rsquo; reporting; South China Morning Post; Japan Times).</p>
+  <p>Adm. Samuel Paparo said at the Reagan forum on Saturday that he &ldquo;was surprised by the brazenness of China&rsquo;s employment of a weapon from space, the first ever.&rdquo; Reuters reported that the satellite Shiyan-33 fired from low orbit in October to intercept a ground-launched missile. U.S. officials have not said whether it hit. China&rsquo;s foreign ministry says it opposes the &ldquo;weaponization&rdquo; of space. A Golden Dome contractor, True Anomaly&rsquo;s Even Rogers, called it &ldquo;a Sputnik moment&rdquo; (<a href="https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/">Ars Technica</a>; <a href="https://www.scmp.com/news/china/military/article/3377024/chinas-brazen-satellite-weapon-test-poses-challenge-us-pacific-commander-paparo">SCMP</a>; <a href="https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/china-test-space-warfare/">Japan Times</a>). It comes as Defense Secretary Hegseth calls a $1.5&nbsp;trillion defense budget an &ldquo;absolute requirement&rdquo; (<a href="https://breakingdefense.com/2026/12/hegseth-calls-1-5t-ask-an-absolute-requirement/">Breaking Defense, headline</a>).</p>
+</article>
+
+<article id="headstart">
+  <h3>A final rule to cut about 80% of Head Start&rsquo;s federal regulations, require English-only teaching and allow bigger classes could come within months</h3>
+  <div class="meta"><span class="chip">Broader domestic institutions</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts: 1 (CBS News).</p>
+  <p>HHS is reviewing comments on its August plan for Head Start, which serves more than 700,000 low-income children. The plan would cut more than 1,400 federal provisions, require English-only instruction, allow larger classes and shift authority to states. The administration claims $2.2&nbsp;billion in savings and says 236,000 more children could be served. Khari Garvin, a former national Head Start director, calls it a threat to the program&rsquo;s quality and outcomes (<a href="https://www.cbsnews.com/news/head-start-could-see-major-changes-white-house-proposal/">CBS News</a>). Because the plan shifts authority to states, Florida&rsquo;s Head Start providers would answer more to Tallahassee if it is adopted as proposed.</p>
+</article>
+
+<article id="refugees">
+  <h3>A federal judge strikes down the policy requiring refugees to return to custody after a year in the U.S. while their green cards are reviewed</h3>
+  <div class="meta"><span class="chip">Broader domestic institutions</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts: 1 (the Associated Press, via PBS NewsHour).</p>
+  <p>U.S. District Judge Richard Stearns in Boston vacated the Homeland Security policy, which could have led to the detention of tens of thousands of lawfully admitted refugees. He also certified a class. He wrote that the government &ldquo;has, historically, never interpreted the provision to authorize physical detention of a refugee pending adjustment of status.&rdquo; The government had argued that refugee admission is &ldquo;conditional&rdquo; and that re-vetting protects public safety (<a href="https://www.pbs.org/newshour/politics/judge-strikes-down-trump-administration-policy-that-allows-detention-of-refugees-in-country-legally">PBS NewsHour/AP</a>). An appeal is likely. DHS had not commented when the AP report was published.</p>
+</article>
+
+<article id="population">
+  <h3>The U.S. population may shrink in 2026 for the first time since records began in 1790, a Brookings&ndash;AEI estimate finds; the White House says its policies are working as intended</h3>
+  <div class="meta"><span class="chip">Core &mdash; Macro &amp; markets</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 2 newsrooms (NPR, The Hill), plus the Brookings report itself.</p>
+  <p>Economists Wendy Edelberg and Tara Watson of Brookings and Stan Veuger of AEI estimate net migration in 2026 at minus 340,000 to minus 890,000. At the midpoint, that outweighs the roughly 500,000 more births than deaths, so the population falls. In their low scenario, net migration could reach about minus 1.2&nbsp;million a year in 2027 and 2028 (<a href="https://www.brookings.edu/articles/macroeconomic-implications-of-immigration-flows-2025-2028-december-2026-update/">Brookings</a>). They say the main cause is a collapse in new arrivals rather than more departures. In 2023 the Census Bureau did not expect a decline until 2081 (<a href="https://thehill.com/homenews/administration/6251474-us-population-set-shrink-migration-impact/">The Hill</a>). White House spokeswoman Lauren Bis told NPR the policies are working as intended (<a href="https://www.npr.org/2026/12/02/nx-s1-6060320/report-trump-immigration-policies-shrink-us-population">NPR</a>). That helps explain how Friday&rsquo;s 6,000-job loss came with lower unemployment: with fewer workers, the economy needs fewer new jobs each month to keep unemployment steady.</p>
+</article>
+
+<p><b>On the items below the line.</b></p>
+<div class="fb" id="also-tier-fb">
+  <p>Which of these should become a lead, and on what development?</p>
+  <label><input type="radio" name="fb-below" value="baaja-pasco"> The permitting law&rsquo;s data-center cost rule, once Pasco&rsquo;s moratorium review or a Florida utility filing cites it</label>
+  <label><input type="radio" name="fb-below" value="salvador-dfc"> The El Salvador data-center financing, if Ex-Im or the DFC posts a board approval</label>
+  <label><input type="radio" name="fb-below" value="huang-intel"> Huang before House Intelligence, once a date and the scope of questions are public</label>
+</div>
+
+<footer>
+  <h2 class="section">About this edition</h2>
+  <p><b>Provenance.</b> 144 sources checked; 72 in the first sweep before any weighting category was consulted. Four leads and seven items below the line (11 stories). Three leads carry over from earlier editions, each with a stated trigger: encryption (the labs&rsquo; joint statement with a mid-2027 migration date), the Iran war (U.S. officials now probing friendly fire, and the Dec.&nbsp;11 funding deadline) and Amendment&nbsp;3 (the first statewide revenue tally and Fitch&rsquo;s review). The Schumer lead is new. Pages that refused direct fetches (the Tampa Bay Times past its summaries, the FT, The Hill, AP, Axios, Utility Dive, Times of Israel) were reached through other outlets or read as headlines only, and each case is flagged in the story.</p>
+  <p><b>Feedback.</b> Open a labelled <code>brief-feedback</code> issue on <a href="https://github.com/historiocity/News-Agent-v2/issues/new?labels=brief-feedback">News-Agent-v2</a>.</p>
+  <p>Published as <code>issues/2026-12-06-v2.html</code>. Audit gate: <code>scripts/audit.py</code>. Daily method: <code>NEWSBOT_2.0.md</code>.</p>
+</footer>
+<details id="also-noted">
+  <summary>Also noted</summary>
+  <h2 class="section">Also noted</h2>
+  <ul class="noted-list">
+    <li>Army firing squad executes Fort Hood gunman Nidal Hasan, the military&rsquo;s first execution since 1961 (<a href="https://www.bbc.co.uk/news/articles/cv8e0507432jo">BBC</a>). Missed: One case with no policy change; the Supreme Court order was in yesterdayOne case; no policy change, and the Supreme Court ruling ran yesterday.rsquo;s Also noted.</li>
+    <li>Rep. Lauren Boebert announces she is retiring from politics (<a href="https://www.foxnews.com/politics/honor-lauren-boebert-announces-retirement-politics-recaps-time-promises-stay-loud">Fox News</a>). Missed: A personnel change with no policy effect.</li>
+    <li>A Chinese immigrant chef beaten on a Brooklyn subway platform has died, a 12-year-old is among those charged, and thousands protested (<a href="https://www.pbs.org/newshour/nation/chinese-immigrant-chef-dies-after-nyc-subway-attack-12-year-old-among-charged">PBS NewsHour/AP</a>). Missed: A crime with no policy consequence yet, though the protests are large.</li>
+    <li>The CDC issued a health alert as measles cases climb (<a href="https://thehill.com/policy/healthcare/6261357-cdc-measles-health-alert-cases-rise/">The Hill, headline</a>). Missed: We ran the CDC plan and Florida&rsquo;s 149 cases on Dec.&nbsp;4; no new Florida figure, and the page refused us.</li>
+    <li>The NYT reports that a Texas chemical plant given a Trump pollution waiver is emitting carcinogens (<a href="https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html">NYT, headline</a>). Missed: Paywalled, and outside Florida; we could not stand it up elsewhere.</li>
+    <li>Six House Republicans urged EPA to drop its appeal and restore the $7&nbsp;billion Solar for All program (<a href="https://oilprice.com/Alternative-Energy/Solar-Energy/Trumps-Solar-Crackdown-Sparks-Growing-Republican-Opposition.html">Oilprice</a>). Missed: An analysis piece with no new dated action.</li>
+    <li>The administration says it has pulled more than 35,000 truckers who failed English checks off the road and cancelled 31,000 commercial licenses (<a href="https://www.foxnews.com/politics/trump-pumps-brakes-35000-truckers-who-failed-english-checks-sweeping-crackdown">Fox News</a>). Missed: Only one account; no Florida breakdown.</li>
+    <li>Sen. Chuck Grassley warns that a new Justice Department policy could make it harder to recover money from federal contractors accused of fraud (<a href="https://www.foxnews.com/politics/grassley-warns-new-trump-doj-policy-could-hamper-fraud-fight-cites-bankrupt-1b-obama-era-solar-plant">Fox News</a>). Missed: Based on a Nov.&nbsp;24 letter; the policy itself is not public.</li>
+    <li>Gadi Eisenkot is set to say Sunday that he can form a government, which would end the Netanyahu era (<a href="https://www.timesofisrael.com/eisenkot-set-to-declare-sunday-he-can-form-government-despite-missing-pieces/">Times of Israel, headline</a>). Missed: Foreign coalition politics; the U.S. angle on Gaza comes once a government is sworn in.</li>
+    <li>The FT reports bankers fuming about having to buy AI security from the Big Tech firms whose models create the risk (<a href="https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1">FT, headline</a>). Missed: Headline only, behind a paywall.</li>
+    <li>Researchers say Canadian snowbirds are rethinking their winters in Florida and the Sun Belt over tariffs, border rules and costs (<a href="https://www.wusf.org/politics-issues/2026-12-05/canadian-snowbirds-rethinking-longstanding-winter-migration-us">WUSF/The Conversation</a>). Missed: Commentary with no Florida arrival data.</li>
+  </ul>
+</details>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,584 @@
+{
+ "date": "2026-12-06",
+ "edition": "morning",
+ "filename": "issues/2026-12-06-v2.html",
+ "generated_at_et": "2026-12-06 07:37 ET",
+ "outside_watchlist_first": true,
+ "outside_watchlist_first_note": "Watchlist is empty by design. config.md and NEWSBOT_2.0.md were read at setup for rules only; no category, watchlist or prior issue was used to choose sweep sources or topics. The 72-source first sweep and candidate list came before any weighting by category; the Dec 3-5 issues were checked afterwards only to avoid repeats and to state continuing triggers.",
+ "independence_note": "No comparison edition (original News Bot or other) was opened at any point.",
+ "broad_sweeps": [
+  "lawfare feed (https://www.lawfaremedia.org/feeds/all) -> HTTP 403",
+  "guardianus2 feed (https://www.theguardian.com/us-news/rss) -> HTTP 403",
+  "breakingdefense feed (https://breakingdefense.com/feed/) -> HTTP 200",
+  "axios feed (https://api.axios.com/feed/) -> HTTP 200",
+  "americanbanker feed (https://www.americanbanker.com/feed) -> HTTP 200",
+  "bankingdive feed (https://www.bankingdive.com/feeds/news/) -> HTTP 200",
+  "bbcbiz feed (https://feeds.bbci.co.uk/news/business/rss.xml) -> HTTP 200",
+  "defenseone feed (https://www.defenseone.com/rss/all/) -> HTTP 200",
+  "aljaz feed (https://www.aljazeera.com/xml/rss/all.xml) -> HTTP 200",
+  "bbcworld feed (https://feeds.bbci.co.uk/news/world/rss.xml) -> HTTP 200",
+  "bbcus feed (https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml) -> HTTP 200",
+  "foxlatest feed (https://moxie.foxnews.com/google-publisher/latest.xml) -> HTTP 200",
+  "bbc feed (https://feeds.bbci.co.uk/news/rss.xml) -> HTTP 200",
+  "abc feed (https://abcnews.go.com/abcnews/topstories) -> HTTP 200",
+  "propublica feed (https://www.propublica.org/feeds/propublica/main) -> HTTP 200",
+  "baynews9 feed (https://baynews9.com/services/contentfeed.fl%7Ctampa%7Cnews.landing.rss) -> HTTP 200",
+  "examiner feed (https://www.washingtonexaminer.com/feed/) -> HTTP 200",
+  "cbs feed (https://www.cbsnews.com/latest/rss/main) -> HTTP 200",
+  "france24 feed (https://www.france24.com/en/rss) -> HTTP 200",
+  "politico feed (https://rss.politico.com/politics-news.xml) -> HTTP 200",
+  "foxpol feed (https://moxie.foxnews.com/google-publisher/politics.xml) -> HTTP 200",
+  "abcau feed (https://www.abc.net.au/news/feed/51120/rss.xml) -> HTTP 200",
+  "verge feed (https://www.theverge.com/rss/index.xml) -> HTTP 200",
+  "spacenews feed (https://spacenews.com/feed/) -> HTTP 200",
+  "fox13 feed (https://www.fox13news.com/rss/category/news) -> HTTP 200",
+  "lemonde feed (https://www.lemonde.fr/en/rss/une.xml) -> HTTP 200",
+  "npr feed (https://text.npr.org/) -> HTTP 403",
+  "timesofisrael feed (https://www.timesofisrael.com/feed/) -> HTTP 200",
+  "guardianus feed (https://www.theguardian.com/us-news/rss) -> HTTP 403",
+  "nyt feed (https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml) -> HTTP 200",
+  "techcrunch feed (https://techcrunch.com/feed/) -> HTTP 200",
+  "pbs feed (https://www.pbs.org/newshour/feeds/rss/headlines) -> HTTP 200",
+  "guardianbiz feed (https://www.theguardian.com/us/business/rss) -> HTTP 403",
+  "flpol feed (https://floridapolitics.com/feed/) -> HTTP 403",
+  "scotusblog feed (https://www.scotusblog.com/feed/) -> HTTP 200",
+  "statnews feed (https://www.statnews.com/feed/) -> HTTP 200",
+  "nikkei feed (https://asia.nikkei.com/rss/feed/nar) -> HTTP 200",
+  "utilitydive feed (https://www.utilitydive.com/feeds/news/) -> HTTP 200",
+  "yahoofin feed (https://finance.yahoo.com/news/rssindex) -> HTTP 404",
+  "nbc feed (https://feeds.nbcnews.com/nbcnews/public/news) -> HTTP 200",
+  "cbc feed (https://www.cbc.ca/webfeed/rss/rss-topstories) -> HTTP 200",
+  "fedreg feed (https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bpublication_date%5D%5Bgte%5D=2026-12-03) -> HTTP 200",
+  "cnbcfin feed (https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664) -> HTTP 200",
+  "haaretz feed (https://www.haaretz.com/srv/haaretz-latest-headlines) -> HTTP 200",
+  "cnbc feed (https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114) -> HTTP 200",
+  "fphx feed (https://floridaphoenix.com/feed/) -> HTTP 200",
+  "kyiv feed (https://kyivindependent.com/news-archive/rss/) -> HTTP 200",
+  "cnbctech feed (https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910) -> HTTP 200",
+  "arstech feed (https://feeds.arstechnica.com/arstechnica/index) -> HTTP 200",
+  "tbt feed (https://www.tampabay.com/arc/outboundfeeds/rss/?outputType=xml) -> HTTP 200",
+  "semafor feed (https://www.semafor.com/rss.xml) -> HTTP 200",
+  "japantimes feed (https://www.japantimes.co.jp/feed/) -> HTTP 200",
+  "dw feed (https://rss.dw.com/rdf/rss-en-all) -> HTTP 200",
+  "dwen feed (https://rss.dw.com/rdf/rss-en-all) -> HTTP 200",
+  "breitbart feed (https://feeds.feedburner.com/breitbart) -> HTTP 200",
+  "wsj feed (https://feeds.content.dowjones.io/public/rss/mw_topstories) -> HTTP 200",
+  "suncoast feed (https://www.suncoastnews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc) -> HTTP 200",
+  "theregister feed (https://www.theregister.com/headlines.atom) -> HTTP 403",
+  "nhk feed (https://www3.nhk.or.jp/rj/podcast/rss/english.xml) -> HTTP 200",
+  "marketwatch feed (https://feeds.content.dowjones.io/public/rss/mw_topstories) -> HTTP 200",
+  "oilprice feed (https://oilprice.com/rss/main) -> HTTP 200",
+  "ft feed (https://www.ft.com/rss/home) -> HTTP 200",
+  "reason feed (https://reason.com/feed/) -> HTTP 200",
+  "wusf feed (https://www.wusf.org/news.rss) -> HTTP 200",
+  "scmp feed (https://www.scmp.com/rss/91/feed) -> HTTP 200",
+  "wfla feed (https://www.wfla.com/feed/) -> HTTP 200",
+  "nypost feed (https://nypost.com/feed/) -> HTTP 200",
+  "elpais feed (https://feeds.elpais.com/mrss-s/pages/ep/site/english.elpais.com/portada) -> HTTP 200",
+  "hill feed (https://thehill.com/feed/) -> HTTP 200",
+  "dailywire feed (https://www.dailywire.com/feeds/rss.xml) -> HTTP 200",
+  "text.npr.org -> HTTP 403",
+  "X US trends (get_trends_by_woeid 23424977)"
+ ],
+ "sources_swept_before_categories": [
+  "lawfare feed (https://www.lawfaremedia.org/feeds/all) -> HTTP 403",
+  "guardianus2 feed (https://www.theguardian.com/us-news/rss) -> HTTP 403",
+  "breakingdefense feed (https://breakingdefense.com/feed/) -> HTTP 200",
+  "axios feed (https://api.axios.com/feed/) -> HTTP 200",
+  "americanbanker feed (https://www.americanbanker.com/feed) -> HTTP 200",
+  "bankingdive feed (https://www.bankingdive.com/feeds/news/) -> HTTP 200",
+  "bbcbiz feed (https://feeds.bbci.co.uk/news/business/rss.xml) -> HTTP 200",
+  "defenseone feed (https://www.defenseone.com/rss/all/) -> HTTP 200",
+  "aljaz feed (https://www.aljazeera.com/xml/rss/all.xml) -> HTTP 200",
+  "bbcworld feed (https://feeds.bbci.co.uk/news/world/rss.xml) -> HTTP 200",
+  "bbcus feed (https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml) -> HTTP 200",
+  "foxlatest feed (https://moxie.foxnews.com/google-publisher/latest.xml) -> HTTP 200",
+  "bbc feed (https://feeds.bbci.co.uk/news/rss.xml) -> HTTP 200",
+  "abc feed (https://abcnews.go.com/abcnews/topstories) -> HTTP 200",
+  "propublica feed (https://www.propublica.org/feeds/propublica/main) -> HTTP 200",
+  "baynews9 feed (https://baynews9.com/services/contentfeed.fl%7Ctampa%7Cnews.landing.rss) -> HTTP 200",
+  "examiner feed (https://www.washingtonexaminer.com/feed/) -> HTTP 200",
+  "cbs feed (https://www.cbsnews.com/latest/rss/main) -> HTTP 200",
+  "france24 feed (https://www.france24.com/en/rss) -> HTTP 200",
+  "politico feed (https://rss.politico.com/politics-news.xml) -> HTTP 200",
+  "foxpol feed (https://moxie.foxnews.com/google-publisher/politics.xml) -> HTTP 200",
+  "abcau feed (https://www.abc.net.au/news/feed/51120/rss.xml) -> HTTP 200",
+  "verge feed (https://www.theverge.com/rss/index.xml) -> HTTP 200",
+  "spacenews feed (https://spacenews.com/feed/) -> HTTP 200",
+  "fox13 feed (https://www.fox13news.com/rss/category/news) -> HTTP 200",
+  "lemonde feed (https://www.lemonde.fr/en/rss/une.xml) -> HTTP 200",
+  "npr feed (https://text.npr.org/) -> HTTP 403",
+  "timesofisrael feed (https://www.timesofisrael.com/feed/) -> HTTP 200",
+  "guardianus feed (https://www.theguardian.com/us-news/rss) -> HTTP 403",
+  "nyt feed (https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml) -> HTTP 200",
+  "techcrunch feed (https://techcrunch.com/feed/) -> HTTP 200",
+  "pbs feed (https://www.pbs.org/newshour/feeds/rss/headlines) -> HTTP 200",
+  "guardianbiz feed (https://www.theguardian.com/us/business/rss) -> HTTP 403",
+  "flpol feed (https://floridapolitics.com/feed/) -> HTTP 403",
+  "scotusblog feed (https://www.scotusblog.com/feed/) -> HTTP 200",
+  "statnews feed (https://www.statnews.com/feed/) -> HTTP 200",
+  "nikkei feed (https://asia.nikkei.com/rss/feed/nar) -> HTTP 200",
+  "utilitydive feed (https://www.utilitydive.com/feeds/news/) -> HTTP 200",
+  "yahoofin feed (https://finance.yahoo.com/news/rssindex) -> HTTP 404",
+  "nbc feed (https://feeds.nbcnews.com/nbcnews/public/news) -> HTTP 200",
+  "cbc feed (https://www.cbc.ca/webfeed/rss/rss-topstories) -> HTTP 200",
+  "fedreg feed (https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bpublication_date%5D%5Bgte%5D=2026-12-03) -> HTTP 200",
+  "cnbcfin feed (https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664) -> HTTP 200",
+  "haaretz feed (https://www.haaretz.com/srv/haaretz-latest-headlines) -> HTTP 200",
+  "cnbc feed (https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114) -> HTTP 200",
+  "fphx feed (https://floridaphoenix.com/feed/) -> HTTP 200",
+  "kyiv feed (https://kyivindependent.com/news-archive/rss/) -> HTTP 200",
+  "cnbctech feed (https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910) -> HTTP 200",
+  "arstech feed (https://feeds.arstechnica.com/arstechnica/index) -> HTTP 200",
+  "tbt feed (https://www.tampabay.com/arc/outboundfeeds/rss/?outputType=xml) -> HTTP 200",
+  "semafor feed (https://www.semafor.com/rss.xml) -> HTTP 200",
+  "japantimes feed (https://www.japantimes.co.jp/feed/) -> HTTP 200",
+  "dw feed (https://rss.dw.com/rdf/rss-en-all) -> HTTP 200",
+  "dwen feed (https://rss.dw.com/rdf/rss-en-all) -> HTTP 200",
+  "breitbart feed (https://feeds.feedburner.com/breitbart) -> HTTP 200",
+  "wsj feed (https://feeds.content.dowjones.io/public/rss/mw_topstories) -> HTTP 200",
+  "suncoast feed (https://www.suncoastnews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc) -> HTTP 200",
+  "theregister feed (https://www.theregister.com/headlines.atom) -> HTTP 403",
+  "nhk feed (https://www3.nhk.or.jp/rj/podcast/rss/english.xml) -> HTTP 200",
+  "marketwatch feed (https://feeds.content.dowjones.io/public/rss/mw_topstories) -> HTTP 200",
+  "oilprice feed (https://oilprice.com/rss/main) -> HTTP 200",
+  "ft feed (https://www.ft.com/rss/home) -> HTTP 200",
+  "reason feed (https://reason.com/feed/) -> HTTP 200",
+  "wusf feed (https://www.wusf.org/news.rss) -> HTTP 200",
+  "scmp feed (https://www.scmp.com/rss/91/feed) -> HTTP 200",
+  "wfla feed (https://www.wfla.com/feed/) -> HTTP 200",
+  "nypost feed (https://nypost.com/feed/) -> HTTP 200",
+  "elpais feed (https://feeds.elpais.com/mrss-s/pages/ep/site/english.elpais.com/portada) -> HTTP 200",
+  "hill feed (https://thehill.com/feed/) -> HTTP 200",
+  "dailywire feed (https://www.dailywire.com/feeds/rss.xml) -> HTTP 200",
+  "text.npr.org -> HTTP 403",
+  "X US trends (get_trends_by_woeid 23424977)"
+ ],
+ "later_sweeps": [
+  "X news search: government shutdown deadline Dec 11",
+  "X news search: T-MEC USMCA (trend check; nothing US-material)",
+  "X news search: Bill Gates (trend: Gates-Musk USAID feud)",
+  "X news search: US population projection",
+  "Web search: Brookings/AEI population projection",
+  "Web search: Dec 11 funding deadline and Iran war limits",
+  "66 story pages fetched (some refused, listed in access_denied)"
+ ],
+ "access_denied": [
+  "The Hill story pages (403)",
+  "AP (403)",
+  "Axios (403)",
+  "WFLA story pages (403)",
+  "Times of Israel (403)",
+  "France 24 page (403)",
+  "Haaretz (400)",
+  "NYT (403)",
+  "Utility Dive story (403)",
+  "Tampa Bay Times past headline/summary (paywall)",
+  "NBC funding story past lede (subscriber wall)",
+  "text.npr.org (403)",
+  "Guardian/Lawfare/Florida Politics/The Register feeds (403)"
+ ],
+ "candidate_list": [
+  {
+   "item": "Schumer will not seek reelection in 2028",
+   "decision": "keep-lead",
+   "reason": "Fresh, many independent accounts, X trend; shapes Senate agenda on AI, banks, Iran funding; succession fight."
+  },
+  {
+   "item": "OpenAI/Anthropic joint statement: migrate own crypto to PQC by H1 2027; 'not immediate threat'",
+   "decision": "keep-lead (continuing)",
+   "reason": "New verifiable fact with dated window; consulting/bank relevance; credible sources disagree on severity."
+  },
+  {
+   "item": "Bitcoin below $41,000, half of Nov 4 level; StanChart halves forecast",
+   "decision": "fold into encryption lead",
+   "reason": "Threshold event, but price for its own sake is not a reason; kept only as consequence of encryption story."
+  },
+  {
+   "item": "Manulife HK breach 75,000; StanChart HK suspends online banking; ~300 institutions seek checks",
+   "decision": "fold into encryption lead",
+   "reason": "Financial-services cyber wave; SCMP only; no tie to labs' findings, stated plainly."
+  },
+  {
+   "item": "F-16 loss now probed as friendly fire; Iran claims friendly fire; Iran says it seized US sea drone",
+   "decision": "keep-lead (continuing)",
+   "reason": "Reversal of Friday's account; sources disagree."
+  },
+  {
+   "item": "IRGC says 5 tankers struck; UKMTO counts 3 near Fujairah",
+   "decision": "fold into Iran lead",
+   "reason": "Same causal chain (one shock)."
+  },
+  {
+   "item": "Ratcliffe: Iran oil revenue ends by end of December",
+   "decision": "fold into Iran lead",
+   "reason": "Named official's claim with a date; ties blockade to negotiations."
+  },
+  {
+   "item": "Dec. 11 funding deadline; Democrats seek limits on offensive Iran operations; one-week stopgap considered",
+   "decision": "fold into Iran lead",
+   "reason": "Dated threshold; same causal chain as the war; Schumer's first test."
+  },
+  {
+   "item": "Amendment 3: $4.9B statewide lost revenue (TBT); Hillsborough $341M; Pasco park projects on hold",
+   "decision": "keep-lead (continuing)",
+   "reason": "Reader's county; new statewide tally; local bar clearly met."
+  },
+  {
+   "item": "Amendment 3 borrowing costs; Fitch reviewing Florida governments (Suncoast Searchlight/WUSF)",
+   "decision": "fold into Amendment 3 lead",
+   "reason": "Underreported second-order cost; one investigative outlet."
+  },
+  {
+   "item": "St. Pete fire-protection assessment hearing; $33M/$54M losses (Florida Phoenix)",
+   "decision": "fold into Amendment 3 lead",
+   "reason": "Pinellas specifics."
+  },
+  {
+   "item": "BAAJA permitting law: data centers pay own hookups; bill-savings estimates diverge",
+   "decision": "keep-also",
+   "reason": "Power bills and data centers; ran Dec 3 as signing preview, new cost estimates and ratepayer rule make it a short item, not a lead."
+  },
+  {
+   "item": "Administration weighing El Salvador/Turkey data centers despite Nov 20 pledge (Washington Sun via Examiner)",
+   "decision": "keep-also",
+   "reason": "Behind-the-scenes deal, Gaetz family tie; single-sourced, labeled."
+  },
+  {
+   "item": "Huang House transcript: 138 'do not recall'; Megaspeed; House Intelligence next",
+   "decision": "keep-also",
+   "reason": "New documents but third straight day; demoted from lead for lack of a decision this weekend."
+  },
+  {
+   "item": "China fired weapon from orbit at missile; Paparo confirms",
+   "decision": "keep-also",
+   "reason": "Underplayed national-security shift; Golden Dome and defense-budget channel."
+  },
+  {
+   "item": "Head Start overhaul final rule expected within months",
+   "decision": "keep-also",
+   "reason": "Institutional change affecting 700,000 children; single-sourced."
+  },
+  {
+   "item": "Judge vacates refugee re-detention policy",
+   "decision": "keep-also",
+   "reason": "Court check on executive policy; single AP account."
+  },
+  {
+   "item": "Brookings/AEI: US population may shrink in 2026; White House says working as intended",
+   "decision": "keep-also",
+   "reason": "Macro and labor-supply consequence; explains jobs puzzle; renewed attention via AP/Hill."
+  },
+  {
+   "item": "Fort Hood gunman executed by Army firing squad",
+   "decision": "cut (Also noted)",
+   "reason": "One case, no policy change."
+  },
+  {
+   "item": "Mike Waltz vows to be a 'fighter' as press secretary",
+   "decision": "cut",
+   "reason": "Personnel; ran in Also noted yesterday."
+  },
+  {
+   "item": "Lauren Boebert retiring",
+   "decision": "cut (Also noted)",
+   "reason": "Personnel/horse race (anti-topic)."
+  },
+  {
+   "item": "NYC subway chef death; protests; Mamdani",
+   "decision": "cut (Also noted)",
+   "reason": "Crime without policy consequence yet."
+  },
+  {
+   "item": "CDC measles alert",
+   "decision": "cut (Also noted)",
+   "reason": "Ran Dec 4; no new Florida figure."
+  },
+  {
+   "item": "Texas plant pollution waiver (NYT)",
+   "decision": "cut (Also noted)",
+   "reason": "Paywalled; not stood up elsewhere."
+  },
+  {
+   "item": "Solar for All appeal and GOP letter (Oilprice)",
+   "decision": "cut (Also noted)",
+   "reason": "Analysis, no new dated action."
+  },
+  {
+   "item": "35,000 truckers sidelined over English checks",
+   "decision": "cut (Also noted)",
+   "reason": "Single source; no Florida breakdown."
+  },
+  {
+   "item": "Grassley warns on DOJ False Claims Act policy",
+   "decision": "cut (Also noted)",
+   "reason": "Letter-based; policy not public."
+  },
+  {
+   "item": "Eisenkot forming Israeli government; Netanyahu era ending",
+   "decision": "cut (Also noted)",
+   "reason": "Foreign coalition politics; US channel later."
+  },
+  {
+   "item": "FT: bankers fume at Big Tech AI risk",
+   "decision": "cut (Also noted)",
+   "reason": "Headline only."
+  },
+  {
+   "item": "Canadian snowbirds rethinking Florida winters",
+   "decision": "cut (Also noted)",
+   "reason": "Commentary without data."
+  },
+  {
+   "item": "Reko Diq mine attack in Pakistan (Barrick)",
+   "decision": "cut",
+   "reason": "No US channel; ran in Also noted yesterday."
+  },
+  {
+   "item": "Hegseth: $1.5T defense budget 'absolute requirement'",
+   "decision": "fold into space item",
+   "reason": "A goal, not a request."
+  },
+  {
+   "item": "Bill Gates vs Musk over USAID deaths (X trend)",
+   "decision": "cut",
+   "reason": "Feud; no new policy; X summaries only."
+  },
+  {
+   "item": "Saudi coalition operation against Houthis (DW)",
+   "decision": "cut",
+   "reason": "US channel unclear today."
+  },
+  {
+   "item": "Hezbollah protests in Lebanon",
+   "decision": "cut",
+   "reason": "No direct US channel."
+  },
+  {
+   "item": "Man shot by ICE officer in San Antonio",
+   "decision": "cut",
+   "reason": "Single incident; facts unsettled."
+  },
+  {
+   "item": "SpaceX 1 million satellites criticism (CBC)",
+   "decision": "cut",
+   "reason": "FCC order ran yesterday in Also noted."
+  },
+  {
+   "item": "RFK Jr. faces Democratic probes next year",
+   "decision": "cut",
+   "reason": "Prospective; page refused."
+  },
+  {
+   "item": "Trump renames California forest after John Wayne",
+   "decision": "cut",
+   "reason": "No consequence."
+  },
+  {
+   "item": "Luigi Mangione seeks 25-year cap",
+   "decision": "cut",
+   "reason": "Crime case without policy consequence."
+  },
+  {
+   "item": "Democratic governors pick Katie Hobbs for DGA",
+   "decision": "cut",
+   "reason": "Party personnel."
+  },
+  {
+   "item": "State GOP chairs face removal calls (Politico)",
+   "decision": "cut",
+   "reason": "Party internal; page refused."
+  },
+  {
+   "item": "AI notetakers legal risks at work (CNBC)",
+   "decision": "cut",
+   "reason": "Feature, no new development; relevant to consulting but evergreen."
+  },
+  {
+   "item": "Hegseth reportedly holding NATO-funded Patriots for Ukraine (X summary)",
+   "decision": "cut",
+   "reason": "Could not stand up with a newsroom account this morning."
+  },
+  {
+   "item": "Cross-country storm, Texas/Oklahoma tornadoes",
+   "decision": "cut",
+   "reason": "Disruption without structural change (anti-topic)."
+  }
+ ],
+ "candidate_count": 45,
+ "selected": {
+  "leads": [
+   "schumer",
+   "crypto",
+   "iran",
+   "amend3"
+  ],
+  "also_today": [
+   "permitting",
+   "dcabroad",
+   "nvidia",
+   "space",
+   "headstart",
+   "refugees",
+   "population"
+  ]
+ },
+ "story_floor_note": "11 stories (4 leads + 7 Also today); floor of 10 met.",
+ "continuing_leads": {
+  "crypto": "Trigger: new verifiable fact (OpenAI/Anthropic joint statement with H1 2027 migration window) and threshold event (Bitcoin lowest since Jan 2024).",
+  "iran": "Trigger: reversal (US officials now probing friendly fire) and threshold event (Dec 11 funding deadline).",
+  "amend3": "Trigger: new verifiable fact (first statewide $4.9B tally; Fitch review of Florida issuers)."
+ },
+ "per_article_sources": {
+  "schumer": {
+   "independent_newsrooms": 5,
+   "names": [
+    "NBC News",
+    "CNBC",
+    "CBS News",
+    "Fox News",
+    "New York Post"
+   ],
+   "marker": "Independent corroboration",
+   "note": "All trace to NYT interview and Schumer's office."
+  },
+  "crypto": {
+   "independent_newsrooms": 5,
+   "names": [
+    "CNBC",
+    "TechCrunch",
+    "Al Jazeera (AP/Reuters)",
+    "Japan Times (AFP-Jiji)",
+    "SCMP"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "iran": {
+   "independent_newsrooms": 6,
+   "names": [
+    "CBS News",
+    "NBC News",
+    "DW (AFP/AP)",
+    "Al Jazeera (video)",
+    "Washington Sun",
+    "FT (headline only)"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "amend3": {
+   "independent_newsrooms": 3,
+   "names": [
+    "Tampa Bay Times (headline/summary only)",
+    "Suncoast Searchlight via WUSF",
+    "Florida Phoenix"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "permitting": {
+   "independent_newsrooms": 3,
+   "names": [
+    "CNBC",
+    "TechCrunch",
+    "ABC News"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "dcabroad": {
+   "independent_newsrooms": 1,
+   "names": [
+    "Washington Sun via Washington Examiner"
+   ],
+   "marker": "Single-sourced"
+  },
+  "nvidia": {
+   "independent_newsrooms": 3,
+   "names": [
+    "CNBC",
+    "TechCrunch",
+    "Defense One"
+   ],
+   "plus": [
+    "The Hill (headline only)"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "space": {
+   "independent_newsrooms": 3,
+   "names": [
+    "Ars Technica (citing Reuters)",
+    "SCMP",
+    "Japan Times"
+   ],
+   "plus": [
+    "Breaking Defense (headline)"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "headstart": {
+   "independent_newsrooms": 1,
+   "names": [
+    "CBS News"
+   ],
+   "marker": "Single-sourced"
+  },
+  "refugees": {
+   "independent_newsrooms": 1,
+   "names": [
+    "AP via PBS NewsHour"
+   ],
+   "marker": "Single-sourced"
+  },
+  "population": {
+   "independent_newsrooms": 2,
+   "names": [
+    "NPR",
+    "The Hill"
+   ],
+   "primary": [
+    "Brookings report"
+   ],
+   "marker": "Independent corroboration"
+  }
+ },
+ "negative_check": {
+  "method": "After drafting: re-read every feed's last-30-hour headlines and X US trends against the selections; ran X news searches on the funding deadline, the USMCA trend, Bill Gates and the population projection; checked Florida local feeds (TBT, WUSF, Fox 13, WFLA, Bay News 9, Florida Phoenix) for Pasco/New Port Richey items; looked for JPMorgan-specific and UAP items.",
+  "result": "X trends were mostly entertainment/sports; Schumer trend is the lead; Gates-Musk feud cut; T-MEC trend had no US-material development. Funding deadline was missing from the first draft plan and was folded into the Iran lead. JPMorgan: no company-specific development found. UAP: no new filing or release found. Pasco: park-project hold included in Amendment 3 lead; nothing else cleared the local bar.",
+  "underreported": "Amendment 3's borrowing-cost risk (Suncoast Searchlight via WUSF; one investigative outlet) is underreported relative to its consequence and is included in the lead. The El Salvador data-center financing (single outlet) and the refugee-detention ruling (single AP account) are included as underreported-but-significant, labeled Single-sourced."
+ },
+ "beat_coverage": {
+  "Core - AI & tech industry": "Strongest: OpenAI/Anthropic encryption statement (lead); Huang transcript below the line; AI notetakers cut as evergreen.",
+  "Core - Macro & markets": "No print today (Sunday); population projection below the line explains labor supply; Fed decision Dec 9 not previewed under the Fed rule.",
+  "World economy": "Iran oil-income cutoff (Ratcliffe) folded into Iran lead; Russia-China gas route cut (no US channel).",
+  "Core - US debt & fiscal": "Dec 11 funding deadline folded into Iran lead; $1.5T defense ask noted in space item; Amendment 3 municipal borrowing in Florida lead.",
+  "Core - US financials": "StanChart HK suspension and Manulife breach folded into encryption lead; FT bankers-vs-Big-Tech AI risk to Also noted (headline only); no JPMorgan-specific development.",
+  "Core - US politics & policy": "Schumer lead; refugee ruling and Head Start rule below the line; Grassley/DOJ and truckers to Also noted.",
+  "Geopolitics": "Iran war lead; China space weapon below the line; Houthis and Hezbollah cut for lack of US channel today.",
+  "Science & public health": "CDC measles alert to Also noted (ran Dec 4); iron-deficiency guidelines cut; Head Start touches child health.",
+  "Core - UAP disclosure": "Nothing new found in today's net; no filing or release.",
+  "Energy & grid": "Permitting law bill-savings dispute below the line; Solar for All to Also noted; tanker strikes in Iran lead.",
+  "Elections and electoral process": "Schumer succession and NY Senate seat (lead); Boebert retirement and DGA chair cut as horse race/personnel.",
+  "Broader domestic institutions": "Head Start rule and refugee ruling below the line; GAO nominee item was yesterday.",
+  "International with US channel": "Iran lead; El Salvador data centers; Eisenkot government to Also noted.",
+  "Florida / Tampa Bay": "Amendment 3 lead (Pasco, Hillsborough, St. Pete); snowbirds to Also noted; other local items were crime blotter.",
+  "Data centers / power / AI infrastructure": "Permitting law ratepayer rule and El Salvador financing below the line; Pasco moratorium referenced.",
+  "AI and financial services": "HK AI-driven attacks on Manulife/StanChart in encryption lead; StanChart Bitcoin forecast; FT bankers piece to Also noted."
+ },
+ "feedback_applied": "Checked GitHub issues on News-Agent-v2 on 2026-12-06 (state=all): only issue #1 (open, applied Nov 9); no new or recently closed brief-feedback issues. No config.md change.",
+ "config_change": null,
+ "also_noted_count": 11,
+ "comparison_edition": "Not opened.",
+ "radio_format_reference": "Original News Bot issues 2026-09-05 to 2026-10-01 (read-only reference; e.g., 2026-09-10b) and the Nov 8 user direction: one condition-based question per lead, story-specific options, one below-the-line block.",
+ "first_sweep_count": 72,
+ "sources_checked_list_note": "Count = 70 feeds attempted + text.npr.org + X US trends + 4 X news searches + 2 web searches + 66 story pages attempted.",
+ "sources_checked_total": 144,
+ "unconfirmed_claims": [
+  "Iran's claim it seized the US drone boat (video headline only)",
+  "NYT report that NSA asked labs to pause cryptography research (via AFP-Jiji; NYT paywalled)",
+  "TBT $4.9B and $341M figures (headline/summary only)",
+  "Ex-Im/DFC El Salvador financing (single outlet; no agency posting)",
+  "Huang House Intelligence appearance date (Hill headline only)",
+  "FT Iran/defund headline content unread"
+ ],
+ "audit_note": "audit.py unchanged; run as python3 scripts/audit.py issues/2026-12-06-v2.html issues/logs/2026-12-06-v2.json.",
+ "audit_attempts": 1
+}
