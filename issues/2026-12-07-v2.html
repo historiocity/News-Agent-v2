@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief — Monday, 7 December 2026 (News Bot 2.0)</title>
+<style>
+  :root { --bg:#fbfaf8; --fg:#1a1a18; --muted:#6b6a66; --rule:#e0ddd6; --link:#1c4f8a; --chip:#eeeae3; --box:#f4f1ea; --accent:#8a3324; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16161a; --fg:#e8e6e1; --muted:#96948d; --rule:#2e2e34; --link:#8ab4e8; --chip:#25252b; --box:#1e1e24; --accent:#d98b76; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif; }
+  .wrap { max-width:42rem; margin:0 auto; padding:2.25rem 1.25rem 4rem; }
+  header { border-bottom:2px solid var(--fg); padding-bottom:1rem; margin-bottom:1.5rem; }
+  h1 { margin:0; font-size:1.85rem; letter-spacing:-0.02em; line-height:1.15; }
+  .kicker { color:var(--muted); font-size:.9rem; margin-bottom:.35rem; }
+  .sub { color:var(--muted); margin-top:.45rem; font-size:.95rem; }
+  .summary { margin-top:.9rem; font-size:1rem; line-height:1.55; }
+  .prov { margin-top:.8rem; font-size:.84rem; color:var(--muted); line-height:1.55; border-left:2px solid var(--rule); padding-left:.75rem; }
+  nav { margin:0 0 2rem; padding:0 0 1rem; border-bottom:1px solid var(--rule); }
+  nav .nav-heading { margin:0 0 .55rem; font-size:1rem; }
+  nav ol { margin:0; padding-left:1.2rem; }
+  nav li { margin:.25rem 0; }
+  nav .also { margin:.6rem 0 0; padding-top:.5rem; border-top:1px solid var(--rule); font-size:.95rem; }
+  a { color:var(--link); }
+  article { margin:0 0 2.4rem; padding-bottom:1.6rem; border-bottom:1px solid var(--rule); }
+  article h3 { margin:0 0 .35rem; font-size:1.28rem; line-height:1.25; font-weight:bold; }
+  h2.section { margin:2.5rem 0 .5rem; padding-top:1rem; border-top:2px solid var(--fg); font-size:1.1rem; letter-spacing:.06em; text-transform:uppercase; }
+  .secnote { color:var(--muted); font-size:.9rem; margin:0 0 1.2rem; }
+  .meta { color:var(--muted); font-size:.86rem; margin-bottom:.7rem; }
+  .chip { display:inline-block; background:var(--chip); padding:.08rem .4rem; border-radius:3px; font-size:.78rem; margin-right:.25rem; white-space:nowrap; }
+  .chip.new { background:transparent; border:1px solid var(--link); color:var(--link); }
+  .chip.fu { background:transparent; border:1px solid var(--accent); color:var(--accent); }
+  .sources { font-size:.88rem; color:var(--muted); margin-top:.8rem; }
+  .div { background:var(--box); border-left:3px solid var(--rule); padding:.7rem .9rem; margin:1rem 0 0; font-size:.94rem; }
+  .div p { margin:.4rem 0; }
+  .div .t { font-weight:bold; font-size:.82rem; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); }
+  details { margin-top:.8rem; }
+  details summary { cursor:pointer; color:var(--link); }
+  footer { color:var(--muted); font-size:.88rem; }
+  .fb { margin-top:1rem; font-size:.9rem; }
+  .fb p { margin:.6rem 0 .2rem; }
+  .fb label { display:block; margin:.15rem 0; }
+  .src-count { font-size:.86rem; color:var(--muted); margin:.35rem 0 .6rem; }
+  .noted-list { margin:.6rem 0 0; padding-left:1.2rem; }
+  .noted-list li { margin:.45rem 0; font-size:.95rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">The Brief &middot; News Bot 2.0 &middot; Monday, 7 December 2026 &middot; morning edition</div>
+  <h1>Accenture fires its Americas chief over an undisclosed relationship; TikTok&rsquo;s settlement money paid for Trump&rsquo;s arch; U.S. fire downed the F-16 as Friday&rsquo;s war-funding deadline nears; the attorney general clears Nvidia as the FBI looks at Alice Huang</h1>
+  <p class="summary">Four leads, eight below the line. Accenture fires John Walsh, chief executive of its Americas business, for cause over an undisclosed relationship with an employee and brings back Manish Sharma; $300&nbsp;million from TikTok&rsquo;s children&rsquo;s-privacy settlement went into a Park Service account that pays for Trump&rsquo;s arch and ballroom; CENTCOM confirms U.S. fire brought down the F-16 near Hormuz as Democrats tie Friday&rsquo;s funding deadline to limits on the Iran war; and the attorney general says he has no evidence against Nvidia while the FBI looks at Alice Huang. Below the line: Wall Street&rsquo;s 23-hour trading day, the end of the Tesla&ndash;SpaceX merger talks, the NSA&rsquo;s draft limits on AI code-breaking, cyberattacks that stopped LG&rsquo;s battery plants and a $2&nbsp;billion IPO, Pentagon waivers for Chinese minerals, the Senate Democrats&rsquo; filibuster count, Eisenkot&rsquo;s government, and Tampa police reversing an anti-DEI decision on the NAACP.</p>
+  <p class="sub">Monday morning edition, under the binding Daily method in <code>NEWSBOT_2.0.md</code>: wide net first, categories used only for weighting. 12 stories cleared the bar. Filename: <code>2026-12-07-v2.html</code>. The Federal Register&rsquo;s public-inspection list reopens at 8:45&nbsp;a.m. ET, after this edition was assembled, so we swept only today&rsquo;s published documents and found nothing that cleared the bar.</p>
+  <p class="prov"><b>151 sources checked, 72 of them in the first sweep before any weighting category was consulted (63 returned content).</b> First sweep: RSS and front feeds from ABC, ABC Australia, the BBC (front, U.S., world and business), Al Jazeera, CNBC (top, finance and tech), Axios, Politico, The Hill, Semafor, CBS, NBC, PBS NewsHour, Fox News (politics and latest), the Daily Wire, Breitbart, the New York Post, Reason and the Washington Examiner; NYT, FT, WSJ and MarketWatch headlines; ProPublica; the Tampa Bay Times, Fox&nbsp;13, WFLA, WUSF, Bay News&nbsp;9, Suncoast News and the Florida Phoenix; DW, France&nbsp;24, Le Monde, El Pa&iacute;s, CBC, NHK, Nikkei Asia, the Japan Times, SCMP, Haaretz, the Times of Israel and the Kyiv Independent; trade feeds (Ars Technica, TechCrunch, The Verge, STAT, Utility Dive, Banking Dive, American Banker, Breaking Defense, Defense One, SpaceNews, Oilprice); SCOTUSblog; the Federal Register; and X&rsquo;s U.S. trends. Refused this morning: NPR&rsquo;s text site, the Guardian, Lawfare, Florida Politics and The Register feeds; the Yahoo Finance feed returned 404. After that came 7 web searches and 72 story-page fetches. X&rsquo;s U.S. trends this morning were Pearl Harbor, sports and entertainment, with nothing policy-material.</p>
+</header>
+
+<nav>
+  <p class="nav-heading"><b>In this issue</b></p>
+  <ol>
+    <li><a href="#accenture">Accenture fires its Americas chief</a></li>
+    <li><a href="#tiktok">$300 million from TikTok paid for the arch and ballroom</a></li>
+    <li><a href="#iran">The F-16 was shot down by U.S. fire; Friday&rsquo;s war-funding vote</a></li>
+    <li><a href="#nvidia">Blanche clears Nvidia as the FBI looks at Alice Huang</a></li>
+  </ol>
+  <p class="also"><b>Also today</b></p>
+  <ol>
+    <li><a href="#trading">Wall Street&rsquo;s 23-hour trading day</a></li>
+    <li><a href="#tesla">Tesla and SpaceX call off their merger</a></li>
+    <li><a href="#nsa">NSA weighs clearances for AI code-breaking</a></li>
+    <li><a href="#cyber">Cyberattacks stop LG&rsquo;s battery plants and a $2 billion IPO</a></li>
+    <li><a href="#minerals">Pentagon waivers for Chinese minerals</a></li>
+    <li><a href="#filibuster">Where Senate Democrats stand on the filibuster</a></li>
+    <li><a href="#eisenkot">Eisenkot&rsquo;s government and the U.S.</a></li>
+    <li><a href="#tampa">Tampa police and the NAACP</a></li>
+  </ol>
+  <p class="also"><a href="#also-noted">Also noted</a></p>
+</nav>
+
+<h2 class="section" id="leads">Leads</h2>
+
+<article id="accenture">
+  <h3>Accenture fires John Walsh, chief executive of its Americas business, for cause over an undisclosed relationship with an employee; Manish Sharma takes the job back</h3>
+  <div class="meta">
+    <span class="chip">AI and financial services / consulting</span>
+    <span class="chip new">New</span>
+    <span class="chip">Primary source</span>
+  </div>
+  <p class="src-count">Independent accounts compared: 4 newsrooms (Bloomberg, Reuters, MarketWatch, Investing.com), plus the FT&rsquo;s headline and two company documents: the SEC filing and the press release.</p>
+  <p>Accenture terminated John Walsh as chief executive of its Americas business on Sunday, Dec.&nbsp;6, effective immediately. In its <a href="https://www.sec.gov/Archives/edgar/data/1467373/000146737326000051/acn-20261206.htm">8-K filing with the SEC</a>, the company says an independent review by outside counsel found Walsh &ldquo;violated certain Company policies by engaging in an undisclosed personal relationship with an employee.&rdquo; The firing is for cause, so he gets no severance and <b>forfeits his outstanding equity awards</b>. The company says his departure is &ldquo;unrelated to Accenture&rsquo;s business operations, client engagements or financial performance.&rdquo;</p>
+  <p>Manish Sharma, the chief strategy and reinvention services officer, takes over the Americas immediately and keeps his current job. He ran the Americas in fiscal 2024 and 2025, before Walsh. The <a href="https://www.businesswire.com/news/home/20261206074482/en/Accenture-Appoints-Manish-Sharma-CEOAmericas">press release</a> says the board backed management&rsquo;s decision unanimously. In it, Chair and CEO Julie Sweet says Sharma &ldquo;will step in seamlessly&rdquo; and is &ldquo;well-known for his focus on developing our people.&rdquo; Walsh had been global chief operating officer and has been at Accenture since 1986 (<a href="https://news.bloomberglaw.com/esg/accenture-terminates-americas-ceo-over-personal-relationship">Bloomberg Law</a>; <a href="https://www.marketwatch.com/story/accenture-fires-americas-ceo-john-walsh-for-relationship-with-employee-0d43632b">MarketWatch</a>). The Americas covers the U.S., Canada and Latin America and is Accenture&rsquo;s largest market (<a href="https://www.marketwatch.com/story/accenture-fires-americas-ceo-john-walsh-for-relationship-with-employee-0d43632b">MarketWatch</a>). Reuters&rsquo; account matches the filing (<a href="https://economictimes.indiatimes.com/tech/information-tech/accenture-fires-americas-ceo-over-undisclosed-relationship-with-employee/articleshow/136528536.cms">Reuters via the Economic Times</a>), and the FT ran the story as a headline (<a href="https://www.ft.com/content/ae8ec4f9-d4e3-4fa5-a685-e66d63892490">FT, headline only</a>). Investing.com, in an AI-assisted write-up, says the shares fell about 0.5% in early trading (<a href="https://www.investing.com/news/stock-market-news/accenture-stock-slips-after-americas-ceo-fired-for-policy-breach-93CH-5070614">Investing.com</a>).</p>
+  <p>We could not confirm who the outside counsel was, how long the review took, whether the employee reported to Walsh, or what happens to that employee. Accenture&rsquo;s filing and release do not say, and none of the accounts we read add anything.</p>
+  <p><b>Why it matters to you.</b> This is your own company&rsquo;s top U.S. executive. Sharma now runs both the Americas and the strategy and reinvention unit, so the person who sets the firm&rsquo;s growth plans also runs its largest market. That can change priorities, reporting lines and staffing in the U.S. practices. The for-cause firing, with equity forfeited, also shows how hard the firm will enforce its disclosure rules on relationships, even at the top.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> a factual difference over timing: when Walsh took the Americas job.</p>
+    <p><b>Each source&rsquo;s vantage:</b> Bloomberg Law says Walsh &ldquo;was tapped as CEO of the Americas in June 2025&rdquo; (<a href="https://news.bloomberglaw.com/esg/accenture-terminates-americas-ceo-over-personal-relationship">Bloomberg Law</a>). MarketWatch says he had held the job &ldquo;since September 2025&rdquo; (<a href="https://www.marketwatch.com/story/accenture-fires-americas-ceo-john-walsh-for-relationship-with-employee-0d43632b">MarketWatch</a>). Both are wire-speed accounts written within hours of the filing. Neither had access beyond the company&rsquo;s statement, and the company&rsquo;s documents give no date. Accenture&rsquo;s fiscal year starts on Sept.&nbsp;1, so the two dates may be the announcement and the start of the role. We could not confirm that.</p>
+    <p><b>What it means for you:</b> little for the substance, but it means Walsh held the job for about 15 to 18 months. Sharma is coming back to a business he left recently, not inheriting a long-settled one.</p>
+  </div>
+  <details><summary>Dig deeper</summary>
+    <p>The 8-K is dated Dec.&nbsp;6 and lists the press release as Exhibit&nbsp;99, dated Dec.&nbsp;7 (<a href="https://www.sec.gov/Archives/edgar/data/1467373/000146737326000051/acn-20261206.htm">SEC filing</a>). The filing, not the release, is the document that says the firing is for cause with no severance and that equity is forfeited (<a href="https://www.businesswire.com/news/home/20261206074482/en/Accenture-Appoints-Manish-Sharma-CEOAmericas">Business Wire release</a>).</p>
+  </details>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the Accenture Americas shake-up?</b></p>
+    <label><input type="radio" name="fb-accenture" value="earnings-reorg"> If Accenture&rsquo;s next quarterly earnings call shows Sharma reorganizing Americas leadership or reporting lines</label>
+    <label><input type="radio" name="fb-accenture" value="review-details"> If reporting names the outside counsel or shows the employee was in Walsh&rsquo;s reporting chain</label>
+    <label><input type="radio" name="fb-accenture" value="walsh-sues"> Only if Walsh challenges the for-cause firing or the lost equity in court or arbitration</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.sec.gov/Archives/edgar/data/1467373/000146737326000051/acn-20261206.htm">SEC 8-K</a> &middot; <a href="https://www.businesswire.com/news/home/20261206074482/en/Accenture-Appoints-Manish-Sharma-CEOAmericas">Business Wire release</a> &middot; <a href="https://news.bloomberglaw.com/esg/accenture-terminates-americas-ceo-over-personal-relationship">Bloomberg Law</a> &middot; <a href="https://economictimes.indiatimes.com/tech/information-tech/accenture-fires-americas-ceo-over-undisclosed-relationship-with-employee/articleshow/136528536.cms">Reuters (Economic Times)</a> &middot; <a href="https://www.marketwatch.com/story/accenture-fires-americas-ceo-john-walsh-for-relationship-with-employee-0d43632b">MarketWatch</a> &middot; <a href="https://www.investing.com/news/stock-market-news/accenture-stock-slips-after-americas-ceo-fired-for-policy-breach-93CH-5070614">Investing.com</a> &middot; <a href="https://www.ft.com/content/ae8ec4f9-d4e3-4fa5-a685-e66d63892490">FT (headline)</a></p>
+</article>
+
+<article id="tiktok">
+  <h3>$300 million from TikTok&rsquo;s children&rsquo;s-privacy settlement went into a Park Service donations account that pays for Trump&rsquo;s arch and ballroom, the Justice Department confirms</h3>
+  <div class="meta">
+    <span class="chip">US politics &amp; policy</span>
+    <span class="chip new">New</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p class="src-count">Independent accounts compared: 3 newsrooms that read and followed the reporting (CNBC, The Verge, The Hill), plus WFLA&rsquo;s syndicated headline. All trace back to the New York Times&rsquo; original story, which is paywalled. CNBC added its own comment from the Interior Department.</p>
+  <p>The New York Times reports that the administration sent $300&nbsp;million from TikTok&rsquo;s settlement over alleged violations of the Children&rsquo;s Online Privacy Protection Act into a National Park Service account that collects donations for President Trump&rsquo;s Washington projects. Those include the White House ballroom and a proposed triumphal arch (<a href="https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html">NYT, headline</a>). A Justice Department spokesperson told the Times that TikTok agreed during negotiations to send its first payment there. The publicly filed settlement says only that the money would be wired to the &ldquo;Treasurer of the United States&rdquo; (<a href="https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html">CNBC</a>). The Verge says the Justice Department acknowledged the arrangement only after Times reporters spotted an unexplained $300&nbsp;million in the donations account and traced where it came from (<a href="https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover">The Verge</a>).</p>
+  <p>CNBC, summarizing the Times, says payments from other legal settlements have also been sent to the projects without public disclosure. It adds that on Friday Democratic lawmakers demanded that the administration explain the source and planned use of $345&nbsp;million deposited in the Park Service account in September. An Interior Department spokesperson told CNBC the department is &ldquo;committed to being responsible stewards of the public lands and funds we manage to restore public safety and beautify our nation&rsquo;s capital.&rdquo; The White House and the Justice Department did not reply to CNBC (<a href="https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html">CNBC</a>). The Hill and WFLA carried the report (<a href="https://thehill.com/homenews/administration/6262717-trump-tiktok-settlement-funds-arch-dc-projects/">The Hill, headline</a>; <a href="https://www.wfla.com/news/national/trump-administration-using-300-million-tiktok-settlement-to-fund-arch-report/">WFLA, headline</a>).</p>
+  <p>We could not read the Times story itself, which is paywalled. The list of other settlements and their amounts comes to us only through CNBC&rsquo;s summary.</p>
+  <p><b>Why it matters to you.</b> Settlement money paid to the government normally goes to the Treasury or to the people harmed. Routing it into a donations account lets the executive spend money Congress never appropriated. A new Congress with a Democratic Senate majority takes over in January, with a funding fight already underway. This is the kind of behind-the-scenes money it will go after first.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> the paper record against the official account, plus a date conflict.</p>
+    <p><b>Each source&rsquo;s vantage:</b> The settlement filed in court, a public document both sides signed, names the Treasurer of the United States. The Justice Department, speaking for the administration whose projects got the money, says TikTok agreed in negotiations to pay the Park Service account. That deal is not in the public filing. The two accounts also disagree on timing. The Verge calls it a &ldquo;2024 settlement&rdquo; (<a href="https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover">The Verge</a>), while CNBC, citing the Justice Department, says TikTok and ByteDance agreed in August to pay up to $400&nbsp;million, with $300&nbsp;million due immediately (<a href="https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html">CNBC</a>). CNBC&rsquo;s date fits the September deposit that Democrats asked about.</p>
+    <p><b>What it means for you:</b> if the deal was struck off the record, the open question is who approved it, not whether the money moved. Watch for the Democrats&rsquo; letter to get a written answer, and for any court filing that shows the payment instructions.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the TikTok settlement money?</b></p>
+    <label><input type="radio" name="fb-tiktok" value="subpoena"> If House or Senate appropriators subpoena the Park Service donations-account records</label>
+    <label><input type="radio" name="fb-tiktok" value="other-settlements"> If the other diverted settlements are named, with companies and dollar amounts</label>
+    <label><input type="radio" name="fb-tiktok" value="gao-ruling"> Only if GAO or a court rules on whether the money had to go to the Treasury</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html">NYT (headline)</a> &middot; <a href="https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html">CNBC</a> &middot; <a href="https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover">The Verge</a> &middot; <a href="https://thehill.com/homenews/administration/6262717-trump-tiktok-settlement-funds-arch-dc-projects/">The Hill (headline)</a> &middot; <a href="https://www.wfla.com/news/national/trump-administration-using-300-million-tiktok-settlement-to-fund-arch-report/">WFLA (headline)</a></p>
+</article>
+
+<article id="iran">
+  <h3>CENTCOM confirms the F-16 near Hormuz went down to &ldquo;incorrect targeting&rdquo; by another U.S. aircraft, as the Pentagon drops the term &ldquo;friendly fire&rdquo; and Democrats try to tie Friday&rsquo;s funding deadline to limits on the war</h3>
+  <div class="meta">
+    <span class="chip">Geopolitics / US politics</span>
+    <span class="chip fu">Continuing</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p class="src-count">Independent accounts compared: 6 newsrooms (CBS News, CNBC, ABC News, Semafor, MS NOW, Breaking Defense). <b>Trigger for continuing:</b> a new verifiable fact (CENTCOM&rsquo;s preliminary finding confirms what was only a possibility in yesterday&rsquo;s edition) and a threshold event (the government-funding deadline on Friday, Dec.&nbsp;11).</p>
+  <p>U.S. Central Command said Sunday that the pilot &ldquo;conducted an emergency ejection on Dec.&nbsp;4 due to incorrect targeting by another U.S. aircraft.&rdquo; It said the incident followed &ldquo;multiple IRGC-initiated aerial drone and missile threats&rdquo; against shipping and U.S. forces, and that a full investigation is under way. The pilot is in good condition. Pentagon spokesman Sean Parnell said the department will now use &ldquo;Incorrect Targeting&rdquo; in place of &ldquo;friendly fire&rdquo; (<a href="https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/">CBS News</a>). CNBC notes that CENTCOM did not say whether the jet was actually hit by fire (<a href="https://www.cnbc.com/2026/12/06/us-military-f-16-middle-east-friendly-fire.html">CNBC</a>).</p>
+  <p>The same day, CENTCOM said it disabled the Angola-flagged tanker <i>Fogas</i> in the Gulf of Oman for trying to break the blockade of Iranian ports. It says it has redirected 166 ships and disabled seven since July, and has kept more than $35&nbsp;billion of Iranian crude off the market. Iran&rsquo;s Revolutionary Guard navy said five tankers caught fire after explosions in the eastern strait on Saturday (<a href="https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html">CNBC</a>). Foreign Minister Abbas Araghchi says the &ldquo;ball is in America&rsquo;s court&rdquo; and &ldquo;there is no trust&rdquo;; talks remain stalled despite a June memorandum of understanding (<a href="https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944">ABC News</a>).</p>
+  <p>In Washington, the government runs out of money at midnight Friday. Democrats want any stopgap to carry an amendment from Sens. Tammy Duckworth, Tim Kaine and Jeff Merkley. It would bar funds for force &ldquo;in or against Iran&rdquo; until Congress authorizes it, with exceptions if U.S. personnel are attacked, and require readiness reports every 45&nbsp;days (<a href="https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/">Breaking Defense</a>). In return, Democrats would offer money to replenish munitions. Republican lawmakers say whether to accept is up to the White House (<a href="https://www.ms.now/news/middle-ground-or-fig-leaf-democrats-deal-government-funding-iran-war">MS NOW</a>). A year-end package that adds the defense bill and the farm bill faces resistance from the House Freedom Caucus. The hemp-product ban that takes effect Friday is also in play (<a href="https://www.semafor.com/article/12/07/2026/congress-faces-crunch-time-for-government-funding">Semafor</a>).</p>
+  <p><b>Why it matters to you.</b> A shutdown would begin this weekend. The price of avoiding one may be the first legal limit on the war. The blockade helps keep fuel prices high, even after recent declines, and that feeds the inflation the Fed weighs at its meeting this week.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> blame for the losses, and whether the blockade is working.</p>
+    <p><b>Each source&rsquo;s vantage:</b> CENTCOM, which commands the operation and controls the investigation, ties the downing to Iranian &ldquo;threats&rdquo; and says the blockade has stopped more than $35&nbsp;billion in exports (<a href="https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html">CNBC</a>). Iran&rsquo;s Foreign Ministry spokesman Esmaeil Baqaei, speaking for a government under blockade, called the loss the Americans&rsquo; &ldquo;own handiwork.&rdquo; He dismissed the claim that the blockade will force concessions as &ldquo;merely an attempt to console themselves&rdquo; (<a href="https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944">ABC News</a>). The IRGC&rsquo;s report of five burning tankers cannot be checked independently and came through the semi-official Tasnim agency (<a href="https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html">CNBC</a>).</p>
+    <p><b>What it means for you:</b> Iranian revenue is falling, but Iran is not yet bargaining, so the war&rsquo;s cost stays in the U.S. budget. That puts Friday&rsquo;s vote at the center.</p>
+  </div>
+  <details><summary>Dig deeper</summary>
+    <p>Breaking Defense has the amendment&rsquo;s operative language, including the exemption for attacks on U.S. personnel and facilities, and the 45-day readiness-report requirement covering damaged assets and munitions spending (<a href="https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/">Breaking Defense</a>).</p>
+  </details>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the Iran war and the funding fight?</b></p>
+    <label><input type="radio" name="fb-iran" value="duckworth-attached"> If the Duckworth&ndash;Kaine&ndash;Merkley limits are in the stopgap that passes by Friday night</label>
+    <label><input type="radio" name="fb-iran" value="probe-findings"> If CENTCOM&rsquo;s full investigation names the aircraft or the failure behind the F-16 loss</label>
+    <label><input type="radio" name="fb-iran" value="talks-date"> Only if Gulf mediators announce a date to restart U.S.&ndash;Iran talks</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/">CBS News</a> &middot; <a href="https://www.cnbc.com/2026/12/06/us-military-f-16-middle-east-friendly-fire.html">CNBC (F-16)</a> &middot; <a href="https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html">CNBC (tanker)</a> &middot; <a href="https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944">ABC News</a> &middot; <a href="https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/">Breaking Defense</a> &middot; <a href="https://www.ms.now/news/middle-ground-or-fig-leaf-democrats-deal-government-funding-iran-war">MS NOW</a> &middot; <a href="https://www.semafor.com/article/12/07/2026/congress-faces-crunch-time-for-government-funding">Semafor</a></p>
+</article>
+
+<article id="nvidia">
+  <h3>The attorney general says he has &ldquo;absolutely&rdquo; no evidence Nvidia or Jensen Huang broke the law, as CBS reports the FBI is investigating Alice Huang as a possible unregistered foreign agent</h3>
+  <div class="meta">
+    <span class="chip">Core: AI &amp; tech industry</span>
+    <span class="chip fu">Continuing</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p class="src-count">Independent accounts compared: 4 newsrooms (CNBC, NBC News, ABC News, TechCrunch). The Alice Huang inquiry rests on CBS News&rsquo; report as relayed by CNBC. <b>Trigger for continuing:</b> a new verifiable fact (the Justice Department&rsquo;s first on-record position, and a separate FBI inquiry into Alice Huang).</p>
+  <p>Attorney General Todd Blanche went on three Sunday shows. &ldquo;We don&rsquo;t have evidence that Nvidia is violating our criminal laws, and we do view them as a good corporate citizen,&rdquo; he said (<a href="https://www.nbcnews.com/politics/justice-department/attorney-general-todd-blanche-evidence-nvidia-ceo-jensen-huang-crimes-rcna613080">NBC News</a>). On ABC he said the department has &ldquo;multiple investigations&rdquo; into companies that may be breaking export laws and that Nvidia is helping (<a href="https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442">ABC News</a>). His explanation of the smuggling: buyers &ldquo;have to lie to Nvidia,&rdquo; with false paperwork and faked photographs. NBC has reported that Nvidia was subpoenaed as a witness in probes of Megaspeed and Super Micro (<a href="https://www.nbcnews.com/politics/justice-department/attorney-general-todd-blanche-evidence-nvidia-ceo-jensen-huang-crimes-rcna613080">NBC News</a>). On CBS, Blanche said of Alice Huang, &ldquo;There&rsquo;s assumptions baked into a lot of these inquiries that assume she is a spy. That&rsquo;s an assumption that should not be made&rdquo; (<a href="https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html">CNBC</a>).</p>
+  <p>Hours later, CBS reported that the FBI is examining whether Alice Huang, the former Megaspeed executive who had an affair with Jensen Huang, violated the Foreign Agents Registration Act or the separate law against acting as an unregistered agent of a foreign government. CBS says this is separate from the export-control probe (<a href="https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html">CNBC, citing CBS</a>). On Saturday, CIA Director John Ratcliffe said U.S. intelligence had been tracking her and China&rsquo;s efforts to get restricted chips (<a href="https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html">CNBC</a>). Nvidia has created a chief compliance officer role and is re-checking controlled shipments in Taiwan (<a href="https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html">CNBC</a>). TechCrunch notes that Blanche was previously a defense lawyer for Trump, Huang&rsquo;s ally, and said his view was &ldquo;based on watching the hearing&rdquo; (<a href="https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/">TechCrunch</a>).</p>
+  <p>We could not read CBS&rsquo; original report. The FBI inquiry rests on unnamed people familiar with the matter, and neither the FBI nor Alice Huang has commented in the accounts we read.</p>
+  <p><b>Why it matters to you.</b> Nvidia&rsquo;s chips sit under nearly every AI project your clients are budgeting for. A clean bill from the Justice Department lowers the risk of a sudden export crackdown. A foreign-agent case against Alice Huang would raise it again, and so would congressional subpoenas. The AG and the CIA director are now telling the story differently in public.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> whether there is a national-security problem at all.</p>
+    <p><b>Each source&rsquo;s vantage:</b> Blanche, the nation&rsquo;s chief prosecutor and a former Trump defense lawyer, says he has seen no crime and calls the spy label an assumption (<a href="https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/">TechCrunch</a>). Ratcliffe, who runs the CIA and sees the intelligence, says the agency flagged national-security concerns to policymakers, though he did not call her a spy (<a href="https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html">CNBC</a>). Lawmakers of both parties left last week&rsquo;s hearings doubting that Huang told the truth under oath (<a href="https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442">ABC News</a>). The FBI, by CBS&rsquo; account, is investigating anyway (<a href="https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html">CNBC</a>).</p>
+    <p><b>What it means for you:</b> the political risk has moved from Nvidia itself to its customers and to Alice Huang. The next real signal is a charge, a FARA filing or a subpoena, not another round of TV interviews.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the Nvidia&ndash;China inquiry?</b></p>
+    <label><input type="radio" name="fb-nvidia" value="fara-charge"> If the FBI&rsquo;s foreign-agent inquiry into Alice Huang leads to charges or a forced FARA registration</label>
+    <label><input type="radio" name="fb-nvidia" value="hfac-subpoena"> If the incoming House Foreign Affairs chair subpoenas Nvidia, Megaspeed or Super Micro</label>
+    <label><input type="radio" name="fb-nvidia" value="export-license"> Only if Commerce revokes or narrows export licenses for Nvidia&rsquo;s Southeast Asian buyers</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.nbcnews.com/politics/justice-department/attorney-general-todd-blanche-evidence-nvidia-ceo-jensen-huang-crimes-rcna613080">NBC News</a> &middot; <a href="https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442">ABC News</a> &middot; <a href="https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html">CNBC (Blanche)</a> &middot; <a href="https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html">CNBC (Alice Huang, citing CBS)</a> &middot; <a href="https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/">TechCrunch</a></p>
+</article>
+
+<h2 class="section" id="also-today">Also today</h2>
+<p class="secnote">Short items that cleared the bar but not the length. One question for the whole tier sits at the end.</p>
+
+<article id="trading">
+  <h3>Nasdaq and NYSE Arca began trading 23 hours a day, five days a week, on Sunday night</h3>
+  <div class="meta"><span class="chip">AI and financial services</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 3 newsrooms (CNBC, Semafor, the Japan Times carrying Bloomberg).</p>
+  <p>The new overnight session runs from 9&nbsp;p.m. to 4&nbsp;a.m. ET, with a maintenance pause from 8 to 9&nbsp;p.m. (<a href="https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html">CNBC</a>). Semafor calls it the biggest expansion of U.S. trading in decades. It says institutional investors largely opposed the change and may sit out the first sessions (<a href="https://www.semafor.com/article/12/06/2026/wall-street-kicks-off-235-trading">Semafor</a>). In Asia&rsquo;s first session, Nvidia, Micron, Sandisk and Anthropic were the most traded by value (<a href="https://www.japantimes.co.jp/business/2026/12/07/markets/tech-stocks-wall-street-23hour/">Japan Times/Bloomberg</a>). For a financial-services consultant, this is new work for brokers on staffing, surveillance and risk controls.</p>
+</article>
+
+<article id="tesla">
+  <h3>Tesla and SpaceX end merger talks after failing to agree on valuation</h3>
+  <div class="meta"><span class="chip">Core: AI &amp; tech industry</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 3 newsrooms (NBC News, CNBC, Bloomberg Law), plus Tesla&rsquo;s 8-K.</p>
+  <p>Tesla said in an 8-K on Monday that the two companies&rsquo; special committees &ldquo;have been unable to reach agreement on the terms, including among other things, with respect to valuation.&rdquo; Tesla has dissolved its committee and let its advisers go (<a href="https://www.streetinsider.com/SEC+Filings/Form+8-K+Tesla%2C+Inc.+For%3A+Dec+07/27441968.html">Tesla 8-K via StreetInsider</a>). The deal would have been the largest combination ever, joining a $1.6&nbsp;trillion Tesla with a $1.7&nbsp;trillion SpaceX. Neither SpaceX nor Musk has commented (<a href="https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248">NBC News</a>; <a href="https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html">CNBC</a>; <a href="https://news.bloomberglaw.com/mergers-and-acquisitions/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms">Bloomberg Law</a>). It stays an Also-today item because nothing changes in policy, and the AI and space businesses keep running separately.</p>
+</article>
+
+<article id="nsa">
+  <h3>The NSA is weighing security clearances and a first look at findings for AI-powered cryptography research, Reuters reports</h3>
+  <div class="meta"><span class="chip">Core: AI &amp; tech industry</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts: 1 (Reuters, carried by CNBC and the Japan Times). Axios published its own exclusive on the subject, which we could read only as a headline.</p>
+  <p>Two people told Reuters that the proposed rules would require government clearances for sensitive cryptography work in the AI industry and limit what commercial users can probe. The NSA would also get a first look at major AI code-breaking findings. Google, OpenAI and Anthropic have already paused such research at the agency&rsquo;s request, the sources said. Reuters could not determine whether the rules would be binding or who would enforce them (<a href="https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html">CNBC/Reuters</a>; <a href="https://www.japantimes.co.jp/business/2026/12/07/tech/us-nsa-restrictions-ai-cryptography/">Japan Times/Reuters</a>). If the rules come in, security research and AI red-teaming in client work could need clearances.</p>
+</article>
+
+<article id="cyber">
+  <h3>A cyberattack halts LG Energy Solution&rsquo;s battery plants worldwide, including in the U.S., and a Bain-backed Japanese software firm pulls its IPO after a breach</h3>
+  <div class="meta"><span class="chip">Data centers / power / AI infrastructure</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 5 newsrooms (Al Jazeera, CNBC, the Japan Times, Semafor, SCMP).</p>
+  <p>LG Energy Solution, which supplies Tesla, Hyundai and GM and has plants in the U.S., shut its global network on Sunday after an outside attack and restarted on Monday. It has not said what data was exposed (<a href="https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know">Al Jazeera</a>). WHI Holdings, backed by Bain Capital and Singapore&rsquo;s GIC, cancelled a Tokyo listing that could have valued it at up to $2.38&nbsp;billion. An attacker had downloaded more than 2,000 files of personal data (<a href="https://www.cnbc.com/2026/12/07/cyberattack-disrupts-bain-backed-software-firm-whis-ipo-plan-sources-say.html">CNBC/Reuters</a>; <a href="https://www.japantimes.co.jp/business/2026/12/07/companies/japan-whi-ipo-shelved/">Japan Times</a>). Semafor and the SCMP call it a wave of AI-enabled hacking, and South Africa&rsquo;s port operator has also declared force majeure (<a href="https://www.semafor.com/article/12/07/2026/cyberattacks-halt-operations-at-top-international-companies">Semafor</a>; <a href="https://www.scmp.com/news/asia/east-asia/article/3377097/asian-businesses-struggle-contain-ai-enabled-hacks-operations-listings-stall">SCMP</a>). We could not confirm that AI tools were used in these particular attacks; the companies have not said.</p>
+</article>
+
+<article id="minerals">
+  <h3>The Pentagon tells contractors it will grant waivers to the Jan.&nbsp;1 ban on Chinese critical minerals</h3>
+  <div class="meta"><span class="chip">International with US channel</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts: 1 (Bloomberg, carried by the Japan Times).</p>
+  <p>People familiar with the matter told Bloomberg that officials have told major contractors waivers will be granted &ldquo;in urgent cases&rdquo; even after tighter White House restrictions take effect Jan.&nbsp;1. Suppliers warned they cannot deliver missiles, ammunition and engines for the Iran war using only domestic and allied supplies (<a href="https://www.japantimes.co.jp/news/2026/12/07/world/us-chinese-critical-minerals-waiver/">Japan Times/Bloomberg</a>). The supply-chain decoupling has a hole in it, and that matters for any client building a China-free sourcing plan.</p>
+</article>
+
+<article id="filibuster">
+  <h3>A count of the new Senate majority finds 36 Democrats favor changing or abolishing the filibuster</h3>
+  <div class="meta"><span class="chip">Broader domestic institutions</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 2 newsrooms (Washington Examiner, Fox News).</p>
+  <p>A Washington Examiner tally based on three dozen hallway interviews finds 36 Democrats, nearly two-thirds of the incoming 56-seat caucus, favor reform or abolition. Ten have reservations, and only John Fetterman and Kansas newcomer Adam Hamilton defend the 60-vote rule outright (<a href="https://www.washingtonexaminer.com/news/senate/4824210/where-every-senate-democrat-stand-filibuster/">Washington Examiner</a>). Schumer says the caucus will discuss it &ldquo;at great length&rdquo; (<a href="https://www.foxnews.com/politics/schumer-eyes-reshaping-washington-move-republicans-refused-filibuster">Fox News</a>). A rule change needs a simple majority, so 36 is not enough and the undecided senators will decide it. That decision sets how much of the new majority&rsquo;s agenda on AI, banks and taxes can pass on party lines.</p>
+</article>
+
+<article id="eisenkot">
+  <h3>Eisenkot tells Israel&rsquo;s president he has formed a government; the swearing-in is not expected before Thursday</h3>
+  <div class="meta"><span class="chip">International with US channel</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts: 3 newsrooms (Semafor, Anadolu Agency, World Israel News).</p>
+  <p>Gadi Eisenkot told President Herzog on Sunday he had formed a government, hours before his mandate expired. Key details are still open, and the U.S. is reportedly pressing for more aid to Gaza (<a href="https://www.semafor.com/article/12/06/2026/eisenkot-announces-new-government">Semafor</a>). Israel&rsquo;s Channel&nbsp;12 and Yedioth Ahronoth say talks with ultra-Orthodox parties push the swearing-in to Thursday or Sunday (<a href="https://www.aa.com.tr/en/middle-east/israeli-premier-designate-eisenkot-may-present-government-thursday-or-sunday-reports/4150322">Anadolu</a>). Schumer called it a chance to reset strained U.S.&ndash;Israel ties (<a href="https://worldisraelnews.com/schumer-blames-netanyahu-for-damaging-us-israel-ties-eyes-reset-under-eisenkot/">World Israel News</a>). A new Israeli government changes the other side of U.S. Gaza and Iran policy.</p>
+</article>
+
+<article id="tampa">
+  <h3>Tampa police reverse a decision to stop attending NAACP meetings, which they had made under Florida&rsquo;s new anti-DEI law</h3>
+  <div class="meta"><span class="chip">Florida / Tampa Bay</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts: 1 (WUSF).</p>
+  <p>Acting Chief Brett Owen had cited SB&nbsp;1134, which takes effect Jan.&nbsp;1 and bans promoting or funding diversity, equity and inclusion initiatives. Hillsborough NAACP president Yvette Lewis says she learned of the decision from a caller asking for her reaction, and that Owen also raised concerns about the group&rsquo;s name. Owen has since reversed course, and officers will attend again (<a href="https://www.wusf.org/politics-issues/2026-12-07/tampa-police-reverses-decision-not-attend-naacp-meetings-anti-dei-law">WUSF</a>). It shows the law is reaching local agencies before it takes effect, and that agencies are still working out what it covers. We covered St.&nbsp;Petersburg and Dunedin on Dec.&nbsp;4.</p>
+</article>
+
+<div class="fb" id="also-tier-fb">
+  <p><b>On the items below the line.</b></p>
+  <p>Which of these should we promote to a lead, and on what development?</p>
+  <label><input type="radio" name="fb-also-tier" value="nsa-draft"> The NSA&rsquo;s cryptography rules, once a written draft or a named enforcing agency appears</label>
+  <label><input type="radio" name="fb-also-tier" value="minerals-waiver"> The Pentagon&rsquo;s Chinese-minerals waivers, if the first one is granted for an Iran-war weapon</label>
+  <label><input type="radio" name="fb-also-tier" value="filibuster-vote"> The filibuster count, if Senate Democrats schedule a caucus vote on a rule change</label>
+</div>
+
+<footer>
+  <h2 class="section">About this edition</h2>
+  <p><b>Provenance.</b> 151 sources checked; 72 in the first sweep before any weighting category was consulted. Four leads and eight items below the line (12 stories). Two leads carry over from earlier editions, each with a stated trigger: the Iran war (CENTCOM&rsquo;s confirmation of U.S. fire, and Friday&rsquo;s funding deadline) and Nvidia (the attorney general&rsquo;s on-record position and the reported FBI inquiry into Alice Huang). The Accenture and TikTok-settlement leads are new. Pages that refused direct fetches (the SEC&rsquo;s EDGAR site, the NYT, MarketWatch, AP, Axios, The Hill, the Times of Israel, the Tampa Bay Times past its menus) were reached through other outlets or read as headlines only, and each case is flagged in the story. The SEC filing&rsquo;s text was read through a search index because EDGAR refused our automated fetch.</p>
+  <p><b>Feedback.</b> Open a labelled <code>brief-feedback</code> issue on <a href="https://github.com/historiocity/News-Agent-v2/issues/new?labels=brief-feedback">News-Agent-v2</a>.</p>
+  <p>Published as <code>issues/2026-12-07-v2.html</code>. Audit gate: <code>scripts/audit.py</code>. Daily method: <code>NEWSBOT_2.0.md</code>.</p>
+</footer>
+<details id="also-noted">
+  <summary>Also noted</summary>
+  <h2 class="section">Also noted</h2>
+  <ul class="noted-list">
+    <li>Trump demanded a &ldquo;giant&rdquo; rate cut days before a Fed meeting where a hike is expected (<a href="https://www.nbcnews.com/business/markets/trump-demands-giant-fed-interest-rate-cut-expected-hike-rcna613091">NBC News</a>). Missed: Settled Fed rule: we report prints and the decision only, and the decision comes this week.</li>
+    <li>The NYT reports a soldier made $400,000 from Polymarket bets on Maduro&rsquo;s capture (<a href="https://www.nytimes.com/2026/12/07/nyregion/maduro-polymarket-bets-soldier.html">NYT, headline</a>). The Justice Department brought the charges in April (<a href="https://www.justice.gov/opa/pr/us-soldier-charged-using-classified-information-profit-prediction-market-bets">DOJ</a>). Missed: Paywalled; we could not tell what is new today, and a prediction-market thread is promoted only for a new enforcement step.</li>
+    <li>Washington state&rsquo;s runaway-youth notification law goes before the Supreme Court today, on whether parents have standing to sue (<a href="https://www.cbsnews.com/news/parental-rights-dispute-supreme-court-washington-transgender-teenagers-runaway/">CBS News</a>). Missed: Only the standing question is at issue, and a ruling is months away.</li>
+    <li>California&rsquo;s governor-elect wants to charge large employers for workers on Medicaid; New Jersey already does (<a href="https://www.cbsnews.com/news/medicaid-california-businesses-fair-share/">CBS News</a>). Missed: Proposals so far, and no Florida angle.</li>
+    <li>Brooksville may end its $900,000 contract for round-the-clock Hernando sheriff patrols, with a vote expected Dec.&nbsp;21 (<a href="https://www.fox13news.com/news/brooksville-weighs-ending-900k-contract-dedicated-sheriffs-patrols">Fox&nbsp;13</a>). Missed: Hernando, not Pasco, and only a first procedural step tonight.</li>
+    <li>Eight U.S. banks, including CIT, sent hashed Social Security numbers to X and Reddit from unsubmitted applications (<a href="https://www.ghacks.net/2026/12/06/eight-us-banks-sent-hashed-social-security-numbers-to-x-and-reddit-before-applicants-hit-submit/">gHacks</a>). Missed: We ran it Dec.&nbsp;4, and the weekend recaps add no new response or regulator action.</li>
+    <li>Florida lawmakers say they will write the Amendment&nbsp;3 rules in the March session under Gov.-elect Byron Donalds, and DeSantis will not call a special session (<a href="https://www.wusf.org/politics-issues/2026-12-06/desantis-lighter-touch-with-lawmakers-on-property-tax-rules-signals-a-shift-in-tallahassee">WUSF</a>). Missed: We reported DeSantis dropping the session on Dec.&nbsp;3; this is analysis of that decision.</li>
+    <li>Amazon backs Blue Origin in its first outside funding round, at about $140&nbsp;billion (<a href="https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html">CNBC</a>). Missed: A private valuation with no policy channel.</li>
+    <li>The White House&rsquo;s Kevin Hassett blames weak jobs numbers on fewer jobs held by undocumented immigrants and federal workers (<a href="https://thehill.com/business/6262199-kevin-hassett-employment-reduction-undocumented-immigrants/">The Hill, headline</a>). Missed: The page refused us, and there is no new data.</li>
+    <li>ProPublica reports that Pete Hegseth is unwinding efforts to prevent military sexual assault (<a href="https://www.propublica.org/article/sexual-violence-military-reforms-pete-hegseth">ProPublica</a>). Missed: We did not read the full investigation before deadline.</li>
+    <li>Lilly&rsquo;s next-generation obesity drug beat Zepbound on weight loss in a head-to-head late-stage trial (<a href="https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html">CNBC, headline</a>). Missed: Company-reported trial results, headline only.</li>
+  </ul>
+</details>
+
+</div>
+</body>
+</html>
