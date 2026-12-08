@@ -1,0 +1,674 @@
+{
+ "date": "2026-12-08",
+ "edition": "morning",
+ "filename": "issues/2026-12-08-v2.html",
+ "generated_at_et": "2026-12-08 07:37 ET",
+ "outside_watchlist_first": true,
+ "outside_watchlist_first_note": "Watchlist is empty by design. NEWSBOT_2.0.md, config.md and audit.py were read at setup for rules only. The first sweep (73 feeds, reusing the prior v2 log's feed list as a source list only, plus NPR, Al Jazeera, Fox, The Hill, CNBC, Florida Phoenix, Fox 13, WFLA) and X US trends came before any weighting by category. The Dec 7 issue was opened only to copy layout and to avoid repeats.",
+ "independence_note": "No comparison edition (Claude or the original News Bot) was opened as an edition. Disclosure: while checking for concurrent runs on the box before drafting, this run read /workspace/nb1208/NOTES.md and the first ~1,500 characters of /workspace/nb1208/list1.txt, which belong to the original News Bot 2026-12-08-grok working folder. These named Nvidia/Teter, the shutdown/Hegseth memo and farm-bill URLs. Its draft HTML was not opened. All of our candidates came from our own feed sweep (see broad_sweeps and candidate_list), but lead overlap on Nvidia and the shutdown should be read with that exposure in mind.",
+ "broad_sweeps": [
+  "abc feed (https://abcnews.go.com/abcnews/topstories) -> HTTP 200",
+  "abcau feed (https://www.abc.net.au/news/feed/51120/rss.xml) -> HTTP 200",
+  "aljaz feed (https://www.aljazeera.com/xml/rss/all.xml) -> HTTP 200",
+  "americanbanker feed (https://www.americanbanker.com/feed) -> HTTP 200",
+  "arstech feed (https://feeds.arstechnica.com/arstechnica/index) -> HTTP 200",
+  "axios feed (https://api.axios.com/feed/) -> HTTP 200",
+  "bankingdive feed (https://www.bankingdive.com/feeds/news/) -> HTTP 200",
+  "baynews9 feed (https://baynews9.com/services/contentfeed.fl%7Ctampa%7Cnews.landing.rss) -> HTTP 200",
+  "bbc feed (https://feeds.bbci.co.uk/news/rss.xml) -> HTTP 200",
+  "bbcbiz feed (https://feeds.bbci.co.uk/news/business/rss.xml) -> HTTP 200",
+  "bbcus feed (https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml) -> HTTP 200",
+  "bbcworld feed (https://feeds.bbci.co.uk/news/world/rss.xml) -> HTTP 200",
+  "breakingdefense feed (https://breakingdefense.com/feed/) -> HTTP 200",
+  "breitbart feed (https://feeds.feedburner.com/breitbart) -> HTTP 200",
+  "cbc feed (https://www.cbc.ca/webfeed/rss/rss-topstories) -> HTTP 200",
+  "cbs feed (https://www.cbsnews.com/latest/rss/main) -> HTTP 200",
+  "cnbc feed (https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114) -> HTTP 200",
+  "cnbcfin feed (https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664) -> HTTP 200",
+  "cnbctech feed (https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910) -> HTTP 200",
+  "dailywire feed (https://www.dailywire.com/feeds/rss.xml) -> HTTP 200",
+  "defenseone feed (https://www.defenseone.com/rss/all/) -> HTTP 200",
+  "dw feed (https://rss.dw.com/rdf/rss-en-all) -> HTTP 200",
+  "dwen feed (https://rss.dw.com/rdf/rss-en-all) -> HTTP 200",
+  "elpais feed (https://feeds.elpais.com/mrss-s/pages/ep/site/english.elpais.com/portada) -> HTTP 200",
+  "examiner feed (https://www.washingtonexaminer.com/feed/) -> HTTP 200",
+  "fedreg feed (https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bpublication_date%5D%5Bgte%5D=2026-12-03) -> HTTP 200",
+  "floridaphoenix feed (https://floridaphoenix.com/feed/) -> HTTP 200",
+  "flpol feed (https://floridapolitics.com/feed/) -> HTTP 403",
+  "fox feed (https://moxie.foxnews.com/google-publisher/latest.xml) -> HTTP 200",
+  "fox13 feed (https://www.fox13news.com/rss/category/news) -> HTTP 200",
+  "foxlatest feed (https://moxie.foxnews.com/google-publisher/latest.xml) -> HTTP 200",
+  "foxpol feed (https://moxie.foxnews.com/google-publisher/politics.xml) -> HTTP 200",
+  "fphx feed (https://floridaphoenix.com/feed/) -> HTTP 200",
+  "france24 feed (https://www.france24.com/en/rss) -> HTTP 200",
+  "ft feed (https://www.ft.com/rss/home) -> HTTP 200",
+  "guardianbiz feed (https://www.theguardian.com/us/business/rss) -> HTTP 403",
+  "guardianus feed (https://www.theguardian.com/us-news/rss) -> HTTP 403",
+  "guardianus2 feed (https://www.theguardian.com/us-news/rss) -> HTTP 403",
+  "haaretz feed (https://www.haaretz.com/srv/haaretz-latest-headlines) -> HTTP 200",
+  "hill feed (https://thehill.com/feed/) -> HTTP 200",
+  "japantimes feed (https://www.japantimes.co.jp/feed/) -> HTTP 200",
+  "kyiv feed (https://kyivindependent.com/news-archive/rss/) -> HTTP 200",
+  "lawfare feed (https://www.lawfaremedia.org/feeds/all) -> HTTP 403",
+  "lemonde feed (https://www.lemonde.fr/en/rss/une.xml) -> HTTP 200",
+  "marketwatch feed (https://feeds.content.dowjones.io/public/rss/mw_topstories) -> HTTP 200",
+  "nbc feed (https://feeds.nbcnews.com/nbcnews/public/news) -> HTTP 200",
+  "nhk feed (https://www3.nhk.or.jp/rj/podcast/rss/english.xml) -> HTTP 200",
+  "nikkei feed (https://asia.nikkei.com/rss/feed/nar) -> HTTP 200",
+  "npr feed (https://text.npr.org/) -> HTTP 403",
+  "nypost feed (https://nypost.com/feed/) -> HTTP 200",
+  "nyt feed (https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml) -> HTTP 200",
+  "oilprice feed (https://oilprice.com/rss/main) -> HTTP 200",
+  "pbs feed (https://www.pbs.org/newshour/feeds/rss/headlines) -> HTTP 200",
+  "politico feed (https://rss.politico.com/politics-news.xml) -> HTTP 200",
+  "propublica feed (https://www.propublica.org/feeds/propublica/main) -> HTTP 200",
+  "reason feed (https://reason.com/feed/) -> HTTP 200",
+  "scmp feed (https://www.scmp.com/rss/91/feed) -> HTTP 200",
+  "scotusblog feed (https://www.scotusblog.com/feed/) -> HTTP 200",
+  "semafor feed (https://www.semafor.com/rss.xml) -> HTTP 200",
+  "spacenews feed (https://spacenews.com/feed/) -> HTTP 200",
+  "statnews feed (https://www.statnews.com/feed/) -> HTTP 200",
+  "suncoast feed (https://www.suncoastnews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc) -> HTTP 200",
+  "tbt feed (https://www.tampabay.com/arc/outboundfeeds/rss/?outputType=xml) -> HTTP 200",
+  "techcrunch feed (https://techcrunch.com/feed/) -> HTTP 200",
+  "thehill feed (https://thehill.com/news/feed/) -> HTTP 200",
+  "theregister feed (https://www.theregister.com/headlines.atom) -> HTTP 200",
+  "timesofisrael feed (https://www.timesofisrael.com/feed/) -> HTTP 200",
+  "utilitydive feed (https://www.utilitydive.com/feeds/news/) -> HTTP 200",
+  "verge feed (https://www.theverge.com/rss/index.xml) -> HTTP 200",
+  "wfla feed (https://www.wfla.com/feed/) -> HTTP 200",
+  "wsj feed (https://feeds.content.dowjones.io/public/rss/mw_topstories) -> HTTP 200",
+  "wusf feed (https://www.wusf.org/news.rss) -> HTTP 200",
+  "yahoofin feed (https://finance.yahoo.com/news/rssindex) -> HTTP 404",
+  "X US trends (get_trends_by_woeid 23424977): Good Tuesday, Cowboys, NewJeans/ADOR, anime and K-pop names; nothing policy-material"
+ ],
+ "sources_swept_before_categories": [
+  "abc",
+  "abcau",
+  "aljaz",
+  "americanbanker",
+  "arstech",
+  "axios",
+  "bankingdive",
+  "baynews9",
+  "bbc",
+  "bbcbiz",
+  "bbcus",
+  "bbcworld",
+  "breakingdefense",
+  "breitbart",
+  "cbc",
+  "cbs",
+  "cnbc",
+  "cnbcfin",
+  "cnbctech",
+  "dailywire",
+  "defenseone",
+  "dw",
+  "dwen",
+  "elpais",
+  "examiner",
+  "fedreg",
+  "floridaphoenix",
+  "flpol",
+  "fox",
+  "fox13",
+  "foxlatest",
+  "foxpol",
+  "fphx",
+  "france24",
+  "ft",
+  "guardianbiz",
+  "guardianus",
+  "guardianus2",
+  "haaretz",
+  "hill",
+  "japantimes",
+  "kyiv",
+  "lawfare",
+  "lemonde",
+  "marketwatch",
+  "nbc",
+  "nhk",
+  "nikkei",
+  "npr",
+  "nypost",
+  "nyt",
+  "oilprice",
+  "pbs",
+  "politico",
+  "propublica",
+  "reason",
+  "scmp",
+  "scotusblog",
+  "semafor",
+  "spacenews",
+  "statnews",
+  "suncoast",
+  "tbt",
+  "techcrunch",
+  "thehill",
+  "theregister",
+  "timesofisrael",
+  "utilitydive",
+  "verge",
+  "wfla",
+  "wsj",
+  "wusf",
+  "yahoofin",
+  "X US trends (get_trends_by_woeid 23424977): Good Tuesday, Cowboys, NewJeans/ADOR, anime and K-pop names; nothing policy-material"
+ ],
+ "later_sweeps": [
+  "sd_axios: https://www.axios.com/2026/12/08/government-shutdown-congress-iran-republicans-democrats -> HTTP 403 (0 chars of text)",
+  "sd_axios2: https://www.axios.com/2026/12/07/trump-government-shutdown-funding-lapse-deadline -> HTTP 403 (0 chars of text)",
+  "sd_bbc: https://www.bbc.co.uk/news/articles/cmn503dlkgezo -> HTTP 200 (10053 chars of text)",
+  "sd_cbs: https://www.cbsnews.com/news/hegseth-ukraine-aid-troops-europe-if-government-shutdown/ -> HTTP 200 (4213 chars of text)",
+  "sd_hillthune: https://thehill.com/policy/energy-environment/6264541-senate-thune-government-funding-farm-bill-snap-ndaa/ -> HTTP 403 (0 chars of text)",
+  "sd_hillclash: https://thehill.com/homenews/house/6264348-threat-government-shutdown-deadline/ -> HTTP 403 (0 chars of text)",
+  "sd_hillmemo: https://thehill.com/policy/defense/6264787-hegseth-memo-suspends-ukraine-aid/ -> HTTP 403 (0 chars of text)",
+  "sd_foxpol: https://www.foxnews.com/politics/trump-warns-democrats-forcing-government-shutdown-would-trigger-overseas-troop-withdrawals-halt-foreign-aid -> HTTP 200 (8061 chars of text)",
+  "sd_kyiv: https://kyivindependent.com/hegseth-weighs-halting-ukraine-aid-intelligence-sharing-amid-us-shutdown-threat-wsj-reports/ -> HTTP 200 (5529 chars of text)",
+  "sd_aljaz: https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid -> HTTP 200 (9576 chars of text)",
+  "sd_nbc: https://www.nbcnews.com/world/ukraine/trump-threatens-pull-ukraine-aid-government-shutdown-rcna613445 -> HTTP 200 (11114 chars of text)",
+  "nv_bbc: https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo -> HTTP 200 (11369 chars of text)",
+  "nv_cbs: https://www.cbsnews.com/news/tim-teter-nvidia-general-counsel-house-transcript-jensen-huang-china/ -> HTTP 200 (9819 chars of text)",
+  "nv_cbs2: https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/ -> HTTP 200 (10942 chars of text)",
+  "nv_cnbc: https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html -> HTTP 200 (7644 chars of text)",
+  "nv_cnbc104: https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html -> HTTP 200 (10714 chars of text)",
+  "nv_tc: https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/ -> HTTP 200 (4669 chars of text)",
+  "nv_breit: https://www.breitbart.com/tech/2026/12/07/report-nvidias-secret-deal-with-china-included-promise-not-to-import-critical-technology-to-america/ -> HTTP 403 (0 chars of text)",
+  "nv_vh: https://thehill.com/homenews/senate/6263482-van-hollen-commerce-funding-nvidia/ -> HTTP 403 (0 chars of text)",
+  "nv_sem: https://www.semafor.com/article/12/07/2026/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay -> HTTP 200 (1898 chars of text)",
+  "fb_cnbc: https://www.cnbc.com/2026/12/08/farm-bill-congress-groceries-ethanol.html -> HTTP 200 (6113 chars of text)",
+  "fb_hillsnap: https://thehill.com/homenews/senate/6263164-bipartisan-snap-reform-delay-farm-bill/ -> HTTP 403 (0 chars of text)",
+  "fb_hille15: https://thehill.com/policy/energy-environment/6263499-farm-bill-authorizes-year-round-high-ethanol-gas/ -> HTTP 403 (0 chars of text)",
+  "fb_hillpest: https://thehill.com/policy/energy-environment/6263543-farm-bill-epa-maha-glyphosate-pesticide-review/ -> HTTP 403 (0 chars of text)",
+  "fb_fphx: https://floridaphoenix.com/2026/12/07/repub/farm-bill-deal-would-delay-increased-state-cost-share-for-nutrition-assistance/ -> HTTP 200 (7264 chars of text)",
+  "fb_fphx428: https://floridaphoenix.com/2026/12/07/proposed-new-snap-rule-could-push-another-428k-florida-residents-off-the-food-benefit-program/ -> HTTP 200 (10540 chars of text)",
+  "ai_cnbc: https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html -> HTTP 200 (3844 chars of text)",
+  "ai_abc: https://abcnews.com/GMA/News/microsoft-president-warns-ai-slipping-control/story?id=138743253 -> HTTP 200 (2858 chars of text)",
+  "ai_sem: https://www.semafor.com/article/12/07/2026/microsofts-suleyman-warns-ai-agents-pose-threat-to-global-economy -> HTTP 200 (804 chars of text)",
+  "ai_ft: https://www.ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b -> HTTP 403 (145 chars of text)",
+  "az_hill: https://thehill.com/homenews/campaign/6264741-supreme-court-arizona-voting-laws-citizenship/ -> HTTP 403 (0 chars of text)",
+  "az_nbc: https://www.nbcnews.com/politics/supreme-court/supreme-court-weighs-proof-citizenship-register-vote-arizona-rcna610229 -> HTTP 200 (8354 chars of text)",
+  "az_exam: https://www.washingtonexaminer.com/news/supreme-court/4825414/arizona-noncitizen-voting-supreme-court/ -> HTTP 200 (4980 chars of text)",
+  "po_fox13: https://www.fox13news.com/news/porsche-recalls-over-14000-panameras-911s-after-airbags-deploy-without-collisions -> HTTP 200 (2640 chars of text)",
+  "teco_tbt: https://www.tampabay.com/news/environment/2026/12/07/teco-tampa-electric-bill-coal-price-transition-big-bend/ -> HTTP 200 (2288 chars of text)",
+  "cy_cnbc: https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html -> HTTP 200 (3543 chars of text)",
+  "cy_sem: https://www.semafor.com/article/12/08/2026/us-state-department-is-among-high-profile-organizations-affected-by-cyberattacks -> HTTP 200 (876 chars of text)",
+  "cy_semwh: https://www.semafor.com/article/12/08/2026/white-house-urges-private-sector-to-share-cyber-info -> HTTP 200 (1452 chars of text)",
+  "cy_ud: https://www.utilitydive.com/news/iran-linked-hackers-renew-targeting-of-water-energy-utilities/876574/ -> HTTP 403 (0 chars of text)",
+  "cy_principal: https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html -> HTTP 200 (5388 chars of text)",
+  "sa_sem: https://www.semafor.com/article/12/08/2026/senators-to-vote-on-saudi-nuclear-deal -> HTTP 200 (960 chars of text)",
+  "cu_ft: https://www.ft.com/content/680e627d-7e14-4960-bbdc-e72efbb04d8b -> HTTP 403 (145 chars of text)",
+  "dc_hill: https://thehill.com/homenews/house/6264365-raskin-investigates-musk-qts-ndas/ -> HTTP 403 (0 chars of text)",
+  "dc_wusf: https://www.wusf.org/politics-issues/2026-12-07/where-two-polk-county-data-center-projects-stand-lakeland-weighs-new-rules -> HTTP 200 (36109 chars of text)",
+  "dc_fox13: https://www.fox13news.com/news/lakeland-rejects-275k-consultant-contract-keeps-data-center-regulation-planning-in-house -> HTTP 200 (2583 chars of text)",
+  "aca_cbs: https://www.cbsnews.com/news/aca-open-enrollment-expected-decline-anti-fraud-hurdles/ -> HTTP 200 (9980 chars of text)",
+  "aca_hill: https://thehill.com/policy/healthcare/6264422-conservative-groups-ask-obamacare-extension/ -> HTTP 403 (0 chars of text)",
+  "ir_cnbc: https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html -> HTTP 200 (2942 chars of text)",
+  "ir_aljaz: https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm -> HTTP 200 (3996 chars of text)",
+  "ir_oil: https://oilprice.com/Latest-Energy-News/World-News/Qatari-LNG-Tanker-Ablaze-After-Strike-in-Strait-of-Hormuz.html -> HTTP 200 (7837 chars of text)",
+  "fed_cnbc: https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html -> HTTP 200 (4866 chars of text)",
+  "aidebt_sem: https://www.semafor.com/article/12/07/2026/ai-borrowing-binge-vexes-the-fed -> HTTP 200 (940 chars of text)",
+  "static.nhtsa.gov RCAK-26V762 and RCLRPT-26V762 (Porsche recall scope, via search index)",
+  "caranddriver.com Porsche recall",
+  "kbb.com Porsche recall",
+  "wtsp.com TECO Big Bend timeline",
+  "Tampa Bay Times TECO story full text via srivax.com repost",
+  "blogs.microsoft.com \"AI safety can't wait\" (Brad Smith, Dec 8)",
+  "scotusblog.com case page RNC v. Mi Familia Vota",
+  "supremecourt.gov day call 12-08-26",
+  "news.ballotpedia.org Arizona preview",
+  "scotusblog.com Mann preview",
+  "npr.org Arizona case explainer",
+  "apnews.com Saudi nuclear deal vote",
+  "congress.gov S.J.Res.221",
+  "jta.org Merkley-Markey",
+  "semafor.com Dec 1 Saudi vote",
+  "investing.com (Reuters) copper smelter",
+  "lmeinsight.com copper smelter (FT summary)",
+  "marketwatch.com copper",
+  "democrats-judiciary.house.gov Raskin release",
+  "democrats-judiciary.house.gov letters to QTS and SpaceXSI",
+  "politico.com live update on Raskin",
+  "agriculture.house.gov farm bill release",
+  "agriculture.senate.gov farm bill text PDF (not fully read)",
+  "agriculture.senate.gov release",
+  "federalregister.gov SNAP categorical eligibility proposed rule",
+  "fna.usda.gov proposed rule page",
+  "npr.org SNAP BBCE explainer",
+  "foreignaffairs.house.gov Teter transcript release",
+  "chinaselectcommittee.house.gov Teter release",
+  "cbsnews.com Teter transcript page",
+  "thehill.com Teter transcript (search snippet)",
+  "foxnews.com Cruz on Huang",
+  "thehill.com Cruz on Huang (search snippet)",
+  "politicalwire.com Cruz",
+  "politicopro.com CISA 2015 memo (paywalled, snippet only)",
+  "finance.yahoo.com cyber reporting memo",
+  "runtimewire.com cyber memo",
+  "dcpas.osd.mil Pentagon lapse-of-appropriations guidance",
+  "insidedefense.com shutdown guidance (snippet)",
+  "federalregister.gov Dec 8 documents: OPM NDA form, CFTC customer identification, IRS 414A auto-enrollment correction, STB UP-NS notice"
+ ],
+ "access_denied": [
+  "sd_axios: https://www.axios.com/2026/12/08/government-shutdown-congress-iran-republicans-democrats -> HTTP 403 (0 chars of text)",
+  "sd_axios2: https://www.axios.com/2026/12/07/trump-government-shutdown-funding-lapse-deadline -> HTTP 403 (0 chars of text)",
+  "sd_hillthune: https://thehill.com/policy/energy-environment/6264541-senate-thune-government-funding-farm-bill-snap-ndaa/ -> HTTP 403 (0 chars of text)",
+  "sd_hillclash: https://thehill.com/homenews/house/6264348-threat-government-shutdown-deadline/ -> HTTP 403 (0 chars of text)",
+  "sd_hillmemo: https://thehill.com/policy/defense/6264787-hegseth-memo-suspends-ukraine-aid/ -> HTTP 403 (0 chars of text)",
+  "nv_breit: https://www.breitbart.com/tech/2026/12/07/report-nvidias-secret-deal-with-china-included-promise-not-to-import-critical-technology-to-america/ -> HTTP 403 (0 chars of text)",
+  "nv_vh: https://thehill.com/homenews/senate/6263482-van-hollen-commerce-funding-nvidia/ -> HTTP 403 (0 chars of text)",
+  "fb_hillsnap: https://thehill.com/homenews/senate/6263164-bipartisan-snap-reform-delay-farm-bill/ -> HTTP 403 (0 chars of text)",
+  "fb_hille15: https://thehill.com/policy/energy-environment/6263499-farm-bill-authorizes-year-round-high-ethanol-gas/ -> HTTP 403 (0 chars of text)",
+  "fb_hillpest: https://thehill.com/policy/energy-environment/6263543-farm-bill-epa-maha-glyphosate-pesticide-review/ -> HTTP 403 (0 chars of text)",
+  "ai_ft: https://www.ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b -> HTTP 403 (145 chars of text)",
+  "az_hill: https://thehill.com/homenews/campaign/6264741-supreme-court-arizona-voting-laws-citizenship/ -> HTTP 403 (0 chars of text)",
+  "cy_ud: https://www.utilitydive.com/news/iran-linked-hackers-renew-targeting-of-water-energy-utilities/876574/ -> HTTP 403 (0 chars of text)",
+  "cu_ft: https://www.ft.com/content/680e627d-7e14-4960-bbdc-e72efbb04d8b -> HTTP 403 (145 chars of text)",
+  "dc_hill: https://thehill.com/homenews/house/6264365-raskin-investigates-musk-qts-ndas/ -> HTTP 403 (0 chars of text)",
+  "aca_hill: https://thehill.com/policy/healthcare/6264422-conservative-groups-ask-obamacare-extension/ -> HTTP 403 (0 chars of text)",
+  "npr feed 403",
+  "guardian feeds 403",
+  "lawfare 403",
+  "flpol 403",
+  "yahoofin 404"
+ ],
+ "candidate_list": [
+  {
+   "item": "Shutdown deadline Fri Dec 11: Trump troop/aid threat; Hegseth draft memo on Ukraine and Europe",
+   "decision": "KEEP lead (continuing; trigger: new verifiable fact, memo text seen by CBS/Reuters)"
+  },
+  {
+   "item": "Nvidia: Teter transcript contradicts Huang; Mellanox non-public conditions; 10-Q deadline; House Intel Thursday",
+   "decision": "KEEP lead (continuing; trigger: new verifiable fact, transcript released Dec 7)"
+  },
+  {
+   "item": "Farm bill deal: SNAP cost-shift delay to 2030, E15, pesticides; USDA BBCE rule 428K Floridians, comments due Dec 10",
+   "decision": "KEEP lead (new; Florida budget and benefits; dated deadline)"
+  },
+  {
+   "item": "Microsoft Brad Smith asks Congress for AI-safety law, KYC for compute; Suleyman on agents",
+   "decision": "KEEP lead (merged with breach wave; reader's field)"
+  },
+  {
+   "item": "State Dept SHIFTS payment system breach; Principal 401(k) outage; White House cyber info-sharing memo; Iran-linked hackers target utilities",
+   "decision": "KEEP, merged into Microsoft lead"
+  },
+  {
+   "item": "SCOTUS RNC v. Mi Familia Vota argued today",
+   "decision": "KEEP Also today (dated argument; elections)"
+  },
+  {
+   "item": "Senate vote on S.J.Res.221 Saudi 123 agreement",
+   "decision": "KEEP Also today (underreported; dated vote)"
+  },
+  {
+   "item": "Qatari LNG tanker Umm Slal hit in Hormuz; Vance no major combat ops",
+   "decision": "KEEP Also today (escalation during war-funding fight)"
+  },
+  {
+   "item": "TECO to stop burning coal at Big Bend by 2032; 2028 rate hike contemplated",
+   "decision": "KEEP Also today (Tampa Bay power bills; data-center cost recovery)"
+  },
+  {
+   "item": "Raskin data-center NDA probe (SpaceXSI, QTS); Lakeland data-center rules",
+   "decision": "KEEP Also today (data centers/local reaction)"
+  },
+  {
+   "item": "US talks with Glencore/First Quantum on Alabama copper smelter (FT)",
+   "decision": "KEEP Also today (underreported; single-sourced)"
+  },
+  {
+   "item": "ACA enrollment hurdles; conservative groups seek extension",
+   "decision": "KEEP Also today (Florida largest marketplace)"
+  },
+  {
+   "item": "Porsche airbag recall 911/Panamera",
+   "decision": "KEEP Also today (reader owns a 911; scope check shows it is not affected)"
+  },
+  {
+   "item": "CNBC Fed survey: hike this week",
+   "decision": "CUT to Also noted (settled Fed rule: decision only)"
+  },
+  {
+   "item": "AfD wins Saxony-Anhalt premiership",
+   "decision": "CUT to Also noted (no US channel)"
+  },
+  {
+   "item": "Trump says entitled to TikTok settlement money for arch; Vance defends",
+   "decision": "CUT to Also noted (ran as lead Dec 7; no new decision)"
+  },
+  {
+   "item": "Navy: 14 suicides, 124 attempts since Iran war",
+   "decision": "CUT to Also noted (no policy step)"
+  },
+  {
+   "item": "NYT sues SpaceX over Grok copyright",
+   "decision": "CUT to Also noted (new filing, no ruling)"
+  },
+  {
+   "item": "Kalshi asks SCOTUS to remand sports prediction-market case",
+   "decision": "CUT to Also noted (watch item; no enforcement step)"
+  },
+  {
+   "item": "Semafor: AI borrowing binge vexes Fed; AI debt doubt",
+   "decision": "CUT to Also noted (commentary, no new data)"
+  },
+  {
+   "item": "Florida homestead tax break: who qualifies (WUSF)",
+   "decision": "CUT to Also noted (explainer)"
+  },
+  {
+   "item": "Zillow: 2027 slowest home sales since 2011",
+   "decision": "CUT to Also noted (forecast)"
+  },
+  {
+   "item": "OPM final optional NDA certification form (Federal Register)",
+   "decision": "CUT to Also noted (abstract only)"
+  },
+  {
+   "item": "CFTC customer protection and identification proposal (Federal Register)",
+   "decision": "CUT to Also noted (abstract only)"
+  },
+  {
+   "item": "Tesla-SpaceX merger talks end",
+   "decision": "CUT (ran below the line Dec 7; no new development)"
+  },
+  {
+   "item": "Schumer agenda/succession; AOC 2028 speculation",
+   "decision": "CUT (horse race; ran Dec 6)"
+  },
+  {
+   "item": "NYC subway killing of chef Liang Jie Cai; Trump demands retribution",
+   "decision": "CUT (crime without policy step; heavy right-media reaction noted)"
+  },
+  {
+   "item": "Supreme Court trans-youth parental rights case (Washington)",
+   "decision": "CUT (standing question only; covered Dec 7 Also noted)"
+  },
+  {
+   "item": "Eisenkot forms Israeli government",
+   "decision": "CUT (no new US channel today)"
+  },
+  {
+   "item": "Zelensky/G20 invite list; South Africa barred from Florida G20",
+   "decision": "CUT (no decision today)"
+  },
+  {
+   "item": "Pentagon to oust Canada from US-led exercises (NYT)",
+   "decision": "CUT (paywalled, headline only)"
+  },
+  {
+   "item": "NASA Roman telescope first images",
+   "decision": "CUT (science imagery, no policy)"
+  },
+  {
+   "item": "Lilly retatrutide beats Zepbound",
+   "decision": "CUT (ran Dec 7 Also noted)"
+  },
+  {
+   "item": "Kenya court voids $2.5bn US health deal",
+   "decision": "CUT (thin US channel)"
+  },
+  {
+   "item": "Brazil tax on banks and Big Tech",
+   "decision": "CUT (foreign, indirect)"
+  },
+  {
+   "item": "Hochul NY childcare tax plan",
+   "decision": "CUT (out of region)"
+  },
+  {
+   "item": "Congress deal on aircraft tracking after DCA crash",
+   "decision": "CUT (vote not yet scheduled)"
+  },
+  {
+   "item": "Federal judge blocks release of more USAID documents",
+   "decision": "CUT (procedural)"
+  },
+  {
+   "item": "Mississippi redistricting special session",
+   "decision": "CUT (other state)"
+  },
+  {
+   "item": "Pinellas school-closure enrollment rules; Tampa airport tree clearing; Brooksville sheriff contract",
+   "decision": "CUT (local bar not met for Pasco)"
+  },
+  {
+   "item": "Wall Street 23/5 trading week one",
+   "decision": "CUT (ran Dec 7)"
+  },
+  {
+   "item": "LG Energy cyberattack halts battery plants",
+   "decision": "CUT (ran Dec 7)"
+  },
+  {
+   "item": "Bitcoin quantum-fear slump; Trump Media exposure",
+   "decision": "CUT (price move for its own sake)"
+  },
+  {
+   "item": "Brent below $90 despite tanker attacks",
+   "decision": "CUT (price for its own sake; tanker story kept)"
+  },
+  {
+   "item": "DEA limits kratom derivatives",
+   "decision": "CUT (narrow)"
+  }
+ ],
+ "candidate_count": 45,
+ "selected": {
+  "leads": [
+   "shutdown",
+   "nvidia",
+   "farm-bill",
+   "ai-safety-cyber"
+  ],
+  "also_today": [
+   "arizona-voting",
+   "saudi-nuclear",
+   "hormuz-lng",
+   "teco-coal",
+   "datacenter-secrecy",
+   "copper-smelter",
+   "aca-enrollment",
+   "porsche-recall"
+  ]
+ },
+ "story_floor_note": "12 stories (4 leads + 8 Also today); the 10-story floor is met.",
+ "continuing_leads": [
+  {
+   "id": "shutdown",
+   "trigger": "new verifiable fact: unsigned Hegseth memo text seen by CBS News and Reuters (Dec 7-8) plus Trump Truth Social threat; dated threshold: funding lapses 12:01 a.m. Sat Dec 12"
+  },
+  {
+   "id": "nvidia",
+   "trigger": "new verifiable fact: 183-page Teter transcript released Dec 7 contradicts Huang's Dec 1 account; dated thresholds: 10-Q expected Wed Dec 9, House Intelligence session Thu Dec 10"
+  }
+ ],
+ "per_article_sources": {
+  "shutdown": {
+   "independent": 7,
+   "list": [
+    "CBS News",
+    "BBC (with Reuters)",
+    "NBC News",
+    "Kyiv Independent (citing WSJ)",
+    "Al Jazeera",
+    "Fox News",
+    "Axios (headline)"
+   ],
+   "primary": [
+    "Pentagon lapse guidance (dcpas.osd.mil)"
+   ],
+   "also": [
+    "The Hill (headline/summary)"
+   ]
+  },
+  "nvidia": {
+   "independent": 6,
+   "list": [
+    "CNBC",
+    "CBS News",
+    "BBC",
+    "Semafor",
+    "Fox News",
+    "The Hill (headline)"
+   ],
+   "primary": [
+    "foreignaffairs.house.gov release"
+   ],
+   "also": [
+    "Breitbart (headline; claim not confirmed)"
+   ]
+  },
+  "farm-bill": {
+   "independent": 3,
+   "list": [
+    "CNBC",
+    "Florida Phoenix",
+    "The Hill (headlines)"
+   ],
+   "primary": [
+    "agriculture.house.gov",
+    "agriculture.senate.gov bill text",
+    "federalregister.gov proposed rule"
+   ]
+  },
+  "ai-safety-cyber": {
+   "independent": 5,
+   "list": [
+    "CNBC",
+    "ABC News",
+    "Semafor",
+    "FT (headline)",
+    "Utility Dive (headline)"
+   ],
+   "primary": [
+    "blogs.microsoft.com post (company source)"
+   ]
+  },
+  "arizona-voting": {
+   "independent": 4,
+   "list": [
+    "NPR",
+    "SCOTUSblog",
+    "NBC News",
+    "Washington Examiner"
+   ],
+   "primary": [
+    "supremecourt.gov day call"
+   ]
+  },
+  "saudi-nuclear": {
+   "independent": 3,
+   "list": [
+    "Semafor",
+    "AP",
+    "JTA"
+   ],
+   "primary": [
+    "congress.gov S.J.Res.221"
+   ]
+  },
+  "hormuz-lng": {
+   "independent": 3,
+   "list": [
+    "CNBC",
+    "Al Jazeera",
+    "OilPrice.com"
+   ]
+  },
+  "teco-coal": {
+   "independent": 2,
+   "list": [
+    "Tampa Bay Times",
+    "WTSP"
+   ]
+  },
+  "datacenter-secrecy": {
+   "independent": 3,
+   "list": [
+    "Politico",
+    "Fox 13",
+    "WUSF"
+   ],
+   "primary": [
+    "democrats-judiciary.house.gov"
+   ]
+  },
+  "copper-smelter": {
+   "independent": 1,
+   "list": [
+    "FT (Reuters and MarketWatch both cite FT)"
+   ]
+  },
+  "aca-enrollment": {
+   "independent": 2,
+   "list": [
+    "KFF Health News via CBS",
+    "The Hill (headline)"
+   ]
+  },
+  "porsche-recall": {
+   "independent": 3,
+   "list": [
+    "Fox 13",
+    "Car and Driver",
+    "Kelley Blue Book"
+   ],
+   "primary": [
+    "NHTSA recall filing 26V762"
+   ]
+  }
+ },
+ "negative_check": {
+  "method": "After drafting: re-read every feed's last-30-hour headlines and X US trends against the selections; grepped for Pasco/New Port Richey, Duke Energy, TECO, Lightning, Accenture, JPMorgan, UAP, data center; swept the Federal Register published-today feed (public-inspection list not yet open at run time).",
+  "result": "X trends were entertainment/sports. No Pasco/New Port Richey item cleared the local bar (Suncoast News feed returned no items in the window; Pasco item was a house fire). No Accenture, JPMorgan-specific or UAP development found (MarketWatch JPMorgan item is an equity-market call). Federal Register: OPM NDA form and CFTC proposal moved to Also noted; nothing else cleared.",
+  "underreported": [
+   "Saudi 123 nuclear agreement disapproval vote (few outlets; sets template for up to 20 more agreements)",
+   "Alabama copper smelter talks (FT only)",
+   "USDA SNAP categorical-eligibility rule comment deadline Dec 10 and Florida 428K estimate (Florida Phoenix/FRAC; little national coverage)"
+  ]
+ },
+ "beat_coverage": {
+  "Core - AI & tech industry": "Strongest: Nvidia transcript (lead) and Microsoft AI-safety call (lead). Cleared.",
+  "Core - Macro & markets": "Fed decision this week; CNBC survey to Also noted under the Fed rule. No print today.",
+  "World economy": "Copper smelter talks (US-supply angle) below the line; China trade surplus cut.",
+  "Core - US debt & fiscal": "Shutdown deadline (lead); SNAP cost shift (lead). No Treasury/CBO item.",
+  "Core - US financials": "Principal 401(k) outage folded into AI/cyber lead; JPMorgan market call cut; CFTC proposal to Also noted.",
+  "Core - US politics & policy": "Shutdown, farm bill, Saudi vote, SCOTUS Arizona all cleared.",
+  "Geopolitics": "Hormuz tanker strike below the line; Ukraine angle inside shutdown lead; AfD cut (no US channel).",
+  "Science & public health": "ACA enrollment below the line; Roman telescope and Lilly trial cut.",
+  "Core - UAP disclosure": "Nothing found in sweep or targeted grep; no item.",
+  "Energy & grid": "TECO coal exit and 2028 rate talk below the line; Iran-linked hackers on utilities inside AI/cyber lead.",
+  "Elections and electoral process": "SCOTUS RNC v. Mi Familia Vota below the line; Mississippi redistricting cut.",
+  "Broader domestic institutions": "Pentagon shutdown memo vs lapse guidance (lead divergence); OPM NDA form to Also noted.",
+  "International with US channel": "Saudi 123 agreement vote; Qatar tanker strike.",
+  "Florida / Tampa Bay": "Florida SNAP rule (inside farm-bill lead), TECO, Lakeland data-center rules; Pasco items did not clear.",
+  "Data centers / power / AI infrastructure": "Raskin NDA probe + Lakeland below the line; TECO ties data center to cost recovery.",
+  "AI and financial services": "KYC-for-compute proposal and 401(k) breach (lead)."
+ },
+ "feedback_applied": "gh issue list --state all: only #1 (brief-feedback: 2026-11-08c-v2, fb-krakow=charges, OPEN). Already applied to config.md settled preferences on 9 Nov (wake condition closed). No new or recently closed brief-feedback issues, so config.md is unchanged.",
+ "config_change": null,
+ "also_noted_count": 11,
+ "comparison_edition": "None opened (see independence_note).",
+ "radio_format_reference": "Read original News-Agent issues/2026-09-05.html radio markup (read-only clone) as format reference; user radio format (Nov 8) applied: one condition question per lead, 2-3 story-specific options, one below-the-line block.",
+ "first_sweep_count": 74,
+ "sources_checked_list_note": "74 first-sweep sources (73 feeds + X trends) + 52 article fetches + 40 documents found via search = 166.",
+ "sources_checked_total": 166,
+ "unconfirmed_claims": [
+  "Content of Thune's concession (The Hill refused fetch)",
+  "Breitbart claim that Mellanox conditions included a promise not to import critical technology to America",
+  "Florida SNAP payment error rate",
+  "Whether any recent breach used AI tools",
+  "Who fired on the Qatari LNG tanker"
+ ],
+ "audit_note": "scripts/audit.py run unmodified before publish; it does not enforce the candidate-list shape or the 10-story floor (pending user approval per NEWSBOT_2.0.md).",
+ "audit_attempts": {
+  "count": 2,
+  "final_exit_code": 0,
+  "note": "Attempt 1 passed (exit 0); text edits for precision were made and the audit re-run as attempt 2."
+ }
+}
