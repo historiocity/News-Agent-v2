@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief — Wednesday, 9 December 2026 (News Bot 2.0)</title>
+<style>
+  :root { --bg:#fbfaf8; --fg:#1a1a18; --muted:#6b6a66; --rule:#e0ddd6; --link:#1c4f8a; --chip:#eeeae3; --box:#f4f1ea; --accent:#8a3324; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16161a; --fg:#e8e6e1; --muted:#96948d; --rule:#2e2e34; --link:#8ab4e8; --chip:#25252b; --box:#1e1e24; --accent:#d98b76; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif; }
+  .wrap { max-width:42rem; margin:0 auto; padding:2.25rem 1.25rem 4rem; }
+  header { border-bottom:2px solid var(--fg); padding-bottom:1rem; margin-bottom:1.5rem; }
+  h1 { margin:0; font-size:1.85rem; letter-spacing:-0.02em; line-height:1.15; }
+  .kicker { color:var(--muted); font-size:.9rem; margin-bottom:.35rem; }
+  .sub { color:var(--muted); margin-top:.45rem; font-size:.95rem; }
+  .summary { margin-top:.9rem; font-size:1rem; line-height:1.55; }
+  .prov { margin-top:.8rem; font-size:.84rem; color:var(--muted); line-height:1.55; border-left:2px solid var(--rule); padding-left:.75rem; }
+  nav { margin:0 0 2rem; padding:0 0 1rem; border-bottom:1px solid var(--rule); }
+  nav .nav-heading { margin:0 0 .55rem; font-size:1rem; }
+  nav ol { margin:0; padding-left:1.2rem; }
+  nav li { margin:.25rem 0; }
+  nav .also { margin:.6rem 0 0; padding-top:.5rem; border-top:1px solid var(--rule); font-size:.95rem; }
+  a { color:var(--link); }
+  article { margin:0 0 2.4rem; padding-bottom:1.6rem; border-bottom:1px solid var(--rule); }
+  article h3 { margin:0 0 .35rem; font-size:1.28rem; line-height:1.25; font-weight:bold; }
+  h2.section { margin:2.5rem 0 .5rem; padding-top:1rem; border-top:2px solid var(--fg); font-size:1.1rem; letter-spacing:.06em; text-transform:uppercase; }
+  .secnote { color:var(--muted); font-size:.9rem; margin:0 0 1.2rem; }
+  .meta { color:var(--muted); font-size:.86rem; margin-bottom:.7rem; }
+  .chip { display:inline-block; background:var(--chip); padding:.08rem .4rem; border-radius:3px; font-size:.78rem; margin-right:.25rem; white-space:nowrap; }
+  .chip.new { background:transparent; border:1px solid var(--link); color:var(--link); }
+  .chip.fu { background:transparent; border:1px solid var(--accent); color:var(--accent); }
+  .sources { font-size:.88rem; color:var(--muted); margin-top:.8rem; }
+  .div { background:var(--box); border-left:3px solid var(--rule); padding:.7rem .9rem; margin:1rem 0 0; font-size:.94rem; }
+  .div p { margin:.4rem 0; }
+  .div .t { font-weight:bold; font-size:.82rem; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); }
+  details { margin-top:.8rem; }
+  details summary { cursor:pointer; color:var(--link); }
+  footer { color:var(--muted); font-size:.88rem; }
+  .fb { margin-top:1rem; font-size:.9rem; }
+  .fb p { margin:.6rem 0 .2rem; }
+  .fb label { display:block; margin:.15rem 0; }
+  .src-count { font-size:.86rem; color:var(--muted); margin:.35rem 0 .6rem; }
+  .noted-list { margin:.6rem 0 0; padding-left:1.2rem; }
+  .noted-list li { margin:.45rem 0; font-size:.95rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">The Brief &middot; News Bot 2.0 &middot; Wednesday, 9 December 2026 &middot; morning edition</div>
+  <h1>Senate votes on a broad funding package as Hegseth’s Ukraine memo looms; a DOJ indictment ties Megaspeed to Nvidia chip diversion; Trump’s aide emails the Fed before today’s decision; banks go to the White House on AI cyber risk</h1>
+  <p class="summary">Four leads, eight below the line. The Senate holds its first vote today on a broad funding package with Iran-strike limits while House Republicans push a narrow stopgap and Hegseth’s unsigned memo threatens Ukraine support if funding lapses Saturday; a Justice Department indictment says a Chinese executive worked on behalf of Megaspeed to divert Nvidia servers, ahead of Huang’s Thursday session with House Intelligence; Trump’s aide emailed Fed governors his rate-cut demand before today’s decision; and bank chiefs go to the White House on AI-driven cyber risk. Below the line: Republican senators object to the TikTok settlement spending, the CFTC’s final prediction-market rule, a House stock-trading ban vote, the Saudi nuclear vote, Gulf strikes, Florida’s Amendment 3 budget squeeze, a Havana-syndrome report, and New York’s AI-agent inquiry.</p>
+  <p class="sub">Wednesday morning edition, under the binding Daily method in <code>NEWSBOT_2.0.md</code>: wide net first, categories used only for weighting. 12 stories cleared the bar. Filename: <code>2026-12-09-v2.html</code>. The Federal Reserve's decision is due this afternoon and is not reported here.</p>
+  <p class="prov"><b>125 sources checked, 67 of them in the first sweep before any weighting category was consulted.</b> First sweep: RSS and front feeds from ABC, ABC Australia, the BBC (front, U.S., world, business), Al Jazeera, CNBC (top, finance, tech), Axios, Politico, The Hill, Semafor, CBS, NBC, PBS NewsHour, NPR, Fox News, the Daily Wire, Breitbart, the New York Post, Reason, the Washington Examiner; NYT, FT, WSJ and MarketWatch headlines; ProPublica; the Tampa Bay Times, Fox&nbsp;13, WFLA, WUSF, Bay News&nbsp;9, the Florida Phoenix and Florida Politics; DW, France&nbsp;24, Le Monde, El Pa&iacute;s, NHK, Nikkei Asia, the Japan Times, SCMP, the Times of Israel, the Kyiv Independent; trade and specialist feeds; and the Federal Register. Then 22 article fetches and 35 documents found through search, plus one Federal Register record.</p>
+</header>
+
+<nav aria-label="In this issue">
+  <h2 class="nav-heading">In this issue</h2>
+  <ol>
+    <li><a href="#shutdown">Funding lapses at midnight Friday: Senate vote today on a broad package with Iran-strike limits, a rival House stopgap, and Hegseth’s unsigned Ukraine memo</a></li>
+    <li><a href="#nvidia">Indictment ties Megaspeed to Nvidia chip diversion; Huang faces House Intelligence Thursday</a></li>
+    <li><a href="#fed-harp">Trump’s aide emailed Fed governors his rate-cut demand before today’s decision</a></li>
+    <li><a href="#ai-cyber">Banks and utilities at the White House on AI cyber risk; Microsoft asks for a model-halt power</a></li>
+  </ol>
+  <div class="also">Below the line:
+  <ol>
+    <li><a href="#tiktok-arch">Four GOP senators object to spending TikTok’s $300 million settlement on Trump’s arch</a></li>
+    <li><a href="#cftc-rule">CFTC’s final prediction-market rule published; Utah judge rules against the CFTC</a></li>
+    <li><a href="#stock-ban">House GOP tries a stock-trading ban before Democrats take over</a></li>
+    <li><a href="#saudi-vote">Senate rejects, 50 to 49, a bid to block the Saudi nuclear deal</a></li>
+    <li><a href="#gulf-strikes">Houthis hit a Riyadh tower; Qatar says Iran struck its LNG tanker; new oil sanctions</a></li>
+    <li><a href="#amendment3">Florida property-tax cut: Hernando loses 30%, Pasco’s estimate is a $128 million first-year gap</a></li>
+    <li><a href="#havana">House GOP report: CIA downplayed early ’Havana syndrome’ medical findings</a></li>
+    <li><a href="#nydfs-ai">New York’s regulator asks banks and fintechs about customer-facing AI agents</a></li>
+  </ol>
+  <p><a href="#also-noted">Also noted: 11 near-misses</a></p>
+  </div>
+</nav>
+
+<h2 class="section" id="leads">Leads</h2>
+
+<article id="shutdown">
+  <h3>Funding lapses at midnight Friday: the Senate starts its first vote today on a broad package with Iran-strike limits, House Republicans push a narrow stopgap, and Hegseth’s unsigned Ukraine memo hangs over both</h3>
+  <div class="meta"><span class="chip">US politics &amp; policy</span> <span class="chip fu">Continuing lead</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 6 newsrooms (CBS News, the BBC, The Hill, Politico, CNN by search excerpt, Breaking Defense by headline).</p>
+  <p class="meta">Why it is back: continuing from the Dec. 6 to 8 editions on a new verifiable fact. House leaders released a rival stopgap bill on Tuesday, the Senate plans its first procedural vote today, and The Hill has now published the memo’s wording. The threshold is dated: funding expires at 12 a.m. Saturday, Dec. 12.</p>
+  <p>The House and the Senate are racing on two different bills. House leaders on Tuesday released a short-term measure that would fund the government through March 19 at largely current levels and attach full-year bills for the legislative branch, military construction and the VA. Speaker Mike Johnson said it would “take the bullet out of the gun” (<a href="https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/">CBS News</a>). In the Senate, Majority Leader John Thune plans the first procedural vote today, which starts a 30-hour clock for adding provisions (<a href="https://www.politico.com/newsletters/inside-congress/2026/12/09/chambers-race-on-rival-funding-plans-01200899">Politico</a>). His package would bundle the stopgap with the farm bill, defense authorization, surveillance reauthorization and defense supplemental money; lawmakers close to the talks expect about $100 billion for the Pentagon (<a href="https://thehill.com/homenews/senate/6267375-defense-spending-iran-strike-debate/">The Hill</a>).</p>
+  <p>The Iran war is the price tag. Senate Democrats say they are “very close” to language that would bar new offensive, unprovoked strikes on Iran while still allowing defensive strikes, evacuations, help for allies and intelligence work. Sen. Tammy Duckworth said the harder sticking point is how much extra money the Pentagon gets (<a href="https://thehill.com/homenews/senate/6267375-defense-spending-iran-strike-debate/">The Hill</a>). The same package would delay for two years the rule that makes states with high SNAP error rates pay part of benefit costs; CBO estimated that rule would cut or end benefits for about 300,000 people in an average month (<a href="https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/">CBS News</a>). The House Freedom Caucus called what Senate leaders are “cooking up” “a mess.” Separately, Politico reported that the $1.15 trillion defense bill “appeared to collapse” Tuesday when House-Senate talks unraveled, while CBS reported that the 4,000-page text, including new export rules for advanced chips, was released late Tuesday. We could not reconcile the two accounts from what we read.</p>
+  <p>Over it all sits Defense Secretary Pete Hegseth’s unsigned memo. It says the Pentagon will “suspend all activities in support of Ukraine” and that U.S. European Command will begin redeploying forces under an option from its Sept. 18 posture review (<a href="https://thehill.com/policy/defense/6267347-senators-slam-ukraine-aid-cuts/">The Hill</a>). It follows President Trump’s Monday post threatening to move troops from Asia, Europe and Africa and to end foreign aid, including to Ukraine, if Democrats “force a Shutdown” (<a href="https://www.bbc.co.uk/news/articles/cmn503dlkgezo">BBC</a>). Sen. Richard Blumenthal called it “totally irresponsible and reprehensible”; Sen. Eric Schmitt, a White House ally, said the president was making the point that “for some Democrats, funding Ukraine’s military is more important than funding our own” (<a href="https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/">CBS News</a>).</p>
+  <p>Why it matters to you. A lapse would begin on a Saturday, so our reading is that most civilian effects, including furloughs and contractor stop-work orders that can reach consulting firms with federal practices, would show up Monday, Dec. 14. The bigger swing for your world is what the package carries: the farm bill’s SNAP delay, defense money, and chip-export rules in the defense text. The Ukraine and Europe threat is, for now, a bargaining move; the memo is unsigned.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A dispute over intent and sequence: is the memo a plan or leverage, and which bill moves first?</p>
+    <p><b>Each source's vantage, interests, access and timing:</b> Trump and Hegseth hold the power to sign the order and benefit if the threat pushes Democrats to bend; the memo is an unsigned draft that CBS, CNN and The Hill obtained, so its final form is unknown. Senate Democrats such as Blumenthal and Peters want Ukraine support and Iran-war limits, and need to be seen not to cave. Johnson wants a narrow bill so the House is “not held responsible” for a lapse; Thune wants to bundle must-pass items that “can’t get done piecemeal”; the Freedom Caucus objects to a rushed year-end deal. Each is describing events from its own bargaining position, and all of it is moving hour by hour.</p>
+    <p><b>What it means for you:</b> Treat the Hegseth memo as leverage until it is signed. The dates that count are today’s Senate vote and Friday night’s deadline. Watch whether the Iran language and the Pentagon money are settled in the text, since those decide whether Democrats vote yes.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the shutdown fight?</b></p>
+    <label><input type="radio" name="fb-shutdown" value="iran-limits"> If the Senate’s Iran-strike limits survive into a bill the House must vote on, and we can see who gave up what to get them</label>
+    <label><input type="radio" name="fb-shutdown" value="house-vs-senate"> If House conservatives sink the Senate package and Speaker Johnson has to choose between his narrow stopgap and a lapse</label>
+    <label><input type="radio" name="fb-shutdown" value="pentagon-money"> If the final text sends the Pentagon extra money, and we can see how much and for which programs</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/">CBS News</a> &middot; <a href="https://www.bbc.co.uk/news/articles/cmn503dlkgezo">BBC</a> &middot; <a href="https://thehill.com/policy/defense/6267347-senators-slam-ukraine-aid-cuts/">The Hill (Ukraine memo)</a> &middot; <a href="https://thehill.com/homenews/senate/6267375-defense-spending-iran-strike-debate/">The Hill (Senate deal)</a> &middot; <a href="https://www.politico.com/newsletters/inside-congress/2026/12/09/chambers-race-on-rival-funding-plans-01200899">Politico</a> &middot; <a href="https://edition.cnn.com/2026/12/09/politics/government-shutdown-funding-deal-republicans">CNN (search snippet)</a> &middot; <a href="https://breakingdefense.com/2026/12/in-1-1t-defense-policy-bill-no-defense-department-renaming-or-iran-restrictions/">Breaking Defense (headline)</a></p>
+</article>
+
+<article id="nvidia">
+  <h3>A Justice Department indictment says a Chinese executive worked “on behalf of” Megaspeed to divert Nvidia servers; the Times reports more Megaspeed executives had contact with China’s spy agency; Huang faces House Intelligence Thursday</h3>
+  <div class="meta"><span class="chip">AI &amp; tech industry</span> <span class="chip fu">Continuing lead</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 5 newsrooms (CBS News, the BBC, CNBC, Fox News, Axios by headline); the Times’s report is relayed by CNBC, not read directly.</p>
+  <p class="meta">Why it is back: continuing from yesterday’s edition on a new verifiable fact. On Tuesday the Justice Department unsealed a superseding indictment in the Southern District of New York that, for the first time, ties Megaspeed itself to alleged chip smuggling. Dated threshold: Jensen Huang’s closed-door session with the House Intelligence Committee is Thursday, Dec. 10.</p>
+  <p>Prosecutors allege that Shuwei “Sam” Shao, who runs a Chinese electronics company, worked on behalf of Megaspeed, the Singapore data-center firm at the center of the Nvidia scandal, to finance purchases of servers with export-controlled chips and route them to China. He is charged with conspiring with two men already charged in March, Yih-Shyan Liaw and Ruei-Tsang Chang, who worked with the U.S. server maker Super Micro. Each count is a conspiracy count: violating the export-control law (up to 20 years), smuggling and defrauding the United States. Shao and Chang are fugitives; Liaw has pleaded not guilty; a fourth defendant, Ting-Wei Sun, pleaded guilty earlier (<a href="https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/">CBS News</a>). The indictment says Shao’s other company makes parts used in Chinese radar and missile systems (<a href="https://www.bbc.co.uk/news/articles/cm3wg2131z7yo">BBC</a>). It also says Megaspeed was put on a compliance hold by the server maker in February 2025 and on Nvidia’s no-sell list in June 2025 (<a href="https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html">CNBC</a>).</p>
+  <p>The New York Times reported Tuesday, citing U.S. officials who had seen intelligence reports, that several Megaspeed executives, beyond former executive Alice Huang, were in contact with China’s Ministry of State Security and that some may have been assets (relayed by <a href="https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html">CNBC</a>). Jensen Huang has admitted an extramarital affair with Alice Huang, who is accused of acting as a Chinese agent; she and Beijing deny it. Singapore says it has no update on its investigation of her and six others. Nvidia says it is “cooperating with the U.S. government and law enforcement.”</p>
+  <p>Congress is widening the lens. Huang told the Senate Banking Committee last week that he did not believe Megaspeed diverted chips “to the best of my knowledge,” and told lawmakers he “did not have to disclose Alice” on his lawyers’ advice, while Nvidia general counsel Tim Teter said he learned of the affair only after it became public (<a href="https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html">CNBC</a>). Senate Banking has also subpoenaed Commerce Secretary Howard Lutnick, who backed out of a hearing last week; Fox News’s congressional reporter says the probe is shifting “from Huang to Lutnick” (<a href="https://www.foxnews.com/politics/reporters-notebook-nvidia-probe-ruffles-feathers-congress-subpoenas-lutnick">Fox News</a>).</p>
+  <p>Why it matters to you. Accenture’s AI work leans on Nvidia hardware and software, and tighter export enforcement, a compliance finding or a restatement would land on client roadmaps and chip supply. The defense bill text released Tuesday also carries new export rules for advanced chips (<a href="https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/">CBS News</a>). We could not confirm that Megaspeed itself or any Nvidia employee is charged: the reports we read name only Shao, Liaw and Chang as the defendants in the new filing. We also could not confirm the Times’s claims about intelligence contacts; the officials were not named and we have not seen the reports.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A dispute of fact and of characterization: did Megaspeed knowingly divert chips, and how reliable are the accounts?</p>
+    <p><b>Each source's vantage, interests, access and timing:</b> Federal prosecutors speak through an indictment, which is an allegation, built to make a case and made public on a day of their choosing. Megaspeed has denied wrongdoing, and China denies that Alice Huang is an asset. Huang and Nvidia have legal exposure and are answering under oath and by statement, so their wording is careful (“to the best of my knowledge”). The Times’s sources are unnamed U.S. officials with access to intelligence reports they did not disclose, and the story landed the same day as the unsealing. Fox’s reporter has a congressional vantage and describes a bipartisan frustration with Commerce.</p>
+    <p><b>What it means for you:</b> Read the indictment as the strongest public allegation so far, not a finding. The real tests are Thursday’s House Intelligence session, whether Megaspeed or Nvidia is ever named as a defendant, and Lutnick’s testimony. Until then, plan for tighter export-control scrutiny rather than a specific penalty.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the Nvidia and Megaspeed case?</b></p>
+    <label><input type="radio" name="fb-nvidia" value="huang-intel"> If Huang’s closed-door House Intelligence session produces an account that conflicts with his Senate testimony</label>
+    <label><input type="radio" name="fb-nvidia" value="lutnick-testimony"> If Commerce Secretary Lutnick’s subpoenaed testimony shows who approved, or missed, Megaspeed’s chip purchases</label>
+    <label><input type="radio" name="fb-nvidia" value="megaspeed-named"> If a new Justice Department filing names Megaspeed or Nvidia itself as a defendant</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/">CBS News (indictment)</a> &middot; <a href="https://www.bbc.co.uk/news/articles/cm3wg2131z7yo">BBC</a> &middot; <a href="https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html">CNBC</a> &middot; <a href="https://www.foxnews.com/politics/reporters-notebook-nvidia-probe-ruffles-feathers-congress-subpoenas-lutnick">Fox News (Lutnick subpoena)</a> &middot; <a href="https://www.axios.com/2026/12/09/nvidia-huang-crisis-stock">Axios (headline)</a></p>
+</article>
+
+<article id="fed-harp">
+  <h3>Trump’s aide emailed Federal Reserve governors his demand for rate cuts days before today’s decision, when the Fed is expected to raise rates a quarter point</h3>
+  <div class="meta"><span class="chip">Macro &amp; markets</span> <span class="chip new">New</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 4 newsrooms (CNBC, The Guardian, The Independent, The Daily Beast); the New York Times and Reuters are relayed by them, not read directly.</p>
+  <p>Executive assistant Natalie Harp emailed members of the Fed’s Board of Governors over the weekend to convey a message from the president demanding lower interest rates, CNBC reported, citing two people familiar with it. The unusual direct email went out days before the Fed’s rate decision this afternoon (<a href="https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html">CNBC</a>). The New York Times reported that the email was a 236-word message and that Trump posted a verbatim copy on Truth Social Tuesday evening, about an hour after the paper asked the White House for comment (<a href="https://www.thedailybeast.com/natalie-harps-role-in-trumps-crackpot-pressure-campaign-is-leaked">The Daily Beast</a>).</p>
+  <p>The message says U.S. rates are “ridiculous, and very unfair,” that there is “no Inflation,” and that the country should have a GDP growth rate of “20, and even 25%” with low rates. It includes a chart saying the U.S. has the highest rate; the chart shows the Fed’s 3.75% against 3% in China and South Korea (<a href="https://www.independent.co.uk/news/world/americas/us-politics/trump-federal-reserve-interest-rates-natalie-harp-b3099410.html">The Independent</a>). The Fed’s target range is 3.75% to 4.0%, and Chair Kevin Warsh, a Trump appointee, is widely expected to announce a 25-basis-point increase (<a href="https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp">The Guardian</a>). Powell, whom Trump has long fought, remains on the board after stepping down as chair in the spring. A White House official told CNBC: “The Fed is totally political. They should know the facts.” The Fed declined to comment.</p>
+  <p>As of this edition the Fed had not announced its decision, and nothing here assumes the outcome. The meeting calendar is on the <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm">Federal Reserve’s site</a>. Why it matters to you. Clients’ borrowing costs follow the decision; the larger question for financial services is whether direct presidential pressure on individual governors changes how markets price Fed independence. We could not confirm the exact contents of what each governor received; CNBC said it could not determine them, and the Times and Trump’s own post are the only full text.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A dispute of fact: how high is U.S. inflation and is the U.S. rate the “highest” in the world?</p>
+    <p><b>Each source's vantage, interests, access and timing:</b> The White House says there is no inflation and that the Fed is “totally political”; it is the party asking for lower borrowing costs on roughly $40 trillion of debt, and it chose to publish the message itself. The Daily Beast reports the Fed’s preferred inflation gauge, the PCE price index, was up 3.8% in the year through October, nearly double the 2% target, and calls the chart misleading. The Independent and the Guardian report the claims without endorsing them. CNBC’s account rests on two unnamed people; the Fed’s silence is standard practice before a decision.</p>
+    <p><b>What it means for you:</b> The inflation number and the rate level are checkable and cut against the message. For you, the useful signal is the vote: dissents, or the lack of them, show whether outside pressure moves the committee. We will not guess the outcome.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the pressure on the Fed?</b></p>
+    <label><input type="radio" name="fb-fed" value="dissent-pattern"> If the vote shows dissents, and we can see which Trump-appointed governors sided with the president’s call for lower rates</label>
+    <label><input type="radio" name="fb-fed" value="formal-step"> If the White House takes a formal step against a sitting governor, such as Powell, rather than sending emails</label>
+    <label><input type="radio" name="fb-fed" value="who-else"> If reporting shows who else in the White House or at Treasury coordinated Harp’s email</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html">CNBC</a> &middot; <a href="https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp">The Guardian</a> &middot; <a href="https://www.independent.co.uk/news/world/americas/us-politics/trump-federal-reserve-interest-rates-natalie-harp-b3099410.html">The Independent</a> &middot; <a href="https://www.thedailybeast.com/natalie-harps-role-in-trumps-crackpot-pressure-campaign-is-leaked">The Daily Beast</a> &middot; <a href="https://www.investing.com/news/economy-news/trump-aide-emails-fed-board-members-seeking-rate-cuts-cnbc-reports-5075298">Investing.com (Reuters)</a> &middot; <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm">Federal Reserve calendar</a></p>
+</article>
+
+<article id="ai-cyber">
+  <h3>Banks, utilities and IBM go to the White House today on AI-driven cyber risk, a day after Microsoft asked Congress for power to halt dangerous AI models and Anthropic walled off code-breaking</h3>
+  <div class="meta"><span class="chip">AI and financial services</span> <span class="chip new">New</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 3 newsrooms (CNBC, the BBC and ABC Australia, the last two by headline); Reuters and NBC are relayed by CNBC.</p>
+  <p>The White House roundtable on AI and critical-infrastructure security meets today under the president’s Super Intelligence Task Force, co-chaired by Jay Clayton and OPM director Scott Kupor, with Vice President Vance expected. JPMorgan’s Jamie Dimon and Goldman’s David Solomon are on the list with the chief executives of IBM, FedEx, Prologis, Southern Company, California Water Service and Eastman Chemical, plus the head of the Independent Community Bankers of America. A U.S. official said it has been planned for weeks (<a href="https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html">CNBC</a>).</p>
+  <p>It lands in a week of warnings. Microsoft president Brad Smith asked Congress to pass AI safety rules in the first half of 2027 and to give the government “explicit legal authority” to halt or delay a model it judges too dangerous. “AI is slipping beyond our control,” he wrote (<a href="https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html">CNBC</a>; also <a href="https://www.bbc.co.uk/news/articles/c5vg2zxnz743o">BBC</a> and <a href="https://www.abc.net.au/news/2026-12-09/microsoft-ai-warning-brad-smith/107479002">ABC Australia</a>). Anthropic said it widened safeguards so its Claude models will not advance methods to break widely used cryptography, after Anthropic and OpenAI said Saturday that their models found weaknesses in some of the cryptography that protects the internet (<a href="https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html">CNBC</a>). Both are moving to post-quantum standards in the first half of 2027. The FBI’s cyber division says some intrusions now progress in hours, and a Reuters survey of 16 firms found breaches up 30% to 100% in October versus earlier periods (<a href="https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html">CNBC</a>). The State Department also shut down a payment system for overseas diplomats after a breach two weeks ago (<a href="https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html">CNBC</a>).</p>
+  <p>Why it matters to you. Banks like these are the clients and competitors in financial-services consulting, and a push to fast-track encryption upgrades would show up as client projects and deadlines. We could not confirm what today’s meeting will produce, since no readout exists until it ends. We also could not confirm that any recent breach used a frontier AI model; the FBI and the Reuters survey describe faster attacks and more breaches, but the reports we read do not name the tools.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A dispute of judgment: how much of this is a matter for binding law, and how much for voluntary coordination?</p>
+    <p><b>Each source's vantage, interests, access and timing:</b> Microsoft sells cloud and AI and says it wants binding rules, including a halt power, that would apply to it as well; Smith also said future frontier compute might belong in a national lab “rather than at a company like Microsoft, or AWS or Anthropic.” Anthropic is acting voluntarily and publicly, which keeps rule-making on its own terms. An eToro analyst told CNBC he would be “surprised” if one afternoon produced “hard rules,” expecting threat sharing and faster encryption upgrades instead. Reuters, as relayed by CNBC, reported the NSA is considering limits on AI companies’ cryptography research. The administration official speaks only on background and ahead of the event.</p>
+    <p><b>What it means for you:</b> Expect coordination and deadlines before law. If you advise banks, the near-term items are threat sharing and the post-quantum timeline, with legislation a 2027 question.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following AI and cyber-security policy?</b></p>
+    <label><input type="radio" name="fb-ai-cyber" value="roundtable-commitments"> If today’s roundtable produces written commitments from banks or utilities on threat sharing or encryption deadlines</label>
+    <label><input type="radio" name="fb-ai-cyber" value="nsa-limits"> If the NSA formally restricts AI companies’ cryptography research</label>
+    <label><input type="radio" name="fb-ai-cyber" value="halt-bill"> If a bill giving the government power to delay frontier-model releases is introduced in Congress</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html">CNBC (roundtable)</a> &middot; <a href="https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html">CNBC (Microsoft)</a> &middot; <a href="https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html">CNBC (Anthropic)</a> &middot; <a href="https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html">CNBC (State Dept)</a> &middot; <a href="https://www.bbc.co.uk/news/articles/c5vg2zxnz743o">BBC (headline)</a> &middot; <a href="https://www.abc.net.au/news/2026-12-09/microsoft-ai-warning-brad-smith/107479002">ABC Australia (headline)</a></p>
+</article>
+
+<h2 class="section" id="also-today">Also today</h2>
+<p class="secnote">Shorter items that cleared the bar. No per-item questions; one question for the whole tier follows.</p>
+
+<article id="tiktok-arch">
+  <h3>Four Republican senators say Trump should not spend $300 million of TikTok’s privacy settlement on his arch and other D.C. projects, and none has a plan to stop it</h3>
+  <div class="meta"><span class="chip">US debt &amp; fiscal</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 2 newsrooms (The Hill, Hindustan Times), plus two members’ statements.</p>
+  <p>Sens. Thom Tillis (“it’s not like we create little slush funds for presidents”), John Cornyn (“highly skeptical”), John Curtis and Lisa Murkowski (“wrong”) say Congress, not the executive, should appropriate the money. The Washington Post reported Sunday that it went directly to an Interior Department account; the White House says the Justice Department vetted the use and found it legal, and Trump says he is “entitled” to it. Murkowski said it looks “up to the courts,” and Tillis said “maybe a future Congress” could act (<a href="https://thehill.com/homenews/senate/6267215-senator-republicans-tiktok-settlement-trump-projects/">The Hill</a>; <a href="https://www.hindustantimes.com/world-news/us-news/im-entitled-to-use-it-trump-defends-use-of-300-million-tiktok-settlement-for-dc-makeover-101796742558020.html">Hindustan Times</a>). Rep. Don Beyer says federal law requires settlement money to be deposited in the Treasury, where only Congress can spend it (<a href="https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9322">Beyer statement</a>), and Sen. Patty Murray says the incoming Democratic majority will pursue answers (<a href="https://www.appropriations.senate.gov/news/minority/murray-statement-on-trump-stealing-settlement-dollars-to-fund-his-vanity-projects">Senate Appropriations minority</a>).</p>
+  <p>Why it is here: last covered Dec. 7; the new fact is that Republicans, not only Democrats, are now objecting, a week before the House changes hands. We could not see the Justice Department’s legal vetting; the White House says it exists. Murray’s and Beyer’s statements are from the Democrats who will gain oversight power next month.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://thehill.com/homenews/senate/6267215-senator-republicans-tiktok-settlement-trump-projects/">The Hill</a> &middot; <a href="https://www.hindustantimes.com/world-news/us-news/im-entitled-to-use-it-trump-defends-use-of-300-million-tiktok-settlement-for-dc-makeover-101796742558020.html">Hindustan Times</a> &middot; <a href="https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9322">Rep. Beyer</a> &middot; <a href="https://www.appropriations.senate.gov/news/minority/murray-statement-on-trump-stealing-settlement-dollars-to-fund-his-vanity-projects">Sen. Murray (Appropriations)</a></p>
+</article>
+
+<article id="cftc-rule">
+  <h3>The CFTC’s final prediction-market rule is published today; a Utah judge ruled against the CFTC on Friday, and Kalshi wants the Supreme Court to wait</h3>
+  <div class="meta"><span class="chip">AI and financial services</span> <span class="chip">Primary source</span></div>
+  <p class="src-count">Independent accounts compared: 3 newsrooms (Ars Technica, CNBC, Reason), plus the Federal Register notice and the court order.</p>
+  <p>The <a href="https://www.federalregister.gov/documents/2026/12/09/2026-25000/prediction-markets-public-interest-determinations">Federal Register notice</a> amends the CFTC’s rules on event contracts: it sets factors for finding a contract contrary to the public interest, defines “gaming,” and says when a contract “involves” an underlying activity. It takes effect Feb. 8, 2027. We read only the abstract and the effective date; the 128-page text was not read. Reason reads it as an attempt to head off court losses, and says it challenges the reasoning of the 4th, 6th and 9th Circuits that sports contracts are not swaps (<a href="https://reason.com/2026/12/08/the-trump-administration-just-threw-prediction-markets-a-lifeline-against-state-gambling-regulators/">Reason</a>).</p>
+  <p>In Utah, Judge Robert Shelby denied the CFTC’s request to block the state’s enforcement against Kalshi, finding at least some of Kalshi’s event contracts likely are not swaps (<a href="https://storage.courtlistener.com/recap/gov.uscourts.utd.168095/gov.uscourts.utd.168095.32.0.pdf">court order</a>; <a href="https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/">Ars Technica</a>). On Monday Kalshi asked the Supreme Court to hold New Jersey’s petition until lower courts consider the new rules (<a href="https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html">CNBC</a>). Why it matters to you: it is financial-services market structure, and Warren, the next Senate Banking chair, calls the rule a gambit to override state gambling laws. We could not confirm how the rule treats pending state suits.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.federalregister.gov/documents/2026/12/09/2026-25000/prediction-markets-public-interest-determinations">Federal Register</a> &middot; <a href="https://storage.courtlistener.com/recap/gov.uscourts.utd.168095/gov.uscourts.utd.168095.32.0.pdf">Utah district court order</a> &middot; <a href="https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/">Ars Technica</a> &middot; <a href="https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html">CNBC</a> &middot; <a href="https://reason.com/2026/12/08/the-trump-administration-just-threw-prediction-markets-a-lifeline-against-state-gambling-regulators/">Reason</a></p>
+</article>
+
+<article id="stock-ban">
+  <h3>House Republicans try to pass a stock-trading ban before Democrats take over; a vote could come today, and neither bill forces anyone to sell what they own</h3>
+  <div class="meta"><span class="chip">US politics &amp; policy</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts compared: 1 newsroom (CNBC).</p>
+  <p>Rep. Anna Paulina Luna’s bill, with Reps. Brian Fitzpatrick and Tim Burchett, could get a House vote today under a fast-track procedure that needs two-thirds, so dozens of Democrats must back it. It would cover Congress, the president, the vice president, senior executive officials, the Supreme Court, federal judges and their spouses and dependents, bar buying individual stocks and joining prediction markets, let current holdings stay, and allow sales only with an ethics waiver and public notice. The Office of Government Ethics wrote Tuesday that it has “significant technical concerns.” A rival bill from Rep. Bryan Steil would block new purchases but allow sales with notice. Democrats say they will pass their own bill next month, and a Trump veto “lurks” (<a href="https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html">CNBC</a>).</p>
+  <p>Why it matters to you: the bill reaches the same prediction-market trading the CFTC story above turns on, and it covers the president. We found only CNBC’s account of the vote timing and the bills’ details, and could not confirm that a vote is set.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html">CNBC</a></p>
+</article>
+
+<article id="saudi-vote">
+  <h3>The Senate rejected, 50 to 49, a bid to block Trump’s civilian nuclear deal with Saudi Arabia, which takes effect Dec. 14 once both sides exchange notes</h3>
+  <div class="meta"><span class="chip">Geopolitics</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 3 (AP via Bay News 9, The Hill by headline, The Guardian by headline).</p>
+  <p>Three Republicans, Susan Collins, John Kennedy and Rand Paul, joined Democrats on the losing side of Tuesday’s vote. Sen. Jim Risch argued that Saudi Arabia would turn to China if the deal stalled; Sen. Chris Van Hollen said it “threatens to undo all the work we’ve done for decades to prevent the spread of nuclear weapons.” The deal was signed in July and takes effect after both countries exchange diplomatic notes (<a href="https://www.baynews9.com/fl/tampa/politics/2026/12/09/senate-trump-nuclear-deal-saudi-arabia">Bay News 9 (AP)</a>; <a href="https://thehill.com/homenews/senate/6266139-senate-blocks-saudi-nuclear-deal/">The Hill</a>; <a href="https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia">The Guardian</a>). Why it matters to you: the vote came as Houthi strikes hit Riyadh (below) and as the AP describes a nine-month Iran war with no clear endgame. We read the Hill and Guardian items by headline only.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.baynews9.com/fl/tampa/politics/2026/12/09/senate-trump-nuclear-deal-saudi-arabia">Bay News 9 (AP)</a> &middot; <a href="https://thehill.com/homenews/senate/6266139-senate-blocks-saudi-nuclear-deal/">The Hill (headline)</a> &middot; <a href="https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia">The Guardian (headline)</a></p>
+</article>
+
+<article id="gulf-strikes">
+  <h3>Houthis hit Riyadh’s Kingdom Centre tower, Qatar says Iran struck one of its LNG tankers, and Treasury widens oil sanctions</h3>
+  <div class="meta"><span class="chip">Geopolitics</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 2 newsrooms (CNBC, the BBC by headline), plus Qatar’s and Nakilat’s statements as relayed by CNBC.</p>
+  <p>A Houthi projectile hit the Riyadh tower early Wednesday, injuring 13 and damaging the building; Saudi forces said they intercepted two cruise missiles, and a Houthi drone hit a gas facility at Khamis Mushait, injuring four. Qatar called the strike on its LNG carrier Umm Slal “a grave escalation” and said Iran was responsible, while the ship’s owner, Nakilat, said only that an “unidentified projectile” hit it and no crew were hurt. U.S. forces continue to intercept Iranian drones over the Strait of Hormuz, and Washington imposed fresh sanctions targeting Iran’s oil revenue (<a href="https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html">CNBC</a>; <a href="https://www.bbc.co.uk/news/articles/cr782q4gv2glo">BBC</a>).</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A dispute over attribution: who fired on the Qatari tanker?</p>
+    <p><b>Each source's vantage, interests, access and timing:</b> Qatar’s foreign ministry, the aggrieved party, names Iran and demands that Tehran stop; the Gulf Cooperation Council’s secretary-general separately urged the UN Security Council to act. Nakilat, a commercial operator concerned with insurance and crew safety, reports only an unidentified projectile. Iran’s response was not in the reports we read. The accounts come from CNBC and the BBC within hours of the events.</p>
+    <p><b>What it means for you:</b> Gulf LNG and oil exports are the channel from this war to U.S. energy and household costs. Attribution decides whether the U.S. treats it as a new escalation. We could not confirm who fired.</p>
+  </div>
+  <p>Why it matters to you: it is the energy-price channel from the Iran war, and the same war sits at the center of today’s funding fight.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html">CNBC</a> &middot; <a href="https://www.bbc.co.uk/news/articles/cr782q4gv2glo">BBC (headline)</a></p>
+</article>
+
+<article id="amendment3">
+  <h3>Florida’s property-tax cut is forcing cut lists: Hernando County projects losing nearly 30% of its tax revenue, and Pasco’s own estimate is a $128 million first-year gap</h3>
+  <div class="meta"><span class="chip">Florida &amp; Tampa Bay</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 2 newsrooms (Fox 13, Wesley Chapel Record), plus Pasco County’s budget page and the Florida Policy Institute’s tables.</p>
+  <p>Hernando County commissioners saw a mock budget that included cuts to fire and emergency medical services, closing libraries, selling parks and trimming nearly $4 million from the sheriff; the cuts are theoretical. Commissioner Jeff Holcomb said the county has “seven out of 10 fingers tied behind our back” and blamed “friends in Tallahassee” (<a href="https://www.fox13news.com/news/amendment-3-fallout-hernando-county-projected-lose-30-tax-revenue">Fox 13</a>). Amendment 3 passed with 61.99% of the vote. Pasco’s budget staff projected a $96.1 million general-fund loss in year one, plus $27.1 million for fire and rescue and $4.9 million for roads, about $128 million, rising to $208.6 million in year two on the FY2026 budget; the county has not announced a formal response (<a href="https://wesleychapelrecord.com/articles/amendment-3-passes-threatening-128-million-in-pasco-revenue-mw26db9t">Wesley Chapel Record</a>; <a href="https://www.pascocountyfl.gov/services/office_of_management_and_budget/amendment_3_education.php">Pasco County</a>).</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A dispute over estimates: how big is Pasco’s hole?</p>
+    <p><b>Each source's vantage, interests, access and timing:</b> Pasco’s budget staff used the adopted FY2026 budget; the Florida Policy Institute, a research group that publishes county-by-county tables, estimates Pasco’s funding at risk at about $157.6 million in FY2028 and $275.7 million in FY2029 using 2025 tax rolls (<a href="https://amendment3.floridapolicyinstitute.org/pasco">Florida Policy Institute</a>). Different base years and counting rules explain much of the gap; we could not confirm the institute’s stance on the amendment.</p>
+    <p><b>What it means for you:</b> Treat $128 million as the county’s own first-year floor, not a forecast. Cuts will be decided in budget hearings; you rent, so the tax cut itself will not show up on your bill, but county services and fees draw on the same revenue, in our reading.</p>
+  </div>
+  <p>Why it matters to you: it is the local bar, since you live in New Port Richey in Pasco. Hernando is a neighbor and a preview of the cut lists.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.fox13news.com/news/amendment-3-fallout-hernando-county-projected-lose-30-tax-revenue">Fox 13</a> &middot; <a href="https://wesleychapelrecord.com/articles/amendment-3-passes-threatening-128-million-in-pasco-revenue-mw26db9t">Wesley Chapel Record</a> &middot; <a href="https://www.pascocountyfl.gov/services/office_of_management_and_budget/amendment_3_education.php">Pasco County</a> &middot; <a href="https://amendment3.floridapolicyinstitute.org/pasco">Florida Policy Institute</a></p>
+</article>
+
+<article id="havana">
+  <h3>A House Republican report says the CIA downplayed early medical findings on “Havana syndrome” and pressed researchers; it does not say what caused the illnesses</h3>
+  <div class="meta"><span class="chip">Broader domestic institutions</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 4 newsrooms (CBS News, NPR, the BBC and Axios, the last two by headline).</p>
+  <p>The House Intelligence Committee’s report says CIA and other officials downplayed early findings of brain injury, pushed researchers away from that term, leaned on an NIH study that found no MRI evidence of injury, and that NIH asked University of Pennsylvania researchers to delay publishing imaging results. It does not determine the cause or blame a foreign government (<a href="https://www.cbsnews.com/news/lawmakers-havana-syndrome-medical-report/">CBS News</a>; <a href="https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome">NPR</a>). The BBC’s headline says the CIA also “mocked victims” (<a href="https://www.bbc.co.uk/news/articles/cm2d92n3ny2lo">BBC</a>), and Axios’s headline cites “ray guns, Salem witch trials and a mocking happy hour” (<a href="https://www.axios.com/2026/12/08/havana-syndrome-cia-cover-up-house-gop-report">Axios</a>). It is a Republican-led committee report; we did not find a CIA response in what we read. Why it is here: oversight fight and salacious detail, not a pocketbook item.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.cbsnews.com/news/lawmakers-havana-syndrome-medical-report/">CBS News</a> &middot; <a href="https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome">NPR</a> &middot; <a href="https://www.bbc.co.uk/news/articles/cm2d92n3ny2lo">BBC (headline)</a> &middot; <a href="https://www.axios.com/2026/12/08/havana-syndrome-cia-cover-up-house-gop-report">Axios (headline)</a></p>
+</article>
+
+<article id="nydfs-ai">
+  <h3>New York’s financial regulator asks banks and fintechs how they use AI agents with customers; answers are due Feb. 16</h3>
+  <div class="meta"><span class="chip">AI and financial services</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 2 newsrooms (Banking Dive and the ABA Banking Journal, both by headline or excerpt), plus the regulator’s release.</p>
+  <p>The Department of Financial Services issued a request for information on Dec. 3 on consumer-facing agentic AI: use cases, training data, controls over what agents may do, and cybersecurity. It names risks including unpredictable behavior, weak auditability, prompt injection or model poisoning, privacy exposure and market or liquidity disruption, and says answers will inform future policy and possible supervisory action (<a href="https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20261203">DFS</a>; <a href="https://www.bankingdive.com/news/nydfs-ai-agent-benefits-risk-rfi-information-data/876702/">Banking Dive</a>; <a href="https://bankingjournal.aba.com/2026/12/new-york-seeks-comment-on-financial-services-ai-agents-plans-future-policy/">ABA Banking Journal</a>). Why it is here: little national attention, and it is the first state-regulator ask aimed squarely at AI agents in retail finance, which touches your consulting work. We read the DFS release through a search excerpt; Banking Dive and the ABA were not fetchable, so we could not confirm whether other regulators will follow.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20261203">NY DFS release</a> &middot; <a href="https://www.bankingdive.com/news/nydfs-ai-agent-benefits-risk-rfi-information-data/876702/">Banking Dive (headline)</a> &middot; <a href="https://bankingjournal.aba.com/2026/12/new-york-seeks-comment-on-financial-services-ai-agents-plans-future-policy/">ABA Banking Journal (headline)</a></p>
+</article>
+
+<div class="fb" id="also-tier-fb">
+  <p><b>On the items below the line.</b></p>
+  <p>Which of these should we promote to a lead, and on what development?</p>
+  <label><input type="radio" name="fb-also-tier" value="tiktok-spent"> The TikTok settlement money, if a court filing or Treasury records show the $300 million has actually been spent</label>
+  <label><input type="radio" name="fb-also-tier" value="cftc-appeal"> The CFTC prediction-market rule, if the Tenth Circuit or the Supreme Court acts on a state challenge</label>
+  <label><input type="radio" name="fb-also-tier" value="pasco-cuts"> The Amendment 3 squeeze, if Pasco County commissioners release a list of proposed cuts</label>
+</div>
+
+<footer>
+  <h2 class="section">About this edition</h2>
+  <p><b>Provenance.</b> 125 sources checked, 67 of them in the first sweep before any weighting category was consulted. Four leads and eight items below the line (12 stories). Two leads carry over from earlier editions, each with a stated trigger: the shutdown fight (the House's rival bill, the Senate's first vote, and the memo's published wording) and Nvidia (the unsealed indictment). The Fed and AI-cyber leads are new. Pages that refused our automated fetch: The Hill's Senate funding-bill page, the Guardian's live blog, Banking Dive, the ABA Banking Journal, the FT (paywall) and Haaretz; we used search excerpts or headlines for those, and say so in the items. X was not reachable and was not used.</p>
+  <p><b>Feedback.</b> Open a labelled <code>brief-feedback</code> issue on <a href="https://github.com/historiocity/News-Agent-v2/issues/new?labels=brief-feedback">News-Agent-v2</a>.</p>
+  <p>Published as <code>issues/2026-12-09-v2.html</code>. Audit gate: <code>scripts/audit.py</code>. Daily method: <code>NEWSBOT_2.0.md</code>.</p>
+</footer>
+<details id="also-noted">
+  <summary>Also noted</summary>
+  <h2 class="section">Also noted</h2>
+  <ul class="noted-list">
+    <li>Advocates are pushing to delay the SNAP cost shift as states brace for billions in costs (<a href="https://www.theguardian.com/us-news/2026/dec/09/snap-food-assistance-cuts">Guardian</a>). Missed: it is folded into the shutdown lead’s package, with no separate development.</li>
+    <li>The $1.15 trillion defense bill leaves out the “Department of War” rename and Iran restrictions (<a href="https://breakingdefense.com/2026/12/in-1-1t-defense-policy-bill-no-defense-department-renaming-or-iran-restrictions/">Breaking Defense</a>). Missed: the text is covered inside the shutdown lead, and its fate is unclear.</li>
+    <li>Former House Speaker Paul Ryan joins JPMorgan’s board (<a href="https://www.bankingdive.com/news/former-house-speaker-paul-ryan-joins-jpmorgan-board-risk-committee/876705/">Banking Dive</a>). Missed: a governance appointment; the article was not fetchable and we saw only the headline.</li>
+    <li>A Kenyan court declared a $2.5 billion U.S. health agreement unconstitutional (<a href="https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko">BBC</a>). Missed: foreign ruling; the U.S. channel is real but we saw only the headline.</li>
+    <li>The U.S. government loosened its block on wind-power approvals (<a href="https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/">Ars Technica</a>). Missed: energy-relevant, but we did not read the order and cannot say what it changes for Florida.</li>
+    <li>A report says AI data centers’ chip demand will add about $300 to new-car prices by 2027 (<a href="https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/">Ars Technica</a>). Missed: an analyst forecast with no filing or data release.</li>
+    <li>Iran shut public facilities to save energy and curb a flu outbreak (<a href="https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o">BBC</a>). Missed: foreign disruption with no clear U.S. policy channel yet.</li>
+    <li>Israel’s Knesset votes on an Eisenkot government to replace Netanyahu (<a href="https://www.cnbc.com/2026/12/09/israel-eisenkot-government-policy.html">CNBC</a>). Missed: foreign politics; the U.S. channel is unproven until a policy shift shows.</li>
+    <li>Trump Media’s $2.5 billion bitcoin bet is unraveling as crypto prices fall (<a href="https://www.ft.com/content/16d2bb74-57a5-4391-8149-ed98c8385c58">FT</a>). Missed: paywalled headline only; we could not stand it up elsewhere.</li>
+    <li>Vietnam is fast-tracking a $920 million Trump Tower in Hanoi while U.S. tariff talks continue (<a href="https://www.baynews9.com/fl/tampa/international/2026/12/09/vietnam-trump-tower-us-tariffs">Bay News 9</a>). Missed: a possible conflict-of-interest story, but we saw only the headline and no source that documents the link to the talks.</li>
+    <li>A Guardian report scrutinizes White House aide Natalie Harp’s medical-history claims (<a href="https://www.theguardian.com/us-news/2026/dec/08/trump-assistant-natalie-harp-medical-history-claims">Guardian</a>). Missed: personal detail with no policy consequence; Harp appears in the Fed lead for the email only.</li>
+  </ul>
+</details>
+
+</div>
+</body>
+</html>
