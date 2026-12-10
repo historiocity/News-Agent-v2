@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief — Thursday, 10 December 2026 (News Bot 2.0)</title>
+<style>
+  :root { --bg:#fbfaf8; --fg:#1a1a18; --muted:#6b6a66; --rule:#e0ddd6; --link:#1c4f8a; --chip:#eeeae3; --box:#f4f1ea; --accent:#8a3324; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16161a; --fg:#e8e6e1; --muted:#96948d; --rule:#2e2e34; --link:#8ab4e8; --chip:#25252b; --box:#1e1e24; --accent:#d98b76; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif; }
+  .wrap { max-width:42rem; margin:0 auto; padding:2.25rem 1.25rem 4rem; }
+  header { border-bottom:2px solid var(--fg); padding-bottom:1rem; margin-bottom:1.5rem; }
+  h1 { margin:0; font-size:1.85rem; letter-spacing:-0.02em; line-height:1.15; }
+  .kicker { color:var(--muted); font-size:.9rem; margin-bottom:.35rem; }
+  .sub { color:var(--muted); margin-top:.45rem; font-size:.95rem; }
+  .summary { margin-top:.9rem; font-size:1rem; line-height:1.55; }
+  .prov { margin-top:.8rem; font-size:.84rem; color:var(--muted); line-height:1.55; border-left:2px solid var(--rule); padding-left:.75rem; }
+  nav { margin:0 0 2rem; padding:0 0 1rem; border-bottom:1px solid var(--rule); }
+  nav .nav-heading { margin:0 0 .55rem; font-size:1rem; }
+  nav ol { margin:0; padding-left:1.2rem; }
+  nav li { margin:.25rem 0; }
+  nav .also { margin:.6rem 0 0; padding-top:.5rem; border-top:1px solid var(--rule); font-size:.95rem; }
+  a { color:var(--link); }
+  article { margin:0 0 2.4rem; padding-bottom:1.6rem; border-bottom:1px solid var(--rule); }
+  article h3 { margin:0 0 .35rem; font-size:1.28rem; line-height:1.25; font-weight:bold; }
+  h2.section { margin:2.5rem 0 .5rem; padding-top:1rem; border-top:2px solid var(--fg); font-size:1.1rem; letter-spacing:.06em; text-transform:uppercase; }
+  .secnote { color:var(--muted); font-size:.9rem; margin:0 0 1.2rem; }
+  .meta { color:var(--muted); font-size:.86rem; margin-bottom:.7rem; }
+  .chip { display:inline-block; background:var(--chip); padding:.08rem .4rem; border-radius:3px; font-size:.78rem; margin-right:.25rem; white-space:nowrap; }
+  .chip.new { background:transparent; border:1px solid var(--link); color:var(--link); }
+  .chip.fu { background:transparent; border:1px solid var(--accent); color:var(--accent); }
+  .sources { font-size:.88rem; color:var(--muted); margin-top:.8rem; }
+  .div { background:var(--box); border-left:3px solid var(--rule); padding:.7rem .9rem; margin:1rem 0 0; font-size:.94rem; }
+  .div p { margin:.4rem 0; }
+  .div .t { font-weight:bold; font-size:.82rem; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); }
+  details { margin-top:.8rem; }
+  details summary { cursor:pointer; color:var(--link); }
+  footer { color:var(--muted); font-size:.88rem; }
+  .fb { margin-top:1rem; font-size:.9rem; }
+  .fb p { margin:.6rem 0 .2rem; }
+  .fb label { display:block; margin:.15rem 0; }
+  .src-count { font-size:.86rem; color:var(--muted); margin:.35rem 0 .6rem; }
+  .noted-list { margin:.6rem 0 0; padding-left:1.2rem; }
+  .noted-list li { margin:.45rem 0; font-size:.95rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">The Brief &middot; News Bot 2.0 &middot; Thursday, 10 December 2026 &middot; morning edition</div>
+  <h1>Fed hikes to 4%–4.25% as inflation data lands; Senate funding package fails with a Saturday lapse looming; Nvidia confirms federal probes before Huang’s House hearing; suspected AI attacks hit 17 states’ unemployment systems; Hawley files a data-center moratorium</h1>
+  <p class="summary">Five leads, eight below the line. The Fed raised rates a quarter point and signals more as inflation data lands this morning; Congress faces a Saturday funding lapse after the Senate’s bigger package failed; Nvidia’s late filing confirms federal investigations the day Huang testifies to House Intelligence; suspected AI attacks hit at least 17 states’ unemployment systems; and Sen. Hawley filed a one-year data-center moratorium. Below the line: a House stock-trading bill, the hemp-THC ban starting Friday, a Pinellas transit cut, an FBI trip to Moscow, Israel’s government vote, third-country deportations, the Principal outage and permitting-law tweaks.</p>
+  <p class="sub">Thursday morning edition, under the binding Daily method in <code>NEWSBOT_2.0.md</code>: wide net first, categories used only for weighting. 13 stories cleared the bar. Filename: <code>2026-12-10-v2.html</code>. The November inflation report was not out when this was written.</p>
+  <p class="prov"><b>54 sources checked, 53 of them in the first sweep before any weighting category was consulted.</b> First sweep: RSS and front feeds from ABC, ABC Australia, the BBC (front, U.S., world, business), Al Jazeera, CNBC (top, finance, tech), Axios, Politico, The Hill, Semafor, CBS, NBC, PBS NewsHour, NPR, Fox News (front and politics), the Daily Wire, Breitbart, the New York Post, Reason, the Washington Examiner, CBC; NYT, FT and MarketWatch headlines; ProPublica; the Tampa Bay Times, Fox&nbsp;13, WFLA, WUSF, Bay News&nbsp;9 and the Florida Phoenix; DW, France&nbsp;24, Le Monde, El Pa&iacute;s, NHK, Nikkei Asia, the Japan Times, SCMP, Haaretz, the Times of Israel, the Kyiv Independent; trade and specialist outlets (Ars Technica, TechCrunch, The Verge, The Register, Banking Dive, Utility Dive, Breaking Defense, Defense One, SpaceNews, STAT, SCOTUSblog, OilPrice). The 54th source is the Federal Reserve&rsquo;s own statement and projection table, read after the first sweep. Feeds that returned nothing: American Banker, Florida Politics (403), the Guardian (403), Lawfare (403), Suncoast News, Yahoo Finance (404); the NPR text page (403). Pages that refused our automated fetch: SEC EDGAR, the Bureau of Labor Statistics schedule, congress.gov, and the full text of Axios, The Hill and WFLA articles.</p>
+</header>
+
+<nav aria-label="In this issue">
+  <h2 class="nav-heading">In this issue</h2>
+  <ol>
+    <li><a href="#fed-hike">The Fed raised rates a quarter point to 4%–4.25% and projects more hikes; inflation data is due this morning</a></li>
+    <li><a href="#shutdown">Funding lapses at 12:01 a.m. Saturday: the House passed a stopgap, the Senate’s bigger package failed 45–50</a></li>
+    <li><a href="#nvidia">Nvidia’s 10-Q confirms SEC, Justice and Commerce probes; Huang testifies to House Intelligence today</a></li>
+    <li><a href="#state-ui-cyber">Suspected AI attacks hit at least 17 states’ unemployment systems</a></li>
+    <li><a href="#hawley-dc">Hawley files a one-year nationwide AI data-center moratorium</a></li>
+  </ol>
+  <div class="also">Below the line:
+  <ol>
+    <li><a href="#stock-ban">House passes a stock-trading bill 296–126</a></li>
+    <li><a href="#hemp-ban">Federal hemp-THC ban starts Friday; Florida has 5,700 hemp businesses</a></li>
+    <li><a href="#psta-trolley">Pinellas transit reroutes the beach trolley and weighs cutting 25 of 40 routes</a></li>
+    <li><a href="#patel-moscow">FBI Director Patel flew to Moscow</a></li>
+    <li><a href="#eisenkot">Knesset votes on Eisenkot’s government today</a></li>
+    <li><a href="#third-country">Supreme Court hears third-country deportations; Cubans stranded in Africa</a></li>
+    <li><a href="#principal-outage">Principal Financial’s outage since Dec. 2</a></li>
+    <li><a href="#permitting-tweaks">House passes tweaks to the new permitting law</a></li>
+  </ol>
+  <p><a href="#also-noted">Also noted: 11 near-misses</a></p>
+  </div>
+</nav>
+
+<h2 class="section" id="leads">Leads</h2>
+
+<article id="fed-hike">
+  <h3>The Fed raised rates a quarter point to 4%–4.25% on a 12–0 vote, projects at least two more hikes in 2027, and Warsh said Trump’s pressure “doesn’t upset me”; the inflation report is due this morning</h3>
+  <div class="meta"><span class="chip">Macro &amp; markets</span> <span class="chip new">New</span> <span class="chip">Primary source</span></div>
+  <p class="src-count">Independent accounts compared: 5 newsrooms (CBS News, CNBC, PBS NewsHour, MarketWatch by headline, Axios by excerpt), plus the Federal Reserve’s own statement and projections.</p>
+  <p>The Federal Open Market Committee voted 12–0 to raise the target range for the federal funds rate by a quarter point to 4% to 4.25% (<a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">Fed statement</a>). The statement says activity is expanding at a strong pace and that “inflation remains elevated.” It is the second hike this year; the first came in September (<a href="https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/">CBS News</a>). The Fed’s <a href="https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm">projection table</a> was published with it. CNBC reads the signal as hawkish: a nod to two more hikes in 2027 and possibly a third, which it calls a mild surprise given weaker hiring (<a href="https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html">CNBC</a>).</p>
+  <p>The politics are the second half of the story. Trump had written to Fed officials asking for cuts, and after the vote he posted that the Fed is “doing everything possible to kill” the economy and should instead lower rates and use the savings to pay down debt (CBS News). Chair Kevin Warsh said he did not receive the email from Trump aide Natalie Harp, which went to the other governors, and that outside views on policy do not bother him: “It doesn’t upset me, trouble me” (CNBC). He framed inflation as “among the most regressive and unfair burdens” on Americans (<a href="https://www.pbs.org/newshour/show/why-the-fed-raised-interest-rates-despite-white-house-pressure">PBS NewsHour</a>). CBS attributes the high inflation to Iran-war energy prices, tariffs and strong growth.</p>
+  <p>Today is the test of whether the Fed read the data right. The Bureau of Labor Statistics is due to publish November consumer prices this morning; the Dow Jones consensus CNBC cites is a 0.1% monthly fall in the headline index, a 0.3% rise in core, and annual rates of 3.7% headline and 2.9% core (<a href="https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html">CNBC</a>). We could not load BLS’s release schedule, so the release time rests on CNBC; the agency’s page is at <a href="https://www.bls.gov/cpi/">bls.gov/cpi</a>. We did not see the CPI print itself when this edition was written.</p>
+  <p>Why it matters to you. A funds rate above 4% with more hikes signaled raises borrowing costs for the financial-services clients behind much of Accenture’s work, and for Florida housing: PBS says November home sales were the lowest in 16 years, and a Florida Phoenix headline blames high interest for a historic November slide in home sales. Warsh also said the Fed is “alert” to AI-linked attacks on the financial system (<a href="https://thehill.com/policy/technology/6270233-warsh-alerts-financial-system-risks/">The Hill</a>, headline and lede only), which connects to the cyberattack lead below.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> Whether the Fed overshot is disputed, and the disagreement is about the inflation outlook, not the vote itself.</p>
+    <p><b>Each source's vantage, interests, access and timing:</b> Warsh and the Fed leadership have the data and the vote; he says inflation is elevated but “not deteriorating,” and he is openly critical of the Fed’s traditional communication, so what he chooses not to say is part of the signal. Trump wants lower rates to cut Treasury interest costs, a clear financial interest in the outcome. Wall Street economists are split on whether two or three more hikes are coming (MarketWatch, headline only); Jeffrey Gundlach of DoubleLine warned of “classic signs of credit deterioration” (CNBC, headline and summary only), and some investors draw parallels with 2018, which an analyst quoted by CNBC answers by noting that inflation is far above target now. Every account was written within a day of the meeting, before today’s inflation data.</p>
+    <p><b>What it means for you:</b> Treat the 2027 path as conditional on data like this morning’s CPI, not as a promise. The thing to watch beyond the numbers is whether Trump moves against any governor, and what Warsh says about communications “early next year.”</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the Fed fight?</b></p>
+    <label><input type="radio" name="fb-fed-hike" value="trump-move"> If Trump moves to fire or replace a Fed governor, or names a nominee, after today’s hike</label>
+    <label><input type="radio" name="fb-fed-hike" value="warsh-comms"> If Warsh announces in early 2027 whether he will hold regular press conferences and how the Fed will signal its path</label>
+    <label><input type="radio" name="fb-fed-hike" value="fl-housing"> If the next Florida home-sales report or Tampa Bay lenders show the November slide in sales deepening</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">Federal Reserve statement</a> &middot; <a href="https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm">Federal Reserve projections</a> &middot; <a href="https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/">CBS News</a> &middot; <a href="https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html">CNBC (takeaways)</a> &middot; <a href="https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html">CNBC (CPI preview)</a> &middot; <a href="https://www.pbs.org/newshour/show/why-the-fed-raised-interest-rates-despite-white-house-pressure">PBS NewsHour</a> &middot; <a href="https://www.axios.com/2026/12/09/fed-rates-warsh-trump">Axios (excerpt)</a> &middot; <a href="https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6">MarketWatch (headline)</a> &middot; <a href="https://thehill.com/policy/technology/6270233-warsh-alerts-financial-system-risks/">The Hill (lede)</a></p>
+</article>
+
+<article id="shutdown">
+  <h3>Funding lapses at 12:01 a.m. Saturday unless the Senate acts: the House passed a stopgap 344–74, the Senate’s bigger package failed 45–50, and Thune has now teed up the House bill</h3>
+  <div class="meta"><span class="chip">US politics &amp; policy</span> <span class="chip fu">Continuing lead</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 5 newsrooms (CBS News, Breaking Defense, El País, Axios by excerpt, Fox News by headline).</p>
+  <p class="meta">Why it is back: continuing from the Dec. 6 to 9 editions on a new verifiable fact. The House passed its stopgap on Wednesday and the Senate’s procedural vote on its broad package failed the same evening, which changes which bill is now the live one. The threshold is dated: funding expires at 12:01 a.m. Saturday, Dec. 12.</p>
+  <p>The House voted 344–74 for a bill that funds the government through March 19 and attaches full-year bills for the legislative branch and for military construction and Veterans Affairs (<a href="https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/">CBS News</a>). The Senate wanted something far bigger, pairing funding with the farm bill, health provisions and the defense authorization bill, which carries an extension of a warrantless surveillance program. Senate Democrats blocked it on Wednesday evening, 45 to 50, saying they had not seen the full text (CBS News). Majority Leader John Thune then teed up the House bill, a step that could let the Senate vote on it; he called it “certainly the easier path” (CBS News).</p>
+  <p>The Iran war is the main snag. Democrats want language barring Pentagon money for offensive operations; Secretary of State Marco Rubio said the White House would not support restrictions on offensive action (<a href="https://www.axios.com/2026/12/10/thune-senate-government-shutdown-farm-bill-ndaa">Axios</a>). Republicans also want Pentagon money: El País reports the White House is seeking a $350 billion increase that would bring defense funding to $1.5 trillion (<a href="https://english.elpais.com/usa/2026-12-10/time-is-running-out-to-avoid-a-partial-us-government-shutdown-what-happens-next-in-congress.html">El País</a>). Inside the Senate GOP, Ron Johnson told Axios “the Senate is a joke,” Whip John Barrasso doubted ethanol (E15) language in the farm bill, and Republicans fear the defense authorization bill could miss its first year since the Kennedy administration. House Appropriations Chair Tom Cole’s answer to the Senate plan was “Good luck” (CBS News).</p>
+  <p>Hegseth’s Ukraine memo is still part of the fight. Illinois Gov. JB Pritzker renewed his call for Defense Secretary Pete Hegseth to resign over a plan to halt Ukraine aid during a shutdown (<a href="https://www.foxnews.com/politics/pritzker-renews-call-pete-hegseth-resign-amid-plan-cut-ukraine-aid-shutdown-negligence">Fox News</a>, headline only). We did not re-verify the memo’s wording today.</p>
+  <p>Why it matters to you. A lapse starting Saturday would mostly show up on Monday, Dec. 14 in furloughs and contractor stop-work orders, which can reach consulting firms with federal practices (our reading, not a sourced forecast). The hemp-THC ban that starts Friday rides on this fight as well; see the item below the line.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A dispute over which bill should move and who bears the blame for a lapse.</p>
+    <p><b>Each source's vantage, interests, access and timing:</b> House Speaker Mike Johnson and Cole hold a bill that has already passed and want the Senate to take it, so a lapse would be the Senate’s doing; Thune wants a bundle that carries the farm bill, defense authorization and Pentagon money and has Republicans in his own conference grumbling. Schumer says Thune forced a vote on a sprawling package without a bipartisan agreement on scope. Democrats’ leverage is the Iran-war limit; the White House’s is the memo and the shutdown threat. The accounts are from Wednesday night and Thursday morning and each speaks from its own bargaining position.</p>
+    <p><b>What it means for you:</b> The date to watch is Friday night. If the Senate takes the House bill, a lapse is avoided but the bigger items (farm bill, surveillance extension, defense authorization) slide to later; if it does not, the Iran language and Pentagon money become the price of ending a lapse.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the shutdown fight?</b></p>
+    <label><input type="radio" name="fb-shutdown-dec10" value="iran-trade"> If the Senate drops its Iran-strike limit in exchange for votes, and we can see who traded it away</label>
+    <label><input type="radio" name="fb-shutdown-dec10" value="memo-signed"> If Hegseth signs the Ukraine memo or the Pentagon issues redeployment orders tied to a lapse</label>
+    <label><input type="radio" name="fb-shutdown-dec10" value="contractors"> If a lapse begins and stop-work orders reach federal contractors, including consulting firms like Accenture</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/">CBS News</a> &middot; <a href="https://breakingdefense.com/2026/12/house-passes-funding-stopgap-while-senate-defers-vote-on-its-cr-version/">Breaking Defense</a> &middot; <a href="https://english.elpais.com/usa/2026-12-10/time-is-running-out-to-avoid-a-partial-us-government-shutdown-what-happens-next-in-congress.html">El País</a> &middot; <a href="https://www.axios.com/2026/12/10/thune-senate-government-shutdown-farm-bill-ndaa">Axios (excerpt)</a> &middot; <a href="https://www.foxnews.com/politics/pritzker-renews-call-pete-hegseth-resign-amid-plan-cut-ukraine-aid-shutdown-negligence">Fox News (headline)</a></p>
+</article>
+
+<article id="nvidia">
+  <h3>Nvidia’s late 10-Q says the SEC, the Justice Department and Commerce are investigating, warns of “material” export fines, and cuts Huang’s pay to $1, hours before his classified House Intelligence hearing</h3>
+  <div class="meta"><span class="chip">AI &amp; tech industry</span> <span class="chip fu">Continuing lead</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 5 newsrooms (CNBC, Semafor, the BBC, CBS News, Ars Technica by headline). We did not read the 10-Q itself.</p>
+  <p class="meta">Why it is back: continuing from the Dec. 7 to 9 editions on a new verifiable fact. Nvidia filed its delayed quarterly report on Wednesday, and it is the first company filing to acknowledge a subpoena. A dated threshold follows today: Huang testifies to the House Intelligence Committee in a classified session.</p>
+  <p>Per CNBC’s reading of the filing, the SEC and several state authorities are investigating Nvidia, and the Justice Department and Commerce Department are looking into “matters related to Megaspeed,” the board’s decisions and Huang’s relationships (<a href="https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html">CNBC</a>). Semafor adds that Nvidia acknowledged for the first time a December 2025 subpoena from federal prosecutors about Megaspeed, and that it expects “material” fines for possible export-control violations, though it restated no past financial results (<a href="https://www.semafor.com/article/12/09/2026/nvidia-warns-of-material-fines-issues-top-brass-15-million-apiece">Semafor</a>). The filing also warns that AI customers’ access to financing “may persist or intensify” as an investor concern (CNBC). The filings are on <a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=1045810&amp;type=10-Q">EDGAR</a>; the page refused our automated fetch, so every statement about the filing here comes from the newsrooms.</p>
+  <p>The pay and retention details are salacious by corporate standards. Huang’s base salary drops from $1.5 million to $1, with no bonuses or new equity awards through 2028; he forfeited $189 million of share awards when he resigned (<a href="https://www.bbc.co.uk/news/articles/cw62pd2vdv0go">BBC</a>), a figure Semafor puts at about $180 million. Four senior executives, including CFO Colette Kress and general counsel Tim Teter, get $15 million equity awards each, and Kress was also given $250,000 in cash and $20 million in restricted stock for her 11 days as interim CEO (Semafor). Nvidia’s shares are down about 44% from the October record (CNBC).</p>
+  <p>Today’s hearing is Huang’s third appearance before lawmakers in ten days. He told the House China and Foreign Affairs panels “I don’t know” or “I do not recall” hundreds of times, according to CBS, and Rep. Jim Himes says there is “a lot” of intelligence follow-up, including whether the government ran a “first-rate counterintelligence investigation” (<a href="https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-classified-hearing/">CBS News</a>). The Hill’s headline says Secretary of State Rubio distanced himself from Commerce Secretary Howard Lutnick on Megaspeed; we could not read the article.</p>
+  <p>Why it matters to you. Nvidia’s demand is the basis of the AI infrastructure spending that much of consulting’s growth in AI depends on; the filing’s own language about customers’ financing is the closest thing to a company-side warning.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A factual dispute over whether Megaspeed diverted Nvidia chips to China and who knew.</p>
+    <p><b>Each source's vantage, interests, access and timing:</b> Federal prosecutors charged Shuwei “Sam” Shao with diverting chips on Megaspeed’s behalf and describe Megaspeed as facilitating diversion; Megaspeed’s CEO says Shao was “never authorised” and that the company is running its own internal investigation, which gives it an interest in distancing itself. Huang has said “we know our customers, and we don’t sell to customers who divert.” Nvidia’s own filing now says customers may be diverting chips and that reports of diversion have hurt its business, which sits closer to the prosecutors’ account than to Huang’s earlier testimony. All accounts are days old and the indictment allegations are untested in court.</p>
+    <p><b>What it means for you:</b> Treat the diversion as alleged until a court rules; the new fact is that the company’s own filing no longer says it is unaffected. Today’s classified hearing will produce little public detail, so the next checkable items are filings and charges.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the Nvidia scandal?</b></p>
+    <label><input type="radio" name="fb-nvidia-dec10" value="hearing-readout"> If a House Intelligence member says publicly what Huang was asked about Alice Huang and Megaspeed after today’s hearing</label>
+    <label><input type="radio" name="fb-nvidia-dec10" value="lutnick"> If Commerce Secretary Lutnick is subpoenaed or a Senate committee sets a date for him to testify</label>
+    <label><input type="radio" name="fb-nvidia-dec10" value="charges"> If the SEC or the Justice Department files charges or a settlement over Nvidia’s export-control compliance</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html">CNBC</a> &middot; <a href="https://www.semafor.com/article/12/09/2026/nvidia-warns-of-material-fines-issues-top-brass-15-million-apiece">Semafor</a> &middot; <a href="https://www.bbc.co.uk/news/articles/cw62pd2vdv0go">BBC (pay and filing)</a> &middot; <a href="https://www.bbc.co.uk/news/articles/c6jd7pvllve8o">BBC (Megaspeed denial)</a> &middot; <a href="https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-classified-hearing/">CBS News</a> &middot; <a href="https://thehill.com/homenews/administration/6269867-rubio-distances-himself-from-lutnick-on-megaspeed-nvidia-chips/">The Hill (headline)</a> &middot; <a href="https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/">Ars Technica (headline)</a> &middot; <a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=1045810&amp;type=10-Q">SEC EDGAR (index, not loaded)</a></p>
+</article>
+
+<article id="state-ui-cyber">
+  <h3>Suspected AI-driven attacks hit at least 17 states’ unemployment systems over six days, and at least seven took portals offline; a Labor Department criminal investigation is under way</h3>
+  <div class="meta"><span class="chip">AI &amp; tech industry</span> <span class="chip fu">Continuing lead</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 3 newsrooms (CBS News, CNBC, Axios by excerpt), plus the AP and Washington Post accounts as relayed by CBS and CNBC.</p>
+  <p class="meta">Why it is back: continuing from Wednesday’s AI-cyber lead (the White House roundtable) on a new verifiable fact and a material connection: Wednesday’s outages in named states are concrete incidents of the kind of attack that roundtable was about, and they hit a system that pays households.</p>
+  <p>As of Wednesday evening, unemployment sites in Maryland, Texas, New Jersey, Kansas, Pennsylvania, South Dakota, South Carolina and Wisconsin were down or posting offline notices (<a href="https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/">CBS News</a>). An unnamed official in an affected state told the AP that AI attacks had hit at least 17 states’ systems over six days starting Dec. 4, that at least seven took portals offline, and that there were spikes in claims from deceased people and unusual changes to claimants’ email and bank details (CBS News). Maryland’s system, BEACON, is offline “in response to a cybersecurity incident” (<a href="https://www.cnbc.com/2026/12/10/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack.html">CNBC</a>). The Labor Department says a criminal investigation is under way (CBS News).</p>
+  <p>The wider picture is that this is part of a rising wave. Axios reports, from sources, that AI-assisted attacks number in the thousands and far exceed public disclosures, with CrowdStrike saying such intrusions are up almost 100-fold since July and the FBI issuing its second warning about autonomous hacking tools on Saturday (<a href="https://www.axios.com/2026/12/10/ai-hacking-wave-thousands-cyberattacks">Axios</a>, excerpt only). CISA warned on Nov. 30 about “agentic offensive frameworks” (CNBC). The financial side is already affected: Principal Financial, a major 401(k) provider, has had systems offline since Dec. 2 after “suspicious activity” (see below the line).</p>
+  <p>We could not confirm whether Florida’s system was targeted: none of the accounts we read named Florida among the eight states, and the full list of 17 was not published. We also could not confirm who is behind the attacks or whether they are coordinated; CBS says that is unclear.</p>
+  <p>Why it matters to you. AI-driven attack risk on benefit and financial systems is a live demand driver for security and risk work in consulting, and it is a direct exposure for any client that pays people through state-run portals.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A dispute over cause: whether “AI attacks” is established or an official’s early description.</p>
+    <p><b>Each source's vantage, interests, access and timing:</b> The unnamed official who spoke to the AP is in an affected state and has first-hand access to the Labor Department call, but is anonymous and speaks early. Wisconsin’s Department of Workforce Development first posted “maintenance,” and its governor’s office later said the portal was taken offline to protect claimants’ data; Maryland’s Gov. Wes Moore said outages were happening across “multiple states.” CBS and CNBC both use “suspected” for the AI link, and the Labor Department has not publicly attributed the activity. Cybersecurity vendors quoted by Axios have a commercial interest in describing the threat as large.</p>
+    <p><b>What it means for you:</b> Treat the AI link and the 17-state count as reported, not established. For benefit recipients, the practical question is how long portals stay offline and whether payments are delayed; Wisconsin says claims are still being processed.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the state-systems attacks?</b></p>
+    <label><input type="radio" name="fb-state-ui-cyber" value="attribution"> If the Labor Department, FBI or CISA names who is behind the attacks or says they were coordinated</label>
+    <label><input type="radio" name="fb-state-ui-cyber" value="florida-hit"> If Florida’s unemployment portal, or a Tampa Bay employer’s payroll or benefits system, is hit</label>
+    <label><input type="radio" name="fb-state-ui-cyber" value="hearing"> If Congress or the Fed schedules a hearing on AI-driven attacks against banks and benefit providers</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/">CBS News</a> &middot; <a href="https://www.cnbc.com/2026/12/10/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack.html">CNBC</a> &middot; <a href="https://www.axios.com/2026/12/10/ai-hacking-wave-thousands-cyberattacks">Axios (excerpt)</a></p>
+</article>
+
+<article id="hawley-dc">
+  <h3>Sen. Hawley files a one-year nationwide moratorium on AI data centers unless developers cover all utility costs and disclose incentives; he is the first Republican senator to back a freeze</h3>
+  <div class="meta"><span class="chip">Data centers / power</span> <span class="chip new">New</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 3 newsrooms (TechCrunch, Semafor, Breitbart), plus The Hill’s summary. We did not read the bill text.</p>
+  <p>Sen. Josh Hawley, R-Mo., introduced the Moratorium on AI Data Centers Act on Wednesday. It would block data-center construction, including upgrades to existing sites, for a year unless a project meets five requirements: it covers all of its utility costs, discloses its financial incentives, allows community input, does not seek non-disclosure agreements, and pays 150% of market value if land is taken by eminent domain (<a href="https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/">TechCrunch</a>). Hawley says families “bear the burden of high utility bills” and wants a taxpayer “bill of rights” guaranteeing no rate increases first (TechCrunch). His office calls him the first Republican senator to back a moratorium; Sen. Bernie Sanders and Rep. Frank Pallone, the incoming House Energy and Commerce chair, have called for one too (<a href="https://www.semafor.com/article/12/09/2026/democrat-criticizes-data-center-moratoriums-as-lazy">Semafor</a>).</p>
+  <p>The public-opinion numbers are the driver. TechCrunch cites a UMass Amherst poll that only 1 in 9 Americans support local data-center construction and says only one of 47 November ballot initiatives came out favorably for the buildout. Breitbart, writing for a conservative audience, frames the bill as a reversal from House Speaker Mike Johnson’s claim three months ago that opposition was a “Chinese psyop” (<a href="https://www.breitbart.com/politics/2026/12/09/josh-hawley-calls-nationwide-1-year-moratorium-data-centers/">Breitbart</a>). Rep. Scott Peters, D-Calif., called moratoriums “lazy,” a talking point that “looks good” (Semafor).</p>
+  <p>It is a filing, not a law. We could not find cosponsors or a House companion, and we could not read the bill text (congress.gov refuses our fetch), so the five requirements come from TechCrunch’s summary. Financing is also wobbling: the FT and MarketWatch headlines report Nscale, an Nvidia-backed builder, paused construction on a roughly $45 billion data center for Anthropic as it races to secure financing; we saw only the headlines. Locally, Bay News 9’s headline says Lakeland commissioners rejected hiring a consultant to draft data-center rules.</p>
+  <p>Why it matters to you. For Floridians, the power-bill argument is the live one: Hawley’s bill would put the cost-allocation question into law, and Florida utilities set those rules through the state Public Service Commission. For AI consulting, a federal freeze would hit the buildout work that clients plan around.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A dispute over the right policy tool: a national freeze or a federal standards bill.</p>
+    <p><b>Each source's vantage, interests, access and timing:</b> Hawley, a Republican, is answering voters angry about power bills and has tied the freeze to a guarantee of no rate increases; Sanders and Pallone want a freeze for environmental and consumer reasons. Peters, a Democrat who wants a federal AI oversight framework, argues a freeze avoids the harder safety work, and Breitbart’s framing serves a right-leaning audience that dislikes seeing the House Speaker contradicted. Industry is not quoted in any account we read. All were published within a day of the filing.</p>
+    <p><b>What it means for you:</b> A freeze is a long shot in this Congress, but the cost-allocation and disclosure terms may show up in other bills. For your power bill, watch state commissions and county boards first.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the data-center moratorium?</b></p>
+    <label><input type="radio" name="fb-hawley-dc" value="fl-psc"> If Duke Energy, Tampa Electric or Florida’s Public Service Commission takes up a data-center rate or cost-allocation filing</label>
+    <label><input type="radio" name="fb-hawley-dc" value="gop-cosponsors"> If other Republican senators cosponsor Hawley’s bill or Senate leaders schedule it for a committee hearing</label>
+    <label><input type="radio" name="fb-hawley-dc" value="county-vote"> If Pasco, Hillsborough or Polk county commissioners vote on a data-center moratorium or zoning rule</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/">TechCrunch</a> &middot; <a href="https://www.semafor.com/article/12/09/2026/democrat-criticizes-data-center-moratoriums-as-lazy">Semafor</a> &middot; <a href="https://www.breitbart.com/politics/2026/12/09/josh-hawley-calls-nationwide-1-year-moratorium-data-centers/">Breitbart</a> &middot; <a href="https://thehill.com/homenews/senate/6269815-hawley-proposes-ai-data-center-moratorium/">The Hill (lede)</a> &middot; <a href="https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3">FT (headline)</a> &middot; <a href="https://baynews9.com/fl/tampa/news/2026/12/08/lakeland-rejects-hiring-third-party-consultant-to-draft-data-center-regulations">Bay News 9 (headline)</a></p>
+</article>
+
+<h2 class="section" id="also-today">Also today</h2>
+<p class="secnote">Shorter items that cleared the bar. No per-item questions; one question for the whole tier follows.</p>
+
+<article id="stock-ban">
+  <h3>The House passed a stock-trading bill 296–126 that bars buying individual stocks and requires notice before selling; it does not force anyone to sell, and the Senate has few days left</h3>
+  <div class="meta"><span class="chip">US politics &amp; policy</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 3 newsrooms (CNBC, Fox 13, The Hill by headline).</p>
+  <p>Rep. Bryan Steil’s bill passed under a fast-track “suspension” process that needs two-thirds, and it would stop covered officials from buying individual stocks while in office without requiring them to sell what they own, a sticking point for Democrats (<a href="https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html">CNBC</a>). Fox 13, citing the AP, says it would also require seven days’ notice before a sale, and that Democratic Speaker-elect Hakeem Jeffries has pledged a comprehensive ban when the new Congress starts (<a href="https://www.fox13news.com/news/bill-limiting-stock-trading-president-congress-supreme-court-passes-house">Fox 13</a>). A broader bill by Rep. Anna Paulina Luna of Florida, covering spouses and dependents, fell short (CNBC).</p>
+  <p>Why it is here: the House acted, as expected, but the real decision is whether the Senate takes it up before the Republican majority ends; CNBC says it likely will not become law this year.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A difference in how the accounts describe the bill’s reach.</p>
+    <p><b>Each source's vantage, interests, access and timing:</b> CNBC’s opening describes coverage of Congress, the president and vice president; Fox 13’s headline and The Hill’s headline (“all three branches”) say it includes Supreme Court justices. We could not read the bill text. Fox 13’s account is a short AP-sourced piece and CNBC’s is a Capitol Hill reporter’s, written the day of the vote.</p>
+    <p><b>What it means for you:</b> Whether justices are covered matters less for you than whether the Senate acts before January; Democrats say they will write a stricter bill then.</p>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html">CNBC</a> &middot; <a href="https://www.fox13news.com/news/bill-limiting-stock-trading-president-congress-supreme-court-passes-house">Fox 13</a> &middot; <a href="https://thehill.com/homenews/house/6270365-steil-bill-bans-branch-trading/">The Hill (headline)</a></p>
+</article>
+
+<article id="hemp-ban">
+  <h3>The federal ban on most hemp-derived THC products starts Friday and the funding bills do not stop it; Florida has more than 5,700 hemp businesses</h3>
+  <div class="meta"><span class="chip">Florida / Tampa Bay</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 3 newsrooms (Florida Phoenix, Fox 13, ABC News by headline).</p>
+  <p>Congress rewrote the legal definition of hemp in November 2025 and delayed it, most recently to Dec. 11 by a September stopgap. The Florida Phoenix says the appropriations bills lawmakers must pass before Friday’s deadline do not address it, and that the new “total THC” standard of 0.4 milligrams per container would eliminate 95% of existing products, per the U.S. Hemp Roundtable (<a href="https://floridaphoenix.com/2026/12/09/its-last-call-for-most-hemp-thc-products-as-federal-ban-approaches-on-friday/">Florida Phoenix</a>). Whitney Economics counts more than 5,700 hemp businesses in Florida with retail sales over $4 billion; a Tampa shop owner told the Phoenix he has already laid off staff. Fox 13 says gummies, drinks and other products will have to come off shelves (<a href="https://www.fox13news.com/news/federal-hemp-thc-product-ban-begins-friday-here-products-being-banned">Fox 13</a>).</p>
+  <p>Why it is here: a dated federal change with a direct Florida effect, which a last-minute funding-bill rider could still alter.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://floridaphoenix.com/2026/12/09/its-last-call-for-most-hemp-thc-products-as-federal-ban-approaches-on-friday/">Florida Phoenix</a> &middot; <a href="https://www.fox13news.com/news/federal-hemp-thc-product-ban-begins-friday-here-products-being-banned">Fox 13</a> &middot; <a href="https://abcnews.com/video/138761514/">ABC News (headline)</a></p>
+</article>
+
+<article id="psta-trolley">
+  <h3>Pinellas’s transit agency voted to reroute its beach trolley around St. Pete Beach and is weighing cuts to 25 of 40 routes as Amendment 3 cuts its tax revenue</h3>
+  <div class="meta"><span class="chip">Florida / Tampa Bay</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts compared: 1 newsroom read in full (Fox 13); Bay News 9 and WFLA headlines point the same way.</p>
+  <p>The Pinellas Suncoast Transit Authority board voted unanimously on Wednesday to reroute the trolley instead of ending it, a change that starts Feb. 7, according to Fox 13. About $88 million of the agency’s funding comes from property taxes, and it expects to lose $17 million to $30 million once fare losses are included; St. Pete Beach said it could not keep paying $240,000 a year. The agency is considering cutting 25 of its 40 routes, 12 of them core (<a href="https://www.fox13news.com/news/st-pete-beach-trolley-cuts-psta-board-votes-unanimously-reroute-service-amid-amendment-3-impacts">Fox 13</a>).</p>
+  <p>Why it is here: it is a first concrete service cut from Florida’s property-tax change, in the reader’s region. Bay News 9’s headline says PSTA “eliminates” the beach trolley service in St. Pete Beach and WFLA’s says it will “eliminate” it; those describe the same vote as ending service in that city, while Fox 13 says service continues elsewhere. We could not see the full route-cut list; it has not been published in the accounts we read.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.fox13news.com/news/st-pete-beach-trolley-cuts-psta-board-votes-unanimously-reroute-service-amid-amendment-3-impacts">Fox 13</a> &middot; <a href="https://baynews9.com/fl/tampa/news/2026/12/09/psta-to-vote-on-eliminating-beach-trolley-service-in-st-pete-beach">Bay News 9 (headline)</a> &middot; <a href="https://www.wfla.com/news/pinellas-county/psta-votes-to-eliminate-suncoast-trolley-in-st-pete-beach/">WFLA (headline)</a></p>
+</article>
+
+<article id="patel-moscow">
+  <h3>FBI Director Kash Patel flew to Moscow over the weekend, the first FBI chief to do so since 2013; the Justice Department confirmed it only after flight trackers spotted the plane</h3>
+  <div class="meta"><span class="chip">Geopolitics</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 3 newsrooms (Axios, the BBC, the Kyiv Independent by headline).</p>
+  <p>Axios, citing four sources, reports Patel arrived Sunday on a U.S. government plane, met Federal Security Service director Alexander Bortnikov, and left Tuesday; one source said the U.S. asked Ukraine not to strike Moscow during the visit (<a href="https://www.axios.com/2026/12/09/fbi-director-patel-visits-moscow">Axios</a>). The BBC says Attorney General Todd Blanche confirmed the trip Wednesday, saying it concerned cybersecurity, counterterrorism and other issues where sometimes “we’re even at odds”; Secretary of State Marco Rubio declined to answer when asked (<a href="https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo">BBC</a>). The Kyiv Independent’s headline carries the request to Ukraine (<a href="https://kyivindependent.com/us-asked-ukraine-not-to-strike-moscow-during-fbi-director-kash-patels-unannounced-visit-to-moscow/">Kyiv Independent</a>).</p>
+  <p>Why it is here: it is a first-of-its-kind contact during a war and a cyberattack wave. We could not confirm what was discussed; the FBI has declined further comment.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A dispute over the purpose of the trip.</p>
+    <p><b>Each source's vantage, interests, access and timing:</b> Blanche, who has an interest in presenting it as routine law-enforcement contact, cites cyber and counterterrorism; Rep. Jim Himes and Rep. Jamie Raskin, Democrats who asked Patel to cancel an earlier planned visit, raised intelligence concerns (Axios). Axios’s four sources are anonymous and are describing a trip viewed inside the administration as “highly sensitive.” The sources are days old.</p>
+    <p><b>What it means for you:</b> No agenda has been published, so the practical item is whether Congress gets a briefing.</p>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.axios.com/2026/12/09/fbi-director-patel-visits-moscow">Axios</a> &middot; <a href="https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo">BBC</a> &middot; <a href="https://kyivindependent.com/us-asked-ukraine-not-to-strike-moscow-during-fbi-director-kash-patels-unannounced-visit-to-moscow/">Kyiv Independent (headline)</a></p>
+</article>
+
+<article id="eisenkot">
+  <h3>Israel’s Knesset votes today on Gadi Eisenkot’s minority government to replace Netanyahu; with some members still undecided</h3>
+  <div class="meta"><span class="chip">International with US channel</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 3 newsrooms (Al Jazeera, the BBC, the Times of Israel by headline).</p>
+  <p>The BBC says the Israeli parliament is expected to approve a new government with Eisenkot replacing Netanyahu (<a href="https://www.bbc.co.uk/news/articles/ck868dxzxpgyo">BBC</a>); the Times of Israel says some members remain undecided and Naftali Bennett will vote against (<a href="https://www.timesofisrael.com/knesset-to-vote-on-eisenkots-coalition-today-paving-way-for-new-era-of-israeli-politics/">Times of Israel</a>, headline only). Al Jazeera’s analysis of how Tehran sees it is that Eisenkot, a former military chief, signals continuity on Iran’s nuclear program and missiles, with the open question being how Israel uses force and how closely it coordinates with Washington (<a href="https://www.aljazeera.com/news/2026/12/10/netanyahu-out-eisenkot-in-what-changes-for-iran">Al Jazeera</a>).</p>
+  <p>Why it is here: the U.S. channel is the Iran war that is also splitting the Senate funding bill. As of this edition the vote had not happened; we did not see a result.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.aljazeera.com/news/2026/12/10/netanyahu-out-eisenkot-in-what-changes-for-iran">Al Jazeera</a> &middot; <a href="https://www.bbc.co.uk/news/articles/ck868dxzxpgyo">BBC (headline)</a> &middot; <a href="https://www.timesofisrael.com/knesset-to-vote-on-eisenkots-coalition-today-paving-way-for-new-era-of-israeli-politics/">Times of Israel (headline)</a></p>
+</article>
+
+<article id="third-country">
+  <h3>The Supreme Court seemed unlikely to stop third-country deportations; the BBC found Cubans sent to the Central African Republic without papers, and WFLA reports a Tampa-area Cuban man was sent to Africa</h3>
+  <div class="meta"><span class="chip">US politics &amp; policy</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 4 newsrooms (the BBC, SCOTUSblog, Bay News 9 and WFLA by headline).</p>
+  <p>Accounts of Wednesday’s argument differ: SCOTUSblog’s headline says the Court appears split (<a href="https://www.scotusblog.com/2026/12/supreme-court-appears-split-over-trump-administrations-policy-for-deportation-of-immigrants-to-t/">SCOTUSblog</a>, headline only), while Bay News 9’s says it “seems unlikely” to stop the deportations (<a href="https://baynews9.com/fl/tampa/politics/2026/12/09/supreme-court-trump-deportations-to-third-countries">Bay News 9</a>). The BBC spoke to nine Cubans deported to the Central African Republic; eight said they were given no visas or documents setting out their legal status, and they are held in guesthouses in Bangui (<a href="https://www.bbc.co.uk/news/articles/c6gm3pwewng9o">BBC</a>). WFLA’s headline says a Cuban man who lived in Tampa was recently deported to Africa, which immigration authorities attribute to a prior final removal order (<a href="https://www.wfla.com/news/hillsborough-county/cuban-man-living-in-tampa-deported-to-africa/">WFLA</a>, headline and summary only).</p>
+  <p>Why it is here: a ruling for the administration would widen a program already reaching Tampa Bay residents. We could not read the Court’s transcript or the Tampa case details.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A difference in how two outlets read the oral argument.</p>
+    <p><b>Each source's vantage, interests, access and timing:</b> SCOTUSblog, a specialist court site, says the justices appear split; Bay News 9, relaying a wire account, says the Court seems unlikely to stop the program. Both wrote within a day and we read only the headlines, so we cannot say which characterization the transcript supports. The BBC’s reporting is separate: nine people it interviewed, who have an interest in describing their situation as dire and whose accounts it could not check against the CAR government.</p>
+    <p><b>What it means for you:</b> A ruling is not expected today; until then the practical fact is that removals to third countries still go on under the existing program.</p>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://baynews9.com/fl/tampa/politics/2026/12/09/supreme-court-trump-deportations-to-third-countries">Bay News 9</a> &middot; <a href="https://www.bbc.co.uk/news/articles/c6gm3pwewng9o">BBC</a> &middot; <a href="https://www.wfla.com/news/hillsborough-county/cuban-man-living-in-tampa-deported-to-africa/">WFLA (headline)</a></p>
+</article>
+
+<article id="principal-outage">
+  <h3>Principal Financial, one of the largest 401(k) providers, has had systems offline since Dec. 2 after “suspicious activity”; some customers cannot reach their funds</h3>
+  <div class="meta"><span class="chip">AI and financial services</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts compared: 1 newsroom (CNBC).</p>
+  <p>Principal serves 83 million customers and took systems offline on Dec. 2 after identifying “suspicious activity.” Downdetector reports peaked at about 120 around 10 a.m. Wednesday, and the company says it “will not sacrifice security for speed” in bringing systems back (<a href="https://www.cnbc.com/2026/12/09/principal-outage-account-access.html">CNBC</a>). CNBC lists a JPMorgan online-banking disruption in November and an Alabama retirement-system portal outage as other recent cases.</p>
+  <p>Why it is here: it is a financial-services outage that fits the cyber pattern in the lead. We could not confirm the cause; the company has not said it was an attack.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.cnbc.com/2026/12/09/principal-outage-account-access.html">CNBC</a></p>
+</article>
+
+<article id="permitting-tweaks">
+  <h3>The House passed tweaks to the new permitting law to address tribal concerns, sending them to Trump; the law he signed last week speeds environmental reviews for energy and data centers</h3>
+  <div class="meta"><span class="chip">Energy &amp; grid</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 3 newsrooms (CNBC, The Hill by lede, the Florida Phoenix by headline).</p>
+  <p>The Bipartisan American Affordability and Jobs Act, known as BAAJA, is the biggest rewrite of federal permitting in decades; Trump signed it on Thursday, Dec. 3. It shortens environmental review, limits revocation of issued permits and narrows the window to sue (<a href="https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html">CNBC</a>). The Sierra Club calls it “deeply flawed,” and tribal groups say it weakens their role. On Wednesday the House passed tweaks to address tribal concerns by voice vote and sent them to Trump (<a href="https://thehill.com/policy/energy-environment/6269638-baaja-permitting-reform-tribes-data-centers/">The Hill</a>, lede only).</p>
+  <p>Why it is here: the law makes it faster to build power lines and plants that data centers need, which is the supply side of the power-bill debate in the lead above. We did not read the law’s text.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html">CNBC</a> &middot; <a href="https://thehill.com/policy/energy-environment/6269638-baaja-permitting-reform-tribes-data-centers/">The Hill (lede)</a> &middot; <a href="https://floridaphoenix.com/2026/12/03/repub/trump-signs-measure-to-speed-federal-environmental-reviews/">Florida Phoenix (headline)</a></p>
+</article>
+
+<div class="fb" id="also-tier-fb">
+  <p><b>On the items below the line.</b></p>
+  <p>Which of these should we promote to a lead, and on what development?</p>
+  <label><input type="radio" name="fb-also-tier-dec10" value="patel"> Patel’s Moscow trip, if the Justice Department or FBI says what was discussed or Congress demands a briefing</label>
+  <label><input type="radio" name="fb-also-tier-dec10" value="hemp"> The hemp THC ban, if Congress delays it before Friday midnight or Florida officials respond with state rules</label>
+  <label><input type="radio" name="fb-also-tier-dec10" value="psta"> The PSTA transit cuts, if the agency publishes its list of the 25 routes it may cut</label>
+</div>
+
+<footer>
+  <h2 class="section">About this edition</h2>
+  <p><b>Provenance.</b> 54 sources checked, 53 of them in the first sweep before any weighting category was consulted. Five leads and eight items below the line (13 stories). Three leads carry over from earlier editions, each with a stated trigger: the funding fight (the House bill passed and the Senate’s package failed), Nvidia (its 10-Q and Thursday’s hearing) and the AI-cyber thread (the state unemployment attacks). The Fed and data-center leads are new. Claims we could not confirm are said so in the text: the CPI print, the contents of the Nvidia filing, the full list of 17 states, Florida’s exposure, the Patel trip’s agenda, the bill text for Hawley’s moratorium, and the Israeli vote result.</p>
+  <p><b>Feedback.</b> Open a labelled <code>brief-feedback</code> issue on <a href="https://github.com/historiocity/News-Agent-v2/issues/new?labels=brief-feedback">News-Agent-v2</a>.</p>
+  <p>Published as <code>issues/2026-12-10-v2.html</code>. Audit gate: <code>scripts/audit.py</code>. Daily method: <code>NEWSBOT_2.0.md</code>.</p>
+</footer>
+<details id="also-noted">
+  <summary>Also noted</summary>
+  <h2 class="section">Also noted</h2>
+  <ul class="noted-list">
+    <li>Rep. Alexandria Ocasio-Cortez announced a Senate run as Sen. Chuck Schumer retires (<a href="https://www.politico.com/news/2026/12/08/aoc-2028-senate-new-york-01197823">Politico</a>). Missed: campaign tactics and horse-race coverage, which the config’s anti-topics list.</li>
+    <li>Broadcom beat earnings with AI chip sales up 245% (<a href="https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html">CNBC</a>). Missed: a market-moving earnings print, but we saw only the headline, and the AI-capex signal is already in the Nvidia lead.</li>
+    <li>Gold is heading for its worst year since 2013 (<a href="https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html">CNBC</a>). Missed: a price move for its own sake with no policy channel we could name.</li>
+    <li>Tampa Electric will stop burning coal and remove its Apollo Beach smokestack (<a href="https://www.tampabay.com/news/environment/2026/12/07/teco-tampa-electric-bill-coal-price-transition-big-bend/">Tampa Bay Times</a>). Missed: directly relevant to local power bills, but it is paywalled beyond the headline and dated Dec. 7.</li>
+    <li>JPMorgan denied a social-media rumor of a hack (<a href="https://www.semafor.com/article/12/09/2026/jpmorgan-hack-rumor-shows-investor-distress-at-cyber-risk">Semafor</a>). Missed: a denied rumor with no evidence of an incident.</li>
+    <li>Houthis struck a landmark tower in central Riyadh (<a href="https://www.pbs.org/newshour/show/houthi-strikeshouthis-strike-central-riyadh-with-direct-hit-on-saudi-landmark">PBS NewsHour</a>). Missed: already covered Dec. 9 below the line, with no new U.S. channel.</li>
+    <li>The Trump administration stripped the American Bar Association of its ability to accredit law schools (<a href="https://www.nytimes.com/2026/12/09/us/american-bar-association-accreditation.html">New York Times</a>). Missed: paywalled headline only, and we could not stand it up elsewhere.</li>
+    <li>The Bank of Japan is set to raise its policy rate to 1.5% (<a href="https://asia.nikkei.com/economy/bank-of-japan/boj-to-raise-policy-rate-to-1.5-poised-to-continue-hikes-in-2027">Nikkei Asia</a>). Missed: headline only; the U.S. link is the yen, which Japan Times says fell to its weakest since July after the Fed.</li>
+    <li>Binance is rushing to plug IT gaps after a reported $6 billion hack (<a href="https://www.semafor.com/article/12/09/2026/binance-rushes-to-plug-it-gaps-following-6-billion-hack">Semafor</a>). Missed: a foreign exchange with no clear U.S. policy channel; headline only.</li>
+    <li>New Port Richey chose the Main Street Reserve proposal to redevelop the old Main and Bank Street block (<a href="https://baynews9.com/fl/tampa/news/2026/12/07/city-of-new-port-richey-chooses-main-street-reserve-proposal-for-redevelopment-of-old-main-and-bank-street-building">Bay News 9</a>). Missed: a local development decision from Dec. 7 with no next dated step; we saw only the headline.</li>
+    <li>Lakeland commissioners rejected hiring a consultant to draft data-center rules (<a href="https://baynews9.com/fl/tampa/news/2026/12/08/lakeland-rejects-hiring-third-party-consultant-to-draft-data-center-regulations">Bay News 9</a>). Missed: a small local vote, mentioned in the data-center lead by headline only.</li>
+  </ul>
+</details>
+
+</div>
+</body>
+</html>
