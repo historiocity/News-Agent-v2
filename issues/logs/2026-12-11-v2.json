@@ -1,0 +1,600 @@
+{
+ "date": "2026-12-11",
+ "edition": "morning",
+ "filename": "issues/2026-12-11-v2.html",
+ "generated_at_et": "2026-12-11 07:22-08:15 ET",
+ "outside_watchlist_first": true,
+ "outside_watchlist_first_note": "Watchlist is empty by design. NEWSBOT_2.0.md, config.md and audit.py were read first for rules only. The first sweep (front pages for eight outlets and RSS feeds for the rest, taking the feed list from the prior v2 log as a source list only) was fetched and read before any weighting category or yesterday's issue was consulted for story choice. Yesterday's issue was opened afterwards only for layout.",
+ "independence_note": "No comparison edition (Claude, the original News Bot, or any parallel folder) was opened. The original News-Agent repo was not read or written; radio format came from NEWSBOT_2.0.md and the Dec 10 v2 issue.",
+ "broad_sweeps": [
+  "abc feed (https://abcnews.go.com/abcnews/topstories) -> HTTP 200, 25 items",
+  "abcau feed (https://www.abc.net.au/news/feed/51120/rss.xml) -> HTTP 200, 25 items",
+  "aljaz feed (https://www.aljazeera.com/xml/rss/all.xml) -> HTTP 200, 25 items",
+  "americanbanker feed (https://www.americanbanker.com/feed) -> HTTP 200, 0 items",
+  "arstech feed (https://feeds.arstechnica.com/arstechnica/index) -> HTTP 200, 20 items",
+  "axios feed (https://api.axios.com/feed/) -> HTTP 200, 100 items",
+  "bankingdive feed (https://www.bankingdive.com/feeds/news/) -> HTTP 200, 10 items",
+  "baynews9 feed (https://baynews9.com/services/contentfeed.fl%7Ctampa%7Cnews.landing.rss) -> HTTP 200, 100 items",
+  "bbc feed (https://feeds.bbci.co.uk/news/rss.xml) -> HTTP 200, 35 items",
+  "bbcbiz feed (https://feeds.bbci.co.uk/news/business/rss.xml) -> HTTP 200, 51 items",
+  "bbcus feed (https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml) -> HTTP 200, 25 items",
+  "bbcworld feed (https://feeds.bbci.co.uk/news/world/rss.xml) -> HTTP 200, 24 items",
+  "breakingdefense feed (https://breakingdefense.com/feed/) -> HTTP 200, 15 items",
+  "breitbart feed (https://feeds.feedburner.com/breitbart) -> HTTP 200, 50 items",
+  "cbc feed (https://www.cbc.ca/webfeed/rss/rss-topstories) -> HTTP 200, 20 items",
+  "cbs feed (https://www.cbsnews.com/latest/rss/main) -> HTTP 200, 30 items",
+  "cnbc feed (https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114) -> HTTP 200, 30 items",
+  "cnbcfin feed (https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664) -> HTTP 200, 30 items",
+  "cnbctech feed (https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910) -> HTTP 200, 30 items",
+  "dailywire feed (https://www.dailywire.com/feeds/rss.xml) -> HTTP 200, 50 items",
+  "defenseone feed (https://www.defenseone.com/rss/all/) -> HTTP 200, 23 items",
+  "dw feed (https://rss.dw.com/rdf/rss-en-all) -> HTTP 200, 145 items",
+  "elpais feed (https://feeds.elpais.com/mrss-s/pages/ep/site/english.elpais.com/portada) -> HTTP 200, 57 items",
+  "examiner feed (https://www.washingtonexaminer.com/feed/) -> HTTP 200, 10 items",
+  "floridaphoenix feed (https://floridaphoenix.com/feed/) -> HTTP 200, 100 items",
+  "flpol feed (https://floridapolitics.com/feed/) -> HTTP 200, 10 items",
+  "fox feed (https://moxie.foxnews.com/google-publisher/latest.xml) -> HTTP 200, 25 items",
+  "fox13 feed (https://www.fox13news.com/rss/category/news) -> HTTP 200, 25 items",
+  "foxpol feed (https://moxie.foxnews.com/google-publisher/politics.xml) -> HTTP 200, 25 items",
+  "france24 feed (https://www.france24.com/en/rss) -> HTTP 200, 24 items",
+  "ft feed (https://www.ft.com/rss/home) -> HTTP 200, 13 items",
+  "guardianbiz feed (https://www.theguardian.com/us/business/rss) -> HTTP 403, 0 items",
+  "guardianus feed (https://www.theguardian.com/us-news/rss) -> HTTP 403, 0 items",
+  "haaretz feed (https://www.haaretz.com/srv/haaretz-latest-headlines) -> HTTP 200, 100 items",
+  "hill feed (https://thehill.com/feed/) -> HTTP 200, 100 items",
+  "japantimes feed (https://www.japantimes.co.jp/feed/) -> HTTP 200, 30 items",
+  "kyiv feed (https://kyivindependent.com/news-archive/rss/) -> HTTP 200, 15 items",
+  "lawfare feed (https://www.lawfaremedia.org/feeds/all) -> HTTP 403, 0 items",
+  "lemonde feed (https://www.lemonde.fr/en/rss/une.xml) -> HTTP 200, 14 items",
+  "marketwatch feed (https://feeds.content.dowjones.io/public/rss/mw_topstories) -> HTTP 200, 10 items",
+  "nbc feed (https://feeds.nbcnews.com/nbcnews/public/news) -> HTTP 200, 25 items",
+  "nhk feed (https://www3.nhk.or.jp/rj/podcast/rss/english.xml) -> HTTP 200, 1 items",
+  "nikkei feed (https://asia.nikkei.com/rss/feed/nar) -> HTTP 200, 50 items",
+  "npr feed (https://feeds.npr.org/1001/rss.xml) -> HTTP 200, 10 items",
+  "nypost feed (https://nypost.com/feed/) -> HTTP 200, 20 items",
+  "nyt feed (https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml) -> HTTP 200, 23 items",
+  "oilprice feed (https://oilprice.com/rss/main) -> HTTP 200, 15 items",
+  "pbs feed (https://www.pbs.org/newshour/feeds/rss/headlines) -> HTTP 200, 20 items",
+  "politico feed (https://rss.politico.com/politics-news.xml) -> HTTP 200, 30 items",
+  "propublica feed (https://www.propublica.org/feeds/propublica/main) -> HTTP 200, 20 items",
+  "reason feed (https://reason.com/feed/) -> HTTP 200, 48 items",
+  "scmp feed (https://www.scmp.com/rss/91/feed) -> HTTP 200, 50 items",
+  "scotusblog feed (https://www.scotusblog.com/feed/) -> HTTP 200, 25 items",
+  "semafor feed (https://www.semafor.com/rss.xml) -> HTTP 200, 288 items",
+  "spacenews feed (https://spacenews.com/feed/) -> HTTP 200, 13 items",
+  "statnews feed (https://www.statnews.com/feed/) -> HTTP 200, 20 items",
+  "suncoast feed (https://www.suncoastnews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc) -> HTTP 200, 0 items",
+  "tbt feed (https://www.tampabay.com/arc/outboundfeeds/rss/?outputType=xml) -> HTTP 200, 51 items",
+  "techcrunch feed (https://techcrunch.com/feed/) -> HTTP 403, 0 items",
+  "thehill feed (https://thehill.com/news/feed/) -> HTTP 200, 15 items",
+  "theregister feed (https://www.theregister.com/headlines.atom) -> HTTP 200, 50 items",
+  "timesofisrael feed (https://www.timesofisrael.com/feed/) -> HTTP 200, 15 items",
+  "utilitydive feed (https://www.utilitydive.com/feeds/news/) -> HTTP 200, 10 items",
+  "verge feed (https://www.theverge.com/rss/index.xml) -> HTTP 200, 10 items",
+  "wfla feed (https://www.wfla.com/feed/) -> HTTP 200, 50 items",
+  "wusf feed (https://www.wusf.org/news.rss) -> HTTP 200, 10 items",
+  "yahoofin feed (https://finance.yahoo.com/news/rssindex) -> HTTP 404, 0 items",
+  "tbt2 feed (https://www.tampabay.com/arc/outboundfeeds/rss/category/news/?outputType=xml) -> HTTP 200, 100 items",
+  "nprtext (https://text.npr.org/) -> HTTP 403, 0 items",
+  "npr_text (https://text.npr.org/) -> HTTP 403, 0 items",
+  "handelsblatt front (https://www.handelsblatt.com) -> HTTP 200, headlines read",
+  "front page aljazeera front /news -> 200",
+  "front page bbc front /news -> 200",
+  "front page foxnews front -> 200",
+  "front page cnbc front -> 200",
+  "front page tampabay front -> 200",
+  "front page wusf front -> 200",
+  "front page scmp front -> 200",
+  "failed/refused: text.npr.org -> 403",
+  "failed/refused: thehill.com front -> 403",
+  "failed/refused: politico.com front -> 403",
+  "failed/refused: axios.com front -> 403",
+  "failed/refused: wfla.com front -> 403",
+  "failed/refused: apnews.com front -> 403",
+  "failed/refused: reuters.com front -> 401",
+  "failed/refused: theguardian.com/us-news -> 403",
+  "failed/refused: bls.gov CPI release -> 403",
+  "failed/refused: guardian/lawfare/techcrunch feeds -> 403",
+  "failed/refused: americanbanker, suncoast feeds -> 0 items",
+  "failed/refused: yahoo finance feed -> 404"
+ ],
+ "sources_swept_before_categories": [
+  "abc",
+  "abcaustralia",
+  "aljazeera",
+  "arstechnica",
+  "axios",
+  "bankingdive",
+  "baynews9",
+  "bbc",
+  "breakingdefense",
+  "breitbart",
+  "cbc",
+  "cbs",
+  "cnbc",
+  "dailywire",
+  "defenseone",
+  "dw",
+  "elpais",
+  "examiner",
+  "floridaphoenix",
+  "floridapolitics",
+  "fox13",
+  "foxnews",
+  "france24",
+  "ft",
+  "haaretz",
+  "handelsblatt",
+  "japantimes",
+  "kyiv",
+  "lemonde",
+  "marketwatch",
+  "nbc",
+  "nhk",
+  "nikkei",
+  "npr",
+  "nypost",
+  "nyt",
+  "oilprice",
+  "pbs",
+  "politico",
+  "propublica",
+  "reason",
+  "scmp",
+  "scotusblog",
+  "semafor",
+  "spacenews",
+  "statnews",
+  "tampabaytimes",
+  "thehill",
+  "theregister",
+  "timesofisrael",
+  "utilitydive",
+  "verge",
+  "wfla",
+  "wusf"
+ ],
+ "candidate_list": [
+  {
+   "item": "Fed, OCC and FDIC finalize Basel capital and G-SIB surcharge rules over three Democratic dissents",
+   "decision": "KEEP lead (new; Core US financials; changes what banks and Accenture FS clients can do; dissent and Cook link)"
+  },
+  {
+   "item": "Dow -3.1% on AI-financing fears; Nscale pauses Anthropic campus; hot CPI after Fed hike",
+   "decision": "KEEP lead (new; Core AI and macro; moving, with sources disagreeing on cause)"
+  },
+  {
+   "item": "Private credit: $107B middle-market maturities in 2027 (KBRA)",
+   "decision": "KEEP folded into AI-financing lead (momentum; underplayed relative to consequence)"
+  },
+  {
+   "item": "Nvidia: Huang third hearing, ownership/inspection framework, bipartisan criticism",
+   "decision": "KEEP continuing lead (new verifiable fact: Thursday hearing and framework; salacious detail: Alice Huang)"
+  },
+  {
+   "item": "Government funding lapse at midnight; Senate vote on House stopgap",
+   "decision": "KEEP continuing lead (threshold event today)"
+  },
+  {
+   "item": "House passes Iran war-powers resolution 213-208",
+   "decision": "KEEP folded into shutdown lead (causal link to failed package)"
+  },
+  {
+   "item": "Principal Financial cyberattack: 401(k) blackouts at Amex, McCormick, Casey's",
+   "decision": "KEEP continuing lead (material new facts: SEC blackout filings; changed data statement)"
+  },
+  {
+   "item": "Cook committee hearing Monday at White House",
+   "decision": "KEEP Also today (dated event; Fed independence)"
+  },
+  {
+   "item": "Eisenkot ousts Netanyahu 58-50; Trump invites him; oil -4%",
+   "decision": "KEEP Also today (US channel: Iran war, oil)"
+  },
+  {
+   "item": "IEA cuts 2027 oil-supply outlook; IRGC says tankers hit mines in Hormuz",
+   "decision": "KEEP Also today (energy and pump prices; disagrees with price move)"
+  },
+  {
+   "item": "Federal hemp-THC ban takes effect; Florida stop-sale and fines",
+   "decision": "KEEP Also today (takes effect today; Florida; legal grey area)"
+  },
+  {
+   "item": "G20 at Doral Dec 14-15; Saudi crown prince skips; US-China truce extension",
+   "decision": "KEEP Also today (Florida event; trade)"
+  },
+  {
+   "item": "NextEra-Dominion $66.8B merger settlement with South Carolina parties",
+   "decision": "KEEP Also today (power bills precedent; NextEra owns FPL)"
+  },
+  {
+   "item": "Tampa CRA delays Rays stadium actions to Jan 14; $20M payment Jan 1",
+   "decision": "KEEP Also today (Tampa Bay public money and politics; dated)"
+  },
+  {
+   "item": "Passport and visa data of Altman, Gates and others exposed in six countries' immigration systems",
+   "decision": "KEEP Also today (cyber; AI executives; Zveare at Black Hat Europe)"
+  },
+  {
+   "item": "Texas data centers mostly lack customers (FT)",
+   "decision": "CUT to Also noted (paywalled headline; signal already in AI-financing lead)"
+  },
+  {
+   "item": "Sumter County developer drops data center after packed hearing (WUSF)",
+   "decision": "CUT to Also noted (withdrawn; no next step; local reaction example)"
+  },
+  {
+   "item": "Waters elected House Financial Services chair",
+   "decision": "CUT to Also noted (headline only; matters in January)"
+  },
+  {
+   "item": "Waters urges AI priority; NYDFS seeks AI info (Banking Dive)",
+   "decision": "CUT to Also noted (requests for information, no dated decision)"
+  },
+  {
+   "item": "Nasdaq, Cboe tokenized securities",
+   "decision": "CUT to Also noted (no filing or deadline named)"
+  },
+  {
+   "item": "US ends TPS for Lebanon",
+   "decision": "CUT to Also noted (headline only)"
+  },
+  {
+   "item": "UN secretary-general race split",
+   "decision": "CUT to Also noted (no US decision soon)"
+  },
+  {
+   "item": "Mangione double-jeopardy motion denied",
+   "decision": "CUT to Also noted (crime/court case; anti-topic)"
+  },
+  {
+   "item": "Kirsten Davies cyber director nominee statement",
+   "decision": "CUT to Also noted (hearing statement; no vote date)"
+  },
+  {
+   "item": "South Korea impeaches Chief Justice",
+   "decision": "CUT to Also noted (no US channel)"
+  },
+  {
+   "item": "Nissan $1.4B US plants",
+   "decision": "CUT to Also noted (minor corporate investment)"
+  },
+  {
+   "item": "Citizens policyholders must buy flood insurance (WUSF Spanish)",
+   "decision": "CUT to Also noted (Dec 1 Spanish headline only)"
+  },
+  {
+   "item": "Hawley data-center moratorium bill",
+   "decision": "CUT (already a Dec 10 lead; no new development found today)"
+  },
+  {
+   "item": "Fed Dec 9 hike to 4-4.25% and projections",
+   "decision": "CUT as a story (covered Dec 10; folded into AI-financing and bank-capital leads as context)"
+  },
+  {
+   "item": "November CPI 3.7% y/y",
+   "decision": "CUT as a story (BLS release page 403; used only as context via CNBC)"
+  },
+  {
+   "item": "Trump becomes FBI Special Agent (BBC)",
+   "decision": "CUT (headline only, no consequence found; personnel/ceremony)"
+  },
+  {
+   "item": "Car bomb in Kyiv kills four",
+   "decision": "CUT (anti-topic: individual act of violence, no US policy channel found today)"
+  },
+  {
+   "item": "Putin year-end press conference",
+   "decision": "CUT (no US-channel development beyond rhetoric)"
+  },
+  {
+   "item": "Canada to launch foreign spy service (Carney)",
+   "decision": "CUT (foreign institutional move, no US channel)"
+  },
+  {
+   "item": "US and South Korea resume nuclear submarine and fuel talks",
+   "decision": "CUT (foreign alliance item; headline only; possible future candidate)"
+  },
+  {
+   "item": "Costco CEO: outage-fueled panic buying",
+   "decision": "CUT (company anecdote)"
+  },
+  {
+   "item": "Nvidia has lost nearly $1T since Huang's return (MarketWatch)",
+   "decision": "CUT as separate story; mentioned inside Nvidia lead by headline"
+  },
+  {
+   "item": "Fauci document dump; Boebert investigation ended; Rick Scott 2028 talk",
+   "decision": "CUT (personnel/campaign/political theater; anti-topics)"
+  },
+  {
+   "item": "Trump new crime orders after killing of Chinese chef in New York",
+   "decision": "CUT (crime-driven political reaction; no policy text read)"
+  },
+  {
+   "item": "Don McLean dies; Punch the monkey; GTA 6 awards; sports (Lightning-Bruins, Bucs)",
+   "decision": "CUT (entertainment and sports results; anti-topics)"
+  },
+  {
+   "item": "Florida executes Willie Crain",
+   "decision": "CUT (crime blotter / capital case without policy consequence today)"
+  },
+  {
+   "item": "Tampa dengue cases declining",
+   "decision": "CUT (config 'watch' item; no new health emergency)"
+  },
+  {
+   "item": "Hunger strikes at immigration detention centers; AI used to screen civil rights complaints (WUSF)",
+   "decision": "CUT (no dated development; headline only)"
+  },
+  {
+   "item": "Rick Scott: AI scams cost seniors $7B",
+   "decision": "CUT to Also noted pool but dropped for space (claim unsourced; headline only)"
+  },
+  {
+   "item": "New Florida voter citizenship rules start Jan 1",
+   "decision": "CUT (effective Jan 1; no new development today; possible later candidate)"
+  },
+  {
+   "item": "Haaretz/Times of Israel Lebanon and Hezbollah opinion pieces",
+   "decision": "CUT (opinion only)"
+  }
+ ],
+ "candidate_count": 46,
+ "selected": {
+  "leads": [
+   "bank-capital",
+   "ai-financing",
+   "nvidia",
+   "shutdown",
+   "principal"
+  ],
+  "also_today": [
+   "cook",
+   "eisenkot",
+   "iea-oil",
+   "hemp-ban",
+   "g20",
+   "nextera",
+   "rays",
+   "passport-leak"
+  ]
+ },
+ "story_floor_note": "13 stories (5 leads + 8 Also today); the 10-story floor is met. Audit does not enforce the candidate list or floor yet (NEWSBOT_2.0.md audit note); both are logged by hand.",
+ "continuing_leads": [
+  {
+   "id": "nvidia",
+   "trigger": "new verifiable fact: Huang gave House Intelligence a closed-door briefing Dec 10 and published a prepared statement with a new ownership/inspection sales model, an apology, and on-record bipartisan reaction"
+  },
+  {
+   "id": "shutdown",
+   "trigger": "threshold event: funding expires 12 a.m. Dec 12 and the Senate votes Dec 11 on the House stopgap; new fact: House passed Iran war-powers resolution 213-208"
+  },
+  {
+   "id": "principal",
+   "trigger": "material new fact: employers (American Express, McCormick, Casey's, First Community Bankshares) filed blackout notices; McCormick 8-K on sec.gov; Principal's customer-data wording changed since Dec 6"
+  }
+ ],
+ "per_article_sources": {
+  "bank-capital": {
+   "independent": 2,
+   "list": [
+    "CNBC",
+    "Banking Dive (headline)"
+   ],
+   "primary": [
+    "federalreserve.gov release"
+   ]
+  },
+  "ai-financing": {
+   "independent": 5,
+   "list": [
+    "CNBC",
+    "Mint (excerpt)",
+    "CBS News (headline)",
+    "Financial Times (headline)",
+    "MarketWatch (headline)"
+   ],
+   "primary": [
+    "federalreserve.gov FOMC statement"
+   ]
+  },
+  "nvidia": {
+   "independent": 5,
+   "list": [
+    "BBC",
+    "NBC News",
+    "Al Jazeera",
+    "AP (excerpt)",
+    "The Hill (headline)"
+   ],
+   "extra": [
+    "Axios (headline)",
+    "MarketWatch (headline)"
+   ]
+  },
+  "shutdown": {
+   "independent": 5,
+   "list": [
+    "NPR",
+    "CBS News",
+    "CNBC",
+    "The Hill (headline)",
+    "Al Jazeera (headline)"
+   ],
+   "extra": [
+    "Reuters via Investing.com (excerpt)",
+    "AP live (excerpt)"
+   ]
+  },
+  "principal": {
+   "independent": 3,
+   "list": [
+    "InvestmentNews",
+    "BleepingComputer",
+    "Fox News"
+   ],
+   "primary": [
+    "McCormick 8-K on sec.gov (search excerpt; EDGAR 403)",
+    "Principal notice"
+   ],
+   "extra": [
+    "MarketWatch (headline)"
+   ]
+  },
+  "cook": {
+   "independent": 2,
+   "list": [
+    "CNBC",
+    "Bloomberg Law (headline)"
+   ]
+  },
+  "eisenkot": {
+   "independent": 5,
+   "list": [
+    "BBC",
+    "Axios",
+    "Al Jazeera",
+    "Iran International",
+    "CNBC (headline)"
+   ],
+   "extra": [
+    "AP live (excerpt)"
+   ]
+  },
+  "iea-oil": {
+   "independent": 2,
+   "list": [
+    "CNBC",
+    "The National"
+   ],
+   "extra": [
+    "FT (headline)",
+    "IEA page not read"
+   ]
+  },
+  "hemp-ban": {
+   "independent": 4,
+   "list": [
+    "Herald-Tribune",
+    "Miami Herald",
+    "Florida Phoenix (excerpt)",
+    "BBC (headline)"
+   ],
+   "extra": [
+    "CBS12 (excerpt)"
+   ]
+  },
+  "g20": {
+   "independent": 4,
+   "list": [
+    "Fox News",
+    "Washington Post (headline)",
+    "Hindustan Times",
+    "South China Morning Post"
+   ],
+   "extra": [
+    "AP (excerpt)"
+   ]
+  },
+  "nextera": {
+   "independent": 2,
+   "list": [
+    "Utility Dive (headline)",
+    "South Carolina Public Radio (headline)"
+   ],
+   "extra": [
+    "Dominion release (excerpt)"
+   ]
+  },
+  "rays": {
+   "independent": 3,
+   "list": [
+    "WUSF",
+    "Tampa Bay Times (headline)",
+    "Florida Politics (headline)"
+   ]
+  },
+  "passport-leak": {
+   "independent": 3,
+   "list": [
+    "WIRED",
+    "CNN (headline)",
+    "Euronews (headline)"
+   ],
+   "extra": [
+    "Eaton Works write-up (first party)"
+   ]
+  }
+ },
+ "negative_check": {
+  "method": "After drafting, re-read the sweep headlines (front pages and feeds) against the selections and grepped them for Pasco, New Port Richey, Accenture, Lightning, Duke Energy, TECO, Tampa Electric, UAP/UFO, JPMorgan.",
+  "result": "No Accenture or UAP item. Lightning appeared only as a game result (anti-topic). JPMorgan appeared only inside the bank-capital rules (JPMorgan and Bank of America objected to the funding-measure change). No Pasco or New Port Richey item beyond Florida-wide stories. Underreported: the Principal lockout and the private-credit refinancing wall are underreported relative to consequence and were given lead space; underreported local items (Sumter data center withdrawal, Citizens flood-insurance rule) went to Also noted because they lacked a next step or readable text."
+ },
+ "beat_coverage": {
+  "Core - AI & tech industry": "Strongest: Nvidia hearing framework and the Nscale financing pause (leads). Cleared on new fact and market consequence.",
+  "Core - Macro & markets": "Strongest: AI-financing sell-off with hot CPI after the Fed hike (lead). The Fed decision itself ran Dec 10, so only context today.",
+  "World economy": "G20 at Doral and the US-China truce extension (Also today); cleared because of a Florida venue and a US tariff channel.",
+  "Core - US debt & fiscal": "Funding-lapse deadline (lead); no Treasury issuance or CBO item cleared today.",
+  "Core - US financials": "Strongest: Fed bank-capital rules (lead) and the Principal lockout (lead).",
+  "Core - US politics & policy": "Funding deadline and war-powers vote (lead); Cook hearing (Also today).",
+  "Geopolitics": "Eisenkot government and Iran (Also today); Hormuz in the IEA item. Kyiv bomb and Putin press conference cut for lack of a US channel.",
+  "Science & public health": "Nothing cleared; Tampa dengue decline was a watch item with no new event.",
+  "Core - UAP disclosure": "Nothing seen in the sweep.",
+  "Energy & grid": "IEA oil outlook and the NextEra-Dominion settlement (Also today).",
+  "Elections and electoral process": "Florida voter citizenship rules start Jan 1; nothing new today, cut.",
+  "Broader domestic institutions": "Cook committee of inquiry (Also today).",
+  "International with US channel": "Eisenkot and the G20; South Korea impeachment and Canada spy service cut.",
+  "Florida / Tampa Bay": "Hemp ban takes effect, Rays stadium delay, G20 at Doral (Also today); Sumter data center and Citizens flood rule in Also noted.",
+  "Data centers / power / AI infrastructure": "Nscale pause (lead), NextEra settlement (Also today), Texas and Sumter items in Also noted.",
+  "AI and financial services": "Principal lockout and bank-capital rules (leads); Waters/NYDFS AI items in Also noted."
+ },
+ "feedback_applied": "gh issue list --state all on News-Agent-v2: only #1 (brief-feedback: 2026-11-08c-v2, fb-krakow=charges), no comments, already applied to config.md settled preferences on 9 Nov. No new or recently closed brief-feedback issues, so config.md is unchanged.",
+ "config_change": null,
+ "radio_format_reference": "NEWSBOT_2.0.md Feedback radios section and the Dec 10 v2 issue; the original News-Agent repo was not opened.",
+ "first_sweep_count": 54,
+ "sources_checked_list_note": "77 = 54 distinct outlets in the first sweep (RSS feeds and front pages, multiple feeds from one outlet counted once) plus 23 read afterward for specific stories (see after_sweep_sources). Not counted: feeds or fronts that returned nothing or were refused, and iea.org (page loaded, report not read).",
+ "after_sweep_sources": [
+  "federalreserve.gov (bank-capital release, FOMC statement)",
+  "sec.gov (McCormick 8-K, search excerpt)",
+  "principal.com (notice, search excerpt)",
+  "investmentnews",
+  "bleepingcomputer",
+  "livemint (search excerpt)",
+  "wired",
+  "cnn (search excerpt)",
+  "euronews (search excerpt)",
+  "eaton-works.com (researcher write-up, search excerpt)",
+  "bloomberglaw (search excerpt)",
+  "iranintl",
+  "heraldtribune",
+  "miamiherald",
+  "cbs12 (search excerpt)",
+  "hindustantimes (search excerpt)",
+  "washingtonpost (search excerpt)",
+  "thenationalnews (search excerpt)",
+  "southcarolinapublicradio (search excerpt)",
+  "dominionenergy newsroom (search excerpt)",
+  "apnews (search excerpts)",
+  "reuters via investing.com (search excerpt)",
+  "floridapolitics (search excerpt)",
+  "iea.org (page not read, not counted)"
+ ],
+ "sources_checked_total": 77,
+ "unconfirmed_claims": [
+  "Fed bank-by-bank capital estimates (CNBC numbers; rule text not opened)",
+  "Whether Nscale is shopping the Monarch site (FT headline only; company denies)",
+  "Content of the classified Nvidia hearing",
+  "Senate vote count on the Democratic Iran-funding amendment (not yet taken)",
+  "Type, scope and restoration date of the Principal attack",
+  "Evidence held by the Cook committee",
+  "Terms of any US-China truce extension",
+  "Whether hemp possession can lead to arrest",
+  "Whether South Carolina regulators have voted on the NextEra-Dominion settlement",
+  "IRGC claim of mines hitting two tankers",
+  "November CPI figures (BLS page 403; CNBC only)"
+ ],
+ "link_check_note": "All story links were requested with curl. Most returned 200. Blocked or paywalled for automated fetch (403/401/402/timeouts) but seen in search results or feeds: AP, The Hill, Axios, Banking Dive, BleepingComputer, FT, Investing.com, MarketWatch, SEC EDGAR, Utility Dive, Herald-Tribune, Miami Herald, Washington Post. The Bay News 9 Rays link in the feed returned no response and was dropped.",
+ "audit_note": "audit.py exit 0 on every run (two HTML-only draft runs, then the final run with this log); scripts/audit.py was not modified.",
+ "audit_attempts": 3
+}
