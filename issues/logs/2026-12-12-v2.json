@@ -1,0 +1,562 @@
+{
+ "date": "2026-12-12",
+ "edition": "morning",
+ "filename": "issues/2026-12-12-v2.html",
+ "generated_at_et": "2026-12-12 07:26-08:20 ET",
+ "outside_watchlist_first": true,
+ "outside_watchlist_first_note": "Watchlist is empty by design. NEWSBOT_2.0.md, config.md and audit.py were read first for rules only. The RSS sweep of 66 feeds (feed list taken from the prior v2 log as a source list only) was fetched and the headlines read before any weighting category, the watchlist, or yesterday's issue was consulted for story choice. Yesterday's and the Dec 10 issues were opened afterwards only to check layout and what had already run.",
+ "independence_note": "No comparison edition (Claude, the original News Bot's current editions, or any parallel folder) was opened. The original News-Agent repo was read for its September issues' radio format only (per the instruction); nothing in it was written.",
+ "broad_sweeps": [
+  "abc feed (https://abcnews.go.com/abcnews/topstories) -> HTTP 200, 25 items",
+  "abcau feed (https://www.abc.net.au/news/feed/51120/rss.xml) -> HTTP 200, 25 items",
+  "aljaz feed (https://www.aljazeera.com/xml/rss/all.xml) -> HTTP 200, 25 items",
+  "americanbanker feed (https://www.americanbanker.com/feed) -> HTTP 200, 0 items",
+  "arstech feed (https://feeds.arstechnica.com/arstechnica/index) -> HTTP 200, 20 items",
+  "axios feed (https://api.axios.com/feed/) -> HTTP 200, 100 items",
+  "bankingdive feed (https://www.bankingdive.com/feeds/news/) -> HTTP 200, 10 items",
+  "baynews9 feed (https://baynews9.com/services/contentfeed.fl%7Ctampa%7Cnews.landing.rss) -> HTTP 200, 100 items",
+  "bbc feed (https://feeds.bbci.co.uk/news/rss.xml) -> HTTP 200, 29 items",
+  "bbcbiz feed (https://feeds.bbci.co.uk/news/business/rss.xml) -> HTTP 200, 54 items",
+  "bbcus feed (https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml) -> HTTP 200, 25 items",
+  "bbcworld feed (https://feeds.bbci.co.uk/news/world/rss.xml) -> HTTP 200, 31 items",
+  "breakingdefense feed (https://breakingdefense.com/feed/) -> HTTP 200, 15 items",
+  "breitbart feed (https://feeds.feedburner.com/breitbart) -> HTTP 200, 50 items",
+  "cbc feed (https://www.cbc.ca/webfeed/rss/rss-topstories) -> HTTP 000, 0 items",
+  "cbs feed (https://www.cbsnews.com/latest/rss/main) -> HTTP 200, 30 items",
+  "cnbc feed (https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114) -> HTTP 200, 30 items",
+  "cnbcfin feed (https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664) -> HTTP 200, 30 items",
+  "cnbctech feed (https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910) -> HTTP 200, 30 items",
+  "dailywire feed (https://www.dailywire.com/feeds/rss.xml) -> HTTP 200, 50 items",
+  "defenseone feed (https://www.defenseone.com/rss/all/) -> HTTP 200, 23 items",
+  "dw feed (https://rss.dw.com/rdf/rss-en-all) -> HTTP 200, 145 items",
+  "elpais feed (https://feeds.elpais.com/mrss-s/pages/ep/site/english.elpais.com/portada) -> HTTP 200, 58 items",
+  "examiner feed (https://www.washingtonexaminer.com/feed/) -> HTTP 200, 10 items",
+  "floridaphoenix feed (https://floridaphoenix.com/feed/) -> HTTP 200, 100 items",
+  "flpol feed (https://floridapolitics.com/feed/) -> HTTP 200, 10 items",
+  "fox feed (https://moxie.foxnews.com/google-publisher/latest.xml) -> HTTP 200, 25 items",
+  "fox13 feed (https://www.fox13news.com/rss/category/news) -> HTTP 200, 25 items",
+  "foxpol feed (https://moxie.foxnews.com/google-publisher/politics.xml) -> HTTP 200, 25 items",
+  "france24 feed (https://www.france24.com/en/rss) -> HTTP 200, 24 items",
+  "ft feed (https://www.ft.com/rss/home) -> HTTP 200, 11 items",
+  "guardianbiz feed (https://www.theguardian.com/us/business/rss) -> HTTP 200, 20 items",
+  "guardianus feed (https://www.theguardian.com/us-news/rss) -> HTTP 200, 33 items",
+  "haaretz feed (https://www.haaretz.com/srv/haaretz-latest-headlines) -> HTTP 403, 0 items",
+  "hill feed (https://thehill.com/feed/) -> HTTP 200, 100 items",
+  "japantimes feed (https://www.japantimes.co.jp/feed/) -> HTTP 200, 30 items",
+  "kyiv feed (https://kyivindependent.com/news-archive/rss/) -> HTTP 200, 15 items",
+  "lawfare feed (https://www.lawfaremedia.org/feeds/all) -> HTTP 403, 0 items",
+  "lemonde feed (https://www.lemonde.fr/en/rss/une.xml) -> HTTP 200, 14 items",
+  "marketwatch feed (https://feeds.content.dowjones.io/public/rss/mw_topstories) -> HTTP 200, 10 items",
+  "nbc feed (https://feeds.nbcnews.com/nbcnews/public/news) -> HTTP 200, 25 items",
+  "nhk feed (https://www3.nhk.or.jp/rj/podcast/rss/english.xml) -> HTTP 200, 1 items",
+  "nikkei feed (https://asia.nikkei.com/rss/feed/nar) -> HTTP 200, 50 items",
+  "npr feed (https://feeds.npr.org/1001/rss.xml) -> HTTP 200, 10 items",
+  "nypost feed (https://nypost.com/feed/) -> HTTP 200, 23 items",
+  "nyt feed (https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml) -> HTTP 200, 20 items",
+  "oilprice feed (https://oilprice.com/rss/main) -> HTTP 200, 15 items",
+  "pbs feed (https://www.pbs.org/newshour/feeds/rss/headlines) -> HTTP 200, 20 items",
+  "politico feed (https://rss.politico.com/politics-news.xml) -> HTTP 200, 30 items",
+  "propublica feed (https://www.propublica.org/feeds/propublica/main) -> HTTP 200, 20 items",
+  "reason feed (https://reason.com/feed/) -> HTTP 200, 48 items",
+  "scmp feed (https://www.scmp.com/rss/91/feed) -> HTTP 200, 50 items",
+  "scotusblog feed (https://www.scotusblog.com/feed/) -> HTTP 200, 25 items",
+  "semafor feed (https://www.semafor.com/rss.xml) -> HTTP 200, 285 items",
+  "spacenews feed (https://spacenews.com/feed/) -> HTTP 200, 13 items",
+  "statnews feed (https://www.statnews.com/feed/) -> HTTP 200, 20 items",
+  "suncoast feed (https://www.suncoastnews.com/search/?f=rss&t=article&l=50&s=start_time&sd=desc) -> HTTP 200, 0 items",
+  "tbt feed (https://www.tampabay.com/arc/outboundfeeds/rss/?outputType=xml) -> HTTP 200, 49 items",
+  "techcrunch feed (https://techcrunch.com/feed/) -> HTTP 200, 20 items",
+  "thehill feed (https://thehill.com/news/feed/) -> HTTP 200, 15 items",
+  "theregister feed (https://www.theregister.com/headlines.atom) -> HTTP 200, 50 items",
+  "timesofisrael feed (https://www.timesofisrael.com/feed/) -> HTTP 200, 14 items",
+  "utilitydive feed (https://www.utilitydive.com/feeds/news/) -> HTTP 200, 10 items",
+  "verge feed (https://www.theverge.com/rss/index.xml) -> HTTP 200, 10 items",
+  "wfla feed (https://www.wfla.com/feed/) -> HTTP 200, 50 items",
+  "wusf feed (https://www.wusf.org/news.rss) -> HTTP 200, 10 items",
+  "yahoofin feed (https://finance.yahoo.com/news/rssindex) -> HTTP 404, 0 items",
+  "tbt2 feed (https://www.tampabay.com/arc/outboundfeeds/rss/category/news/?outputType=xml) -> HTTP 200, 100 items",
+  "nprtext feed (https://text.npr.org/) -> HTTP 000, 0 items",
+  "npr_text feed (https://text.npr.org/) -> HTTP 000, 0 items",
+  "handelsblatt feed (https://www.handelsblatt.com) -> HTTP 200, 0 items",
+  "text.npr.org -> not fetched (no response)",
+  "handelsblatt front page -> HTTP 200 but no items read",
+  "federalregister.gov, BLS and court dockets were not swept this run (stated in the brief)"
+ ],
+ "sources_swept_before_categories": [
+  "ABC Australia",
+  "ABC News",
+  "Al Jazeera",
+  "Ars Technica",
+  "Axios",
+  "BBC",
+  "Banking Dive",
+  "Bay News 9",
+  "Breaking Defense",
+  "Breitbart",
+  "CBS News",
+  "CNBC",
+  "DW",
+  "Daily Wire",
+  "Defense One",
+  "El País",
+  "Financial Times",
+  "Florida Phoenix",
+  "Florida Politics",
+  "Fox 13 Tampa Bay",
+  "Fox News",
+  "France 24",
+  "Japan Times",
+  "Kyiv Independent",
+  "Le Monde",
+  "MarketWatch",
+  "NBC News",
+  "NHK",
+  "NPR",
+  "New York Post",
+  "New York Times",
+  "Nikkei Asia",
+  "OilPrice",
+  "PBS NewsHour",
+  "Politico",
+  "ProPublica",
+  "Reason",
+  "SCOTUSblog",
+  "STAT",
+  "Semafor",
+  "South China Morning Post",
+  "SpaceNews",
+  "Tampa Bay Times",
+  "TechCrunch",
+  "The Guardian",
+  "The Hill",
+  "The Register",
+  "The Verge",
+  "Times of Israel",
+  "Utility Dive",
+  "WFLA",
+  "WUSF",
+  "Washington Examiner"
+ ],
+ "candidate_list": [
+  {
+   "item": "Maryland emergency over AI-linked attacks on state systems; 9+ state health exchanges offline; Labor Dept criminal probe",
+   "decision": "KEEP lead (continuing; new facts: governor emergency order, exchange outages, federal investigation; changes consulting demand and benefits access)"
+  },
+  {
+   "item": "Senate passes stopgap 82-14 through Mar 19; Copyright Office appointment shift; $2B DoD AI/cyber",
+   "decision": "KEEP lead (continuing; threshold event passed; Copyright text changes AI policy landscape)"
+  },
+  {
+   "item": "CBS: Commerce slowed Nvidia probes; 10-Q vs Huang vs Trump on reinstatement; Waters SEC letter",
+   "decision": "KEEP lead (continuing; new sourced reporting and conflicting accounts; behind-the-scenes lobbying)"
+  },
+  {
+   "item": "Ellison testifies under subpoena on Oracle's $27B no-bid VA contract",
+   "decision": "KEEP lead (new; underreported relative to consequence; federal IT; donations/motive dispute)"
+  },
+  {
+   "item": "G20 at Doral Dec 14-15: Xi attending, MBS out, Zelensky not invited, truce extension, Greer FT op-ed",
+   "decision": "KEEP lead (promoted from Friday short item; dated event; tariff truce; Florida venue)"
+  },
+  {
+   "item": "Principal 401(k) outage day 10; Amex, McCormick, Casey's notices; disclosure gap",
+   "decision": "KEEP also today (new employer notices; consequence for payroll/benefits; lead-sized yesterday but little new fact)"
+  },
+  {
+   "item": "Waller/Goolsbee: 2-3 more hikes in 2027; inflation 'getting worse'",
+   "decision": "KEEP also today (new forward guidance, not a decision)"
+  },
+  {
+   "item": "USTR Section 301 actionability finding on Mexico",
+   "decision": "KEEP also today (trade; no rate yet)"
+  },
+  {
+   "item": "DC Circuit 2-1 for Sen. Kelly; Hegseth vows SCOTUS appeal",
+   "decision": "KEEP also today (institutions; dated next step is a petition)"
+  },
+  {
+   "item": "SCOTUS to hear Trump acting U.S. attorney appointments",
+   "decision": "KEEP also today (court, decision by end of June)"
+  },
+  {
+   "item": "Florida AG Uthmeier on mosques; CAIR designation litigation; Tarpon Springs protests",
+   "decision": "KEEP also today (Florida; single-sourced)"
+  },
+  {
+   "item": "Rays stadium: Hillsborough College lease vote Monday; CRA delay to January",
+   "decision": "KEEP also today (Tampa Bay; dated vote)"
+  },
+  {
+   "item": "Oil fell to its lowest level since August on hopes of de-escalation in the Iran war",
+   "decision": "CUT to Also noted: a price move with no new policy fact; the pump-price chain needs a retail price series we did not pull."
+  },
+  {
+   "item": "The New York Times reports the man who helped topple Maduro got a giant oil deal as a reward",
+   "decision": "CUT to Also noted: paywalled headline only, and we could not stand it up elsewhere."
+  },
+  {
+   "item": "West Virginia’s governor said he was disappointed by an AI data center building pause",
+   "decision": "CUT to Also noted: headline only, and the Nscale pause was covered Friday."
+  },
+  {
+   "item": "Musk’s company is building a 64-foot wall around a Mississippi data center to block noise",
+   "decision": "CUT to Also noted: a local noise fix with no decision or deadline."
+  },
+  {
+   "item": "The FDIC finalized a stablecoin rule while cutting its budget and staff",
+   "decision": "CUT to Also noted: the page would not load for us, so we have only the headline."
+  },
+  {
+   "item": "A state attorney cleared a Pasco deputy in the fatal shooting of a man outside a Hudson store",
+   "decision": "CUT to Also noted: paywalled and decided weeks ago; no next step is visible."
+  },
+  {
+   "item": "NBC says 26 states delayed Medicaid work requirements to July, while The Hill counts 30 states plus D.C.",
+   "decision": "CUT to Also noted: the counts differ and we did not check which states."
+  },
+  {
+   "item": "Putin agreed to two holiday ceasefires, Dec. 31 to Jan. 2 and Jan. 6 to Jan. 8, and a prisoner exchange",
+   "decision": "CUT to Also noted: no action is due until Dec. 31, and the G20 lead covers the diplomacy."
+  },
+  {
+   "item": "Two Louisiana House runoffs today close the 2026 elections",
+   "decision": "CUT to Also noted: results arrive tonight, after this edition; nothing to weigh yet."
+  },
+  {
+   "item": "Trump is holding up a Saudi nuclear deal until Israel normalizes ties, The Hill and the Times of Israel report",
+   "decision": "CUT to Also noted: headline only, and we did not check how it squares with the earlier Senate vote on the deal."
+  },
+  {
+   "item": "Florida’s dengue outbreak is waning, but experts worry it has become endemic",
+   "decision": "CUT to Also noted: headline only, and no dated decision or case count was in what we read."
+  },
+  {
+   "item": "Mississippi approved new House and Senate maps meant to boost Republican seats, ABC reports",
+   "decision": "CUT to Also noted: headline only; we did not read the maps or any court challenge."
+  },
+  {
+   "item": "Milwaukee mosque shooting (19-year-old gunman, swastika armor)",
+   "decision": "CUT crime event; the Florida AG item carries the policy-relevant context"
+  },
+  {
+   "item": "Serbian explosives factory blast near Belgrade",
+   "decision": "CUT no US channel"
+  },
+  {
+   "item": "Punch the monkey dies in Japan zoo",
+   "decision": "CUT anti-topic (viral entertainment)"
+  },
+  {
+   "item": "Joshua beats Fury; Army-Navy; college basketball",
+   "decision": "CUT sports results, anti-topic"
+  },
+  {
+   "item": "Netflix wins 2030/2034 World Cup US rights",
+   "decision": "CUT sports/entertainment business; anti-topic"
+  },
+  {
+   "item": "Eli Lilly Foundayo FDA approval for Type 2 diabetes",
+   "decision": "CUT approval already expected by market; no dated follow-on we could name; headline only"
+  },
+  {
+   "item": "Kyiv car bombing kills Ukrainian general",
+   "decision": "CUT foreign event; no US channel beyond ceasefire diplomacy already in noted"
+  },
+  {
+   "item": "Eisenkot government moves against settlers; Netanyahu vows protest",
+   "decision": "CUT covered Friday; no new US-facing fact"
+  },
+  {
+   "item": "Letitia James passes on Senate run; Trump approval poll; 2028 speculation",
+   "decision": "CUT horse-race and polling; no decision"
+  },
+  {
+   "item": "Assorted foreign items: Puigdemont returns, EU 22nd sanctions package, Meloni blocks EU carbon-market extension, Ryanair/Jet2/Wizz breaches",
+   "decision": "CUT no US channel"
+  },
+  {
+   "item": "Assorted local/consumer items: Waymo Tampa expansion, FHP chase rules, Hogan widow charges, ACA interest in Florida",
+   "decision": "CUT no decision or consequence; Hogan item is anti-topic"
+  },
+  {
+   "item": "Trump expands political appointees across government (NYT)",
+   "decision": "CUT paywalled headline only; could not stand up elsewhere"
+  },
+  {
+   "item": "House passes farm bill delaying SNAP cuts two years",
+   "decision": "CUT needs Senate action; no new fact beyond Wednesday's vote; headline-level only"
+  },
+  {
+   "item": "Senate Democrats probe use of TikTok settlement money for Trump DC projects",
+   "decision": "CUT investigation announced; no new verifiable fact since Dec 9 edition"
+  },
+  {
+   "item": "Pentagon approves classified cyber strategy (Defense One)",
+   "decision": "CUT anonymous sources, no document"
+  },
+  {
+   "item": "DoW on reported hacks of Cyber Command: 'planned interruptions' (Breitbart)",
+   "decision": "CUT single partisan source and a denial; could not stand up"
+  },
+  {
+   "item": "Passport data of world leaders exposed by border-system flaws",
+   "decision": "CUT ran Friday; no new development"
+  },
+  {
+   "item": "OpenAI GPT-6.3 Astra release",
+   "decision": "CUT headline only; no benchmark or policy fact read"
+  },
+  {
+   "item": "Anthropic raises assessment of catastrophic AI risk (Hill)",
+   "decision": "CUT headline only"
+  },
+  {
+   "item": "Anthropic co-founder gifts shares to Trump Accounts (Axios, Hill, TechCrunch)",
+   "decision": "CUT philanthropy; no policy decision"
+  },
+  {
+   "item": "Axios: AI 'soft nationalization' hits security clearance snag",
+   "decision": "CUT Axios blocked; related Reason/TechCrunch pieces not read in full"
+  },
+  {
+   "item": "Jeffries/unions on AI safety and moratorium",
+   "decision": "CUT statements of intent for January; no dated action"
+  },
+  {
+   "item": "Iran: naval blockade, Iranian energy shutdowns, rejects US aid, $35B lost revenue",
+   "decision": "CUT no new decision or deadline; price/war-state story covered in earlier editions"
+  },
+  {
+   "item": "Citizens Insurance flood-insurance requirement; Florida property insurance rate cuts January",
+   "decision": "CUT Florida; Citizens item ran Friday; no new step"
+  },
+  {
+   "item": "Hemp ban now in effect (WFLA, Tampa Bay Times)",
+   "decision": "CUT ran Friday; no new development beyond shelves emptying"
+  }
+ ],
+ "candidate_count": 49,
+ "selected": {
+  "leads": [
+   "cyber-wave",
+   "funding",
+   "nvidia",
+   "oracle-va",
+   "g20-doral"
+  ],
+  "also_today": [
+   "principal",
+   "fed-hikes",
+   "mexico-301",
+   "kelly",
+   "scotus-attorneys",
+   "uthmeier",
+   "rays"
+  ]
+ },
+ "story_floor_note": "12 stories (5 leads + 7 Also today) clear the 10-story floor. Audit does not enforce the candidate list or floor yet (NEWSBOT_2.0.md audit note); both are logged by hand.",
+ "continuing_leads": [
+  {
+   "id": "cyber-wave",
+   "trigger": "new verifiable facts: Maryland governor's state of emergency Dec 11 (first state), Labor Dept leading federal criminal investigation, 9+ state health-insurance exchanges offline Dec 11 night, CMS statement"
+  },
+  {
+   "id": "funding",
+   "trigger": "threshold event: Senate passed the stopgap 82-14 before the Dec 11 deadline; new fact: Section 211 Copyright Office appointment change and Rick Scott's daylight-saving hold"
+  },
+  {
+   "id": "nvidia",
+   "trigger": "new verifiable facts: CBS reporting on stalled Commerce cases and $10.5M lobbying, Nvidia 10-Q language vs Huang's testimony on reinstatement, Waters' Dec 11 letter to the SEC"
+  }
+ ],
+ "per_article_sources": {
+  "cyber-wave": {
+   "independent": 5,
+   "list": [
+    "PBS News",
+    "AP via Bay News 9",
+    "Stateline via Florida Phoenix",
+    "NBC News",
+    "CNBC",
+    "Semafor",
+    "Guardian (headline)"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "funding": {
+   "independent": 5,
+   "list": [
+    "CNBC",
+    "Fox 13 Tampa Bay (AP)",
+    "Breaking Defense",
+    "Reuters via CNA",
+    "Roll Call",
+    "Magica"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "nvidia": {
+   "independent": 4,
+   "list": [
+    "CBS News",
+    "CNBC",
+    "BBC",
+    "AP via Bay News 9 (headline)"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "oracle-va": {
+   "independent": 4,
+   "list": [
+    "Military Times",
+    "Stars and Stripes",
+    "FedScoop",
+    "The Register",
+    "Rep. Maxine Dexter (House.gov)"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "g20-doral": {
+   "independent": 6,
+   "list": [
+    "PBS News",
+    "Semafor",
+    "Nikkei Asia",
+    "South China Morning Post",
+    "Kyiv Independent",
+    "Washington Examiner",
+    "The Hill (headline)"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "principal": {
+   "independent": 2,
+   "list": [
+    "NPR",
+    "CNBC"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "fed-hikes": {
+   "independent": 3,
+   "list": [
+    "CNBC",
+    "Atlantic Council",
+    "Reuters via Investing.com"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "mexico-301": {
+   "independent": 2,
+   "list": [
+    "USTR release",
+    "CNBC",
+    "Bloomberg Law (headline)"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "kelly": {
+   "independent": 4,
+   "list": [
+    "ABC News",
+    "Reason",
+    "Breitbart",
+    "The Hill (headline)"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "scotus-attorneys": {
+   "independent": 3,
+   "list": [
+    "CBS News",
+    "PBS News",
+    "NBC News (headline)"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "uthmeier": {
+   "independent": 1,
+   "list": [
+    "Tampa Bay Times (via ArcaMax)",
+    "WFLA",
+    "Tampa Bay Times"
+   ],
+   "marker": "Single-sourced"
+  },
+  "rays": {
+   "independent": 2,
+   "list": [
+    "Fox 13 Tampa Bay",
+    "Florida Politics",
+    "Hillsborough College agenda"
+   ],
+   "marker": "Independent corroboration"
+  }
+ },
+ "negative_check": {
+  "method": "After drafting, re-read the sweep headlines against the selections and grepped them for Pasco, New Port Richey, Tampa, Accenture, Lightning, Duke Energy, TECO, UAP/UFO, JPMorgan, consulting and federal IT.",
+  "result": "No Accenture, Lightning, TECO or UAP item. Lightning appeared only as a result (anti-topic). A Pasco item (deputy cleared in a Hudson shooting) went to Also noted: paywalled, decided weeks ago. JPMorgan appeared only in the Dimon/White House roundtable inside the cyber lead. Underreported: the Oracle VA contract hearing ran in trade and military press (Military Times, Stars and Stripes, FedScoop, The Register) but not on the national fronts, so it is underreported relative to consequence and was given lead space. Also underreported: the Copyright Office provision inside the funding bill (given lead space) and the Cyber Command hack claim (cut as single-source)."
+ },
+ "beat_coverage": {
+  "Core - AI & tech industry": "Strongest: Nvidia/CBS and the AI-linked state cyberattacks (leads). Cleared on new sourced facts and consulting-demand consequence; GPT-6.3 Astra cut as headline-only.",
+  "Core - Macro & markets": "Waller/Goolsbee hawkish guidance (Also today). Cleared as new forward guidance, not a decision; no Fed state-of-play lead on a quiet day per settled preference.",
+  "World economy": "G20 truce and Greer's overcapacity push (lead) and USTR Mexico 301 (Also today); cleared on US tariff channel.",
+  "Core - US debt & fiscal": "Stopgap through March 19 (lead). Cleared because the deadline passed with riders; no Treasury issuance or CBO item stood out.",
+  "Core - US financials": "Principal outage (Also today); FDIC stablecoin rule went to Also noted (page would not load). JPMorgan only in the roundtable.",
+  "Core - US politics & policy": "Funding bill, Kelly ruling, SCOTUS acting U.S. attorneys. Funding led on consequence; the other two ran short.",
+  "Geopolitics": "Iran war/oil and Ukraine ceasefire had no new decision; Saudi-nuclear item to Also noted. Only the G20 carried a US channel.",
+  "Science & public health": "Florida dengue (PBS) and measles tallies noted by headline only; nothing cleared.",
+  "Core - UAP disclosure": "Nothing seen in the sweep.",
+  "Energy & grid": "Oil price move and West Virginia data center pause went to Also noted; no grid/interconnection item cleared.",
+  "Elections and electoral process": "Louisiana runoffs (results after edition) and Mississippi maps went to Also noted.",
+  "Broader domestic institutions": "Kelly ruling and acting U.S. attorneys case ran as Also today; Copyright Office shift is inside the funding lead.",
+  "International with US channel": "G20 lead is the only item with a clear US channel; Ukraine ceasefire was a pointer.",
+  "Florida / Tampa Bay": "Uthmeier remarks, Rays lease vote (Also today); G20 at Doral (lead); Pasco deputy item and dengue to Also noted.",
+  "Data centers / power / AI infrastructure": "Nvidia and state-cyber leads carry AI infrastructure risk; Mississippi wall and West Virginia pause to Also noted.",
+  "AI and financial services": "Principal outage and Dimon/Solomon roundtable inside the cyber lead; consulting demand angle."
+ },
+ "feedback_applied": "gh issue list --state all on News-Agent-v2: only #1 (brief-feedback: 2026-11-08c-v2, fb-krakow=charges, no comments), already applied to config.md settled preferences on 9 Nov. No new or recently closed brief-feedback issues, so config.md is unchanged.",
+ "config_change": null,
+ "radio_format_reference": "Original News-Agent issues/2026-09-05 through 2026-10-01 (read for format only; radio groups there use several per lead, but this run follows the instruction of one question and one radio group per lead). Per-lead names are story-unique; one 'On the items below the line' block follows Also today.",
+ "first_sweep_count": 53,
+ "sources_checked_list_note": "74 = 53 distinct outlets in the first sweep (RSS feeds, multiple feeds from one outlet counted once) plus 21 read afterward for specific stories (search excerpts or pages, see after_sweep_sources). Not counted: feeds that returned nothing or were refused (American Banker, CBC, Haaretz, Lawfare, Suncoast News, Yahoo Finance, Handelsblatt, NPR text).",
+ "after_sweep_sources": [
+  "Stars and Stripes",
+  "Military Times",
+  "FedScoop",
+  "Rep. Maxine Dexter’s office (house.gov)",
+  "Atlantic Council",
+  "Reuters via Investing.com",
+  "USTR",
+  "Bloomberg Law",
+  "Reuters via CNA",
+  "Roll Call",
+  "Magica",
+  "CiVL News",
+  "Hillsborough College",
+  "ArcaMax (Tampa Bay Times syndication)",
+  "NSA",
+  "CISA",
+  "StateScoop",
+  "CNN",
+  "Palm Harbor Herald",
+  "Kilambi News",
+  "Hearing Highlights"
+ ],
+ "sources_checked_total": 74,
+ "unconfirmed_claims": [
+  "Whether Florida's unemployment or exchange systems saw any attack activity (no Florida statement found)",
+  "Whether Trump has signed the funding bill (reports end at 'sent to his desk')",
+  "Content of the classified Nvidia hearing",
+  "Exact month of the Oracle VA ceiling increase (August per Register/Dexter, September per Military Times, different year per Stars and Stripes)",
+  "Whether Beijing agreed to the truce extension",
+  "Rays ground-lease terms (not posted)",
+  "Full Uthmeier podcast beyond Tampa Bay Times excerpt",
+  "Third judge's dissent in Kelly v. Hegseth",
+  "Principal incident cause",
+  "Fed projections table (Waller's characterization used)"
+ ],
+ "link_check_note": "All story links were requested with curl after drafting. 200 for most. Returned 403 to automated fetch but seen in feeds or search results: The Hill, Banking Dive, Investing.com, NYT, The Guardian, WFLA, Florida Politics. Bay News 9 links use https (http timed out).",
+ "audit_note": "audit.py exit 0 on every run (HTML-only draft, then HTML plus this log, then a final run after two wording fixes); scripts/audit.py was not modified. Config.md unchanged.",
+ "audit_attempts": 3
+}

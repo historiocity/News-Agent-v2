@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief — Saturday, 12 December 2026 (News Bot 2.0)</title>
+<style>
+  :root { --bg:#fbfaf8; --fg:#1a1a18; --muted:#6b6a66; --rule:#e0ddd6; --link:#1c4f8a; --chip:#eeeae3; --box:#f4f1ea; --accent:#8a3324; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16161a; --fg:#e8e6e1; --muted:#96948d; --rule:#2e2e34; --link:#8ab4e8; --chip:#25252b; --box:#1e1e24; --accent:#d98b76; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif; }
+  .wrap { max-width:42rem; margin:0 auto; padding:2.25rem 1.25rem 4rem; }
+  header { border-bottom:2px solid var(--fg); padding-bottom:1rem; margin-bottom:1.5rem; }
+  h1 { margin:0; font-size:1.85rem; letter-spacing:-0.02em; line-height:1.15; }
+  .kicker { color:var(--muted); font-size:.9rem; margin-bottom:.35rem; }
+  .sub { color:var(--muted); margin-top:.45rem; font-size:.95rem; }
+  .summary { margin-top:.9rem; font-size:1rem; line-height:1.55; }
+  .prov { margin-top:.8rem; font-size:.84rem; color:var(--muted); line-height:1.55; border-left:2px solid var(--rule); padding-left:.75rem; }
+  nav { margin:0 0 2rem; padding:0 0 1rem; border-bottom:1px solid var(--rule); }
+  nav .nav-heading { margin:0 0 .55rem; font-size:1rem; }
+  nav ol { margin:0; padding-left:1.2rem; }
+  nav li { margin:.25rem 0; }
+  nav .also { margin:.6rem 0 0; padding-top:.5rem; border-top:1px solid var(--rule); font-size:.95rem; }
+  a { color:var(--link); }
+  article { margin:0 0 2.4rem; padding-bottom:1.6rem; border-bottom:1px solid var(--rule); }
+  article h3 { margin:0 0 .35rem; font-size:1.28rem; line-height:1.25; font-weight:bold; }
+  h2.section { margin:2.5rem 0 .5rem; padding-top:1rem; border-top:2px solid var(--fg); font-size:1.1rem; letter-spacing:.06em; text-transform:uppercase; }
+  .secnote { color:var(--muted); font-size:.9rem; margin:0 0 1.2rem; }
+  .meta { color:var(--muted); font-size:.86rem; margin-bottom:.7rem; }
+  .chip { display:inline-block; background:var(--chip); padding:.08rem .4rem; border-radius:3px; font-size:.78rem; margin-right:.25rem; white-space:nowrap; }
+  .chip.new { background:transparent; border:1px solid var(--link); color:var(--link); }
+  .chip.fu { background:transparent; border:1px solid var(--accent); color:var(--accent); }
+  .sources { font-size:.88rem; color:var(--muted); margin-top:.8rem; }
+  .div { background:var(--box); border-left:3px solid var(--rule); padding:.7rem .9rem; margin:1rem 0 0; font-size:.94rem; }
+  .div p { margin:.4rem 0; }
+  .div .t { font-weight:bold; font-size:.82rem; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); }
+  details { margin-top:.8rem; }
+  details summary { cursor:pointer; color:var(--link); }
+  footer { color:var(--muted); font-size:.88rem; }
+  .fb { margin-top:1rem; font-size:.9rem; }
+  .fb p { margin:.6rem 0 .2rem; }
+  .fb label { display:block; margin:.15rem 0; }
+  .src-count { font-size:.86rem; color:var(--muted); margin:.35rem 0 .6rem; }
+  .noted-list { margin:.6rem 0 0; padding-left:1.2rem; }
+  .noted-list li { margin:.45rem 0; font-size:.95rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">The Brief &middot; News Bot 2.0 &middot; Saturday, 12 December 2026 &middot; morning edition</div>
+  <h1>A governor declares an emergency over AI-linked attacks on state systems; the Senate passes the stopgap and gives Trump the Copyright Office; CBS says Commerce slowed Nvidia probes; Oracle’s chairman defends the $27 billion VA contract; the G20 opens at Doral</h1>
+  <p class="summary">Five leads, seven below the line. A governor declared an emergency over AI-linked attacks on state systems and health-insurance exchanges went dark; the Senate cleared the stopgap and handed the president a say over the Copyright Office; CBS says Commerce slow-walked Nvidia cases and Nvidia’s filing disagrees with Huang’s account; Oracle’s chairman defended a $27 billion no-bid VA contract under subpoena; and the G20 opens Monday at Doral without Putin, Zelensky or the Saudi crown prince. Below the line: Principal’s outage, the Fed’s hawkish talk, a Mexico trade finding, the Kelly ruling, a Supreme Court case, the Florida attorney general’s mosque remarks and the Rays stadium vote.</p>
+  <p class="sub">Saturday morning edition, under the binding Daily method in <code>NEWSBOT_2.0.md</code>: wide net first, categories used only for weighting. 12 stories cleared the bar. Filename: <code>2026-12-12-v2.html</code>. We read the sweep feeds’ headlines and the stories we cite; BLS, Federal Register and court dockets were not separately swept today.</p>
+  <p class="prov"><b>74 sources checked, 53 of them in the first sweep before any weighting category was consulted.</b> First sweep (RSS feeds): ABC Australia, ABC News, Al Jazeera, Ars Technica, Axios, BBC, Banking Dive, Bay News 9, Breaking Defense, Breitbart, CBS News, CNBC, DW, Daily Wire, Defense One, El País, Financial Times, Florida Phoenix, Florida Politics, Fox 13 Tampa Bay, Fox News, France 24, Japan Times, Kyiv Independent, Le Monde, MarketWatch, NBC News, NHK, NPR, New York Post, New York Times, Nikkei Asia, OilPrice, PBS NewsHour, Politico, ProPublica, Reason, SCOTUSblog, STAT, Semafor, South China Morning Post, SpaceNews, Tampa Bay Times, TechCrunch, The Guardian, The Hill, The Register, The Verge, Times of Israel, Utility Dive, WFLA, WUSF, Washington Examiner. Read afterward for specific stories: Stars and Stripes, Military Times, FedScoop, Rep. Maxine Dexter’s office (house.gov), Atlantic Council, Reuters via Investing.com, USTR, Bloomberg Law, Reuters via CNA, Roll Call, Magica, CiVL News, Hillsborough College, ArcaMax (Tampa Bay Times syndication), NSA, CISA, StateScoop, CNN, Palm Harbor Herald, Kilambi News, Hearing Highlights. Refused, empty or unreachable: American Banker, CBC, Haaretz, Lawfare, Suncoast News and Yahoo Finance feeds, the NPR text page, and Handelsblatt (front page loaded but no items were read).</p>
+</header>
+
+<nav aria-label="In this issue">
+  <h2 class="nav-heading">In this issue</h2>
+  <ol>
+    <li><a href="#cyber-wave">Maryland declared a state of emergency over the AI-linked attacks on state systems, and at least nine states’ health-insurance exchanges went offline Friday night during enrollment season</a></li>
+    <li><a href="#funding">The Senate passed the stopgap 82–14 hours before the deadline; it funds most agencies through March 19, adds $2 billion for Pentagon AI and cyber, and moves the Copyright Office under presidential appointment</a></li>
+    <li><a href="#nvidia">CBS reports Commerce officials slowed Nvidia export probes because of Huang’s clout with Trump, while Nvidia’s filing and Huang’s testimony tell different stories about who cleared his return</a></li>
+    <li><a href="#oracle-va">Larry Ellison told a House committee under subpoena that Oracle’s no-bid VA health-records contract “absolutely will not” exceed $27 billion, while members of both parties asked whether political donations bought the $17 billion increase</a></li>
+    <li><a href="#g20-doral">The G20 opens Monday at Trump’s Doral resort without Putin, Zelensky or Saudi Arabia’s crown prince, while Trump says the China tariff truce will be extended and his trade chief attacks Chinese overcapacity</a></li>
+  </ol>
+  <div class="also">Below the line:
+  <ol>
+    <li><a href="#principal">Principal’s 401(k) outage reached its tenth day with new employer blackout notices; the company says accounts were not compromised but has not said whether it was a cyberattack</a></li>
+    <li><a href="#fed-hikes">Fed Governor Waller says the committee signaled two to three more rate hikes in 2027, and Chicago Fed President Goolsbee says inflation is “getting worse” in services and AI-buildout goods</a></li>
+    <li><a href="#mexico-301">USTR found Mexico’s manufacturing practices “unreasonable” and actionable under Section 301, and says it will propose a response later, while an interim trade deal is still being negotiated</a></li>
+    <li><a href="#kelly">A federal appeals court ruled 2–1 that Hegseth cannot punish Sen. Mark Kelly for the video telling troops to refuse illegal orders; Hegseth says he will go to the Supreme Court</a></li>
+    <li><a href="#scotus-attorneys">The Supreme Court will hear Trump’s workaround for keeping acting U.S. attorneys in office without Senate confirmation, with a decision by the end of June</a></li>
+    <li><a href="#uthmeier">Florida Attorney General James Uthmeier told a podcaster “do I want to see mosques? No,” while saying he has no legal way to stop them; the remarks surfaced the week a gunman attacked a Milwaukee mosque</a></li>
+    <li><a href="#rays">Hillsborough College trustees vote Monday at 8 a.m. on the ground lease for the Rays stadium, after Tampa’s redevelopment board postponed its own vote to January for the third time</a></li>
+  </ol>
+  <p><a href="#also-noted">Also noted: 12 near-misses</a></p>
+  </div>
+</nav>
+
+<h2 class="section" id="leads">Leads</h2>
+
+<article id="cyber-wave">
+  <h3>Maryland declared a state of emergency over the AI-linked attacks on state systems, and at least nine states’ health-insurance exchanges went offline Friday night during enrollment season</h3>
+  <div class="meta"><span class="chip">AI &amp; tech / cyber</span> <span class="chip fu">Continuing lead</span> <span class="chip">Independent corroboration</span></div>
+  <p class="meta">Why it is back: continuing from Thursday’s lead on the state unemployment attacks, on new verifiable facts. A governor has declared an emergency, the Labor Department is leading a federal criminal investigation, and a second kind of system (state health-insurance exchanges) went down Friday night.</p>
+  <p class="src-count">Independent accounts compared: 5 newsrooms (AP via Bay News 9, PBS News, NBC News, CNBC, Stateline via the Florida Phoenix), plus Semafor; the Guardian and Axios by headline.</p>
+  <p>Maryland Gov. Wes Moore, a Democrat, declared a state of emergency Friday, the first governor to do so, so the state can adopt rules immediately and mobilize resources; he is deploying National Guard members who specialize in cybersecurity and called on Washington to regulate AI (<a href="https://www.pbs.org/newshour/nation/maryland-is-1st-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies">PBS News</a>). Maryland’s unemployment portal was taken down; the attacks are “believed to have been assisted” by AI tools, and the Labor Department says it is leading a federal criminal investigation. PBS notes it is not clear how many people were affected, where the attacks came from, whether they are connected, or when systems will recover.</p>
+  <p>The reach is wider than unemployment. An AP source said at least 17 states were hit over six days beginning Dec. 4, with at least seven taking portals offline; officials described spikes in claims filed in the names of dead people and unusual changes to claimants’ email and bank details (<a href="https://www.baynews9.com/fl/tampa/business/2026/12/10/cyberattacks-states-unemployment">AP via Bay News 9</a>). Stateline lists Kansas, Maryland, Missouri, New Jersey, Texas and Wisconsin as offline, and Iowa took its statewide payment system down over “suspicious activity” on a vendor’s server (<a href="https://floridaphoenix.com/2026/12/11/repub/at-least-17-state-unemployment-systems-hit-by-ai-cyberattacks/">Stateline via the Florida Phoenix</a>). Then on Friday night at least nine states’ health-insurance marketplaces showed “emergency” maintenance errors, including New Jersey, Oregon, Illinois, Minnesota, Georgia and Virginia, near the peak of enrollment; Illinois pushed its deadline to Dec. 31 and Pennsylvania to Dec. 22. CMS said the federal exchange “remains operational” (<a href="https://www.nbcnews.com/tech/security/unusual-cyber-activity-causes-states-take-health-insurance-marketplace-rcna614175">NBC News</a>); Florida residents enroll through it, though that detail is ours, not NBC’s.</p>
+  <p>The business side is straining. CNBC reports security firms are “racing to hire”: Sophos has opened 12 incident-response roles, with staff logging up to 40 hours of overtime a week, and its executive calls it “incident response’s Covid.” The NSA urged faster encryption upgrades last week, bank CEOs including Jamie Dimon and David Solomon went to a White House roundtable, and a cyberattack halted production at 15 LG Energy plants (<a href="https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html">CNBC</a>). Semafor adds that Australian businesses and a US insurer were hit in the same days (<a href="https://www.semafor.com/article/12/11/2026/ai-assisted-cyberattacks-continue-with-a-us-insurer-and-australian-businesses-targeted">Semafor</a>).</p>
+  <p>Why it matters to you: cyber incident response, system modernization and state-government work are exactly where consulting demand is surging, and the risk now reaches your payroll and benefits systems (the Principal item below). For Florida, Bay News 9 carried the AP story but none of the reports we read named Florida’s unemployment system as hit. We could not confirm whether Florida’s systems saw any activity, because we found no Florida statement.</p>
+ 
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A factual dispute over whether these outages are one coordinated AI-enabled campaign or separate incidents grouped together.</p>
+    <p><b>Each source's vantage, interests, access and timing:</b> Officials in affected states, speaking through AP, describe a common pattern in unemployment systems beginning Dec. 4; PBS says it is not clear the attacks are connected. LexisNexis Risk Solutions’ government chief, who sells fraud tools to agencies, says the attacks may already be more widespread and agencies should block AI agents, a view with a commercial interest. The marketplace outages are described by Georgia as “unusual activity” that began Thursday night and by Illinois as a vendor-reported “potential system issue,” so a shared vendor is possible but not established. CNBC groups the unemployment, Principal and LG Energy incidents together; Principal has not said its incident was a cyberattack. All accounts are dated Dec. 9 to 12.</p>
+    <p><b>What it means for you:</b> Treat “AI-driven” as an official belief, not a finding. If you rely on a state portal this week (unemployment, exchange coverage), use the phone or paper route the state lists, and watch for a named common vendor, which would turn separate stories into one.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the state-systems cyberattacks?</b></p>
+    <label><input type="radio" name="fb-cyber-wave" value="loss"> If a state or the Labor Department says how much unemployment money or claimant data was actually stolen</label>
+    <label><input type="radio" name="fb-cyber-wave" value="florida"> If Florida’s unemployment system, or another large state’s, is taken offline</label>
+    <label><input type="radio" name="fb-cyber-wave" value="vote"> If Congress or the White House schedules a vote or executive order on AI cyber rules after Maryland’s call</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.pbs.org/newshour/nation/maryland-is-1st-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies">PBS News</a> &middot; <a href="https://www.baynews9.com/fl/tampa/business/2026/12/10/cyberattacks-states-unemployment">AP via Bay News 9</a> &middot; <a href="https://floridaphoenix.com/2026/12/11/repub/at-least-17-state-unemployment-systems-hit-by-ai-cyberattacks/">Stateline via Florida Phoenix</a> &middot; <a href="https://www.nbcnews.com/tech/security/unusual-cyber-activity-causes-states-take-health-insurance-marketplace-rcna614175">NBC News</a> &middot; <a href="https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html">CNBC</a> &middot; <a href="https://www.semafor.com/article/12/11/2026/ai-assisted-cyberattacks-continue-with-a-us-insurer-and-australian-businesses-targeted">Semafor</a> &middot; <a href="https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore">Guardian (headline)</a></p>
+</article>
+
+<article id="funding">
+  <h3>The Senate passed the stopgap 82–14 hours before the deadline; it funds most agencies through March 19, adds $2 billion for Pentagon AI and cyber, and moves the Copyright Office under presidential appointment</h3>
+  <div class="meta"><span class="chip">US politics &amp; policy</span> <span class="chip fu">Continuing lead</span> <span class="chip">Independent corroboration</span></div>
+  <p class="meta">Why it is back: continuing from Friday’s deadline lead on a threshold event. The deadline passed with the bill cleared, and the final text carries two items our earlier editions did not cover: the Copyright Office change and a Florida senator’s hold over daylight saving time.</p>
+  <p class="src-count">Independent accounts compared: 5 newsrooms (CNBC, Fox 13 relaying AP, Breaking Defense, Reuters via CNA, Roll Call), plus Magica for the bill text.</p>
+  <p>The Senate voted 82–14 Friday night to fund most of the government at current levels through March 19, sending the House-passed bill to President Trump with a few hours left before the 11:59 p.m. deadline (<a href="https://www.cnbc.com/2026/12/11/government-shutdown-senate.html">CNBC</a>). The House passed it 344–74 on Wednesday. Sen. Rick Scott, R-Fla., had held the bill for hours to force a vote on permanent daylight saving time; he lifted the hold after speaking with Trump and Majority Leader John Thune, though his office says he expects a vote on his bill before the end of the year. Democrats’ effort, led by Sen. Tammy Duckworth, to force a vote on ending funding for offensive operations in Iran was blocked; Schumer says Democrats will take it up after Jan. 3, when they take control.</p>
+  <p>Money for the technology you work with is inside it. Breaking Defense lists about $22 billion for Navy shipbuilding, $2 billion for Pentagon AI and cybersecurity, and $568 million for the Army’s Maven Smart System (<a href="https://breakingdefense.com/2026/12/senate-averts-shutdown-passes-funding-stopgap-with-money-for-dod-ai-shipbuilding/">Breaking Defense</a>). The bill also carries full-year funding for Veterans Affairs, military construction and the legislative branch (<a href="https://www.fox13news.com/news/congress-passes-bill-avert-shutdown-funds-government-until-after-democrats-take-over">Fox 13</a>).</p>
+  <p>The sleeper is the Copyright Office. Section 211 enacts a House bill that lets the president appoint the Register of Copyrights with Senate confirmation, from three names recommended by congressional committee leaders, for a 10-year term (<a href="https://magica.com/news/funding-bill-presidential-appointment-copyright-register">Magica</a>). Reuters, as carried by CNA, says it clears the way for Trump to replace Shira Perlmutter, whom his administration has been trying to remove for 19 months, and could produce a more AI-friendly copyright policy, because the office’s views influence fair-use rulings on AI training (<a href="https://www.channelnewsasia.com/business/us-senate-passes-funding-bill-also-gives-trump-control-over-copyright-office-6711391">CNA</a>). Roll Call reported on Dec. 8 that the bill’s sponsor, Rep. Morgan Griffith, says the office performs executive-like functions and that the change has nothing to do with Trump (<a href="https://rollcall.com/2026/12/08/legislative-branch-spending-bill-would-change-control-of-copyright-office">Roll Call</a>).</p>
+  <p>Why it matters to you: three months of stable funding is good for federal-contracting clients, the AI and cyber money is a demand signal, and who runs the Copyright Office will shape what AI developers can train on. We could not confirm that Trump has signed the bill, because the reports we read end at “sent to his desk.”</p>
+ 
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A framing dispute over what the Copyright Office provision is for: a structural fix, or a way to install an AI-friendly official.</p>
+    <p><b>Each source's vantage, interests, access and timing:</b> Rep. Griffith, the House sponsor, argues the office’s registration and rule-making are executive functions and denies any link to Trump; his view comes from a Dec. 8 account and he wrote the bill. Reuters frames it around the 19-month campaign against Perlmutter and the AI industry’s interest in looser rules; its source for the effect on AI policy is a copyright professor, not the White House, which did not comment. Perlmutter has challenged her removal in court. Timing: the text was unveiled Dec. 8 and passed Dec. 11, giving little time for debate.</p>
+    <p><b>What it means for you:</b> The provision is law once signed, regardless of motive. Watch who is nominated: if the pick comes from an AI company’s orbit, the framing question is answered.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the funding bill’s Copyright Office provision?</b></p>
+    <label><input type="radio" name="fb-funding-copyright" value="register"> If Trump names a nominee to replace Shira Perlmutter as Register of Copyrights</label>
+    <label><input type="radio" name="fb-funding-copyright" value="lobby"> If lobbying records or reporting show which AI companies pushed for the Section 211 language</label>
+    <label><input type="radio" name="fb-funding-copyright" value="dst"> If Rick Scott gets his daylight saving time vote before the year ends</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.cnbc.com/2026/12/11/government-shutdown-senate.html">CNBC</a> &middot; <a href="https://www.fox13news.com/news/congress-passes-bill-avert-shutdown-funds-government-until-after-democrats-take-over">Fox 13 Tampa Bay (AP)</a> &middot; <a href="https://breakingdefense.com/2026/12/senate-averts-shutdown-passes-funding-stopgap-with-money-for-dod-ai-shipbuilding/">Breaking Defense</a> &middot; <a href="https://www.channelnewsasia.com/business/us-senate-passes-funding-bill-also-gives-trump-control-over-copyright-office-6711391">Reuters via CNA</a> &middot; <a href="https://rollcall.com/2026/12/08/legislative-branch-spending-bill-would-change-control-of-copyright-office">Roll Call</a> &middot; <a href="https://magica.com/news/funding-bill-presidential-appointment-copyright-register">Magica</a></p>
+</article>
+
+<article id="nvidia">
+  <h3>CBS reports Commerce officials slowed Nvidia export probes because of Huang’s clout with Trump, while Nvidia’s filing and Huang’s testimony tell different stories about who cleared his return</h3>
+  <div class="meta"><span class="chip">AI &amp; tech</span> <span class="chip fu">Continuing lead</span> <span class="chip">Independent corroboration</span></div>
+  <p class="meta">Why it is back: continuing from Friday’s hearing lead on new verifiable facts. CBS published a sourced account of stalled Commerce cases, Rep. Maxine Waters asked the SEC on Friday to look into Huang’s reinstatement, and the company’s own filing now conflicts with what Huang told the House.</p>
+  <p class="src-count">Independent accounts compared: 4 newsrooms (CBS News, CNBC, BBC, AP via Bay News 9 by headline).</p>
+  <p>CBS News reports that top Commerce officials moved slowly on export-control cases touching Nvidia because of Jensen Huang’s standing with Trump, with some cases approaching “paralysis” (<a href="https://www.cbsnews.com/news/commerce-officials-nvidia-jensen-huang-trump-china/">CBS News</a>). Its sources say nobody was told to lay off Nvidia, but the practical effect was that cases stopped. It points to three things: an interagency unit that left at least 40 Nvidia-chip smuggling cases hanging was disbanded in 2025, the Biden-era “AI Diffusion Rule” was rescinded that May, and subpoenas and inspections were denied or left unanswered, all while Nvidia and a chip-industry group spent $10.5 million lobbying Commerce Secretary Howard Lutnick and his deputy. Commerce denies it ever refused requests or gave Nvidia special treatment, and Lutnick denies interference. CBS says the Singapore firm Megaspeed, run by the executive CBS describes as a suspected Chinese intelligence asset with whom Huang had an affair, was added to the trade blacklist only in November, after the New York Times reported on it.</p>
+  <p>A second thread is how Huang got his job back. Trump told CNBC on Nov. 23 “I’ve been speaking to the board directly and indirectly,” and later said, “I was represented at the board.” Huang told House Intelligence in a closed session that Vice President JD Vance called to say the administration supported his return. Nvidia’s delayed 10-Q says the board got assurances “through outside legal counsel” from “senior White House staff” and mentions neither Trump nor Vance (<a href="https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html">CNBC</a>). Waters asked the SEC on Friday whether it has opened an investigation. Nvidia’s stock closed Friday at $127.53, down 8% on the week and 47% from its October high.</p>
+  <p>The BBC adds the security angle: Huang has said under oath he does not recall filling out the 136-page clearance form or when he received a clearance, and that the government never told him his companion was suspected of spying (<a href="https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo">BBC</a>). Bay News 9, carrying AP, says Nvidia has also warned it may owe large fines tied to Taiwan deliveries. Note that “affair” and “suspected spy” are allegations in the reporting, and we could not confirm what was said in the classified session.</p>
+  <p>Why it matters to you: a former Commerce official in the CBS story called Nvidia “10% of the S&amp;P 500,” and it is the center of the AI-infrastructure spending your clients plan around; an enforcement reset could change who can buy chips and on what terms.</p>
+ 
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A factual dispute over who cleared Huang’s return and what was promised, and a second over whether Commerce held back on Nvidia.</p>
+    <p><b>Each source's vantage, interests, access and timing:</b> Trump, speaking to CNBC, claims direct and indirect contact with the board; Huang, testifying behind closed doors, names Vance; the company’s filing, a legal document written by Nvidia’s lawyers with exposure to SEC liability, names only “senior White House staff” and an indirect channel through counsel. On Commerce, CBS’s former and current officials, speaking anonymously and with their own grievances, say cases stalled; the department’s spokesperson and Lutnick deny it and say its export bureau has helped the Justice Department charge 18 individuals in six Nvidia-chip smuggling investigations. Timing: Trump’s remarks are from Nov. 23, the filing from Dec. 9, the testimony from Dec. 10.</p>
+    <p><b>What it means for you:</b> The three accounts cannot all be complete. The SEC question is whether the filing was accurate and complete, which is the one place a documented answer may emerge.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the Nvidia scandal?</b></p>
+    <label><input type="radio" name="fb-nvidia-sec" value="sec"> If the SEC confirms an inquiry into how Huang’s reinstatement was disclosed, or Waters gets a reply</label>
+    <label><input type="radio" name="fb-nvidia-sec" value="lobbying"> If records show more about the $10.5 million lobbying push aimed at Lutnick and his deputy</label>
+    <label><input type="radio" name="fb-nvidia-sec" value="official"> If Lutnick or the Commerce enforcement chief is called to testify, or an inspector general opens a review of the stalled cases</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.cbsnews.com/news/commerce-officials-nvidia-jensen-huang-trump-china/">CBS News</a> &middot; <a href="https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html">CNBC</a> &middot; <a href="https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo">BBC</a> &middot; <a href="https://www.baynews9.com/fl/tampa/business/2026/12/10/nvidia-fines-taiwan">AP via Bay News 9 (headline)</a></p>
+</article>
+
+<article id="oracle-va">
+  <h3>Larry Ellison told a House committee under subpoena that Oracle’s no-bid VA health-records contract “absolutely will not” exceed $27 billion, while members of both parties asked whether political donations bought the $17 billion increase</h3>
+  <div class="meta"><span class="chip">Federal IT / AI &amp; tech</span> <span class="chip new">New</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 4 newsrooms (Stars and Stripes, Military Times, FedScoop, The Register by search excerpt and feed), plus Rep. Maxine Dexter’s official release.</p>
+  <p>Oracle’s chairman and CTO appeared Thursday before the House Veterans’ Affairs Committee under a bipartisan subpoena, over the contract to replace VA’s electronic health records, which began in 2018 with a $10 billion ceiling under Cerner. Oracle bought Cerner in 2022. The VA raised the ceiling about $17 billion to roughly $27 billion without competitive bidding (<a href="https://www.militarytimes.com/news/pentagon-congress/2026/12/11/oracle-chairman-promises-va-contract-absolutely-will-not-go-over-27b/">Military Times</a>). Ellison said under oath the contract “absolutely will not go beyond that cap,” that Oracle will absorb the cost of fixing any patient-safety defects, and that Oracle will hand the committee more than 4,000 safety reports by Dec. 21. He said he never discussed the increase with Trump, the White House or the VA.</p>
+  <p>Members pressed on money and motive. Stars and Stripes reports members of both parties accused him of making multimillion-dollar donations to political action committees backing Trump to get a better deal, and of assuming Congress would pay more to help veterans (<a href="https://www.stripes.com/veterans/2026-12-11/house-va-committee-oracle-health-records-23729902.html">Stars and Stripes</a>). FedScoop adds that Democrats read into the record a Feb. 14, 2025 Oracle document calling a successful rollout a “significant win for the administration’s legacy.” Rep. Herb Conaway said Ellison “bought a product that didn’t work” and is using taxpayer money to fix it for sale elsewhere (<a href="https://fedscoop.com/larry-ellison-defends-oracle-va-ehrm-house-hearing/">FedScoop</a>).</p>
+  <p>The scale is larger than the headline. VA’s deputy secretary told the committee in September that the program will cost about $48 billion, including roughly $37 billion to finish deployment through 2031 and $11 billion to run it afterward; the $27 billion ceiling covers only Oracle’s current contract. The system is live at 19 of 170 medical centers, with 26 more deployments planned in 2027 starting in January, and a 2022 VA inspector general report found 149 patient-harm incidents tied to one defect alone (<a href="https://www.militarytimes.com/news/pentagon-congress/2026/12/11/oracle-chairman-promises-va-contract-absolutely-will-not-go-over-27b/">Military Times</a>).</p>
+  <p>Why it matters to you: this is the clearest live case of a very large federal IT modernization failing, being rebuilt and repriced, and the kind of work consulting firms, including yours, compete or partner for. It ran in trade and military press, not on the national fronts we swept, which is why we rank it underreported against its consequence. We could not confirm the exact month of the ceiling increase: The Register and Rep. Dexter say August, Military Times says September, and Stars and Stripes gives a different year.</p>
+ 
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A dispute over motive and over who is responsible for the overrun.</p>
+    <p><b>Each source's vantage, interests, access and timing:</b> Ellison says the cost reflects inherited Cerner flaws, no national standard across VA hospitals, and expanded VA requirements, and that the ceiling is a cap not a bill; he has a direct financial and reputational interest and was testifying under subpoena. Democrats and some Republicans cite donations and an Oracle document about the administration’s legacy; they did not show a conversation linking the two, which Ellison denies. VA’s own cost estimates, including the $37.2 billion figure GAO called preliminary, come from the agency being criticized. Timing: all accounts are from Dec. 10 to 11 testimony, so no documents have been tested yet.</p>
+    <p><b>What it means for you:</b> The ceiling is a promise by Oracle, not a federal cap on spending: VA’s own $48 billion estimate is the more useful number. Watch the Dec. 21 safety reports and any VA decision on 2027 go-lives.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the Oracle VA contract?</b></p>
+    <label><input type="radio" name="fb-oracle-va" value="reports"> If the 4,000-plus safety reports Oracle owes the committee by Dec. 21 show new patient-harm cases</label>
+    <label><input type="radio" name="fb-oracle-va" value="money"> If records link Ellison’s PAC donations to the timing of the no-bid ceiling increase</label>
+    <label><input type="radio" name="fb-oracle-va" value="golive"> If the VA pauses any of the 26 medical-center go-lives planned for 2027</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.militarytimes.com/news/pentagon-congress/2026/12/11/oracle-chairman-promises-va-contract-absolutely-will-not-go-over-27b/">Military Times</a> &middot; <a href="https://www.stripes.com/veterans/2026-12-11/house-va-committee-oracle-health-records-23729902.html">Stars and Stripes</a> &middot; <a href="https://fedscoop.com/larry-ellison-defends-oracle-va-ehrm-house-hearing/">FedScoop</a> &middot; <a href="https://www.theregister.com/public-sector/2026/12/11/ellison-blames-hospital-differences-as-lawmakers-grill-oracle-over-17b-va-deal-hike/5316155">The Register</a> &middot; <a href="https://dexter.house.gov/media/press-releases/rep-dexter-presses-larry-ellison-under-oath-oracles-no-bid-17-billion-va">Rep. Maxine Dexter (House.gov)</a></p>
+</article>
+
+<article id="g20-doral">
+  <h3>The G20 opens Monday at Trump’s Doral resort without Putin, Zelensky or Saudi Arabia’s crown prince, while Trump says the China tariff truce will be extended and his trade chief attacks Chinese overcapacity</h3>
+  <div class="meta"><span class="chip">World economy / US policy</span> <span class="chip new">Promoted from Friday</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 6 newsrooms (PBS News, Semafor, Nikkei Asia, South China Morning Post, Kyiv Independent, Washington Examiner), plus The Hill and the Guardian by headline.</p>
+  <p>The two-day summit begins Monday, Dec. 14, at Trump National Doral near Miami (<a href="https://www.pbs.org/newshour/show/whats-at-stake-for-the-worlds-major-economies-at-the-g20-summit">PBS News</a>). Russia will be represented by Foreign Minister Sergey Lavrov; Putin was invited and chose not to come. South Africa was not invited, and Trump said he “never even thought of” inviting Zelensky, a snub French President Emmanuel Macron’s office called hard to accept, noting that Zelensky’s presence could help formalize the holiday ceasefire Trump announced Friday (<a href="https://kyivindependent.com/macron-calls-for-zelensky-to-be-invited-to-g20-summit-in-miami/">Kyiv Independent</a>). Saudi Crown Prince Mohammed bin Salman canceled, which was to be a chance at first in-person talks with Trump to seek support for the war with the Houthis (<a href="https://www.semafor.com/article/12/11/2026/saudi-crown-prince-to-skip-g20">Semafor</a>). China confirmed Xi Jinping will attend, according to The Hill.</p>
+  <p>The trade signals point two ways. Trump said Thursday the US will extend its China trade truce beyond Jan. 10, but gave no length and did not say whether Beijing had agreed (<a href="https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-us-will-extend-china-trade-truce-ahead-of-xi-meeting">Nikkei Asia</a>). US Trade Representative Jamieson Greer wrote in the Financial Times that China is “the biggest contributor to structural excess capacity,” that its five-year plans worked, and that allies also distort trade, a combative tone before the meeting (<a href="https://www.scmp.com/news/china/diplomacy/article/3377807/us-trade-chief-accuses-china-allies-distorting-trade-ahead-g20-summit">South China Morning Post</a>). On Friday USTR also found Mexico’s manufacturing practices actionable under Section 301 (below).</p>
+  <p>Florida angle: the military has put a high-energy laser at Homestead Air Reserve Base, operational since Friday, to defend against drones at the summit (<a href="https://www.washingtonexaminer.com/policy/defense/4831121/laser-weapons-system-guard-g20-summit-drones/">Washington Examiner</a>).</p>
+  <p>Why it matters to you: the truce decides whether tariff rates on Chinese goods change next month, which your clients price in, and Xi and Trump are scheduled to meet. We could not confirm whether the truce extension has been agreed with Beijing; no Chinese statement appears in what we read.</p>
+ 
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A dispute over how conciliatory the US is toward China.</p>
+    <p><b>Each source's vantage, interests, access and timing:</b> Trump, speaking to reporters, announced an extension without terms, an easy gesture before a meeting where he wants a deal; Greer, writing for a business audience in the FT, argued China’s model distorts markets and that tariffs are justified, which serves his enforcement agenda. Nikkei, the SCMP and Kyiv Independent report from Asian and Ukrainian vantages, with an interest in how it lands for their audiences; Beijing has not described the truce in anything we read. Timing: Trump’s remark was Thursday, Greer’s piece Thursday, the summit Monday.</p>
+    <p><b>What it means for you:</b> Read the truce as a pause with no stated date. The Jan. 10 expiry stays the date to watch until a written extension appears.</p>
+  </div>
+  <div class="fb">
+    <p><b>Under what conditions should we keep following the G20 summit?</b></p>
+    <label><input type="radio" name="fb-g20-doral" value="truce"> If Trump and Xi announce a written date for the extended tariff truce or a deal on chip export controls</label>
+    <label><input type="radio" name="fb-g20-doral" value="readout"> If the White House issues a readout of a Trump meeting with Lavrov or any Russian official</label>
+    <label><input type="radio" name="fb-g20-doral" value="cyber"> If the leaders’ statement says anything on AI-enabled cyberattacks, or visibly omits it</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.pbs.org/newshour/show/whats-at-stake-for-the-worlds-major-economies-at-the-g20-summit">PBS News</a> &middot; <a href="https://www.semafor.com/article/12/11/2026/saudi-crown-prince-to-skip-g20">Semafor</a> &middot; <a href="https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-us-will-extend-china-trade-truce-ahead-of-xi-meeting">Nikkei Asia</a> &middot; <a href="https://www.scmp.com/news/china/diplomacy/article/3377807/us-trade-chief-accuses-china-allies-distorting-trade-ahead-g20-summit">South China Morning Post</a> &middot; <a href="https://kyivindependent.com/macron-calls-for-zelensky-to-be-invited-to-g20-summit-in-miami/">Kyiv Independent</a> &middot; <a href="https://www.washingtonexaminer.com/policy/defense/4831121/laser-weapons-system-guard-g20-summit-drones/">Washington Examiner</a> &middot; <a href="https://thehill.com/policy/international/6273970-xi-jinping-to-attend-g20-summit-florida-trump/">The Hill (headline)</a></p>
+</article>
+
+<h2 class="section" id="also-today">Also today</h2>
+<p class="secnote">Shorter items that cleared the bar. No per-item questions; one question for the whole tier follows.</p>
+
+<article id="principal">
+  <h3>Principal’s 401(k) outage reached its tenth day with new employer blackout notices; the company says accounts were not compromised but has not said whether it was a cyberattack</h3>
+  <div class="meta"><span class="chip">US financials</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 2 newsrooms (NPR, CNBC).</p>
+  <p>NPR reports Principal said it saw “suspicious activity” on Dec. 2 and disabled customer-facing systems the next day; it says accounts were not compromised and security comes before speed. It has not said whether the incident is a cyberattack or involves AI, and did not answer NPR’s questions. Principal managed more than $625 billion for about 11.3 million plan participants at the end of 2025 (<a href="https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage">NPR</a>). CNBC reports American Express (blackout from Dec. 4), McCormick (Dec. 3) and Casey’s (Dec. 2) told employees of disruptions, and First Community Bankshares reported a blackout beginning Dec. 10. In a Friday letter CEO Deanna Strable said retirement savings remain invested and automated payments for its pension and annuity businesses were restored; many customers still lack access (<a href="https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html">CNBC</a>).</p>
+  <p>Why it is here: the story is now the disclosure gap. Employers, not Principal, are telling workers what is happening, and hardship withdrawals and contribution changes are frozen for affected plans. If your own plan is administered by Principal, check your employer’s notices.</p>
+ 
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A transparency dispute over how much Principal should say.</p>
+    <p><b>Each source's vantage, interests, access and timing:</b> Principal controls the facts and has a liability interest in limiting detail while it investigates; the Pension Rights Center and the National Consumer League, which advocate for participants, say silence is not reassurance and want Congress to investigate. Employers’ SEC filings, written by companies that depend on Principal for facts, show dates and limits but not causes. Timing: all accounts are Dec. 9 to 12.</p>
+    <p><b>What it means for you:</b> “Accounts not compromised” is a statement about balances, not about personal data. Wait for Principal or a regulator to say what, if anything, was taken.</p>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage">NPR</a> &middot; <a href="https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html">CNBC</a></p>
+</article>
+
+<article id="fed-hikes">
+  <h3>Fed Governor Waller says the committee signaled two to three more rate hikes in 2027, and Chicago Fed President Goolsbee says inflation is “getting worse” in services and AI-buildout goods</h3>
+  <div class="meta"><span class="chip">Macro &amp; markets</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 3 (CNBC, Atlantic Council transcript, Reuters via Investing.com by search excerpt).</p>
+  <p>Two days after the Fed voted unanimously for a quarter-point increase to 4%–4.25%, its second since September, Waller said in Miami the committee’s message was “rates had to be hiked two to three more times in 2027,” which he called “a very hawkish signal.” He said market pricing for a January hike was about 70% before the meeting and about 75% now (<a href="https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html">CNBC</a>). Goolsbee, who votes in 2027, said “at best inflation progress has stalled out” and that in services and in items tied to the AI buildout it is “getting worse”; Reuters says he added the Fed may need to be more aggressive if inflation worsens (<a href="https://www.investing.com/news/economy-news/fed-may-need-to-get-more-aggressive-if-inflation-worsens-goolsbeesays-5082447">Reuters via Investing.com</a>). The Atlantic Council hosted Waller’s remarks (<a href="https://www.atlanticcouncil.org/news/transcripts/the-federal-reserves-christopher-waller-on-where-interest-rates-are-headed-in-2027/">transcript</a>).</p>
+  <p>Why it is here: this is new forward guidance, not the decision itself, and it ties inflation to AI spending. Higher borrowing costs affect your clients’ budgets and the financing of the data-center buildout. We did not read the Fed’s own projections table, so “two to three more hikes” is Waller’s description of the committee’s message.</p>
+ 
+  <p class="sources"><b>Sources:</b> <a href="https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html">CNBC</a> &middot; <a href="https://www.atlanticcouncil.org/news/transcripts/the-federal-reserves-christopher-waller-on-where-interest-rates-are-headed-in-2027/">Atlantic Council</a> &middot; <a href="https://www.investing.com/news/economy-news/fed-may-need-to-get-more-aggressive-if-inflation-worsens-goolsbeesays-5082447">Reuters via Investing.com</a></p>
+</article>
+
+<article id="mexico-301">
+  <h3>USTR found Mexico’s manufacturing practices “unreasonable” and actionable under Section 301, and says it will propose a response later, while an interim trade deal is still being negotiated</h3>
+  <div class="meta"><span class="chip">World economy / US policy</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 2 newsrooms (CNBC, Bloomberg Law by headline), plus USTR’s own release.</p>
+  <p>Greer’s office said Friday that Mexico’s policies, including “inadequate labor protections,” export-focused tax incentives and inputs from non-market economies, promote “structural excess capacity,” and that it will propose a responsive action “at a future date” (<a href="https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and">USTR release</a>). CNBC notes Mexico was spared the tariffs of up to 40% imposed on exporters the US judged to have excess capacity, and that the two sides are negotiating an interim deal Mexico says depends on the US reducing Section 232 tariffs on autos and metals (<a href="https://www.cnbc.com/2026/12/12/us-calls-mexicos-manufacturing-practices-unreasonable.html">CNBC</a>). Mexico’s ambassador said in November that immunity from further Section 301 tariffs is a condition of any deal. Bloomberg Law reports USTR said the investigation provides a basis for finding responsive action appropriate (<a href="https://news.bloomberglaw.com/international-trade/us-says-mexicos-excess-capacity-output-warrant-trade-action">Bloomberg Law</a>).</p>
+  <p>Why it is here: autos and metals are the sectors in the parallel Section 232 talks, so a tariff proposal is a cost risk for manufacturers with Mexican supply chains. We could not confirm any proposed rate or date, because none has been published.</p>
+ 
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A negotiating dispute over whether tariffs on Mexico are a threat or a bargaining chip.</p>
+    <p><b>Each source's vantage, interests, access and timing:</b> USTR, which wrote the finding, uses it as leverage in ongoing talks; Mexico’s ambassador, speaking in November, says no new tariffs is a condition of any deal. Neither side has addressed the other’s position since Friday’s finding in what we read.</p>
+    <p><b>What it means for you:</b> The finding itself changes no tariff. The date to watch is the proposed action USTR has not yet set.</p>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and">USTR release</a> &middot; <a href="https://www.cnbc.com/2026/12/12/us-calls-mexicos-manufacturing-practices-unreasonable.html">CNBC</a> &middot; <a href="https://news.bloomberglaw.com/international-trade/us-says-mexicos-excess-capacity-output-warrant-trade-action">Bloomberg Law (headline)</a></p>
+</article>
+
+<article id="kelly">
+  <h3>A federal appeals court ruled 2–1 that Hegseth cannot punish Sen. Mark Kelly for the video telling troops to refuse illegal orders; Hegseth says he will go to the Supreme Court</h3>
+  <div class="meta"><span class="chip">Broader domestic institutions</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 4 (ABC News, Reason, Breitbart, The Hill by headline).</p>
+  <p>A D.C. Circuit panel upheld a lower-court order barring the Defense Secretary from punishing Kelly, a retired Navy captain, saying the effort to retaliate is “incompatible with the First Amendment’s special protection of political speech” (<a href="https://abcnews.com/Politics/court-rules-hegseth-punish-sen-mark-kelly-video/story?id=138849147">ABC News</a>). Judge Florence Pan, joined by Judge Cornelia Pillard, wrote that the government’s position that military retirees must sever ties and give up retirement pay to make such statements is “legally and factually unsupportable” (<a href="https://reason.com/volokh/2026/12/11/d-c-circuit-in-sen-mark-kelly-case-holds-military-retirees-retain-broad-first-amendment-rights/">Reason</a>). Breitbart reports Hegseth vowed a Supreme Court appeal, saying “sedition is sedition” (<a href="https://www.breitbart.com/national-security/2026/12/11/hegseth-vows-supreme-court-appeal-mark-kelly-sedition/">Breitbart</a>).</p>
+  <p>Why it is here: it is the first appellate answer on whether the Pentagon can discipline retirees in Congress for political speech, with a Supreme Court filing likely. We could not confirm the third judge’s dissent from the sources we read.</p>
+ 
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A legal dispute over whether a military retiree’s speech to troops is protected political speech.</p>
+    <p><b>Each source's vantage, interests, access and timing:</b> The panel majority says the government “does not deny” it retaliated and mischaracterizes what Kelly said; the Pentagon, a party with an interest in discipline, argues retirees may not counsel refusing lawful orders; Breitbart’s account is written from the Hegseth side. Timing: ruling and responses Dec. 11.</p>
+    <p><b>What it means for you:</b> No appeal is filed yet in what we read. A Supreme Court petition would be the next dated step.</p>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://abcnews.com/Politics/court-rules-hegseth-punish-sen-mark-kelly-video/story?id=138849147">ABC News</a> &middot; <a href="https://reason.com/volokh/2026/12/11/d-c-circuit-in-sen-mark-kelly-case-holds-military-retirees-retain-broad-first-amendment-rights/">Reason</a> &middot; <a href="https://www.breitbart.com/national-security/2026/12/11/hegseth-vows-supreme-court-appeal-mark-kelly-sedition/">Breitbart</a> &middot; <a href="https://thehill.com/policy/defense/6274937-appeals-court-hegseth-dod-mark-kelly-illegal-orders-video/">The Hill (headline)</a></p>
+</article>
+
+<article id="scotus-attorneys">
+  <h3>The Supreme Court will hear Trump’s workaround for keeping acting U.S. attorneys in office without Senate confirmation, with a decision by the end of June</h3>
+  <div class="meta"><span class="chip">US politics &amp; policy</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 3 newsrooms (CBS News, PBS News, NBC News by headline).</p>
+  <p>The justices agreed Friday to take two appeals, over John Sarcone in northern New York and Sigal Chattah in Nevada, whom the attorney general moved through “special attorney” and “first assistant” titles after their 120-day limits ended (<a href="https://www.cbsnews.com/news/supreme-court-trump-acting-us-attorney-appointments/">CBS News</a>). Lower courts have ruled such appointments unlawful, and similar fights played out in New Jersey, Los Angeles and New Mexico. In New York, courts quashed two Sarcone subpoenas to the state attorney general’s office. The administration says stopping these appointments could cause “chaos” in the next transition (<a href="https://www.pbs.org/newshour/politics/supreme-court-to-weigh-trumps-bid-to-keep-u-s-attorneys-in-power-without-senate-approval">PBS News</a>).</p>
+  <p>Why it is here: the question has already produced court showdowns in at least five districts (northern New York, Nevada, New Jersey, Los Angeles and New Mexico), and the Court will settle it. Arguments are likely next year.</p>
+ 
+  <p class="sources"><b>Sources:</b> <a href="https://www.cbsnews.com/news/supreme-court-trump-acting-us-attorney-appointments/">CBS News</a> &middot; <a href="https://www.pbs.org/newshour/politics/supreme-court-to-weigh-trumps-bid-to-keep-u-s-attorneys-in-power-without-senate-approval">PBS News</a> &middot; <a href="https://www.nbcnews.com/politics/supreme-court/supreme-court-hear-trump-appeal-us-attorney-appointments-rcna610290">NBC News (headline)</a></p>
+</article>
+
+<article id="uthmeier">
+  <h3>Florida Attorney General James Uthmeier told a podcaster “do I want to see mosques? No,” while saying he has no legal way to stop them; the remarks surfaced the week a gunman attacked a Milwaukee mosque</h3>
+  <div class="meta"><span class="chip">Florida / Tampa Bay</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts compared: 1 (Tampa Bay Times, read by syndicated excerpt); background from WFLA and the Guardian.</p>
+  <p>The Tampa Bay Times reports Uthmeier, asked by commentator Patrick Bet-David whether there should be any mosques in America, answered: “Do I want to see mosques? No. Do I have a legal way to stop a mosque from being built? Not without a national security issue,” adding, “I can’t stop somebody from practicing their religion” (<a href="https://www.tampabay.com/news/florida-politics/2026/12/11/uthmeier-mosques-pinellas-islam-terrorism-cair/">Tampa Bay Times</a>). The interview was recorded “last week,” and the Times piece is dated Dec. 11, the day a 19-year-old gunman killed one person at a Milwaukee Islamic center, according to NBC News and others; the excerpt we read does not link the two.</p>
+  <p>Florida designated the Council on American-Islamic Relations a domestic terrorist organization on Nov. 5 under a new law; CAIR suspended Florida operations and, with the ACLU, sued (<a href="https://www.wfla.com/news/florida/cair-suspends-florida-operations-after-court-rejects-groups-request-to-reverse-terrorist-designation/">WFLA</a>). The Times says protests are underway in Pinellas County over a proposed mosque expansion near Tarpon Springs.</p>
+  <p>Why it is here: it is a Florida statewide official, with live litigation and a local zoning fight in your region. We could not confirm the full podcast or any state response beyond the excerpt.</p>
+ 
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A dispute over whether the state’s actions target terrorism or a religion.</p>
+    <p><b>Each source's vantage, interests, access and timing:</b> Uthmeier, a Republican elected official courting the party’s base, says he separates personal belief from legal authority and that Florida acted on a “terrorist connection”; CAIR and the ACLU, who are suing, say the group was never charged with a crime and the law bypasses the First Amendment; critics quoted by the Times, such as a Center for American Progress writer, call the mosque debate Islamophobia. The AG’s quote is from a podcast, not a formal statement.</p>
+    <p><b>What it means for you:</b> The litigation and the Pinellas zoning fight are the checkable parts. The podcast remark is context, not policy.</p>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.arcamax.com/currentnews/newsheadlines/s-4363101">Tampa Bay Times (via ArcaMax)</a> &middot; <a href="https://www.wfla.com/news/florida/cair-suspends-florida-operations-after-court-rejects-groups-request-to-reverse-terrorist-designation/">WFLA</a> &middot; <a href="https://www.tampabay.com/news/florida-politics/2026/12/11/uthmeier-mosques-pinellas-islam-terrorism-cair/">Tampa Bay Times</a></p>
+</article>
+
+<article id="rays">
+  <h3>Hillsborough College trustees vote Monday at 8 a.m. on the ground lease for the Rays stadium, after Tampa’s redevelopment board postponed its own vote to January for the third time</h3>
+  <div class="meta"><span class="chip">Florida / Tampa Bay</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 2 newsrooms (Fox 13, Florida Politics), plus the college’s posted agenda read by search excerpt.</p>
+  <p>The college’s posted agenda for a special meeting at 8 a.m. Monday, Dec. 14, lists approval of a ballpark ground lease with Tampa Bay Rays Stadium Company, separate from the broader development lease approved in May (<a href="https://www.hcfl.edu/docs/BOT%20Agenda%2012142026_0.pdf">Hillsborough College agenda</a>). Florida Politics reports the lease is needed for Hillsborough County’s bond validation, that the county must fulfill about a $796 million commitment to the $2.36 billion stadium, and that the college did not include the lease text in its agenda packet (<a href="https://floridapolitics.com/archives/836856-hillsborough-college-to-weigh-new-rays-stadium-lease-campus-demolition-plans/">Florida Politics</a>). Tampa’s Community Redevelopment Agency on Thursday postponed redevelopment-district changes needed for the city’s $80 million share, the third postponement.</p>
+  <p>Fox 13 reports groundbreaking is now expected in spring, not late this year, and that no construction permits have been applied for (<a href="https://www.fox13news.com/news/rays-stadium-project-tampa-leaders-clash-over-delayed-redevelopment-talks">Fox 13</a>). A Palm Harbor Herald item says Dec. 15; the college’s own agenda says Dec. 14, which we used.</p>
+  <p>Why it is here: it is a dated vote on a Tampa Bay public-money project with a financing condition list, including MLB loan and owner commitments. We could not confirm the lease terms because they are not posted.</p>
+ 
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A dispute over why the redevelopment vote slipped.</p>
+    <p><b>Each source's vantage, interests, access and timing:</b> Councilman Bill Carlson, who is running for mayor, says the administration is dragging its feet for political reasons a month before city elections; Councilman Alan Clendenin says staff is finalizing land-use documents and government moves at “glacier speed.” The mayor’s office declined to comment. Each has an electoral or institutional interest. Timing: statements are from Thursday’s meeting.</p>
+    <p><b>What it means for you:</b> Neither claim is documented yet. The checkable event is whether the CRA vote happens in January and whether trustees approve the lease Monday.</p>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.fox13news.com/news/rays-stadium-project-tampa-leaders-clash-over-delayed-redevelopment-talks">Fox 13 Tampa Bay</a> &middot; <a href="https://floridapolitics.com/archives/836856-hillsborough-college-to-weigh-new-rays-stadium-lease-campus-demolition-plans/">Florida Politics</a> &middot; <a href="https://www.hcfl.edu/docs/BOT%20Agenda%2012142026_0.pdf">Hillsborough College agenda</a></p>
+</article>
+
+<div class="fb" id="also-tier-fb">
+  <p><b>On the items below the line.</b></p>
+  <p>Which of the items below the line should we promote to a lead, and on what development?</p>
+  <label><input type="radio" name="fb-also-tier-dec12" value="rays"> The Rays stadium, if trustees approve the ballpark lease Monday or the redevelopment board slips past January again</label>
+  <label><input type="radio" name="fb-also-tier-dec12" value="principal"> The Principal outage, if Principal or a regulator says whether customer data was taken</label>
+  <label><input type="radio" name="fb-also-tier-dec12" value="mexico"> The Mexico finding, if USTR publishes a proposed tariff rate or date</label>
+</div>
+
+<footer>
+  <h2 class="section">About this edition</h2>
+  <p><b>Provenance.</b> 74 sources checked, 53 of them in the first sweep before any weighting category was consulted. Five leads and seven items below the line (12 stories); the day had enough to clear the 10-story floor. Three leads carry over from earlier editions, each with a stated trigger: the state-systems cyberattacks (a governor’s emergency order, a federal criminal inquiry and the exchange outages), the funding bill (the deadline passed and the Copyright Office text surfaced) and Nvidia (the CBS reporting, the filing and the SEC request). The Oracle lead is new, and the G20 was a short item on Friday and is promoted because the summit opens Monday. Claims we could not confirm are said so in the text: whether Florida’s systems saw activity, whether Trump has signed the funding bill, the content of the classified Nvidia session, the exact month of the Oracle ceiling increase, whether Beijing agreed to the truce extension, the Rays lease terms, and the full Uthmeier interview. We read no Claude edition or other comparison edition before this draft existed, and did not open the original News Bot&rsquo;s current editions; its September issues were used for the radio format only.</p>
+  <p><b>Feedback.</b> Open a labelled <code>brief-feedback</code> issue on <a href="https://github.com/historiocity/News-Agent-v2/issues/new?labels=brief-feedback">News-Agent-v2</a>.</p>
+  <p>Published as <code>issues/2026-12-12-v2.html</code>. Audit gate: <code>scripts/audit.py</code>. Daily method: <code>NEWSBOT_2.0.md</code>.</p>
+</footer>
+<details id="also-noted">
+  <summary>Also noted</summary>
+  <h2 class="section">Also noted</h2>
+  <ul class="noted-list">
+    <li>Oil fell to its lowest level since August on hopes of de-escalation in the Iran war (<a href="https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates">Guardian</a>). Missed: a price move with no new policy fact; the pump-price chain needs a retail price series we did not pull.</li>
+    <li>The New York Times reports the man who helped topple Maduro got a giant oil deal as a reward (<a href="https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html">New York Times</a>). Missed: paywalled headline only, and we could not stand it up elsewhere.</li>
+    <li>West Virginia’s governor said he was disappointed by an AI data center building pause (<a href="https://www.cbsnews.com/video/west-virginia-governor-says-he-was-disappointed-by-ai-data-center-building-pause/">CBS News</a>). Missed: headline only, and the Nscale pause was covered Friday.</li>
+    <li>Musk’s company is building a 64-foot wall around a Mississippi data center to block noise (<a href="https://thehill.com/policy/technology/6275575-musk-builds-ai-data-center-wall/">The Hill</a>). Missed: a local noise fix with no decision or deadline.</li>
+    <li>The FDIC finalized a stablecoin rule while cutting its budget and staff (<a href="https://www.bankingdive.com/news/fdic-budget-staff-cuts-stablecoin-hill-consolidation-large-bank-supervision/877109/">Banking Dive</a>). Missed: the page would not load for us, so we have only the headline.</li>
+    <li>A state attorney cleared a Pasco deputy in the fatal shooting of a man outside a Hudson store (<a href="https://www.tampabay.com/news/crime/2026/12/11/pasco-deputy-shooting-hudson-publix-brandon-whitworth/">Tampa Bay Times</a>). Missed: paywalled and decided weeks ago; no next step is visible.</li>
+    <li>NBC says 26 states delayed Medicaid work requirements to July, while The Hill counts 30 states plus D.C. (<a href="https://www.nbcnews.com/health/health-care/medicaid-work-requirements-26-states-are-delaying-enforcement-new-rule-rcna613513">NBC News</a>). Missed: the counts differ and we did not check which states.</li>
+    <li>Putin agreed to two holiday ceasefires, Dec. 31 to Jan. 2 and Jan. 6 to Jan. 8, and a prisoner exchange (<a href="https://kyivindependent.com/macron-calls-for-zelensky-to-be-invited-to-g20-summit-in-miami/">Kyiv Independent</a>). Missed: no action is due until Dec. 31, and the G20 lead covers the diplomacy.</li>
+    <li>Two Louisiana House runoffs today close the 2026 elections (<a href="https://www.nbcnews.com/politics/2026-election/two-runoffs-deep-red-louisiana-districts-cap-2026-elections-rcna613911">NBC News</a>). Missed: results arrive tonight, after this edition; nothing to weigh yet.</li>
+    <li>Trump is holding up a Saudi nuclear deal until Israel normalizes ties, The Hill and the Times of Israel report (<a href="https://thehill.com/policy/international/6276084-trump-saudi-nuclear-deal-stalled-israel/">The Hill</a>). Missed: headline only, and we did not check how it squares with the earlier Senate vote on the deal.</li>
+    <li>Florida’s dengue outbreak is waning, but experts worry it has become endemic (<a href="https://www.pbs.org/newshour/health/floridas-dengue-outbreak-is-waning-but-experts-worry-whether-its-become-endemic-there">PBS News</a>). Missed: headline only, and no dated decision or case count was in what we read.</li>
+    <li>Mississippi approved new House and Senate maps meant to boost Republican seats, ABC reports (<a href="https://abcnews.com/Politics/wireStory/mississippi-approves-new-house-senate-maps-boost-republican-138859181">ABC News</a>). Missed: headline only; we did not read the maps or any court challenge.</li>
+  </ul>
+</details>
+
+</div>
+</body>
+</html>
