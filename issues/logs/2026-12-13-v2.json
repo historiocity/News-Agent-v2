@@ -1,0 +1,581 @@
+{
+ "date": "2026-12-13",
+ "edition": "morning",
+ "filename": "2026-12-13-v2.html",
+ "generated_at_et": "2026-12-13 07:21-08:40 ET",
+ "outside_watchlist_first": true,
+ "outside_watchlist_first_note": "Watchlist is empty by design. NEWSBOT_2.0.md, config.md and audit.py were read first for rules only. The RSS/headline sweep of 78 feeds (feed list reused from the prior v2 run as a source list only) was fetched fresh and the headlines read before any weighting category, the watchlist, or yesterday's issue was consulted for story choice. Saturday's issue and log were opened afterwards only to check layout and what had already run.",
+ "independence_note": "No comparison edition (Claude, Grok, the original News Bot's current editions, or any parallel folder's draft) was opened. The original News-Agent repo was only read (raw issues/2026-09-05.html, for radio format) and nothing in it was written or touched; the radio format follows NEWSBOT_2.0.md's Feedback radios section.",
+ "broad_sweeps": [
+  "ABC News",
+  "ABC News Australia",
+  "Al Jazeera",
+  "Ars Technica",
+  "Axios",
+  "Banking Dive",
+  "Bay News 9",
+  "BBC",
+  "Breaking Defense",
+  "Breitbart",
+  "CBC",
+  "CBS News",
+  "CISA",
+  "CNBC",
+  "Daily Wire",
+  "Defense One",
+  "DW",
+  "El País",
+  "Euronews",
+  "Federal Register",
+  "Federal Reserve",
+  "Financial Times",
+  "Fox 13 Tampa Bay",
+  "Fox News",
+  "France 24",
+  "Haaretz",
+  "Japan Times",
+  "Justice Department",
+  "Kyiv Independent",
+  "Le Monde",
+  "MarketWatch",
+  "NBC News",
+  "NHK",
+  "New York Post",
+  "New York Times",
+  "Nikkei Asia",
+  "OilPrice",
+  "PBS NewsHour",
+  "Politico",
+  "ProPublica",
+  "Reason",
+  "SCMP",
+  "SCOTUSblog",
+  "SEC",
+  "Semafor",
+  "Sky News",
+  "SpaceNews",
+  "STAT",
+  "Straits Times",
+  "Tampa Bay Times",
+  "TechCrunch",
+  "The Hill",
+  "The Hindu",
+  "The Register",
+  "The Verge",
+  "Times of Israel",
+  "Utility Dive",
+  "Washington Examiner",
+  "WFLA",
+  "Wired",
+  "WUSF",
+  "(read afterward) The Indian Express",
+  "(read afterward) Hindustan Times",
+  "(read afterward) Moneycontrol",
+  "(read afterward) Investing.com (Reuters)",
+  "(read afterward) Stockanalysis",
+  "(read afterward) Bloomberg (headline)",
+  "(read afterward) The Next Web",
+  "(read afterward) HR Dive",
+  "(read afterward) Ogletree",
+  "(read afterward) Tampa Bay Beacons",
+  "(read afterward) Florida Record",
+  "(read afterward) City of Tarpon Springs agenda",
+  "(read afterward) PolicyQuant",
+  "(read afterward) Stars and Stripes",
+  "(read afterward) Inner Circle Ledger",
+  "(read afterward) Xinhua",
+  "(read afterward) Anadolu Agency",
+  "(read afterward) NAMPA (AFP)",
+  "(read afterward) Congress.gov",
+  "(read afterward) House Clerk"
+ ],
+ "sources_swept_before_categories": [
+  "ABC News",
+  "ABC News Australia",
+  "Al Jazeera",
+  "Ars Technica",
+  "Axios",
+  "Banking Dive",
+  "Bay News 9",
+  "BBC",
+  "Breaking Defense",
+  "Breitbart",
+  "CBC",
+  "CBS News",
+  "CISA",
+  "CNBC",
+  "Daily Wire",
+  "Defense One",
+  "DW",
+  "El País",
+  "Euronews",
+  "Federal Register",
+  "Federal Reserve",
+  "Financial Times",
+  "Fox 13 Tampa Bay",
+  "Fox News",
+  "France 24",
+  "Haaretz",
+  "Japan Times",
+  "Justice Department",
+  "Kyiv Independent",
+  "Le Monde",
+  "MarketWatch",
+  "NBC News",
+  "NHK",
+  "New York Post",
+  "New York Times",
+  "Nikkei Asia",
+  "OilPrice",
+  "PBS NewsHour",
+  "Politico",
+  "ProPublica",
+  "Reason",
+  "SCMP",
+  "SCOTUSblog",
+  "SEC",
+  "Semafor",
+  "Sky News",
+  "SpaceNews",
+  "STAT",
+  "Straits Times",
+  "Tampa Bay Times",
+  "TechCrunch",
+  "The Hill",
+  "The Hindu",
+  "The Register",
+  "The Verge",
+  "Times of Israel",
+  "Utility Dive",
+  "Washington Examiner",
+  "WFLA",
+  "Wired",
+  "WUSF"
+ ],
+ "fetch_failures_not_counted": [
+  "Guardian (403)",
+  "Lawfare (403)",
+  "NPR text (403)",
+  "American Banker (no items)",
+  "Yahoo Finance (404)",
+  "EIA (no items)"
+ ],
+ "candidate_list": [
+  {
+   "item": "Trump signs cybersecurity memorandum; SSA cuts links to state unemployment systems; 4+ states still offline",
+   "decision": "KEEP lead (continuing; new verifiable facts: memorandum and SSA cutoff; consulting/financial-services demand)"
+  },
+  {
+   "item": "Vance tells Fortune 100 CEOs to follow IBM on H-1B/consulting visas; Labor final wage rule in Federal Register; Kroger suspended",
+   "decision": "KEEP lead (new; directly changes consulting labor economics; primary document on federalregister.gov)"
+  },
+  {
+   "item": "WSJ: OpenAI missed November revenue targets, enterprise product 42% behind; Nscale pause",
+   "decision": "KEEP lead (new; AI-capex financing signal; single-sourced to WSJ, labeled)"
+  },
+  {
+   "item": "G20 at Doral opens Monday: Putin by video, no Zelensky, Vietnam deal, Xi dinner, Jan 10 truce",
+   "decision": "KEEP lead (continuing; threshold event: summit opens, new scheduling facts)"
+  },
+  {
+   "item": "Principal 401(k) lockout: no restore date, assurance on customer data removed, SEC filing, class action",
+   "decision": "KEEP also today (new disclosure details; financial services)"
+  },
+  {
+   "item": "Trump signs stopgap through March 19; Schumer vows Iran vote after Jan 3",
+   "decision": "KEEP also today (closes open question from Saturday; March 19 deadline)"
+  },
+  {
+   "item": "House passes Iran war-powers resolution 213-208; oil lowest since August; Houthi strikes on Saudi oil sites",
+   "decision": "KEEP also today (energy/geopolitics with US channel; primary roll call)"
+  },
+  {
+   "item": "Pentagon ninth UFO release; Burlison records demand; Canada UFO study",
+   "decision": "KEEP also today (Core UAP disclosure; paperwork track)"
+  },
+  {
+   "item": "Tarpon Springs 12-month data-center moratorium",
+   "decision": "KEEP also today (Florida/data centers; note: vote was Nov 17, not new)"
+  },
+  {
+   "item": "Louisiana runoffs end the midterms; CBS dummymander review",
+   "decision": "KEEP also today (elections; closes the cycle)"
+  },
+  {
+   "item": "WSJ: Trump conditions Saudi nuclear deal on Israel ties vs Saudi denial",
+   "decision": "KEEP also today (source disagreement; was Also noted Saturday)"
+  },
+  {
+   "item": "Supreme Court administrative stay on Venezuelan TPS; response due Dec 18",
+   "decision": "KEEP also today (dated decision; Florida relevance)"
+  },
+  {
+   "item": "Belgian government collapses after De Wever resigns",
+   "decision": "CUT to Also noted (US channel thin)"
+  },
+  {
+   "item": "Trump says Ukraine war doesn't affect US much; overstated Biden aid",
+   "decision": "CUT to Also noted (covered by G20 lead; past figure)"
+  },
+  {
+   "item": "Serbian explosives factory blast, 13 dead",
+   "decision": "CUT to Also noted (no US channel)"
+  },
+  {
+   "item": "Milwaukee mosque shooting kills volunteer guard",
+   "decision": "CUT to Also noted (single act of violence; anti-topic)"
+  },
+  {
+   "item": "Chef Jacky Liang killing, rallies, Trump-Xi-Mamdani cooperation, $12M fundraiser",
+   "decision": "CUT to Also noted (crime story, no policy decision yet)"
+  },
+  {
+   "item": "Canada-India tariff deal",
+   "decision": "CUT to Also noted (no US action)"
+  },
+  {
+   "item": "12 GOP-led states press ahead with Medicaid work rules",
+   "decision": "CUT to Also noted (no dated decision; counts unreconciled)"
+  },
+  {
+   "item": "FT: Kremlin-backed fintech laundered $10bn via Tether",
+   "decision": "CUT to Also noted (paywalled headline)"
+  },
+  {
+   "item": "WSJ via CNBC: Buffett death may leave Berkshire open to activists",
+   "decision": "CUT to Also noted (paywalled secondhand)"
+  },
+  {
+   "item": "Utility Dive: most planned Texas data centers lack end-use customers",
+   "decision": "CUT to Also noted (fetch refused; headline only)"
+  },
+  {
+   "item": "House passes 5-year farm bill delaying SNAP cuts; Burchett urges veto",
+   "decision": "CUT to Also noted (no Senate schedule)"
+  },
+  {
+   "item": "Tampa agencies prepare for HUD mixed-status rule",
+   "decision": "CUT to Also noted (headline only; Florida)"
+  },
+  {
+   "item": "D.C. Circuit upholds Kelly ruling; Hegseth vows Supreme Court appeal",
+   "decision": "CUT: ran in Saturday edition; no new development"
+  },
+  {
+   "item": "Nvidia 10-Q: SEC, DOJ, Commerce probes of Megaspeed; Supermicro whistleblower suit; Huang forfeited $189M",
+   "decision": "CUT: 58-71 hours old and covered Saturday; no new verifiable fact today beyond the G20 mention"
+  },
+  {
+   "item": "Oracle/VA $27B contract",
+   "decision": "CUT: no new development"
+  },
+  {
+   "item": "Fed hawkish talk / FOMC projections",
+   "decision": "CUT: no decision or print today; settled preference: no Fed state-of-play on quiet day"
+  },
+  {
+   "item": "AI financing fears hammer stocks; Janus Henderson warning; Pimco bond ETFs",
+   "decision": "CUT as stand-alone: price moves; folded into OpenAI lead only as context"
+  },
+  {
+   "item": "Mamdani-backed Amazon delivery bill vote next week",
+   "decision": "CUT: local labor bill, outside altitude bar"
+  },
+  {
+   "item": "Birth tourism task force revokes 9,500 visas",
+   "decision": "CUT: single-sourced (Breitbart), no consequence for reader"
+  },
+  {
+   "item": "Trump gives federal workers four-day Christmas holiday",
+   "decision": "CUT: personnel perk, no policy effect"
+  },
+  {
+   "item": "Trump topples ABA law-school accreditor over DEI",
+   "decision": "CUT: Education Department detail unread; outside altitude"
+  },
+  {
+   "item": "FISA 702 renewal lame-duck op-ed",
+   "decision": "CUT: opinion, no filing"
+  },
+  {
+   "item": "Outgoing GOP senators jeopardize Trump nominees as Democratic Senate looms",
+   "decision": "CUT: headline only (Fox); nothing dated"
+  },
+  {
+   "item": "Putin Sarmat nuclear missile in service; Poland presses NATO to intercept drones",
+   "decision": "CUT: no US channel beyond G20 lead"
+  },
+  {
+   "item": "Houthis hit Riyadh landmarks (CBC analysis)",
+   "decision": "MERGED into Iran/oil item as context"
+  },
+  {
+   "item": "Israel PM Eisenkot, rival Tel Aviv rallies, Prosor named ambassador",
+   "decision": "CUT: foreign politics; US channel only via Saudi item"
+  },
+  {
+   "item": "Germany/Spain nationalist gains; France Greens back Mélenchon; Puigdemont returns",
+   "decision": "CUT: foreign elections with no US relationship change"
+  },
+  {
+   "item": "China refiner says oil demand has peaked",
+   "decision": "CUT: no US channel; headline only"
+  },
+  {
+   "item": "Medicaid fraud, Ted Cruz (Daily Wire)",
+   "decision": "CUT: single-sourced advocacy outlet; no filing"
+  },
+  {
+   "item": "Mississippi approves new House and Senate maps",
+   "decision": "CUT: already Saturday Also noted; no new court action"
+  },
+  {
+   "item": "Lightning lose 2-1 to Penguins",
+   "decision": "CUT: sports result (anti-topic)"
+  },
+  {
+   "item": "Pasco deputy cleared in Hudson shooting",
+   "decision": "CUT: Saturday near-miss; no new decision"
+  },
+  {
+   "item": "Citizens Property Insurance will require flood insurance",
+   "decision": "CUT: Tampa Bay Times paywalled beyond lede; headline only; may earn space once read"
+  },
+  {
+   "item": "Florida Supreme Court cites AI in need for new judges",
+   "decision": "CUT: paywalled headline only"
+  },
+  {
+   "item": "Musk/SpaceX 64-foot wall around Mississippi data center",
+   "decision": "CUT: local noise dispute; no dated decision (data-center public-reaction angle noted)"
+  },
+  {
+   "item": "Bill Gates: cyberattacks weekly next year",
+   "decision": "MERGED into cyber lead context (not cited separately)"
+  },
+  {
+   "item": "OpenAI GPT-6.3 Astra release",
+   "decision": "MERGED into OpenAI lead"
+  },
+  {
+   "item": "Border cybersecurity flaws exposed passport data of Altman, Gates",
+   "decision": "CUT: headline only (CNBC)"
+  }
+ ],
+ "candidate_count": 50,
+ "selected": {
+  "leads": [
+   "cyber-memo",
+   "h1b-wage",
+   "openai-slowdown",
+   "g20-doral"
+  ],
+  "also_today": [
+   "principal",
+   "stopgap-signed",
+   "iran-oil",
+   "uap-files",
+   "tarpon-springs",
+   "midterms-end",
+   "saudi-nuclear",
+   "tps-venezuela"
+  ]
+ },
+ "story_floor_note": "12 stories (4 leads + 8 Also today) clear the 10-story floor. The audit does not yet enforce the candidate list or floor (NEWSBOT_2.0.md audit note); both are logged by hand.",
+ "continuing_leads": [
+  {
+   "id": "cyber-memo",
+   "trigger": "new verifiable facts: Trump cybersecurity memorandum (Dec 11) and SSA suspension of state unemployment connections (Dec 12); unemployment systems offline in KS, MD, MO, TX"
+  },
+  {
+   "id": "g20-doral",
+   "trigger": "threshold event: summit opens Dec 14; new facts: Putin by video, Vietnam signing and Xi dinner scheduled, Trump-Zelensky call"
+  }
+ ],
+ "per_article_sources": {
+  "cyber-memo": {
+   "independent": 6,
+   "list": [
+    "Daily Wire",
+    "AP via CNBC",
+    "CNBC",
+    "PBS NewsHour",
+    "The Hill",
+    "WFLA"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "h1b-wage": {
+   "independent": 7,
+   "list": [
+    "Federal Register",
+    "CNBC",
+    "NBC News",
+    "Fox News",
+    "Breitbart",
+    "The Indian Express",
+    "Reuters via Investing.com"
+   ],
+   "marker": "Primary source"
+  },
+  "openai-slowdown": {
+   "independent": 3,
+   "list": [
+    "Wall Street Journal (via TechCrunch, Investing.com, Bloomberg, Stockanalysis)",
+    "Semafor",
+    "CNBC"
+   ],
+   "marker": "Single-sourced"
+  },
+  "g20-doral": {
+   "independent": 6,
+   "list": [
+    "CNBC",
+    "Al Jazeera",
+    "Kyiv Independent",
+    "Japan Times (Reuters)",
+    "Fox News",
+    "Times of Israel (headline)"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "principal": {
+   "independent": 3,
+   "list": [
+    "Breitbart",
+    "CNBC (headline)",
+    "ABC News (headline)"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "stopgap-signed": {
+   "independent": 3,
+   "list": [
+    "CNBC",
+    "Fox 13 Tampa Bay (AP)",
+    "The Hill"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "iran-oil": {
+   "independent": 5,
+   "list": [
+    "House Clerk",
+    "PolicyQuant",
+    "BBC",
+    "CBC",
+    "Times of Israel (headline)"
+   ],
+   "marker": "Primary source"
+  },
+  "uap-files": {
+   "independent": 2,
+   "list": [
+    "CBS News",
+    "Fox News"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "tarpon-springs": {
+   "independent": 3,
+   "list": [
+    "Tampa Bay Beacons",
+    "Florida Record",
+    "Tampa Bay Times (headline)"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "midterms-end": {
+   "independent": 3,
+   "list": [
+    "CNBC",
+    "CBS News",
+    "ABC News"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "saudi-nuclear": {
+   "independent": 3,
+   "list": [
+    "Haaretz",
+    "The Hill",
+    "Times of Israel"
+   ],
+   "marker": "Unconfirmed"
+  },
+  "tps-venezuela": {
+   "independent": 3,
+   "list": [
+    "ABC News",
+    "PBS NewsHour (headline)",
+    "Bay News 9 (headline)"
+   ],
+   "marker": "Independent corroboration"
+  }
+ },
+ "negative_check": {
+  "method": "After drafting, re-read the sweep headlines against the selections and searched them for Pasco, New Port Richey, Tampa, Accenture, Lightning, Duke Energy, TECO, UAP/UFO, JPMorgan, consulting and federal IT.",
+  "result": "No New Port Richey, Accenture, Duke Energy or TECO headline. Lightning appeared only as a game result (anti-topic). A Pasco item (deputy cleared in a Hudson shooting) was a Saturday near-miss with no new decision. Tampa items: Tarpon Springs data-center moratorium (kept as Also today) and a HUD mixed-status rule headline (Also noted). UFO/UAP: two items kept (Pentagon release, Burlison demand). JPMorgan appeared only as a Banking Dive headline on cyber defenses and in the CNBC cyber-jobs piece (Dimon at the White House roundtable), folded into the cyber lead. Underreported: the Labor Department's Federal Register wage rule and Vance's call to follow IBM on consulting visas got little front-page weight outside CNBC/Fox/Indian outlets despite direct consequence for consulting labor, so it was given lead space; the Tarpon Springs moratorium (four weeks old, local) and the Burlison materials allegations are underreported-relative-to-consequence or unverified and were kept short."
+ },
+ "beat_coverage": {
+  "Core - AI & tech industry": "Strongest: OpenAI revenue report and Nscale pause (lead); cyber memorandum (lead). Cleared on enterprise-spend and financing consequence; GPT-6.3 Astra release folded in; SpaceX data-center wall cut.",
+  "Core - Macro & markets": "Hawkish Fed and weekly index losses appeared only as context to the OpenAI lead; no Fed state-of-play per settled preference; oil fall folded into the Iran item.",
+  "World economy": "G20 and Vietnam deal/Xi dinner (lead) cleared on US tariff channel; Canada-India deal cut to Also noted.",
+  "Core - US debt & fiscal": "Stopgap signing and March 19 deadline (Also today); farm bill to Also noted.",
+  "Core - US financials": "Principal lockout (Also today); JPMorgan/Goldman CEOs appear in the cyber lead; Tether laundering item cut as paywalled.",
+  "Core - US politics & policy": "Vance/H-1B wage rule (lead) strongest; stopgap, TPS stay, midterm close (Also today); Medicaid work rules and farm bill near-misses.",
+  "Geopolitics": "G20/Ukraine diplomacy inside the lead; Iran war-powers vote and Houthi strikes (Also today); Serbia blast, Belgium collapse cut for no US channel.",
+  "Science & public health": "Nothing cleared; STAT ASH items were medical-research headlines with no policy change.",
+  "Core - UAP disclosure": "Pentagon ninth release and Burlison demand kept as Also today; files read via CBS because the Pentagon site refused our request.",
+  "Energy & grid": "Brent below $85 and Houthi strikes on Saudi oil sites folded into the Iran item; Utility Dive Texas data-center item headline-only.",
+  "Elections and electoral process": "Louisiana runoffs and CBS redistricting review kept (Also today); Mississippi maps not repeated.",
+  "Broader domestic institutions": "Supreme Court TPS stay kept; Kelly appeals ruling already ran Saturday.",
+  "International with US channel": "Saudi nuclear report vs denial kept (Also today); Israel government, Belgium, Germany/Spain politics cut.",
+  "Florida / Tampa Bay": "Tarpon Springs moratorium kept (note: vote was Nov 17); HUD mixed-status rule and Citizens flood-insurance headline cut to Also noted/paywalled.",
+  "Data centers / power / AI infrastructure": "Nscale pause inside the OpenAI lead; Tarpon Springs; Texas no-customer item headline-only; SpaceX wall cut.",
+  "AI and financial services": "Cyber demand at banks and Principal covered; Banking Dive cyber-spending headline not read."
+ },
+ "feedback_applied": "gh issue list --state all on News-Agent-v2: only #1 (brief-feedback: 2026-11-08c-v2, fb-krakow=charges, no comments), already applied to config.md settled preferences on 9 Nov. No new or recently closed brief-feedback issues, so config.md is unchanged and no config commit is needed.",
+ "config_change": null,
+ "radio_format_reference": "NEWSBOT_2.0.md Feedback radios section and the prior v2 issue's markup: one fb block and one radio group per lead with a condition-based question ending in '?', story-unique names and option text, plus one 'On the items below the line' block after Also today. No stock options.",
+ "first_sweep_count": 61,
+ "sources_checked_list_note": "81 = 61 distinct outlets in the first sweep (multiple feeds from one outlet counted once; aggregator and duplicate feeds excluded) plus 20 read afterward for specific stories (search excerpts or pages). Not counted: feeds that returned nothing or were refused (Guardian, Lawfare, NPR text, American Banker, Yahoo Finance, EIA).",
+ "after_sweep_sources": [
+  "The Indian Express",
+  "Hindustan Times",
+  "Moneycontrol",
+  "Investing.com (Reuters)",
+  "Stockanalysis",
+  "Bloomberg (headline)",
+  "The Next Web",
+  "HR Dive",
+  "Ogletree",
+  "Tampa Bay Beacons",
+  "Florida Record",
+  "City of Tarpon Springs agenda",
+  "PolicyQuant",
+  "Stars and Stripes",
+  "Inner Circle Ledger",
+  "Xinhua",
+  "Anadolu Agency",
+  "NAMPA (AFP)",
+  "Congress.gov",
+  "House Clerk"
+ ],
+ "sources_checked_total": 81,
+ "unconfirmed_claims": [
+  "Who is behind the state cyberattacks and whether AI tools were used",
+  "Text of the Trump cybersecurity memorandum (not found on whitehouse.gov)",
+  "Every OpenAI figure (WSJ paywalled; relays only)",
+  "Vietnam deal terms; whether the China truce will be extended; Xi dinner venue (golf course vs Mar-a-Lago)",
+  "Whether Accenture or other large consultancies changed visa sponsorship; IBM headcount affected",
+  "Burlison Material-1/Material-2 claims; Pentagon UFO site not reachable",
+  "Saudi nuclear condition: WSJ report vs Saudi source, both unnamed",
+  "Principal claims read only through Breitbart; SEC filing not read",
+  "Tarpon Springs: Times article paywalled beyond summary",
+  "House war-powers resolution Senate timing"
+ ],
+ "link_check_note": "All story links were requested with curl after drafting: 200 for most. Returned 403/000 to automated fetch but seen in feeds or search results: The Hill, Times of Israel, Bloomberg, Investing.com, Congress.gov, France 24, FT, Utility Dive, WFLA, Axios. Bay News 9 links use https.",
+ "audit_note": "audit.py exit 0 on every run (HTML-only draft, then HTML plus this log, then a final run after adding a divergence box to the midterms item and one Also noted item); scripts/audit.py was not modified. config.md unchanged.",
+ "audit_attempts": 3
+}
