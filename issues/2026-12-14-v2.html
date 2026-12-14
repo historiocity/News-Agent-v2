@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief — Monday, 14 December 2026 (News Bot 2.0)</title>
+<style>
+  :root { --bg:#fbfaf8; --fg:#1a1a18; --muted:#6b6a66; --rule:#e0ddd6; --link:#1c4f8a; --chip:#eeeae3; --box:#f4f1ea; --accent:#8a3324; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16161a; --fg:#e8e6e1; --muted:#96948d; --rule:#2e2e34; --link:#8ab4e8; --chip:#25252b; --box:#1e1e24; --accent:#d98b76; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif; }
+  .wrap { max-width:42rem; margin:0 auto; padding:2.25rem 1.25rem 4rem; }
+  header { border-bottom:2px solid var(--fg); padding-bottom:1rem; margin-bottom:1.5rem; }
+  h1 { margin:0; font-size:1.85rem; letter-spacing:-0.02em; line-height:1.15; }
+  .kicker { color:var(--muted); font-size:.9rem; margin-bottom:.35rem; }
+  .sub { color:var(--muted); margin-top:.45rem; font-size:.95rem; }
+  .summary { margin-top:.9rem; font-size:1rem; line-height:1.55; }
+  .prov { margin-top:.8rem; font-size:.84rem; color:var(--muted); line-height:1.55; border-left:2px solid var(--rule); padding-left:.75rem; }
+  nav { margin:0 0 2rem; padding:0 0 1rem; border-bottom:1px solid var(--rule); }
+  nav .nav-heading { margin:0 0 .55rem; font-size:1rem; }
+  nav ol { margin:0; padding-left:1.2rem; }
+  nav li { margin:.25rem 0; }
+  nav .also { margin:.6rem 0 0; padding-top:.5rem; border-top:1px solid var(--rule); font-size:.95rem; }
+  a { color:var(--link); }
+  article { margin:0 0 2.4rem; padding-bottom:1.6rem; border-bottom:1px solid var(--rule); }
+  article h3 { margin:0 0 .35rem; font-size:1.28rem; line-height:1.25; font-weight:bold; }
+  h2.section { margin:2.5rem 0 .5rem; padding-top:1rem; border-top:2px solid var(--fg); font-size:1.1rem; letter-spacing:.06em; text-transform:uppercase; }
+  .secnote { color:var(--muted); font-size:.9rem; margin:0 0 1.2rem; }
+  .meta { color:var(--muted); font-size:.86rem; margin-bottom:.7rem; }
+  .chip { display:inline-block; background:var(--chip); padding:.08rem .4rem; border-radius:3px; font-size:.78rem; margin-right:.25rem; white-space:nowrap; }
+  .chip.new { background:transparent; border:1px solid var(--link); color:var(--link); }
+  .chip.fu { background:transparent; border:1px solid var(--accent); color:var(--accent); }
+  .sources { font-size:.88rem; color:var(--muted); margin-top:.8rem; }
+  .div { background:var(--box); border-left:3px solid var(--rule); padding:.7rem .9rem; margin:1rem 0 0; font-size:.94rem; }
+  .div p { margin:.4rem 0; }
+  .div .t { font-weight:bold; font-size:.82rem; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); }
+  details { margin-top:.8rem; }
+  details summary { cursor:pointer; color:var(--link); }
+  footer { color:var(--muted); font-size:.88rem; }
+  .fb { margin-top:1rem; font-size:.9rem; }
+  .fb p { margin:.6rem 0 .2rem; }
+  .fb label { display:block; margin:.15rem 0; }
+  .src-count { font-size:.86rem; color:var(--muted); margin:.35rem 0 .6rem; }
+  .noted-list { margin:.6rem 0 0; padding-left:1.2rem; }
+  .noted-list li { margin:.45rem 0; font-size:.95rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">The Brief &middot; News Bot 2.0 &middot; Monday, 14 December 2026 &middot; morning edition</div>
+  <h1>Lutnick faces the Senate over Nvidia’s China exposure; the G20 opens at Doral with Putin on video; the White House holds its Lisa Cook hearing; Oracle’s results test the AI trade; storms cross Tampa Bay</h1>
+  <p class="summary">Five leads, nine below the line. Commerce Secretary Lutnick faces the Senate on Thursday over the Nvidia and Megaspeed export-control scandal while Democrats raise impeachment; the G20 opened at Trump’s Doral resort with Putin on video and Zelensky shut out, and a Trump-Xi dinner Tuesday sits ahead of the Jan. 10 tariff-truce deadline; the White House holds its hearing on removing Fed Governor Lisa Cook as the Fed signals more rate hikes; Oracle’s earnings tonight test the OpenAI-linked AI financing; and a tornado watch covers New Port Richey with Pasco schools dismissing early. Below the line: a bank lobby fight over a credit card rate cap, Britain’s attribution of an energy cyberattack to Russia, a White House plan to stall Democratic probes, Cuba and a Polk County arrest, Iran’s Kuwait strike and Hormuz claims, Israel’s Oct. 7 inquiry, a bet against life insurers’ private credit, a reported delay in AI-lab encryption warnings, and cloud outages.</p>
+  <p class="sub">Monday morning edition, under the binding Daily method in <code>NEWSBOT_2.0.md</code>: wide net first, categories used only for weighting. 14 stories cleared the bar. Filename: <code>2026-12-14-v2.html</code>. Several wire and paywalled outlets (Reuters, AP, WSJ, Bloomberg, Guardian) were reached by search excerpt or headline only, and each story says what we read; the Federal Register public-inspection list was not checked.</p>
+  <p class="prov"><b>64 sources checked, 47 of them in the first sweep before any weighting category was consulted.</b> First sweep (RSS feeds, headlines read in full list): ABC News, Al Jazeera, Ars Technica, Axios, Banking Dive, Breaking Defense, Breitbart, CBS News, CISA, CNBC, Daily Wire, Defense One, Euronews, Federal Reserve, Fox 13 Tampa Bay, Fox News, France 24, Japan Times, Justice Department, Kyiv Independent, MarketWatch, NBC News, New York Times, New York Post, OilPrice, PBS NewsHour, Politico, ProPublica, Reason, SCMP, SCOTUSblog, SEC, STAT, Semafor, Sky News, Straits Times, Tampa Bay Times, TechCrunch, The Hill, The Hindu, The Verge, Times of Israel, Utility Dive, WFLA, Wall Street Journal, Washington Examiner, Wired. Read afterward for specific stories (pages or search excerpts): Investing.com (Reuters), AP, BBC, GOV.UK, Washington Times, Senate Banking Committee, Pasco News Online, GovOneStop (NWS Tampa Bay alert), usoutage.com, AFP, The Guardian, JNS, The National, Crypto Briefing, EconoTimes, DW, Bay News 9.</p>
+</header>
+
+<nav aria-label="In this issue">
+  <h2 class="nav-heading">In this issue</h2>
+  <ol>
+    <li><a href="#huang-lutnick">Lutnick faces the Senate Thursday over Nvidia’s China exposure as Democrats raise impeachment and Republicans want Rubio and Bessent under oath</a></li>
+    <li><a href="#g20-doral">The G20 opens at Trump’s Doral resort with Putin on video and Zelensky shut out, while a quiet Xi dinner Tuesday decides little about the Jan. 10 tariff-truce deadline</a></li>
+    <li><a href="#cook-hearing">The White House holds its “for cause” hearing on Fed Governor Lisa Cook this morning, after an aide’s letter said the Justice Department has no active criminal case against her</a></li>
+    <li><a href="#ai-trade-oracle">Oracle reports tonight as the AI trade’s stress test, with half its $644 billion backlog tied to OpenAI, while 22 analysts rate Anthropic a buy and shares slip</a></li>
+    <li><a href="#tampa-storms">A tornado watch covers New Port Richey until noon as Pasco schools dismiss two hours early, Hernando and Citrus close, and a flood watch runs across Tampa Bay</a></li>
+  </ol>
+  <div class="also">Below the line:
+  <ol>
+    <li><a href="#cc-cap">Banks are lobbying to stop a credit card interest-rate cap that Democrats and the White House may back next year</a></li>
+    <li><a href="#uk-fsb">Britain blames Russia’s FSB for a June cyberattack on its energy sector and sanctions the unit as Burnham arrives at the G20</a></li>
+    <li><a href="#stall-probes">The White House is planning to run out the clock on Democratic investigations through court fights until Trump’s term ends, Reuters reports</a></li>
+    <li><a href="#cuba">Trump suggests the U.S. could intervene in Cuba before his term ends, as a Canadian pilot who dropped leaflets over Havana is arrested in Polk County</a></li>
+    <li><a href="#iran-kuwait">Iran claims a drone strike on a Kuwaiti airbase used by U.S. forces and mines hitting tankers, which the U.S. denies, as Brent rebounds near $86</a></li>
+    <li><a href="#israel-inquiry">Israel’s new Eisenkot government approves a state inquiry into the Oct. 7 failures and expects to be hosted by Trump at Mar-a-Lago next week</a></li>
+    <li><a href="#life-insurers">A hedge fund manager bets against U.S. life insurers’ private-credit holdings, calling it “The Big Short 2”</a></li>
+    <li><a href="#nsa-delay">Axios reports government review delayed OpenAI and Anthropic’s encryption warnings to industry by weeks</a></li>
+    <li><a href="#outages">A Microsoft cloud outage and a Meta outage hit services a month after another major Microsoft disruption</a></li>
+  </ol>
+  </div>
+  <div class="also"><a href="#also-noted">Also noted: near-misses and why they missed</a></div>
+</nav>
+
+<h2 class="section" id="leads">Leads</h2>
+
+<article id="huang-lutnick">
+  <h3>Lutnick faces the Senate Thursday over Nvidia’s China exposure as Democrats raise impeachment and Republicans want Rubio and Bessent under oath</h3>
+  <div class="meta"><span class="chip">Core: AI &amp; tech</span> <span class="chip">Core: US politics &amp; policy</span> <span class="chip new">New</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 5 (NBC News, Semafor and ABC News read in full; Reuters via Investing.com and the Washington Times by search excerpt).</p>
+  <p>The Senate Banking Committee has scheduled Commerce Secretary Howard Lutnick for an open, hybrid hearing on Thursday, Dec. 17 at 9 a.m., titled “Oversight of U.S. Export Controls” (<a href="https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/">committee notice</a>). Sen. John Kennedy, a Louisiana Republican on the committee, said the Senate may also ask Treasury Secretary Scott Bessent and Secretary of State Marco Rubio to testify, because Bessent “knows a lot about this issue” (<a href="https://www.nbcnews.com/politics/congress/john-kennedy-trump-administration-officials-testify-nvidia-chips-rcna614201">NBC News</a>). The trigger is the Nvidia scandal. Last month Jensen Huang was ousted as Nvidia’s chief executive after the New York Times reported an extramarital affair with a woman suspected of spying for China; she worked at Megaspeed, a Singapore company under investigation for diverting U.S. chips. Huang was reinstated days later after Trump and senior officials urged Nvidia’s board to bring him back.</p>
+  <p>The legal case is now concrete. The Justice Department’s Dec. 8 indictment accuses Shuwei “Sam” Shao, Yih-Shyan “Wally” Liaw and Ruei-Tsang “Steven” Chang of conspiring to send about $2.5 billion of Nvidia-equipped servers to China; Liaw awaits trial and the other two are fugitives (<a href="https://www.washingtontimes.com/news/2026/dec/8/doj-says-chinese-executive-diverted-nvidia-chips-china-megaspeed/">Washington Times</a>). Megaspeed denies wrongdoing. The political case is about timing: Commerce had investigated Megaspeed since 2024 but added it to the Entity List only on Nov. 23, and Bessent has said Commerce was responsible for the delay (<a href="https://www.investing.com/news/economy-news/explainerfive-questions-us-lawmakers-are-likely-to-ask-lutnick-5084886">Reuters, via Investing.com</a>). Republican Sens. Mike Rounds, Pete Ricketts and John Curtis have called Lutnick’s “reported stalling” a question for the committee, and Democrats are going further: Minority Leader Hakeem Jeffries wants to know whether actions were “designed to enrich friends and family members,” and Rep. Yassamin Ansari says Lutnick “absolutely” should be impeached (<a href="https://www.semafor.com/article/12/14/2026/some-democrats-float-impeaching-lutnick">Semafor</a>).</p>
+  <p>Former Commerce Secretary Gina Raimondo told ABC on Sunday that Lutnick “enabled China to gain ground on us” by rolling back her export controls and replacing them with nothing (<a href="https://abcnews.com/Politics/raimondo-lutnick-enabled-china-gain-ground-us-ai/story?id=138883963">ABC News</a>). Lutnick’s answer, in posts on X summarized by Reuters, is that the Biden administration did too little and that his enforcement has been “very effective.” Elizabeth Warren, who would chair Banking when Democrats take the Senate next month, wants to know why the government let Huang raise Nvidia’s profits at national-security risk.</p>
+  <p>Why it matters to you: export-control rules decide which AI hardware reaches which customers, and AI infrastructure work is a large share of what consulting and financial-services clients are buying. A tighter regime, or a Commerce shake-up, changes chip supply, compliance work and the clients’ own timelines. Watch Thursday’s hearing format, whether Rubio or Bessent are formally invited, and whether the case against Shao, Liaw and Chang names recipients of the servers.</p>
+  <p>We could not confirm that Alice Huang has ties to Chinese intelligence; U.S. officials allege it and China denies it, and we could not reach her. We did not read the indictment or the classified memo Axios says Lutnick received before Trump’s May trip to China. Reports differ on the hearing format: the committee’s notice says open session, while EconoTimes, citing Axios, said earlier that a closed-door sworn interview was planned and that Sen. Maria Cantwell asked for a joint public hearing (<a href="https://econotimes.com/Lutnick-Set-for-Senate-Testimony-Over-Nvidia-s-China-Related-Chip-Risks-1785994">EconoTimes</a>).</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A dispute over responsibility. Lutnick and the Biden-era Commerce chief each blame the other’s tenure; Bessent says Commerce held up the Megaspeed listing; Huang told the Senate he does not believe Megaspeed diverted chips.</p>
+    <p><b>Vantage, interests, access and timing:</b> Raimondo is a Democrat out of office with a New York Times op-ed to her name and no access to current files. Lutnick is defending his own record in posts on X, not under oath. Bessent’s comment is a Treasury official placing blame on a sister agency. Republicans on the committee have senior-level access but are signaling the questions, not findings. All of it is before Thursday’s testimony.</p>
+    <p><b>What this means for you:</b> Treat the delay and blame claims as open until Lutnick testifies under oath. The indictment is the only dated, court-tested fact; the rest is positioning ahead of a Democratic House and Senate that will hold subpoena power in January.</p>
+  </div>
+  <div class="fb">
+    <p>Under what conditions should we keep following the Nvidia export-control scandal?</p>
+    <label><input type="radio" name="fb-huang" value="entity"> If Lutnick’s testimony names who at Commerce delayed putting Megaspeed on the Entity List</label>
+    <label><input type="radio" name="fb-huang" value="records"> If a senator releases records of Lutnick’s contacts or family business ties with Huang</label>
+    <label><input type="radio" name="fb-huang" value="servers"> If a court filing in the Shao, Liaw and Chang case shows who received the diverted servers</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.nbcnews.com/politics/congress/john-kennedy-trump-administration-officials-testify-nvidia-chips-rcna614201">NBC News</a> &middot; <a href="https://www.investing.com/news/economy-news/explainerfive-questions-us-lawmakers-are-likely-to-ask-lutnick-5084886">Reuters via Investing.com</a> &middot; <a href="https://www.semafor.com/article/12/14/2026/some-democrats-float-impeaching-lutnick">Semafor</a> &middot; <a href="https://abcnews.com/Politics/raimondo-lutnick-enabled-china-gain-ground-us-ai/story?id=138883963">ABC News</a> &middot; <a href="https://www.washingtontimes.com/news/2026/dec/8/doj-says-chinese-executive-diverted-nvidia-chips-china-megaspeed/">Washington Times</a> &middot; <a href="https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/">Senate Banking Committee notice</a> &middot; <a href="https://econotimes.com/Lutnick-Set-for-Senate-Testimony-Over-Nvidia-s-China-Related-Chip-Risks-1785994">EconoTimes</a></p>
+</article>
+
+<article id="g20-doral">
+  <h3>The G20 opens at Trump’s Doral resort with Putin on video and Zelensky shut out, while a quiet Xi dinner Tuesday decides little about the Jan. 10 tariff-truce deadline</h3>
+  <div class="meta"><span class="chip">World economy</span> <span class="chip fu">Continuing lead</span> <span class="chip">Independent corroboration</span></div>
+  <p class="meta">Why it is back: continuing from Sunday’s G20 lead on a threshold event. The two-day summit opened today, and Putin’s video format, a combative Trump-Zelensky call and a new UK attribution against Russia landed in the last 24 hours.</p>
+  <p class="src-count">Independent accounts compared: 5 (AP via PBS NewsHour read in full; AFP, the Guardian live blog, the Kyiv Independent and the AP wire story by search excerpt).</p>
+  <p>World leaders gather today and tomorrow at Trump’s Doral golf club near Miami for talks on AI governance, trade and Ukraine (<a href="https://apnews.com/article/g20-summit-trump-russia-ukraine-ai-trade-57633b4da949fe97cfe275ca7741b48d">AP</a>). Putin will join by video rather than travel; Foreign Minister Sergei Lavrov is attending in person, and the Guardian’s live blog says Putin’s remarks are expected to focus on the economy, not Ukraine (<a href="https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates">Guardian</a>). Zelensky was not invited. Trump said “Russia’s a member of the G20, Zelenskyy’s not,” though several non-members such as Poland, Norway and Qatar are attending. Before flying to Florida, Trump held a reportedly combative call with Zelensky and raised his voice several times over a holiday ceasefire Trump says he negotiated with Putin (<a href="https://kyivindependent.com/putin-to-join-g20-summit-virtually-as-ukraine-remains-excluded/">Kyiv Independent</a>).</p>
+  <p>The economic stake is the Trump-Xi dinner on Tuesday, their fourth meeting in under seven months. The U.S.-China trade truce expires Jan. 10. The White House has said it expects no announcements, and U.S. officials say the Nvidia spy scandal is unlikely to be discussed (<a href="https://www.afp.com/en/trump-hosts-g20-kremlin-says-putins-virtual-attendance-positive">AFP</a>). The AP’s read is less settled: it says Washington’s push to restrict advanced chips and Beijing’s hold on rare earths are “wild cards” that could end a year of relative calm, and that the Nvidia fallout has made lawmakers push for tighter chip controls (<a href="https://www.pbs.org/newshour/world/latest-trump-xi-meeting-comes-as-nvidia-fallout-leaves-a-rockier-path-for-u-s-china-relations">AP via PBS NewsHour</a>).</p>
+  <p>Why it matters to you: the truce deadline sets whether tariffs on Chinese goods and Chinese rare-earth restrictions return in January, which feeds directly into client planning at consulting and financial-services firms. The summit is also in Florida, though the motorcades and security closures are around Miami, not Tampa Bay. Watch for a written truce extension or any joint language on AI, whether a ceasefire text appears, and what the UK says to Putin, since Britain announced today that it is sanctioning Russia’s FSB over a June energy-grid attack.</p>
+  <p>We could not confirm what Putin will say, whether a Ukraine holiday ceasefire has been agreed in writing, or what Trump and Xi will discuss at dinner; each depends on events after this brief was written.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A dispute over what the summit is for. The White House frames Tuesday’s dinner as a stock-taking with no announcements; the AP says unresolved chips and rare earths could unravel the truce; Kyiv and Macron argued Zelensky’s presence could help formalize a ceasefire, while Trump says Ukraine has no seat as a non-member.</p>
+    <p><b>Vantage, interests, access and timing:</b> The White House briefers are anonymous and have an interest in lowering expectations so a modest outcome looks like a win. The AP’s analysis relies on outside scholars such as CSIS’s Ilaria Mazzocco. Zelensky and Macron are arguing from Kyiv’s and Paris’s interest in being in the room. All of it predates the sessions themselves.</p>
+    <p><b>What this means for you:</b> Plan for no deal on Tuesday and a live Jan. 10 deadline. A written extension would be the real news; a statement about “stability” would not be.</p>
+  </div>
+  <div class="fb">
+    <p>Under what conditions should we keep following the G20 and the Trump-Xi talks?</p>
+    <label><input type="radio" name="fb-g20" value="truce"> If the White House or Beijing announces an extension of the Jan. 10 trade truce after the Xi dinner</label>
+    <label><input type="radio" name="fb-g20" value="ceasefire"> If a written Ukraine holiday-ceasefire text appears after Putin’s video remarks or another Trump-Zelensky call</label>
+    <label><input type="radio" name="fb-g20" value="ai"> If the leaders’ statement sets any rules on AI governance or advanced-chip exports</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://apnews.com/article/g20-summit-trump-russia-ukraine-ai-trade-57633b4da949fe97cfe275ca7741b48d">AP</a> &middot; <a href="https://www.pbs.org/newshour/world/latest-trump-xi-meeting-comes-as-nvidia-fallout-leaves-a-rockier-path-for-u-s-china-relations">AP via PBS NewsHour</a> &middot; <a href="https://www.afp.com/en/trump-hosts-g20-kremlin-says-putins-virtual-attendance-positive">AFP</a> &middot; <a href="https://www.afp.com/en/trumps-g20-feature-putin-zoom-dinner-xi">AFP (preview)</a> &middot; <a href="https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates">Guardian live blog</a> &middot; <a href="https://kyivindependent.com/putin-to-join-g20-summit-virtually-as-ukraine-remains-excluded/">Kyiv Independent</a></p>
+</article>
+
+<article id="cook-hearing">
+  <h3>The White House holds its “for cause” hearing on Fed Governor Lisa Cook this morning, after an aide’s letter said the Justice Department has no active criminal case against her</h3>
+  <div class="meta"><span class="chip">Core: Macro &amp; markets</span> <span class="chip">Core: US politics &amp; policy</span> <span class="chip new">New</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 5 (CNBC read in full; Axios, Reuters via Investing.com, Politico and the BBC by search excerpt).</p>
+  <p>A special White House panel was set to begin a hearing at 8 a.m. today on whether Trump may fire Federal Reserve Governor Lisa Cook “for cause” over allegations she committed mortgage fraud, which she denies. The news came overnight: Kevin Hassett, who directs the National Economic Council and sits on the panel, wrote to Cook’s lawyers on Friday that “we are told that there is no active DOJ criminal investigation into you,” according to a letter CNBC obtained Sunday (<a href="https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html">CNBC</a>). Justice Department lawyers are still scheduled to present the evidence at the hearing. Cook’s attorney Abbe Lowell said that “if there is not even probable cause to charge Governor Cook, there certainly cannot be legal ‘cause’ to remove her.”</p>
+  <p>The legal point is narrower than it sounds. The Federal Reserve Act lets a president remove a governor “for cause” but does not define the term, and it has generally been read as malfeasance, neglect of duty or abuse of office; it does not require a criminal investigation or conviction. Cook is unlikely to attend: her lawyers say the White House has not provided the evidence it promised in advance, and Hassett says it will be provided only if she attends. They also asked that Hassett be removed from the panel for prejudging the case, which he refused.</p>
+  <p>The context is a Fed already at odds with the White House. On Dec. 9 the Federal Open Market Committee voted 12-0 to raise rates a quarter point to 4.00%-4.25%, its second increase this year, and 17 of 18 officials projected at least two more in 2027 (<a href="https://www.axios.com/2026/12/09/fed-rates-warsh-trump">Axios</a>; <a href="https://www.investing.com/news/economy-news/fed-policymakers-see-two-more-rate-hikes-in-2027-forecasts-show-5077190">Reuters, via Investing.com</a>). Chair Kevin Warsh, Trump’s own pick, said inflation, at 3.8% for the year to October, is “too high” (<a href="https://www.bbc.com/news/articles/cxlylp5lg25vo">BBC</a>), days after Trump demanded a “GIANT” cut (<a href="https://www.politico.com/news/2026/12/09/warsh-risks-trumps-wrath-with-fed-poised-for-another-rate-hike-01199242">Politico</a>).</p>
+  <p>Why it matters to you: a Fed seat won or lost this way would show how much independence the central bank has left just as it is raising rates against the president’s wishes. That feeds mortgage and credit pricing, the funding costs of financial-services clients, and the rate path in the 2027 projections. Watch whether Trump announces a removal decision, whether Cook sues, and whether Warsh or other governors speak to the process.</p>
+  <p>We could not confirm whether Cook appeared or what evidence the Justice Department presented, because the hearing began after this brief was written. We did not see the Hassett letter itself, only CNBC’s account of it.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A dispute over what “cause” requires. The White House side treats the lack of a criminal probe as irrelevant to a personnel decision; Cook’s lawyers say no probable cause means no cause.</p>
+    <p><b>Vantage, interests, access and timing:</b> Hassett wrote the letter, sits on the panel and is a presidential adviser, so he has an interest in a firing that holds up. Lowell is Cook’s advocate and chose to share the letter’s message and his reply with CNBC. CNBC saw the letter Sunday evening, before the hearing, so neither side’s argument has been tested in front of a judge.</p>
+    <p><b>What this means for you:</b> Do not read the missing criminal case as a ruling on whether Cook can be removed; it makes any firing more litigable, not impossible. The practical risk is a court fight over the Fed’s independence in a year when it is raising rates.</p>
+  </div>
+  <div class="fb">
+    <p>Under what conditions should we keep following the Cook removal fight?</p>
+    <label><input type="radio" name="fb-cook" value="decision"> If Trump announces a decision to remove Cook or the panel publishes its evidence</label>
+    <label><input type="radio" name="fb-cook" value="court"> If Cook sues or a court sets a date to hear her challenge to the removal</label>
+    <label><input type="radio" name="fb-cook" value="warsh"> If Warsh or another Fed governor comments on the Cook process in public</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html">CNBC</a> &middot; <a href="https://www.axios.com/2026/12/09/fed-rates-warsh-trump">Axios</a> &middot; <a href="https://www.investing.com/news/economy-news/fed-policymakers-see-two-more-rate-hikes-in-2027-forecasts-show-5077190">Reuters via Investing.com</a> &middot; <a href="https://www.bbc.com/news/articles/cxlylp5lg25vo">BBC</a> &middot; <a href="https://www.politico.com/news/2026/12/09/warsh-risks-trumps-wrath-with-fed-poised-for-another-rate-hike-01199242">Politico</a></p>
+</article>
+
+<article id="ai-trade-oracle">
+  <h3>Oracle reports tonight as the AI trade’s stress test, with half its $644 billion backlog tied to OpenAI, while 22 analysts rate Anthropic a buy and shares slip</h3>
+  <div class="meta"><span class="chip">Core: AI &amp; tech</span> <span class="chip">AI &amp; financial services</span> <span class="chip fu">Continuing lead</span> <span class="chip">Independent corroboration</span></div>
+  <p class="meta">Why it is back: continuing from Sunday’s OpenAI lead on a threshold event. Oracle’s earnings tonight test the OpenAI-linked backlog, and Anthropic’s post-IPO analyst coverage began today.</p>
+  <p class="src-count">Independent accounts compared: 4 (Reuters via Investing.com read in full; CNBC and Reuters via AOL by search excerpt; MarketWatch headline).</p>
+  <p>Oracle reports fiscal second-quarter results after the close today. Its stock is down roughly 50% this year, and Investing.com calls it a canary for debt-funded AI data-center spending: about $644 billion in contracted backlog, roughly half tied to OpenAI, total debt near $169 billion including leases, negative free cash flow of $5.4 billion last quarter on $28.5 billion of capital spending, and a $20 billion November raise with coupons of 7% to 8.65% (<a href="https://www.investing.com/news/stock-market-news/oracles-makeorbreak-moment-can-earnings-save-its-stock-and-the-ai-trade-5084974">Investing.com</a>). Consensus is about $21.3 billion in revenue and $1.89 a share; the number to watch is cloud-infrastructure revenue, forecast to rise more than 122% to about $9.1 billion. Options imply a 14% to 15% move.</p>
+  <p>The other half of the trade moved today. Anthropic, which listed in November at $83 and raised $119.5 billion, saw its IPO quiet period end, and all the underwriters initiated coverage with buy-equivalent ratings; Investing.com counted 22 buys and no sells, with targets from $148 (Barclays, which flagged slower enterprise adoption, data-center delays and competition) to $175 (Morgan Stanley) (<a href="https://www.investing.com/news/stock-market-news/wall-street-goes-allin-on-anthropic-as-ipo-quiet-period-ends-5084885">Investing.com</a>; <a href="https://www.aol.com/articles/wall-street-bullish-anthropic-analysts-095347000.html">Reuters, via AOL</a>). Shares were down about 2.6% at $118.45 premarket. CNBC’s morning note says the two stocks are pulling the tech trade in opposite directions after a week in which the Dow fell 3.5%, the S&P 500 3.2% and the Nasdaq 2.5% (<a href="https://www.cnbc.com/2026/12/14/oracle-anthropic-divide-tech-trade.html">CNBC</a>); MarketWatch’s headline puts December’s start as the worst since 2018 (<a href="https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5">MarketWatch</a>).</p>
+  <p>Why it matters to you: Oracle’s numbers are the clearest read this week on whether the AI build-out that consulting firms like yours sell implementation work around is converting orders into cash, and the OpenAI share of backlog is the link to last week’s report that OpenAI missed its November revenue targets. A weak print would push clients toward caution on projects; a clean one would ease the financing worry. Watch the backlog’s OpenAI share, any change to the $90 billion fiscal-year revenue target, and how banks and insurers that fund data centers describe their exposure.</p>
+  <p>We could not confirm Oracle’s results; they were not out when this brief was written. We could not read the Wall Street Journal report on OpenAI’s misses because of its paywall, so that figure is not repeated here.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A dispute over what the numbers mean. The sell side is unanimously positive on Anthropic and some analysts say Oracle’s sentiment is “near max negative” and oversold; the debt data and a market falling for two weeks support the bear case.</p>
+    <p><b>Vantage, interests, access and timing:</b> The banks initiating Anthropic coverage are the underwriters of its $119.5 billion IPO, which has a revenue interest in a positive view, and the same quiet-period timing means every bank spoke on the same morning. Jefferies’ Brent Thill, who calls Oracle oversold, has a $225 target and is paid to cover the sector. The Oracle bears are citing balance-sheet data the company has already disclosed.</p>
+    <p><b>What this means for you:</b> Treat the Anthropic initiations as bullish marketing from underwriters, not independent confirmation. Oracle’s balance sheet is the harder evidence, and its guidance tonight will tell you more about client AI spending than the analyst targets do.</p>
+  </div>
+  <div class="fb">
+    <p>Under what conditions should we keep following the financing strain behind the AI build-out?</p>
+    <label><input type="radio" name="fb-aitrade" value="backlog"> If Oracle’s filing shows how much of its backlog depends on OpenAI</label>
+    <label><input type="radio" name="fb-aitrade" value="lenders"> If a bank, insurer or private-credit fund discloses its data-center loan exposure</label>
+    <label><input type="radio" name="fb-aitrade" value="integrators"> If Accenture or another large consulting firm cites delayed or cancelled AI projects</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.investing.com/news/stock-market-news/oracles-makeorbreak-moment-can-earnings-save-its-stock-and-the-ai-trade-5084974">Investing.com: Oracle preview</a> &middot; <a href="https://www.investing.com/news/stock-market-news/wall-street-goes-allin-on-anthropic-as-ipo-quiet-period-ends-5084885">Investing.com: Anthropic coverage</a> &middot; <a href="https://www.aol.com/articles/wall-street-bullish-anthropic-analysts-095347000.html">Reuters via AOL</a> &middot; <a href="https://www.cnbc.com/2026/12/14/oracle-anthropic-divide-tech-trade.html">CNBC</a> &middot; <a href="https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5">MarketWatch (headline)</a></p>
+</article>
+
+<article id="tampa-storms">
+  <h3>A tornado watch covers New Port Richey until noon as Pasco schools dismiss two hours early, Hernando and Citrus close, and a flood watch runs across Tampa Bay</h3>
+  <div class="meta"><span class="chip">Florida / Tampa Bay</span> <span class="chip new">New</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 4 (Fox 13 Tampa Bay, Pasco News Online and Bay News 9 read in full; National Weather Service alert text via GovOneStop), plus WFLA and Tampa Bay Times by headline.</p>
+  <p>The National Weather Service’s Tampa Bay office kept Tornado Watch 726 in force until noon today for Pasco, Pinellas, Hillsborough, Citrus, Hernando, Polk and Sumter counties, and its list of covered places includes New Port Richey, Holiday, Hudson and Zephyrhills (<a href="https://govonestop.com/nws/florida-extreme-tornado-watch-effective-12142026-0325">alert text via GovOneStop</a>). Bay News 9 says Gulf storms will bring heavy rain, lightning, gusty winds and a chance of a few tornadoes “throughout Monday” (<a href="https://baynews9.com/fl/tampa/news/2026/12/14/svr-wx---watches-warnings-sandbox">Bay News 9</a>). A watch means conditions are favorable; a warning means a tornado is detected or spotted, and the advice then is to shelter at once.</p>
+  <p>Pasco County Schools will dismiss every campus two hours early, cancel after-school activities and keep PLACE afternoon care closed, and the district has not said whether Tuesday is affected (<a href="https://www.fox13news.com/news/severe-weather-threat-prompts-early-dismissal-pasco-county-schools">Fox 13</a>; <a href="https://www.pasconewsonline.com/pasco-county-schools-to-dismiss-two-hours-early-monday-due-to-severe-weather-threat/">Pasco News Online</a>). Fox 13 headlines also report Hernando and Citrus schools closed, Hillsborough on an early-release day and Pinellas changing dismissal times, and WFLA reports flood watches across the Bay area; we did not read those pages in full. Duke Energy’s outage tracker showed 403 customers without power in Pasco at 4:38 a.m., against about 328,600 customers in the county (<a href="https://usoutage.com/duke-energy/">usoutage.com, a tracker that republishes Duke’s data</a>).</p>
+  <p>Why it matters to you: you are inside the watch area and the storms were forecast to run through the day. The early dismissal affects school pickup timing; ground-level flooding and power outages were the district’s stated concerns. Watch for a tornado warning for Pasco, for outages rising beyond the early-morning count, and for whether schools announce a Tuesday change.</p>
+  <p>We could not confirm how many outages were active after 4:38 a.m. or the rainfall totals so far, and the outage tracker is a third-party aggregator, not Duke Energy itself.</p>
+  <div class="fb">
+    <p>Under what conditions should we keep following today’s Tampa Bay storm threat?</p>
+    <label><input type="radio" name="fb-storm" value="outage"> If Duke Energy or Pasco County report outages or road closures near New Port Richey</label>
+    <label><input type="radio" name="fb-storm" value="warning"> If the National Weather Service issues a tornado warning for Pasco County</label>
+    <label><input type="radio" name="fb-storm" value="tuesday"> If Pasco schools announce a closure or schedule change for Tuesday</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.fox13news.com/news/severe-weather-threat-prompts-early-dismissal-pasco-county-schools">Fox 13 Tampa Bay</a> &middot; <a href="https://www.pasconewsonline.com/pasco-county-schools-to-dismiss-two-hours-early-monday-due-to-severe-weather-threat/">Pasco News Online</a> &middot; <a href="https://baynews9.com/fl/tampa/news/2026/12/14/svr-wx---watches-warnings-sandbox">Bay News 9</a> &middot; <a href="https://govonestop.com/nws/florida-extreme-tornado-watch-effective-12142026-0325">NWS alert via GovOneStop</a> &middot; <a href="https://usoutage.com/duke-energy/">Duke outages via usoutage.com</a> &middot; <a href="https://www.wfla.com/weather/tampa-bay-counties-under-flood-watch-as-florida-braces-for-heavy-rain-storms/">WFLA (headline)</a> &middot; <a href="https://www.tampabay.com/news/education/2026/12/14/threatening-weather-prompts-shortened-school-day-around-tampa-bay/">Tampa Bay Times (headline)</a></p>
+</article>
+
+<h2 class="section" id="also-today">Also today</h2>
+<p class="secnote">Short items. No per-item questions; one question for the whole tier follows.</p>
+
+<article id="cc-cap">
+  <h3>Banks are lobbying to stop a credit card interest-rate cap that Democrats and the White House may back next year</h3>
+  <div class="meta"><span class="chip">Core: US financials</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts compared: 1 (AP via PBS NewsHour, read in part).</p>
+  <p>The AP reports that banks are marshaling lobbyists, allies and public campaigns against a possible bipartisan deal between congressional Democrats and the White House to impose at least a temporary cap on card interest rates next year, which could cost them tens of billions of dollars in interest revenue (<a href="https://www.pbs.org/newshour/economy/banks-scramble-to-block-a-credit-card-rate-cap-as-washington-eyes-a-crackdown">AP via PBS NewsHour</a>). Trump proposed a 10% cap during the 2024 campaign and said on Fox on Nov. 21, “I would do it,” but could not move his own party this year. The banks’ counter-argument, which is also the AP’s caveat, is that they could close millions of accounts, cutting off emergency liquidity for some households.</p>
+  <p>Why it matters to you: card issuers are core financial-services clients, and a cap would force changes to pricing, risk models and technology. We did not read the full story or find a bill text or vote date, and no second outlet has confirmed the outlines of the possible deal.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.pbs.org/newshour/economy/banks-scramble-to-block-a-credit-card-rate-cap-as-washington-eyes-a-crackdown">AP via PBS NewsHour</a></p>
+</article>
+
+<article id="uk-fsb">
+  <h3>Britain blames Russia’s FSB for a June cyberattack on its energy sector and sanctions the unit as Burnham arrives at the G20</h3>
+  <div class="meta"><span class="chip">International with US channel</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 3 (GOV.UK, BBC and DW by search excerpt or in part).</p>
+  <p>The UK government says FSB Centre 16 almost certainly carried out an offensive cyberattack on a British energy target in June, with limited impact and no threat to supply, and that the same unit was behind a December 2025 operation against Poland’s grid that could have cut power to 500,000 people (<a href="https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain">GOV.UK</a>; <a href="https://www.bbc.com/news/articles/cx5y1l9e8znjo">BBC</a>). Britain has sanctioned Centre 16, and a Kremlin spokesman called the allegation “absolutely groundless” (<a href="https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510">DW</a>). Separately, the EU sanctioned an Iranian Revolutionary Guards cyber unit over an October attack on French supermarkets (<a href="https://www.timesofisrael.com/eu-sanctions-iran-guards-cyber-unit-over-october-cyberattacks-on-supermarkets/">Times of Israel</a>).</p>
+  <p>Why it matters to you: it is the first formal attribution of a Russian state cyberattack on British energy, and it lands with Western leaders in Florida, so U.S. cyber-defense guidance for utilities and financial firms may follow. We did not see a U.S. statement.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain">GOV.UK</a> &middot; <a href="https://www.bbc.com/news/articles/cx5y1l9e8znjo">BBC</a> &middot; <a href="https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510">DW</a> &middot; <a href="https://www.timesofisrael.com/eu-sanctions-iran-guards-cyber-unit-over-october-cyberattacks-on-supermarkets/">Times of Israel (headline)</a></p>
+</article>
+
+<article id="stall-probes">
+  <h3>The White House is planning to run out the clock on Democratic investigations through court fights until Trump’s term ends, Reuters reports</h3>
+  <div class="meta"><span class="chip">Core: US politics &amp; policy</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts compared: 1 (Reuters, read through the Straits Times copy; the Investing.com copy is the same story).</p>
+  <p>Three people familiar with the plan told Reuters that White House chief of staff Stephen Miller and the Counsel’s Office are preparing to challenge subpoenas in court, coordinate agency responses and try to stop private companies from sharing sensitive information, with a key aim of prolonging disputes until Trump’s term ends in January 2029 (<a href="https://www.straitstimes.com/world/united-states/trump-white-house-plans-to-stall-democratic-probes-until-his-term-ends-sources-say">Straits Times, carrying Reuters</a>; <a href="https://www.investing.com/news/economy-news/trump-white-house-plots-to-run-out-clock-on-democratic-investigations-sources-say-5084854">Investing.com, carrying Reuters</a>). One source said: “Can we run out the clock through litigation? Yes, we can.” Democrats take the House with plans to investigate the Trump family’s business dealings, immigration enforcement, the Epstein files and intelligence agencies.</p>
+  <p>Why it matters to you: it is underreported relative to its consequence, and it affects whether the Nvidia, Lutnick and Epstein-related questions in this brief ever produce documents. We could not confirm the plan with an on-record official and the White House’s reply is not in the story we read.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.straitstimes.com/world/united-states/trump-white-house-plans-to-stall-democratic-probes-until-his-term-ends-sources-say">Straits Times (Reuters)</a> &middot; <a href="https://www.investing.com/news/economy-news/trump-white-house-plots-to-run-out-clock-on-democratic-investigations-sources-say-5084854">Investing.com (Reuters)</a></p>
+</article>
+
+<article id="cuba">
+  <h3>Trump suggests the U.S. could intervene in Cuba before his term ends, as a Canadian pilot who dropped leaflets over Havana is arrested in Polk County</h3>
+  <div class="meta"><span class="chip">Florida / Tampa Bay</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 3 (CBS News Miami read in full; NBC News and Semafor by search excerpt or headline).</p>
+  <p>NBC News reports that Trump said U.S. intervention in Cuba could come before the end of his term (<a href="https://www.nbcnews.com/politics/trump-administration/trump-suggests-us-intervention-cuba-leadership-end-term-rcna614307">NBC News</a>), and Semafor’s headline says Washington is raising pressure as the island sinks deeper into crisis (<a href="https://www.semafor.com/article/12/14/2026/us-ups-pressure-on-cuba-as-the-island-faces-a-deepening-humanitarian-crisis">Semafor</a>). The Florida link is concrete: Steven Mylrea, a 37-year-old Canadian who flew over Havana on Dec. 4 dropping leaflets for free elections, was arrested Saturday in Polk County on charges including battery on a law-enforcement officer, and no bond was listed (<a href="https://www.cbsnews.com/miami/news/canadian-pilot-leaflets-cuba-arrested-south-florida-dec-13-26/">CBS News Miami</a>). The affidavit says he walked a dog on an I-4 off-ramp, refused to identify himself and struggled with a deputy.</p>
+  <p>Why it matters to you: policy toward Cuba reaches Florida first, through migration, shipping and politics. We did not read the NBC article in full and have no detail on what “intervention” would mean; the affidavit is one side of the arrest.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.nbcnews.com/politics/trump-administration/trump-suggests-us-intervention-cuba-leadership-end-term-rcna614307">NBC News</a> &middot; <a href="https://www.cbsnews.com/miami/news/canadian-pilot-leaflets-cuba-arrested-south-florida-dec-13-26/">CBS News Miami</a> &middot; <a href="https://www.semafor.com/article/12/14/2026/us-ups-pressure-on-cuba-as-the-island-faces-a-deepening-humanitarian-crisis">Semafor (headline)</a></p>
+</article>
+
+<article id="iran-kuwait">
+  <h3>Iran claims a drone strike on a Kuwaiti airbase used by U.S. forces and mines hitting tankers, which the U.S. denies, as Brent rebounds near $86</h3>
+  <div class="meta"><span class="chip">Geopolitics</span> <span class="chip">Energy &amp; grid</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 3 (New York Post read in full; CNBC and The National by search excerpt).</p>
+  <p>Iran’s Revolutionary Guard says it attacked a command center at Kuwait’s Ali Al Salem Airbase early today, after what Iranian media said was a U.S. strike on a communications tower on Hengam Island near Hormuz; Kuwait’s military confirmed a hostile drone attack and its foreign ministry called it a “dangerous escalation” (<a href="https://nypost.com/2026/12/14/world-news/iran-claims-drone-attack-on-kuwaits-ali-al-salem-airbase-used-by-the-us-military/">New York Post</a>). Iran also says five oil tankers hit mines in the Strait of Hormuz, which U.S. Central Command denies, saying shipping lanes are clear (<a href="https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html">CNBC</a>). Brent rose about 1.2% to 1.4% to near $86 from a four-month low (<a href="https://www.thenationalnews.com/business/energy/2026/12/14/oil-prices-today-hormuz-attacks/">The National</a>; <a href="https://www.cnbc.com/2026/12/14/oil-price-today-wti-brent-hormuz.html">CNBC</a>).</p>
+  <p>Why it matters to you: it keeps an energy-price risk alive for Florida drivers and utilities, and Iran’s war with the U.S. and Israel dates to February. We did not find Florida pump prices today, and we could not verify either side’s claims about the mines or the airbase damage.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://nypost.com/2026/12/14/world-news/iran-claims-drone-attack-on-kuwaits-ali-al-salem-airbase-used-by-the-us-military/">New York Post</a> &middot; <a href="https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html">CNBC: tankers</a> &middot; <a href="https://www.cnbc.com/2026/12/14/oil-price-today-wti-brent-hormuz.html">CNBC: oil</a> &middot; <a href="https://www.thenationalnews.com/business/energy/2026/12/14/oil-prices-today-hormuz-attacks/">The National</a></p>
+</article>
+
+<article id="israel-inquiry">
+  <h3>Israel’s new Eisenkot government approves a state inquiry into the Oct. 7 failures and expects to be hosted by Trump at Mar-a-Lago next week</h3>
+  <div class="meta"><span class="chip">International with US channel</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 3 (AP, BBC and JNS by search excerpt), plus WFLA and PBS NewsHour headlines on the Trump visit.</p>
+  <p>The cabinet unanimously approved a state commission of inquiry into the security and political failures before the Oct. 7, 2023 Hamas attack, with power to compel testimony, including from former Prime Minister Benjamin Netanyahu (<a href="https://apnews.com/article/israel-eisenkot-gaza-inquiry-netanyahu-hamas-679d844b65bd7cd4eee5a5364dcd658c">AP</a>; <a href="https://www.bbc.com/news/articles/cm930evq1nv1o">BBC</a>). Likud called the plan biased and political (<a href="https://www.jns.org/news/israel-news/likud-blasts-eisenkots-planned-oct-7-state-inquiry">JNS</a>), and Netanyahu says “we are just getting started” after large right-wing protests in Tel Aviv. Trump is to host new Prime Minister Gadi Eisenkot at Mar-a-Lago, with WFLA and PBS NewsHour reporting the visit by headline (<a href="https://www.pbs.org/newshour/world/ap-sources-trump-will-host-new-israeli-pm-eisenkot-for-upcoming-talks-in-florida">WFLA</a>; <a href="https://www.pbs.org/newshour/world/ap-sources-trump-will-host-new-israeli-pm-eisenkot-for-upcoming-talks-in-florida">PBS NewsHour</a>).</p>
+  <p>Why it matters to you: the Saudi nuclear and Iran questions run through that Mar-a-Lago meeting. We could not confirm the visit date: the search excerpt we saw says the week of Dec. 20 and other outlets say “next week.”</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A dispute over legitimacy. The government and its supporters say the inquiry is overdue accountability; Likud says it targets Netanyahu.</p>
+    <p><b>Vantage, interests, access and timing:</b> Eisenkot’s government approved it and has an interest in an official finding. Likud is the party whose leader could be questioned, and Netanyahu is mobilizing street protests. The AP and BBC describe the process; JNS carries Likud’s objection.</p>
+    <p><b>What this means for you:</b> The inquiry will be a live fight in Israeli politics and could complicate the reset with Washington; nothing in it changes U.S. policy today.</p>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://apnews.com/article/israel-eisenkot-gaza-inquiry-netanyahu-hamas-679d844b65bd7cd4eee5a5364dcd658c">AP</a> &middot; <a href="https://www.bbc.com/news/articles/cm930evq1nv1o">BBC</a> &middot; <a href="https://www.jns.org/news/israel-news/likud-blasts-eisenkots-planned-oct-7-state-inquiry">JNS</a> &middot; <a href="https://www.pbs.org/newshour/world/ap-sources-trump-will-host-new-israeli-pm-eisenkot-for-upcoming-talks-in-florida">WFLA (headline)</a> &middot; <a href="https://www.pbs.org/newshour/world/ap-sources-trump-will-host-new-israeli-pm-eisenkot-for-upcoming-talks-in-florida">PBS NewsHour (headline)</a></p>
+</article>
+
+<article id="life-insurers">
+  <h3>A hedge fund manager bets against U.S. life insurers’ private-credit holdings, calling it “The Big Short 2”</h3>
+  <div class="meta"><span class="chip">AI &amp; financial services</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts compared: 1 (CNBC, read in full).</p>
+  <p>Altana Wealth’s Lee Robinson, who bet against mortgage securities before 2008, told CNBC that life insurers, especially private-equity-backed annuity writers, have become major private-credit buyers and face falling loan values, slower annuity sales and tighter capital rules (<a href="https://www.cnbc.com/2026/12/14/private-credit-life-insurance-hedge-fund.html">CNBC</a>). He says he holds credit default swaps on large insurers and on AI-related companies, and put options on AI and private-equity stocks, because insurers help finance data centers.</p>
+  <p>Why it matters to you: it ties private credit, insurers and AI financing together. It is one investor’s view and he is positioned to profit from it; we did not see supporting regulatory data beyond a National Association of Insurance Commissioners figure we could not read in full.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.cnbc.com/2026/12/14/private-credit-life-insurance-hedge-fund.html">CNBC</a></p>
+</article>
+
+<article id="nsa-delay">
+  <h3>Axios reports government review delayed OpenAI and Anthropic’s encryption warnings to industry by weeks</h3>
+  <div class="meta"><span class="chip">AI &amp; financial services</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts compared: 1 (Axios, by search excerpt only; Crypto Briefing repeats it).</p>
+  <p>Axios reports that U.S. government review and coordination delayed the labs’ warnings about advances that could threaten encryption, and cryptographers have published an open letter criticizing the secrecy (<a href="https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic">Axios</a>; <a href="https://cryptobriefing.com/government-delayed-openai-anthropic-encryption-briefings/">Crypto Briefing</a>). The delay is reported as up to seven weeks in Axios’s headline and as about six weeks in the body excerpt we saw, and we could not reconcile the two.</p>
+  <p>Why it matters to you: banks and consultancies that migrate encryption systems would have had less warning. We could not open the Axios page and did not read the letter.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic">Axios</a> &middot; <a href="https://cryptobriefing.com/government-delayed-openai-anthropic-encryption-briefings/">Crypto Briefing</a></p>
+</article>
+
+<article id="outages">
+  <h3>A Microsoft cloud outage and a Meta outage hit services a month after another major Microsoft disruption</h3>
+  <div class="meta"><span class="chip">AI &amp; tech</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 3 (headlines only from the New York Times, CNBC and France 24).</p>
+  <p>The New York Times headlined that a Microsoft outage affected cloud services a month after a major disruption (<a href="https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html">New York Times</a>); CNBC reports that India’s largest airline canceled hundreds of flights amid a global Microsoft outage (<a href="https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html">CNBC</a>); France 24 reports disruptions to Instagram, WhatsApp and other Meta services (<a href="https://www.france24.com/en/americas/20261214-thousands-of-users-report-disruptions-to-instagram-whatsapp-and-other-meta-platforms">France 24</a>), and the Times of Israel says Meta service was restored.</p>
+  <p>Why it matters to you: repeated cloud outages feed the resilience and vendor-concentration work clients buy from consultancies. We read only headlines and did not see a cause or the scale of losses.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html">New York Times (headline)</a> &middot; <a href="https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html">CNBC (headline)</a> &middot; <a href="https://www.france24.com/en/americas/20261214-thousands-of-users-report-disruptions-to-instagram-whatsapp-and-other-meta-platforms">France 24 (headline)</a></p>
+</article>
+
+<div class="fb" id="also-tier-fb">
+  <p><b>On the items below the line.</b></p>
+  <p>Which item below the line, if any, should become a lead next time?</p>
+  <label><input type="radio" name="fb-also-tier-dec14" value="stall"> The stalled-probes plan, if Democrats name the first subpoena it would be used against</label>
+  <label><input type="radio" name="fb-also-tier-dec14" value="cardcap"> The credit card rate cap, if a bill text or a vote date appears</label>
+  <label><input type="radio" name="fb-also-tier-dec14" value="insurers"> The life-insurer private-credit warning, if a regulator or rating agency repeats it</label>
+</div>
+
+<footer>
+  <h2 class="section">About this edition</h2>
+  <p><b>Provenance.</b> 64 sources checked, 47 of them in the first sweep before any weighting category was consulted. 5 leads and 9 items below the line (14 stories); the day had enough to clear the 10-story floor. Two leads carry over from Sunday, each with a stated trigger: the G20 (the summit opened today) and the AI financing story (Oracle reports tonight). The Nvidia, Cook and Tampa Bay storm leads are new. Claims we could not confirm are said so in the text, including the hearing format for Lutnick, the outcome of today’s Cook hearing, Oracle’s results and what the leaders will say at the G20.</p>
+  <p><b>Feedback.</b> Open a labelled <code>brief-feedback</code> issue on <a href="https://github.com/historiocity/News-Agent-v2/issues/new?labels=brief-feedback">News-Agent-v2</a>.</p>
+  <p>Published as <code>issues/2026-12-14-v2.html</code>. Audit gate: <code>scripts/audit.py</code>. Daily method: <code>NEWSBOT_2.0.md</code>.</p>
+</footer>
+<details id="also-noted">
+  <summary>Also noted</summary>
+  <h2 class="section">Also noted</h2>
+  <ul class="noted-list">
+    <li>A strong earthquake in China’s Gansu region killed at least 62 (France 24, CBS News, Al Jazeera). (<a href="https://www.france24.com/en/video/20261214-earthquake-kills-at-least-62-injures-129-in-china-s-freezing-northwest">source</a>). Missed: no U.S. policy or market channel.</li>
+    <li>The Serbian explosives-factory blast has risen to 14 dead and 1,700 injured, with sabotage under consideration (France 24, CBS News). (<a href="https://www.france24.com/en/tv-shows/press-review/20261214-suspicions-of-russian-sabotage-what-caused-the-deadly-serbian-factory-blast">source</a>). Missed: cause unknown and no U.S. decision tied to it yet.</li>
+    <li>A judge indefinitely blocked Trump’s renovation of the East Potomac golf course in Washington (NBC News, PBS NewsHour). (<a href="https://www.nbcnews.com/politics/trump-administration/judge-issues-order-keeping-east-potomac-golf-course-open-indefinitely-rcna614094">source</a>). Missed: a district-court step with no dated next decision that touches your work.</li>
+    <li>Jacky Liang’s family GoFundMe has passed $12 million after the subway killing; Mayor Mamdani says there is no evidence of a hate crime (WFLA, Washington Examiner). (<a href="https://www.wfla.com/hill-politics/jacky-liang-gofundme-passes-12m-becoming-sites-largest-fundraiser-this-year/">source</a>). Missed: a major public-reaction story with no money, policy or Florida angle for you yet.</li>
+    <li>The Lightning beat the Blues 7-2, with Brayden Point scoring twice and adding two assists (WFLA). (<a href="https://www.wfla.com/sports/tampa-bay-lightning/point-has-2-goals-2-assists-in-the-lightnings-7-2-romp-over-the-blues/">source</a>). Missed: a game result, not a decision; included because you follow the team.</li>
+    <li>The White House counsel cleared Richard Grenell of wrongdoing in the Kennedy Center pay-for-play allegations (Axios). (<a href="https://www.axios.com/2026/12/14/grenell-habba-kennedy-center-case">source</a>). Missed: headline only and an internal clearance we could not verify.</li>
+    <li>Trump says an India-U.S. trade deal is “very close” after India’s Canada and EU wins (CNBC, The Hill). (<a href="https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html">source</a>). Missed: no signing date, and the G20 lead covers the larger trade picture.</li>
+    <li>Republicans won the last two U.S. House runoffs in Louisiana, ending the midterms (PBS NewsHour, WFLA). (<a href="https://www.pbs.org/newshour/politics/republicans-win-2-louisiana-runoffs-the-last-u-s-house-contests-of-the-midterms">source</a>). Missed: yesterday’s brief already carried the outcome.</li>
+    <li>A Fox News item cites a watchdog report calling H-1B visa data “spin” (Fox News). (<a href="https://www.foxnews.com/politics/watchdog-report-blows-lid-h1b-visa-system-spin-exposing-critics-warned-kabuki-theatre">source</a>). Missed: headline only, and the wage rule ran as a lead on Sunday.</li>
+    <li>BP agreed to sell its last North Sea business to Serica Energy for up to $3.6 billion (CNBC, NYT, Euronews). (<a href="https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html">source</a>). Missed: corporate restructuring with no household energy-bill effect we could tie to Florida.</li>
+  </ul>
+</details>
+
+</div>
+</body>
+</html>

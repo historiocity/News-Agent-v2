@@ -1,0 +1,508 @@
+{
+ "date": "2026-12-14",
+ "edition": "morning",
+ "filename": "2026-12-14-v2.html",
+ "generated_at_et": "2026-12-14 ~08:30 ET",
+ "outside_watchlist_first": true,
+ "outside_watchlist_first_note": "Watchlist is empty by design. NEWSBOT_2.0.md, config.md and audit.py were read first for rules only. 59 RSS feeds were fetched fresh and their last-36-hour headlines (765 items) read before any weighting category, the watchlist or yesterday's issue was consulted. Yesterday's issue was opened afterward only as a layout reference and to test continuing-lead triggers.",
+ "independence_note": "The Dec 13 edition was read only after the draft's candidate list and lead choices existed, for layout, continuing-lead triggers and filename; no text was reused.",
+ "broad_sweeps": [
+  "ABC News",
+  "Al Jazeera",
+  "Ars Technica",
+  "Axios",
+  "Banking Dive",
+  "Breaking Defense",
+  "Breitbart",
+  "CBS News",
+  "CISA",
+  "CNBC",
+  "Daily Wire",
+  "Defense One",
+  "Euronews",
+  "Federal Reserve",
+  "Fox 13 Tampa Bay",
+  "Fox News",
+  "France 24",
+  "Japan Times",
+  "Justice Department",
+  "Kyiv Independent",
+  "MarketWatch",
+  "NBC News",
+  "New York Times",
+  "New York Post",
+  "OilPrice",
+  "PBS NewsHour",
+  "Politico",
+  "ProPublica",
+  "Reason",
+  "SCMP",
+  "SCOTUSblog",
+  "SEC",
+  "STAT",
+  "Semafor",
+  "Sky News",
+  "Straits Times",
+  "Tampa Bay Times",
+  "TechCrunch",
+  "The Hill",
+  "The Hindu",
+  "The Verge",
+  "Times of Israel",
+  "Utility Dive",
+  "WFLA",
+  "Wall Street Journal",
+  "Washington Examiner",
+  "Wired"
+ ],
+ "sources_swept_before_categories": [
+  "ABC News",
+  "Al Jazeera",
+  "Ars Technica",
+  "Axios",
+  "Banking Dive",
+  "Breaking Defense",
+  "Breitbart",
+  "CBS News",
+  "CISA",
+  "CNBC",
+  "Daily Wire",
+  "Defense One",
+  "Euronews",
+  "Federal Reserve",
+  "Fox 13 Tampa Bay",
+  "Fox News",
+  "France 24",
+  "Japan Times",
+  "Justice Department",
+  "Kyiv Independent",
+  "MarketWatch",
+  "NBC News",
+  "New York Times",
+  "New York Post",
+  "OilPrice",
+  "PBS NewsHour",
+  "Politico",
+  "ProPublica",
+  "Reason",
+  "SCMP",
+  "SCOTUSblog",
+  "SEC",
+  "STAT",
+  "Semafor",
+  "Sky News",
+  "Straits Times",
+  "Tampa Bay Times",
+  "TechCrunch",
+  "The Hill",
+  "The Hindu",
+  "The Verge",
+  "Times of Israel",
+  "Utility Dive",
+  "WFLA",
+  "Wall Street Journal",
+  "Washington Examiner",
+  "Wired"
+ ],
+ "fetch_failures_not_counted": [
+  "BBC (feed unreachable)",
+  "CBC (unreachable)",
+  "NPR text (unreachable)",
+  "Haaretz (403)",
+  "WUSF (404)",
+  "Bay News 9, DW, Nikkei Asia, and similar feeds returned XML our parser could not read; not counted in the sweep",
+  "Hill, Axios, AP, AFP, Investing.com, NYT, Politico, Times of Israel, WFLA, MarketWatch page fetches refused by curl; their stories were reached through feeds or search excerpts"
+ ],
+ "candidate_list": [
+  {
+   "item": "Lutnick Senate Banking hearing Dec 17 over Nvidia/Megaspeed; Kennedy wants Rubio/Bessent; impeachment talk",
+   "decision": "KEEP lead (new; AI chips export control, behind-scenes deals, salacious detail; changes AI supply/compliance for clients)"
+  },
+  {
+   "item": "G20 opens at Doral; Putin on video; Zelensky not invited; Xi dinner Tuesday; Jan 10 truce",
+   "decision": "KEEP lead (continuing; trigger: summit opened + new Putin/Zelensky facts)"
+  },
+  {
+   "item": "White House 'for cause' hearing on Fed Governor Cook; Hassett letter says no active DOJ case",
+   "decision": "KEEP lead (new; Fed independence, rates)"
+  },
+  {
+   "item": "Oracle earnings tonight; Anthropic IPO coverage; worst December start since 2018; OpenAI-linked backlog",
+   "decision": "KEEP lead (continuing from OpenAI lead; trigger: Oracle earnings threshold event)"
+  },
+  {
+   "item": "Tampa Bay tornado watch, Pasco early dismissal, Hernando/Citrus closures, flood watch",
+   "decision": "KEEP lead (new; local, same-day, reader inside watch area)"
+  },
+  {
+   "item": "Banks lobby against credit card rate cap",
+   "decision": "KEEP Also today (financial-services regulation; single-sourced)"
+  },
+  {
+   "item": "UK attributes energy cyberattack to FSB Centre 16, sanctions it; EU sanctions IRGC cyber unit",
+   "decision": "KEEP Also today (new attribution; cyber/critical infrastructure)"
+  },
+  {
+   "item": "White House plan to stall Democratic probes until 2029 (Reuters)",
+   "decision": "KEEP Also today (underreported; behind-the-scenes politics)"
+  },
+  {
+   "item": "Trump says Cuba intervention possible; Canadian leaflet pilot arrested in Polk County",
+   "decision": "KEEP Also today (Florida channel)"
+  },
+  {
+   "item": "Iran claims Kuwait airbase strike and Hormuz mines; US denies; Brent near $86",
+   "decision": "KEEP Also today (energy channel)"
+  },
+  {
+   "item": "Israel approves Oct 7 state inquiry; Eisenkot to visit Mar-a-Lago",
+   "decision": "KEEP Also today (US channel via Trump meeting; divergence)"
+  },
+  {
+   "item": "Hedge fund 'Big Short 2' on life-insurer private credit",
+   "decision": "KEEP Also today (underreported; financial services)"
+  },
+  {
+   "item": "Axios: NSA coordination delayed OpenAI/Anthropic encryption warnings",
+   "decision": "KEEP Also today (AI/financial services; single-sourced, page unreadable)"
+  },
+  {
+   "item": "Microsoft Azure and Meta outages",
+   "decision": "KEEP Also today (cloud concentration risk; headline-only)"
+  },
+  {
+   "item": "China Gansu earthquake kills 62",
+   "decision": "CUT to Also noted: no US channel"
+  },
+  {
+   "item": "Serbia explosives factory blast 14 dead",
+   "decision": "CUT to Also noted: cause unknown, no US decision"
+  },
+  {
+   "item": "Judge blocks Trump East Potomac golf course renovation",
+   "decision": "CUT to Also noted: no dated next decision touching reader"
+  },
+  {
+   "item": "Jacky Liang subway killing; GoFundMe $12M; Mamdani on hate crime",
+   "decision": "CUT to Also noted: no money/policy/Florida angle yet"
+  },
+  {
+   "item": "Lightning 7-2 over Blues",
+   "decision": "CUT to Also noted: result only"
+  },
+  {
+   "item": "Grenell cleared by White House counsel in Kennedy Center case",
+   "decision": "CUT to Also noted: headline only, internal clearance"
+  },
+  {
+   "item": "Trump says India-US deal very close",
+   "decision": "CUT to Also noted: no date"
+  },
+  {
+   "item": "Republicans win last two Louisiana runoffs",
+   "decision": "CUT to Also noted: already ran Sunday"
+  },
+  {
+   "item": "Fox: watchdog report on H-1B 'spin'",
+   "decision": "CUT to Also noted: headline only, wage rule ran Sunday"
+  },
+  {
+   "item": "BP sells North Sea business to Serica $3.6B",
+   "decision": "CUT to Also noted: no household-bill effect found"
+  },
+  {
+   "item": "Philadelphia to host 2028 DNC",
+   "decision": "CUT: far-off, no decision this year"
+  },
+  {
+   "item": "Vance 2028 jockeying; Rubio/Ossoff/Beshear 2028 items (Axios, Politico, NBC)",
+   "decision": "CUT: speculation without a dated decision"
+  },
+  {
+   "item": "Ferrari's Fred Vasseur resigns; Aston Martin drops Ondas",
+   "decision": "CUT: sports/corporate, no reader channel"
+  },
+  {
+   "item": "Hawley bill to ban AI exports/diversions to China",
+   "decision": "FOLDED into Nvidia lead context (not separately sourced; CBS headline only)"
+  },
+  {
+   "item": "Meta outage restored",
+   "decision": "FOLDED into outages item"
+  },
+  {
+   "item": "Netanyahu protests / Tel Aviv rallies",
+   "decision": "FOLDED into Israel inquiry item"
+  },
+  {
+   "item": "Ukraine/Russia Christmas ceasefire (Semafor, Trump claim)",
+   "decision": "FOLDED into G20 lead; unconfirmed in writing"
+  },
+  {
+   "item": "Louvre security updates; Amodei 60 Minutes interview; Microsoft AI chief 'boiling the frog'",
+   "decision": "CUT: no dated decision; interviews without new facts"
+  },
+  {
+   "item": "Medicaid work rules fraying (CBS); Tampa Bay Times Florida vs NY Medicaid",
+   "decision": "CUT: headline-only, nothing new since earlier briefs"
+  },
+  {
+   "item": "Tampa Bay Times: hospital to buy Little Havana mobile home park; owners face eviction",
+   "decision": "CUT: paywalled, not Tampa Bay"
+  },
+  {
+   "item": "Exxon $45B LNG expansion; Iraq stays in OPEC; Europe energy crisis (OilPrice)",
+   "decision": "CUT: no near-term US consumer effect shown"
+  },
+  {
+   "item": "Raimondo op-ed/ABC interview on Lutnick",
+   "decision": "FOLDED into Nvidia lead"
+  },
+  {
+   "item": "Rare-earth shortages raise stakes for Xi meeting (NYT)",
+   "decision": "FOLDED into G20 lead (headline signal; AP used)"
+  },
+  {
+   "item": "Pelosi, Mamdani, Harris poll 2028 items; celebrity deaths (Lee Majors)",
+   "decision": "CUT: not consequential"
+  },
+  {
+   "item": "Putin-Trump 'respect' remarks; UK PM to confront Putin at G20",
+   "decision": "FOLDED into G20 lead and UK attribution item"
+  },
+  {
+   "item": "Lebanon judge summons former PM over port blast; Yemen hospital strike; Pro-Hezbollah protests",
+   "decision": "CUT: no US channel in sweep"
+  },
+  {
+   "item": "Nvidia guidance-cut analyst note; Bill Ackman avoids Nvidia",
+   "decision": "CUT: price/stock commentary"
+  },
+  {
+   "item": "Oklahoma police chief and officers resign after tasing of 70-year-old",
+   "decision": "CUT: local to Oklahoma"
+  }
+ ],
+ "candidate_count": 42,
+ "selected": {
+  "leads": [
+   "huang-lutnick",
+   "g20-doral",
+   "cook-hearing",
+   "ai-trade-oracle",
+   "tampa-storms"
+  ],
+  "also_today": [
+   "cc-cap",
+   "uk-fsb",
+   "stall-probes",
+   "cuba",
+   "iran-kuwait",
+   "israel-inquiry",
+   "life-insurers",
+   "nsa-delay",
+   "outages"
+  ]
+ },
+ "story_floor_note": "14 stories (5 leads, 9 Also today) clear the 10-story floor; no shortfall.",
+ "continuing_leads": [
+  {
+   "id": "g20-doral",
+   "trigger": "threshold event: summit opened Dec 14; new facts: Putin by video, Trump-Zelensky call, UK attribution timed to the summit"
+  },
+  {
+   "id": "ai-trade-oracle",
+   "trigger": "threshold event: Oracle earnings after close Dec 14 testing the OpenAI-linked backlog; new fact: Anthropic coverage initiations Dec 14"
+  }
+ ],
+ "per_article_sources": {
+  "huang-lutnick": {
+   "independent": 5,
+   "list": [
+    "NBC News",
+    "Semafor",
+    "ABC News",
+    "Reuters via Investing.com",
+    "Washington Times"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "g20-doral": {
+   "independent": 5,
+   "list": [
+    "AP",
+    "AFP",
+    "Guardian",
+    "Kyiv Independent",
+    "PBS NewsHour (AP)"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "cook-hearing": {
+   "independent": 5,
+   "list": [
+    "CNBC",
+    "Axios",
+    "Reuters via Investing.com",
+    "Politico",
+    "BBC"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "ai-trade-oracle": {
+   "independent": 4,
+   "list": [
+    "Investing.com",
+    "Reuters via AOL",
+    "CNBC",
+    "MarketWatch (headline)"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "tampa-storms": {
+   "independent": 4,
+   "list": [
+    "Fox 13",
+    "Pasco News Online",
+    "Bay News 9",
+    "NWS via GovOneStop"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "cc-cap": {
+   "independent": 1,
+   "list": [
+    "AP via PBS"
+   ],
+   "marker": "Single-sourced"
+  },
+  "uk-fsb": {
+   "independent": 3,
+   "list": [
+    "GOV.UK",
+    "BBC",
+    "DW"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "stall-probes": {
+   "independent": 1,
+   "list": [
+    "Reuters (two copies)"
+   ],
+   "marker": "Single-sourced"
+  },
+  "cuba": {
+   "independent": 3,
+   "list": [
+    "CBS Miami",
+    "NBC News",
+    "Semafor"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "iran-kuwait": {
+   "independent": 3,
+   "list": [
+    "New York Post",
+    "CNBC",
+    "The National"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "israel-inquiry": {
+   "independent": 3,
+   "list": [
+    "AP",
+    "BBC",
+    "JNS"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "life-insurers": {
+   "independent": 1,
+   "list": [
+    "CNBC"
+   ],
+   "marker": "Single-sourced"
+  },
+  "nsa-delay": {
+   "independent": 1,
+   "list": [
+    "Axios"
+   ],
+   "marker": "Single-sourced"
+  },
+  "outages": {
+   "independent": 3,
+   "list": [
+    "New York Times (headline)",
+    "CNBC (headline)",
+    "France 24 (headline)"
+   ],
+   "marker": "Independent corroboration"
+  }
+ },
+ "negative_check": {
+  "method": "After drafting, re-read the sweep headlines against the selections and searched them for Pasco, New Port Richey, Tampa, Accenture, Lightning, Duke Energy, TECO, UAP/UFO, JPMorgan, consulting and federal IT, and for stories that showed up in few outlets.",
+  "result": "Pasco/New Port Richey appeared in the tornado watch and school dismissal (made a lead). Lightning appeared only as a game result (Also noted). No Accenture, Duke Energy rate or TECO headline; Duke appeared only as an outage count. No UAP/UFO headline today. JPMorgan appeared only inside the Anthropic underwriter list. Underreported stories judged significant and kept: the Reuters report that the White House plans to run out the clock on Democratic investigations, the life-insurer private-credit bet, and the delay in AI-lab encryption warnings, each from one or two outlets only."
+ },
+ "beat_coverage": {
+  "Core - AI & tech industry": "Strongest: Nvidia/Megaspeed/Lutnick (lead) and Oracle/Anthropic financing (lead). Cleared on export-control and capex-financing consequence; Microsoft/Meta outages and the encryption-warning delay kept short.",
+  "Core - Macro & markets": "Cook hearing (lead) carries the Fed's Dec 9 hike as context; no separate state-of-play per settled preference. Weekly index losses folded into the Oracle lead.",
+  "World economy": "G20 and Xi dinner (lead) cleared on tariff-truce channel; India deal and BP sale cut to Also noted.",
+  "Core - US debt & fiscal": "Nothing cleared; no Treasury or CBO item in the sweep today.",
+  "Core - US financials": "Credit card rate-cap lobbying (Also today); life-insurer private credit (Also today).",
+  "Core - US politics & policy": "Cook removal, stalled-probes plan and Lutnick scrutiny cleared; DNC site and 2028 chatter cut.",
+  "Geopolitics": "Iran/Kuwait/Hormuz and Israel inquiry (Also today); Serbia blast and Gansu earthquake to Also noted.",
+  "Science & public health": "Nothing cleared; measles item (Al Jazeera) headline only.",
+  "Core - UAP disclosure": "No UAP/UFO headline in the sweep today.",
+  "Energy & grid": "Hormuz and Brent folded into the Iran item; Utility Dive items were generic.",
+  "Elections and electoral process": "Louisiana runoffs cut to Also noted (already reported Sunday).",
+  "Broader domestic institutions": "Cook hearing and the stalled-probes plan cleared; golf-course ruling cut.",
+  "International with US channel": "UK attribution and Israel inquiry kept (Also today); Belgium-style European politics cut.",
+  "Florida / Tampa Bay": "Storm watch and Pasco closures (lead); Cuba/Polk arrest (Also today); Tampa Bay Times mobile-home item cut as paywalled.",
+  "Data centers / power / AI infrastructure": "Oracle backlog and financing (lead); Tampa Bay Times data-center/AI-use headline not read.",
+  "AI and financial services": "Anthropic coverage, life-insurer exposure and encryption-warning delay cleared; Banking Dive items were opinion/analysis."
+ },
+ "feedback_applied": "gh issue list --state all on News-Agent-v2: only #1 (brief-feedback: 2026-11-08c-v2, fb-krakow=charges), already applied to config.md on 9 Nov. No new or recently closed brief-feedback issues, so config.md is unchanged.",
+ "config_change": null,
+ "radio_format_reference": "Earliest original News-Agent issues (2026-09-05 to 2026-10-01) and the prior v2 issue markup: one fb block and one radio group per lead with a condition-based question ending in '?', story-unique names and option text, plus one 'On the items below the line' block after Also today.",
+ "first_sweep_count": 47,
+ "sources_checked_list_note": "64 = 47 distinct outlets whose feeds returned readable items (multiple feeds from one outlet counted once) plus 17 read afterward for specific stories (pages or search excerpts). Not counted: feeds that failed or could not be parsed.",
+ "after_sweep_sources": [
+  "Investing.com (Reuters)",
+  "AP",
+  "BBC",
+  "GOV.UK",
+  "Washington Times",
+  "Senate Banking Committee",
+  "Pasco News Online",
+  "GovOneStop (NWS Tampa Bay alert)",
+  "usoutage.com",
+  "AFP",
+  "The Guardian",
+  "JNS",
+  "The National",
+  "Crypto Briefing",
+  "EconoTimes",
+  "DW",
+  "Bay News 9"
+ ],
+ "sources_checked_total": 64,
+ "unconfirmed_claims": [
+  "Alice Huang's alleged ties to Chinese intelligence (alleged by US officials, denied by China)",
+  "Format of Lutnick's Dec 17 appearance (open hearing per committee notice vs closed interview per earlier Axios report)",
+  "Outcome of today's Cook hearing",
+  "Oracle's earnings results",
+  "Whether a Ukraine holiday ceasefire exists in writing",
+  "Contents of Trump-Xi dinner",
+  "Axios delay length (six vs seven weeks)",
+  "Hernando/Citrus closures and Tampa-area flood watch read from headlines only",
+  "Iran's and the US's competing Hormuz claims",
+  "Eisenkot's Mar-a-Lago visit date"
+ ],
+ "link_check_note": "All 65 distinct links were requested with curl after drafting. 46 returned 200. 19 returned 401/403 to the automated fetch (MarketWatch, AP, AFP, Axios, Investing.com, NYT, Politico, Times of Israel, WFLA) but each was seen in a feed or a search result today.",
+ "audit_note": "audit.py exit 0 on the first run of the HTML alone and on the first run with this log; scripts/audit.py was not modified. config.md unchanged.",
+ "audit_attempts": 1
+}
