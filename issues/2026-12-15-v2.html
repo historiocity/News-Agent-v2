@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief — Tuesday, 15 December 2026 (News Bot 2.0)</title>
+<style>
+  :root { --bg:#fbfaf8; --fg:#1a1a18; --muted:#6b6a66; --rule:#e0ddd6; --link:#1c4f8a; --chip:#eeeae3; --box:#f4f1ea; --accent:#8a3324; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16161a; --fg:#e8e6e1; --muted:#96948d; --rule:#2e2e34; --link:#8ab4e8; --chip:#25252b; --box:#1e1e24; --accent:#d98b76; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif; }
+  .wrap { max-width:42rem; margin:0 auto; padding:2.25rem 1.25rem 4rem; }
+  header { border-bottom:2px solid var(--fg); padding-bottom:1rem; margin-bottom:1.5rem; }
+  h1 { margin:0; font-size:1.85rem; letter-spacing:-0.02em; line-height:1.15; }
+  .kicker { color:var(--muted); font-size:.9rem; margin-bottom:.35rem; }
+  .sub { color:var(--muted); margin-top:.45rem; font-size:.95rem; }
+  .summary { margin-top:.9rem; font-size:1rem; line-height:1.55; }
+  .prov { margin-top:.8rem; font-size:.84rem; color:var(--muted); line-height:1.55; border-left:2px solid var(--rule); padding-left:.75rem; }
+  nav { margin:0 0 2rem; padding:0 0 1rem; border-bottom:1px solid var(--rule); }
+  nav .nav-heading { margin:0 0 .55rem; font-size:1rem; }
+  nav ol { margin:0; padding-left:1.2rem; }
+  nav li { margin:.25rem 0; }
+  nav .also { margin:.6rem 0 0; padding-top:.5rem; border-top:1px solid var(--rule); font-size:.95rem; }
+  a { color:var(--link); }
+  article { margin:0 0 2.4rem; padding-bottom:1.6rem; border-bottom:1px solid var(--rule); }
+  article h3 { margin:0 0 .35rem; font-size:1.28rem; line-height:1.25; font-weight:bold; }
+  h2.section { margin:2.5rem 0 .5rem; padding-top:1rem; border-top:2px solid var(--fg); font-size:1.1rem; letter-spacing:.06em; text-transform:uppercase; }
+  .secnote { color:var(--muted); font-size:.9rem; margin:0 0 1.2rem; }
+  .meta { color:var(--muted); font-size:.86rem; margin-bottom:.7rem; }
+  .chip { display:inline-block; background:var(--chip); padding:.08rem .4rem; border-radius:3px; font-size:.78rem; margin-right:.25rem; white-space:nowrap; }
+  .chip.new { background:transparent; border:1px solid var(--link); color:var(--link); }
+  .chip.fu { background:transparent; border:1px solid var(--accent); color:var(--accent); }
+  .sources { font-size:.88rem; color:var(--muted); margin-top:.8rem; }
+  .div { background:var(--box); border-left:3px solid var(--rule); padding:.7rem .9rem; margin:1rem 0 0; font-size:.94rem; }
+  .div p { margin:.4rem 0; }
+  .div .t { font-weight:bold; font-size:.82rem; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); }
+  details { margin-top:.8rem; }
+  details summary { cursor:pointer; color:var(--link); }
+  footer { color:var(--muted); font-size:.88rem; }
+  .fb { margin-top:1rem; font-size:.9rem; }
+  .fb p { margin:.6rem 0 .2rem; }
+  .fb label { display:block; margin:.15rem 0; }
+  .src-count { font-size:.86rem; color:var(--muted); margin:.35rem 0 .6rem; }
+  .noted-list { margin:.6rem 0 0; padding-left:1.2rem; }
+  .noted-list li { margin:.45rem 0; font-size:.95rem; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="kicker">The Brief &middot; News Bot 2.0 &middot; Tuesday, 15 December 2026 &middot; morning edition</div>
+  <h1>Nvidia halts some legal China chip sales before Lutnick testifies; Oracle and Nvidia stretch AI financing; Amendment 3’s fire fees reach Tampa Bay; states sue over prediction markets; Trump signs trade deals and dines with Xi</h1>
+  <p class="summary">Five leads, nine below the line. Nvidia has quietly halted some legal chip sales to China as records tie the Megaspeed network to Chinese military buyers, two days before Commerce Secretary Lutnick testifies; Oracle says its AI build-out is fully funded despite heavy cash burn while Nvidia gives Amazon a year to pay; Pinellas votes today on studying an Amendment 3 fire fee as Pasco studies its own; 24 states sue the CFTC over sports prediction markets; and Trump signs thin India and Vietnam trade deals before dining with Xi tonight. Below the line: a quiet FSOC rewrite on nonbank supervision, the Comey dismissal, today’s House votes on defense and spy powers, a third Qatari gas carrier hit near Hormuz, the cyber nominee’s Anthropic stock, AI-driven hacks on government sites, Ukraine’s holiday ceasefires, the Ten Commandments ruling and Ohio’s measles death.</p>
+  <p class="sub">Tuesday morning edition, under the binding Daily method in <code>NEWSBOT_2.0.md</code>: wide net first, categories used only for weighting. 14 stories cleared the bar. Filename: <code>2026-12-15-v2.html</code>. Several paywalled or fetch-refusing outlets (FT, NYT, Bloomberg, The Hill, Politico, Tampa Bay Times) were reached by headline or search excerpt only, and each story says what we read. The Federal Register was checked through its API for today’s documents.</p>
+  <p class="prov"><b>74 sources checked, 59 of them in the first sweep before any weighting category was consulted.</b> First sweep (RSS feeds, headlines read in full list): ABC News, ABC Australia, Al Jazeera, Ars Technica, Axios, Banking Dive, Bay News 9, BBC, Breaking Defense, Breitbart, CBC, CBS News, CISA, CNBC, Daily Wire, Defense One, Justice Department, DW, El País, Euronews, Washington Examiner, Federal Reserve, Federal Register, Fox 13 Tampa Bay, Fox News, France 24, Financial Times, Haaretz, The Hill, India Today, Japan Times, Kyiv Independent, Le Monde, MarketWatch/WSJ, NBC News, NHK, Nikkei Asia, New York Post, New York Times, OilPrice, PBS NewsHour, Politico, ProPublica, Reason, SCMP, SCOTUSblog, SEC, Semafor, Sky News, STAT, Straits Times, Tampa Bay Times, TechCrunch, The Register, Times of Israel, Utility Dive, The Verge, WFLA, WUSF. Read afterward for specific stories (pages or search excerpts): Bloomberg (search excerpt), ITdaily, Ohio Attorney General, rg.org, CoinDesk, Gaming America, New York AG (complaint excerpt), Tampa Bay Reporter, Wesley Chapel Record, Pasco County, Florida Fee Watch, Citizen Portal, The Florida Press, Tilt, Policy-Wire.</p>
+</header>
+
+<nav aria-label="In this issue">
+  <h2 class="nav-heading">In this issue</h2>
+  <ol>
+    <li><a href="#nvidia-lutnick">Nvidia quietly halts some legal China chip sales as records tie Megaspeed’s network to Chinese military buyers, two days before Lutnick testifies</a></li>
+    <li><a href="#ai-financing">Oracle says its AI build-out is “fully funded” through 2030 while burning $24.4 billion in a quarter, and Nvidia is giving Amazon a year to pay for chips</a></li>
+    <li><a href="#fire-fees">Amendment 3’s first bill comes due as a fire fee: Pinellas votes today on studying one, St. Pete has kept the option, and Pasco is studying its own</a></li>
+    <li><a href="#prediction-markets">Twenty-four states sue the CFTC to stop sports contracts on prediction markets, and Massachusetts’ top court keeps Kalshi out of sports there</a></li>
+    <li><a href="#trade-xi">Trump signs thin India and Vietnam trade deals at Doral and dines with Xi tonight, with the Jan. 10 tariff truce still unwritten</a></li>
+  </ol>
+  <div class="also">Below the line:
+  <ol>
+    <li><a href="#fsoc">The Financial Stability Oversight Council quietly rewrites how it can put nonbanks under Fed supervision</a></li>
+    <li><a href="#comey">A judge throws out the latest case against James Comey because prosecutors missed the 10-year deadline</a></li>
+    <li><a href="#ndaa-fisa">The House votes today on the defense bill and spy powers as Democrats try to bar offensive war spending on Iran</a></li>
+    <li><a href="#hormuz">A third Qatari gas carrier is hit in the Gulf as Iran says it has begun trying to break the U.S. blockade</a></li>
+    <li><a href="#cyber-chief">Trump’s cyber director pick bought Anthropic stock months after helping the Pentagon blacklist it</a></li>
+    <li><a href="#ai-hacks">Chinese-speaking hackers using an autonomous AI tool hit about 80 U.S. government systems through a fresh Microsoft flaw</a></li>
+    <li><a href="#ceasefire">Russia confirms three holiday ceasefires in Ukraine and a large prisoner swap is set for today and tomorrow</a></li>
+    <li><a href="#ten-commandments">The Supreme Court lets Texas and Louisiana require the Ten Commandments in every classroom</a></li>
+    <li><a href="#measles">Ohio records its first measles death in decades, bringing this year’s U.S. toll to 18</a></li>
+  </ol>
+  </div>
+  <div class="also"><a href="#also-noted">Also noted: near-misses and why they missed</a></div>
+</nav>
+
+<h2 class="section" id="leads">Leads</h2>
+
+<article id="nvidia-lutnick">
+  <h3>Nvidia quietly halts some legal China chip sales as records tie Megaspeed’s network to Chinese military buyers, two days before Lutnick testifies</h3>
+  <div class="meta"><span class="chip">Core: AI &amp; tech</span> <span class="chip">Core: US politics &amp; policy</span> <span class="chip fu">Continuing lead</span> <span class="chip">Independent corroboration</span></div>
+  <p class="meta">Why it is back: carried over from Monday on new verifiable facts. Reuters reports Nvidia has suspended shipments of chips it is allowed to sell to China, CBS News published Chinese procurement records tying the Megaspeed network to military buyers, and the White House narrowed what Lutnick will say on Thursday.</p>
+  <p class="src-count">Independent accounts compared: 5 (Reuters via CNBC and CBS News read in full; The Hill, which cites Politico, read by search excerpt; BBC read in part; New York Times headline only).</p>
+  <p>Nvidia has told Chinese customers it is suspending shipments of four AI chips it is still permitted to sell there under U.S. export rules, including the L20, RTX Pro 5000 and RTX Pro 6000D, two people familiar with the matter told Reuters (<a href="https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html">Reuters via CNBC</a>). It also cancelled planned December shipments of a new RTX Pro 5500 rack system. Reuters had earlier reported that ByteDance, Alibaba and Tencent ordered more than 3 million of those cards, worth more than $35 billion. Nvidia’s revenue from customers based in China and Hong Kong was $11.05 billion in the quarter to Oct. 25, up from $2.97 billion a year earlier. Nvidia did not comment, and the sources did not say why it paused or for how long.</p>
+  <p>Separately, CBS News published an analysis by the risk-intelligence firm Strider of Chinese government procurement records. It found 304 requests by the People’s Liberation Army and related institutions for Nvidia hardware between June 2023 and September 2026, 64 of them for chips already under U.S. restrictions (<a href="https://www.cbsnews.com/news/nvidia-ai-chips-china-military/">CBS News</a>). Some of the sales ran through Nanjing Jinning Microwave, a company controlled by Shuwei “Sam” Shao. He is the business partner of Alice Huang, the former Megaspeed executive whose affair with Jensen Huang set off the scandal. The Justice Department charged Shao last week with acting as Megaspeed’s agent in an alleged smuggling scheme. Megaspeed says Shao was never its employee and denies wrongdoing. Nvidia told CBS it opposes use of its products by “any adverse military.”</p>
+  <p>Commerce Secretary Howard Lutnick testifies to the Senate Banking Committee on Thursday, Dec. 17, and the committee has authorized a subpoena if he does not appear. On Monday Trump said he would probably waive executive privilege so Lutnick could speak freely (<a href="https://www.cbsnews.com/news/trump-would-waive-executive-privilege-howard-lutnick-testimony/">CBS News</a>). Hours later a White House official told Politico that Lutnick will not share private conversations with the president (<a href="https://thehill.com/homenews/administration/6280521-lutnick-will-not-share-trump-conversations/">The Hill</a>). The Hill also reports that Sen. Thom Tillis, a North Carolina Republican, wants Lutnick to resign. The BBC frames the commercial stakes: Nvidia holds more than 76% of the AI-chip market, and rivals want the scandal to drag on (<a href="https://www.bbc.co.uk/news/articles/cr8682j969d2o">BBC</a>). A New York Times headline says two White House aides helped Trump reassure Nvidia about Huang (<a href="https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html">New York Times</a>). We read only the headline.</p>
+  <p>Why it matters to you: if Nvidia stops selling even rule-compliant chips to China, AI supply plans and compliance reviews change for clients that rely on Nvidia hardware or sell into China. Thursday’s hearing is the first time a cabinet official answers under oath about the Megaspeed delay.</p>
+  <p>We could not confirm why Nvidia paused the shipments; Reuters’ sources did not say, and the company did not respond. We could not read the New York Times story beyond its headline. The Strider analysis is a private firm’s reading of Chinese records that CBS reviewed; we did not see the underlying filings.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A dispute over what Lutnick will actually tell the Senate. Trump says he would probably waive executive privilege; a White House official says Lutnick will not discuss private conversations with the president.</p>
+    <p><b>Vantage, interests, access and timing:</b> Trump spoke off the cuff at the G20, adding that he does not know “too much” about chips. The official spoke anonymously to Politico after Trump’s remarks and, as the White House’s formal position, is closer to how counsel will prepare the witness. Neither has said whether a formal privilege claim will be made. Senators of both parties want the private conversations because Bessent has blamed Commerce for the Megaspeed delay.</p>
+    <p><b>What this means for you:</b> Expect Lutnick to defend his department’s record but stop short of what Trump told him. If the hearing produces names, dates or a subpoena for Bessent or Rubio, the story moves up; if it is a recital of Biden-era failures, little changes.</p>
+  </div>
+  <div class="fb">
+    <p>Under what conditions should we keep following the Nvidia and Megaspeed export story?</p>
+    <label><input type="radio" name="fb-nvidia-1215" value="names"> If Lutnick’s Thursday testimony names who at Commerce held up the Megaspeed listing</label>
+    <label><input type="radio" name="fb-nvidia-1215" value="shao"> If prosecutors tie Sam Shao’s charged sales to Nvidia’s own distributors or staff</label>
+    <label><input type="radio" name="fb-nvidia-1215" value="subpoena"> Only if the Senate subpoenas Bessent or Rubio over the chip exports</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html">Reuters via CNBC</a> &middot; <a href="https://www.cbsnews.com/news/nvidia-ai-chips-china-military/">CBS News (Strider records)</a> &middot; <a href="https://www.cbsnews.com/news/trump-would-waive-executive-privilege-howard-lutnick-testimony/">CBS News (privilege)</a> &middot; <a href="https://thehill.com/homenews/administration/6280521-lutnick-will-not-share-trump-conversations/">The Hill</a> &middot; <a href="https://www.bbc.co.uk/news/articles/cr8682j969d2o">BBC</a> &middot; <a href="https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html">New York Times (headline)</a></p>
+</article>
+
+<article id="ai-financing">
+  <h3>Oracle says its AI build-out is “fully funded” through 2030 while burning $24.4 billion in a quarter, and Nvidia is giving Amazon a year to pay for chips</h3>
+  <div class="meta"><span class="chip">Core: AI &amp; tech</span> <span class="chip">AI &amp; financial services</span> <span class="chip fu">Continuing lead</span> <span class="chip">Independent corroboration</span></div>
+  <p class="meta">Why it is back: carried over from Monday on a threshold event. Oracle reported after Monday’s close, and the Financial Times reported Nvidia’s extended payment terms, a new fact on AI debt and credit risk, which you asked us to weight up.</p>
+  <p class="src-count">Independent accounts compared: 4 (CNBC and TechCrunch read in full; Nikkei Asia read in part; the Financial Times report read through Bloomberg, ITdaily and MarketWatch excerpts and a Semafor summary of a second FT piece).</p>
+  <p>Oracle’s fiscal second-quarter revenue rose 38% to $22.1 billion and cloud revenue rose 80% to $14.3 billion, beating forecasts (<a href="https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html">CNBC</a>). The company said it is “fully funded” for its fiscal 2027–2030 investment cycle and will not raise new capital apart from refinancing existing debt (<a href="https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/">TechCrunch</a>). The same results show negative free cash flow of $24.4 billion in the quarter and debt approaching $135 billion, per CNBC. Capital spending was $30.8 billion, up from $12 billion a year earlier (<a href="https://asia.nikkei.com/business/technology/oracle-replaces-china-linked-cloud-deals-as-revenue-surges-38">Nikkei Asia</a>). Contracted but unrecognised revenue was $638 billion, up $115 billion from a year earlier but short of the $689 billion some analysts expected, TechCrunch reports.</p>
+  <p>Two further details came out on the call. Nikkei reports Oracle said new contracts replaced deals it removed from its backlog after U.S. rules limited Chinese firms’ access to advanced chips in overseas data centers. And Oracle said that when Microsoft declined to renew a large GPU cluster, it resold the capacity within hours at a 12% premium (<a href="https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/">TechCrunch</a>).</p>
+  <p>The Financial Times reports that Nvidia signed a contract earlier this year giving Amazon 364 days to pay for its most advanced GPUs, and gave Meta 90 days (<a href="https://www.bloomberg.com/news/articles/2026-12-15/nvidia-gives-amazon-up-to-a-year-to-pay-for-ai-chips-ft-says">Bloomberg, citing the FT</a>). ITdaily, also citing the FT, says Nvidia’s average time to collect payment rose from 51 to 64 days between late January and late October. It adds that Nvidia’s July quarterly report first said some investment-grade buyers get 90 days to a year to pay (<a href="https://itdaily.com/news/business/amazon-year-pay-nvidia-ai-chips/">ITdaily</a>). A separate FT tally puts chip-backed AI debt deals above $200 billion, nearly all raised this year (<a href="https://www.semafor.com/article/12/14/2026/chip-backed-debt-deals-surpass-200b-ft">Semafor, citing the FT</a>).</p>
+  <p>Why it matters to you: this is AI credit risk moving onto supplier and bank balance sheets. Nvidia is in effect lending to its biggest customers, and chips themselves are being pledged as loan collateral. Banks, insurers and asset managers that finance data centers, many of them consulting clients, carry that exposure if chip values fall faster than the loans amortize.</p>
+  <p>We could not confirm the Amazon and Meta payment terms independently; Nvidia, Amazon and Meta declined to comment to the FT, and we did not read the FT articles themselves. We could not confirm how much of Oracle’s backlog is tied to OpenAI this quarter.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A dispute over interpretation: Oracle’s “fully funded” claim against its cash burn and the backlog shortfall, and whether Nvidia’s payment terms are routine credit or revenue pulled forward.</p>
+    <p><b>Vantage, interests, access and timing:</b> Oracle’s claim comes from management, which has an interest in calming bond and stock investors after months of worry about its borrowing. CNBC and TechCrunch had the same release and stress different numbers: CNBC leads with the beat, TechCrunch with the backlog miss. The FT’s sources are unnamed people familiar with Nvidia’s contracts. ITdaily’s accounting point, that the terms let Nvidia book 2026 revenue, is a reading of public filings, not a company admission.</p>
+    <p><b>What this means for you:</b> For your clients the question is who holds the risk. Oracle’s pledge holds unless funding costs jump or a large customer walks; Nvidia’s terms matter if more hyperscalers ask for them. Watch Nvidia’s next quarterly filing for receivables and payment-term language.</p>
+  </div>
+  <div class="fb">
+    <p>Under what conditions should we keep following AI financing and credit risk?</p>
+    <label><input type="radio" name="fb-aidebt-1215" value="bankflag"> If a bank, insurer or rating agency discloses exposure to chip-backed AI loans</label>
+    <label><input type="radio" name="fb-aidebt-1215" value="terms"> If Nvidia’s next filing shows year-long payment terms spreading to more hyperscalers</label>
+    <label><input type="radio" name="fb-aidebt-1215" value="campus"> If Oracle or OpenAI delays or cancels a named data-center campus</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html">CNBC</a> &middot; <a href="https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/">TechCrunch</a> &middot; <a href="https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/">TechCrunch (Microsoft cluster)</a> &middot; <a href="https://asia.nikkei.com/business/technology/oracle-replaces-china-linked-cloud-deals-as-revenue-surges-38">Nikkei Asia</a> &middot; <a href="https://www.bloomberg.com/news/articles/2026-12-15/nvidia-gives-amazon-up-to-a-year-to-pay-for-ai-chips-ft-says">Bloomberg (FT report)</a> &middot; <a href="https://itdaily.com/news/business/amazon-year-pay-nvidia-ai-chips/">ITdaily</a> &middot; <a href="https://www.semafor.com/article/12/14/2026/chip-backed-debt-deals-surpass-200b-ft">Semafor</a></p>
+</article>
+
+<article id="fire-fees">
+  <h3>Amendment 3’s first bill comes due as a fire fee: Pinellas votes today on studying one, St. Pete has kept the option, and Pasco is studying its own</h3>
+  <div class="meta"><span class="chip">Florida / Tampa Bay</span> <span class="chip new">New</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 7 (WFLA, Fox 13 Tampa Bay, Axios Tampa Bay, Tampa Bay Reporter, Wesley Chapel Record and WUSF read by search excerpt or in full; Pasco County’s own Amendment 3 page read by search excerpt).</p>
+  <p>Florida voters approved Amendment 3 on Nov. 3. It raises the homestead exemption on non-school property taxes to $150,000 in 2027 and $250,000 in 2028, and cuts the annual cap on assessment increases for non-homestead property, which includes rentals, from 10% to 5% (<a href="https://www.wusf.org/politics-issues/2026-12-14/broward-county-sees-surge-in-homestead-exemption-applications-after-amendment-3s-passage">WLRN via WUSF</a>). Local governments are now looking for money that is not a property tax. The tool they keep returning to is a fire special assessment. Because it is not based on property value, homestead exemptions do not reduce it, and it is commonly charged as a flat rate per dwelling unit (<a href="https://www.axios.com/local/tampa-bay/2026/12/09/fire-fees-special-assessment-amendment-3-florida">Axios Tampa Bay</a>). To put a fee on next year’s tax bill, a government generally has to declare its intent by Jan. 1.</p>
+  <p>Pinellas County commissioners are due to decide at today’s regular meeting whether to hire a consultant to study a fee for the 12 fire districts the county funds but cities serve. County officials estimate those districts face a $10 million to $12 million shortfall in year one (<a href="https://www.fox13news.com/news/pinellas-county-commissioners-discuss-studying-potential-fire-assessment-fee-after-amendment-3-cuts">Fox 13</a>). The board split at Thursday’s work session (<a href="https://www.wfla.com/news/pinellas-county/pinellas-county-considering-fee-for-fire-services-amid-amendment-3-worries/">WFLA</a>). St. Petersburg’s council voted 7-1 last Thursday to file a notice of intent that keeps a fire fee possible on November 2027 tax bills, with a consultant reporting in the spring (<a href="https://tampabayreporter.com/st-pete-clears-path-for-fire-fee-to-offset-property-tax-losses/">Tampa Bay Reporter</a>).</p>
+  <p>In Pasco, county projections reported by the Wesley Chapel Record put the first-year loss at about $128 million: $96.1 million from the general fund, $27.1 million from fire and rescue and $4.9 million from road repair (<a href="https://wesleychapelrecord.com/articles/amendment-3-passes-threatening-128-million-in-pasco-revenue-mw26db9t">Wesley Chapel Record</a>). Pasco commissioners ordered a study of a fire-service assessment on Nov. 17, according to a meeting summary, and no fee has been adopted. The county’s own page notes that rentals and businesses “would still be taxed as they are today” and that non-tax assessments still apply (<a href="https://pascocountyfl.gov/services/office_of_management_and_budget/amendment_3_education.php">Pasco County</a>). Former state Sen. Jeff Brandes puts the statewide hit to local governments at about $12 billion and is pitching a sales-tax increase and legal marijuana to backfill it (<a href="https://www.wusf.org/politics-issues/2026-12-15/could-legalizing-weed-help-amendment-3-aftermath-florida">WUSF</a>).</p>
+  <p>Why it matters to you: as a renter in New Port Richey you get none of the new homestead relief. A flat per-dwelling fire fee would land on your landlord’s bill, and could be passed on at your lease renewal in November 2027. In unincorporated Pasco the county study applies. Inside New Port Richey city limits, the city sets its own fire funding.</p>
+  <p>We could not confirm whether the City of New Port Richey has discussed a fire assessment; we found no report of it. We could not confirm the Pinellas agenda item’s final wording before today’s meeting, and no rate has been proposed anywhere in Tampa Bay.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A dispute over whether a fire fee honours or undoes what voters approved.</p>
+    <p><b>Vantage, interests, access and timing:</b> Pinellas Commissioners Kathleen Peters and Tim Hughes, who must balance budgets, call a study “a tool in the toolbox” and say it commits no one. Commissioners Vince Nowicki and Chris Latvala say voters asked for smaller government and a fee would sidestep that. St. Petersburg’s finance chief calls the fee a “transparent” way to fund fire service. A University of Tampa economist quoted by Axios notes fees are legally well tested and “something voters are more likely to accept.” All of this comes before any rate exists.</p>
+    <p><b>What this means for you:</b> The money question for you is not the tax rate but whether a flat fee appears on your landlord’s bill in late 2027. Pasco’s study and any New Port Richey notice of intent before Jan. 1 are the signals that matter locally.</p>
+  </div>
+  <details>
+    <summary>Dig deeper</summary>
+    <p>Pasco County’s own explainer (<a href="https://pascocountyfl.gov/services/office_of_management_and_budget/amendment_3_education.php">pascocountyfl.gov</a>) lists which county funds are protected (clean water, flood control, solid waste) and which are exposed (public safety, roads, parks, libraries). It says the larger exemption first shows up on August 2027 TRIM notices, with bills mailed in November 2027. Axios Tampa Bay’s explainer covers how consultants set fire-fee rates: call data, property type and size, and a flat rate per home.</p>
+  </details>
+  <div class="fb">
+    <p>Under what conditions should we keep following the Amendment 3 fee fight?</p>
+    <label><input type="radio" name="fb-firefee-1215" value="pascorate"> If Pasco commissioners propose a fire-fee rate or schedule an adoption vote</label>
+    <label><input type="radio" name="fb-firefee-1215" value="nprintent"> If New Port Richey files a notice of intent before the Jan. 1 deadline</label>
+    <label><input type="radio" name="fb-firefee-1215" value="rent"> If landlords or renters’ groups say the fee will show up in rents</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.fox13news.com/news/pinellas-county-commissioners-discuss-studying-potential-fire-assessment-fee-after-amendment-3-cuts">Fox 13 Tampa Bay</a> &middot; <a href="https://www.wfla.com/news/pinellas-county/pinellas-county-considering-fee-for-fire-services-amid-amendment-3-worries/">WFLA</a> &middot; <a href="https://www.axios.com/local/tampa-bay/2026/12/09/fire-fees-special-assessment-amendment-3-florida">Axios Tampa Bay</a> &middot; <a href="https://tampabayreporter.com/st-pete-clears-path-for-fire-fee-to-offset-property-tax-losses/">Tampa Bay Reporter</a> &middot; <a href="https://wesleychapelrecord.com/articles/amendment-3-passes-threatening-128-million-in-pasco-revenue-mw26db9t">Wesley Chapel Record</a> &middot; <a href="https://pascocountyfl.gov/services/office_of_management_and_budget/amendment_3_education.php">Pasco County</a> &middot; <a href="https://www.wusf.org/politics-issues/2026-12-15/could-legalizing-weed-help-amendment-3-aftermath-florida">WUSF</a> &middot; <a href="https://www.wusf.org/politics-issues/2026-12-14/broward-county-sees-surge-in-homestead-exemption-applications-after-amendment-3s-passage">WLRN via WUSF</a></p>
+</article>
+
+<article id="prediction-markets">
+  <h3>Twenty-four states sue the CFTC to stop sports contracts on prediction markets, and Massachusetts’ top court keeps Kalshi out of sports there</h3>
+  <div class="meta"><span class="chip">AI &amp; financial services</span> <span class="chip">Core: US politics &amp; policy</span> <span class="chip new">New</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 5 (CNBC and The Verge read in full; CoinDesk, Responsible Gambling news (rg.org) and the Ohio attorney general’s release read by search excerpt; the complaint itself read by excerpt only).</p>
+  <p>A bipartisan group of 24 states sued the Commodity Futures Trading Commission and its chairman, Michael Selig, on Monday in federal court in the Southern District of Ohio (<a href="https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html">CNBC</a>). They challenge the CFTC’s final rule on prediction markets, published Dec. 9, which classes sports event contracts as swaps and gives the agency power to decide which ones are against the public interest. The states argue Congress never gave the CFTC power over gambling and that the rule would override state betting laws (<a href="https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule">The Verge</a>). The rule takes effect Feb. 8, and the states also argue it was adopted without a quorum (<a href="https://rg.org/news/prediction-markets/states-sue-cftc-selig-block-prediction-market-rule-ohio-new-york-tennessee">rg.org</a>). Plaintiffs range from New York and Pennsylvania to Tennessee, Oklahoma and West Virginia (<a href="https://www.ohioattorneygeneral.gov/Media/News-Releases/December-2026/AG-Wilson-Coalition-of-States-Sue-CFTC-Over-Sports">Ohio Attorney General</a>). Florida is not among them.</p>
+  <p>The same day, Massachusetts’ Supreme Judicial Court upheld a preliminary injunction that is likely to bar Kalshi from offering sports contracts in the state, CNBC reports. Kalshi’s general counsel said the company expects to vindicate its position “in the U.S. Supreme Court in due course.” CoinDesk notes that many plaintiffs are Republican-led states suing a regulator whose prediction-market agenda Trump has backed (<a href="https://www.coindesk.com/policy/2026/12/14/twenty-four-u-s-states-sue-cftc-over-prediction-markets-public-interest-rule">CoinDesk</a>).</p>
+  <p>Why it matters to you: you flagged prediction-market regulation as a thread to promote on a material development, and a 24-state suit against a final rule is one. For financial-services clients, the case decides whether sports event contracts become a federally regulated derivatives product that exchanges and brokerages can list nationwide, or stay state-by-state gambling with separate licensing and compliance.</p>
+  <p>We could not confirm the CFTC’s response; the agency did not immediately comment to CNBC. We read only excerpts of the 46-page complaint.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A dispute over legal authority: whether a sports event contract is a swap the CFTC regulates or a bet the states regulate.</p>
+    <p><b>Vantage, interests, access and timing:</b> The states’ attorneys general enforce gambling laws and collect licensing and tax revenue from sportsbooks, so they lose authority and money if the rule stands. The CFTC and Kalshi argue federal derivatives law preempts state licensing; Kalshi has a direct commercial stake. CNBC discloses its own commercial relationship with Kalshi, including a minority investment. CoinDesk covers crypto and markets, where prediction platforms are a core beat. All accounts come before any ruling.</p>
+    <p><b>What this means for you:</b> Nothing changes for users before Feb. 8 unless a judge blocks the rule. The signals that matter are a ruling on a preliminary injunction in Ohio, and whether the Supreme Court takes a state-court case like Massachusetts’.</p>
+  </div>
+  <details>
+    <summary>Dig deeper</summary>
+    <p>The complaint, State of Ohio et al. v. CFTC, No. 2:26-cv-1847, is posted by the New York attorney general (<a href="https://ag.ny.gov/sites/default/files/court-filings/ohio-et-al-v-commodity-futures-trading-commission-and-michael-s-selig-complaint-2026.pdf">PDF</a>). Its core argument is that for more than 50 years the CFTC read the Commodity Exchange Act’s “special rule” as barring gambling contracts, and that the agency disclaimed authority over gambling as recently as June 2024. We read the opening pages through a search excerpt, not the full filing.</p>
+  </details>
+  <div class="fb">
+    <p>Under what conditions should we keep following the prediction-market fight?</p>
+    <label><input type="radio" name="fb-predmkt-1215" value="injunction"> If the Ohio federal judge blocks the CFTC rule before Feb. 8</label>
+    <label><input type="radio" name="fb-predmkt-1215" value="florida"> If Florida’s attorney general or the Seminole Tribe takes a public side</label>
+    <label><input type="radio" name="fb-predmkt-1215" value="listing"> If a major U.S. brokerage or bank starts listing sports event contracts</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html">CNBC</a> &middot; <a href="https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule">The Verge</a> &middot; <a href="https://www.coindesk.com/policy/2026/12/14/twenty-four-u-s-states-sue-cftc-over-prediction-markets-public-interest-rule">CoinDesk</a> &middot; <a href="https://rg.org/news/prediction-markets/states-sue-cftc-selig-block-prediction-market-rule-ohio-new-york-tennessee">rg.org</a> &middot; <a href="https://www.ohioattorneygeneral.gov/Media/News-Releases/December-2026/AG-Wilson-Coalition-of-States-Sue-CFTC-Over-Sports">Ohio Attorney General</a></p>
+</article>
+
+<article id="trade-xi">
+  <h3>Trump signs thin India and Vietnam trade deals at Doral and dines with Xi tonight, with the Jan. 10 tariff truce still unwritten</h3>
+  <div class="meta"><span class="chip">World economy</span> <span class="chip">International with US channel</span> <span class="chip fu">Continuing lead</span> <span class="chip">Independent corroboration</span></div>
+  <p class="meta">Why it is back: carried over from Monday’s G20 lead on a threshold event. The India and Vietnam deals were signed Monday, and the Trump–Xi dinner is tonight.</p>
+  <p class="src-count">Independent accounts compared: 4 (BBC and Al Jazeera read in full; PBS NewsHour and The Hill headlines only).</p>
+  <p>Trump signed interim trade agreements with India and Vietnam on the sidelines of the G20 at his Doral resort (<a href="https://www.bbc.co.uk/news/articles/cm62pex2d7q0o">BBC</a>). Vietnam agreed to drop tariffs on most U.S. exports and signed deals the White House valued at $19.2 billion, including 20 Boeing aircraft and cooperation on U.S. small modular reactors. Trump did not say what tariff the U.S. will charge on Vietnamese goods; last month he warned it could reach 35%. Few details of the India deal were released. Al Jazeera reports it potentially caps U.S. tariffs on Indian goods at 17%, down from today’s 18%, after a threat of 25% (<a href="https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here">Al Jazeera</a>). PBS’s headline says details are “scarce” (<a href="https://www.pbs.org/newshour/politics/watch-u-s-and-india-sign-trade-deal-at-g20-summit-but-details-are-scarce">PBS NewsHour</a>).</p>
+  <p>The behind-the-scenes money: Vietnam’s talks included approval of a $916 million Trump Tower project in Hanoi. Trump told reporters, “I’m not involved in that. I haven’t even seen a picture of it,” per the BBC. The Hill headlines “ethics questions” as leaders gather at his resort (<a href="https://thehill.com/homenews/administration/6280209-trump-hosts-g20-doral-resort/">The Hill</a>).</p>
+  <p>Tonight Trump hosts Xi Jinping for a private dinner, their fourth meeting this year (<a href="https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer">Al Jazeera</a>). Trump said last week the truce that expires Jan. 10 would be extended. Asked to confirm, China’s foreign ministry referred reporters to the “competent authorities.” The two sides remain apart on tariffs, AI chips, rare earths and Taiwan.</p>
+  <p>Why it matters to you: the Vietnam and India deals set tariff rates on goods from two of the biggest alternative suppliers to China. A truce lapse on Jan. 10 would hit prices and supply-chain plans for clients, and you would see it in electronics and household goods.</p>
+  <p>We could not confirm what the India agreement says about specific U.S. tariff lines, because no text was released. We could not confirm the truce extension; Beijing has not confirmed it.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A dispute over the numbers. Trump called the India deal worth “at least $500 billion.” Al Jazeera, citing officials, describes two different $500 billion figures: a goal to double bilateral trade to $500 billion by 2030, and Indian purchases of U.S. goods worth $500 billion over five years.</p>
+    <p><b>Vantage, interests, access and timing:</b> Trump is selling the summit at his own resort and has an interest in a large headline number. Indian officials framed the goals for a domestic audience that saw New Delhi hit by 50% tariffs last year. The BBC and Al Jazeera are reporting the signing statements, not a published text. The purchase pledge would equal nearly 12% of India’s GDP, which makes it more an aspiration than a contract.</p>
+    <p><b>What this means for you:</b> Treat $500 billion as a target, not a booked order. What will change prices is the tariff schedule, which neither side has published.</p>
+  </div>
+  <div class="fb">
+    <p>Under what conditions should we keep following Trump’s trade deals and the China truce?</p>
+    <label><input type="radio" name="fb-tradexi-1215" value="truce"> If tonight’s dinner produces a written extension of the Jan. 10 truce</label>
+    <label><input type="radio" name="fb-tradexi-1215" value="indiatext"> If the India deal text shows which U.S. tariffs actually fall</label>
+    <label><input type="radio" name="fb-tradexi-1215" value="hanoi"> If ethics investigators or Congress examine the Trump Tower Hanoi approval</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.bbc.co.uk/news/articles/cm62pex2d7q0o">BBC</a> &middot; <a href="https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here">Al Jazeera (India)</a> &middot; <a href="https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer">Al Jazeera (Xi)</a> &middot; <a href="https://www.pbs.org/newshour/politics/watch-u-s-and-india-sign-trade-deal-at-g20-summit-but-details-are-scarce">PBS NewsHour (headline)</a> &middot; <a href="https://thehill.com/homenews/administration/6280209-trump-hosts-g20-doral-resort/">The Hill (headline)</a></p>
+</article>
+
+<h2 class="section" id="also-today">Also today</h2>
+<p class="secnote">Short items. No per-item questions; one question for the whole tier follows.</p>
+
+<article id="fsoc">
+  <h3>The Financial Stability Oversight Council quietly rewrites how it can put nonbanks under Fed supervision</h3>
+  <div class="meta"><span class="chip">Core: US financials</span> <span class="chip">Primary source</span></div>
+  <p class="src-count">Independent accounts compared: 1 (the Federal Register entry, read as abstract only; we found no news coverage in today’s sweep).</p>
+  <p>The Financial Stability Oversight Council published final interpretive guidance today that replaces its rules for designating nonbank financial companies for Federal Reserve supervision (<a href="https://www.federalregister.gov/documents/2026/12/15/2026-25524/authority-to-require-supervision-and-regulation-of-certain-nonbank-financial-companies">Federal Register</a>). It also rescinds the council’s analytic framework for financial-stability risks. The council says it will prioritize an “activities-based approach,” meaning it looks at risky activities across firms rather than naming individual companies. The guidance takes effect Jan. 14, 2027.</p>
+  <p>Why it matters to you: it lowers the odds that a large asset manager, insurer or private-credit firm is singled out for bank-style supervision, which shapes compliance work for those clients. We read only the abstract, not the preamble, and could not confirm how it changes the 2023 guidance it replaces. No outlet in our sweep covered it.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.federalregister.gov/documents/2026/12/15/2026-25524/authority-to-require-supervision-and-regulation-of-certain-nonbank-financial-companies">Federal Register</a></p>
+</article>
+
+<article id="comey">
+  <h3>A judge throws out the latest case against James Comey because prosecutors missed the 10-year deadline</h3>
+  <div class="meta"><span class="chip">Broader domestic institutions</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 3 (AP via PBS NewsHour and CBS News read in full; Fox News headline).</p>
+  <p>U.S. District Judge Trevor McFadden dismissed the charge that Comey authorized a leak of classified information to a New York Times reporter in 2016, ruling the Justice Department missed the 10-year statute of limitations (<a href="https://www.pbs.org/newshour/politics/judge-dismisses-classified-leak-case-against-former-fbi-director-james-comey">AP via PBS NewsHour</a>). The case was filed in October through a “waiverless criminal information” that bypassed a grand jury. The judge left open a possible indictment. Fox News notes McFadden is a Trump nominee and calls this the department’s third attempt (<a href="https://www.foxnews.com/politics/trump-nominated-judge-dismisses-dojs-third-attempt-prosecute-james-comey">Fox News</a>); CBS has the details of the ruling (<a href="https://www.cbsnews.com/news/judge-dismisses-doj-attempt-charge-james-comey/">CBS News</a>).</p>
+  <p>Why it matters to you: it is another court limit on politically charged prosecutions, the same pattern that shapes the Cook removal fight and the Fed’s independence. We could not confirm whether the department will seek a grand jury indictment.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.pbs.org/newshour/politics/judge-dismisses-classified-leak-case-against-former-fbi-director-james-comey">AP via PBS NewsHour</a> &middot; <a href="https://www.cbsnews.com/news/judge-dismisses-doj-attempt-charge-james-comey/">CBS News</a> &middot; <a href="https://www.foxnews.com/politics/trump-nominated-judge-dismisses-dojs-third-attempt-prosecute-james-comey">Fox News</a></p>
+</article>
+
+<article id="ndaa-fisa">
+  <h3>The House votes today on the defense bill and spy powers as Democrats try to bar offensive war spending on Iran</h3>
+  <div class="meta"><span class="chip">Core: US politics &amp; policy</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 3 (CBS News read in full; Washington Examiner read in part; The Hill headline).</p>
+  <p>The House holds three procedural votes today: on the annual defense authorization (NDAA), a reauthorization of Section 702 of the Foreign Intelligence Surveillance Act, and an overhaul of college sports rules (<a href="https://www.washingtonexaminer.com/news/4834351/mike-johnson-house-fisa-extension/">Washington Examiner</a>). Democrats want NDAA language barring Pentagon money for offensive operations in Iran. Trump said Sunday he would likely veto that “because we may go offensive and just finish it all off,” while Senate Majority Leader John Thune said Monday the White House had shown openness to “some language” (<a href="https://www.cbsnews.com/news/congress-legislation-ndaa-fisa-college-sports/">CBS News</a>). The House also passed a bipartisan healthcare package and sent it to the Senate (<a href="https://thehill.com/homenews/6280375-house-passes-bipartisan-healthcare-package/">The Hill</a>).</p>
+  <p>Why it matters to you: this is the last week Republicans control both chambers before Democrats take over in January, so anything left undone resets. We could not confirm what the healthcare package contains; we read only the headline.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.cbsnews.com/news/congress-legislation-ndaa-fisa-college-sports/">CBS News</a> &middot; <a href="https://www.washingtonexaminer.com/news/4834351/mike-johnson-house-fisa-extension/">Washington Examiner</a> &middot; <a href="https://thehill.com/homenews/6280375-house-passes-bipartisan-healthcare-package/">The Hill (headline)</a></p>
+</article>
+
+<article id="hormuz">
+  <h3>A third Qatari gas carrier is hit in the Gulf as Iran says it has begun trying to break the U.S. blockade</h3>
+  <div class="meta"><span class="chip">Geopolitics</span> <span class="chip">Energy &amp; grid</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 3 (Al Jazeera and Euronews read in full; ABC News live-blog headline).</p>
+  <p>Qatar’s Nakilat said its LNG carrier Al Kharsaah was struck by an “unidentified object” in the Strait of Hormuz on Monday, with no injuries; it is the third incident involving a Qatari gas carrier in recent weeks (<a href="https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz">Al Jazeera</a>). Iran’s Mohsen Rezaei said the first order to break the U.S. naval blockade had been given and threatened U.S. warships that come too close (<a href="https://www.euronews.com/2026/12/15/iran-threatens-us-warships-as-it-says-blockade-breaking-has-begun">Euronews</a>). U.S. Central Command says it has redirected 170 commercial vessels since the blockade resumed July 14. Trump told the G20 that “sometimes to end a war you have to enter a war, for example with Iran.” ABC’s live blog reports UK maritime authorities logged tanker attacks (<a href="https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700">ABC News</a>).</p>
+  <p>Why it matters to you: a wider Gulf war is the most direct route to higher U.S. fuel and power prices. We could not confirm who struck the carrier; Nakilat did not say.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz">Al Jazeera</a> &middot; <a href="https://www.euronews.com/2026/12/15/iran-threatens-us-warships-as-it-says-blockade-breaking-has-begun">Euronews</a> &middot; <a href="https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700">ABC News (live blog)</a></p>
+</article>
+
+<article id="cyber-chief">
+  <h3>Trump’s cyber director pick bought Anthropic stock months after helping the Pentagon blacklist it</h3>
+  <div class="meta"><span class="chip">Core: AI &amp; tech</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts compared: 1 (CNBC, read in full, based on federal disclosure records).</p>
+  <p>Kirsten Davies, the Pentagon’s chief information officer and Trump’s nominee for national cyber director, reported holding $1,001 to $15,000 of Anthropic stock in a disclosure signed Nov. 25, six days after the company’s market debut (<a href="https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html">CNBC</a>). Her office holds sole authority to grant exemptions to the Pentagon’s ban on Anthropic, which she helped impose in March. Her nomination cleared committee 7-5 on party lines Friday. The Senate breaks by Dec. 21 and no floor vote is scheduled.</p>
+  <p>Why it matters to you: the cyber director will run the new White House push to pair AI firms with critical-infrastructure defense. We could not confirm when or how she acquired the shares; she, the Pentagon and the White House did not respond to CNBC.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html">CNBC</a></p>
+</article>
+
+<article id="ai-hacks">
+  <h3>Chinese-speaking hackers using an autonomous AI tool hit about 80 U.S. government systems through a fresh Microsoft flaw</h3>
+  <div class="meta"><span class="chip">Core: AI &amp; tech</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 3 (TechCrunch and Defense One read in full; The Register headline).</p>
+  <p>Attackers began mass-exploiting a flaw in Microsoft’s IIS web server, dubbed NemesIIS, within hours of its disclosure, despite an emergency patch on Dec. 8 (<a href="https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/">TechCrunch</a>). Security firms found at least 80 government systems targeted with the Artex autonomous hacking tool, whose operators wrote notes in Chinese. The Register names NASA and the Energy Department among targets (<a href="https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528">The Register</a>). Separately, a Dec. 9 DHS inspector general report found CISA deployed cyber tools to 96 agencies without testing them in three of four areas (<a href="https://www.defenseone.com/threats/2026/12/cisa-test-cybersecurity-tools/417777/">Defense One</a>).</p>
+  <p>Why it matters to you: this is what autonomous AI attacks look like against slow-patching institutions, a direct input to client security work. We could not confirm who is behind the attacks or whether any data was taken.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/">TechCrunch</a> &middot; <a href="https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528">The Register (headline)</a> &middot; <a href="https://www.defenseone.com/threats/2026/12/cisa-test-cybersecurity-tools/417777/">Defense One</a></p>
+</article>
+
+<article id="ceasefire">
+  <h3>Russia confirms three holiday ceasefires in Ukraine and a large prisoner swap is set for today and tomorrow</h3>
+  <div class="meta"><span class="chip">Geopolitics</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 3 (CBS News and DW read in full; Euronews headline).</p>
+  <p>Russia’s defense ministry said it ordered a complete ceasefire along the front and no deep strikes on Dec. 24–26, New Year’s Day and Jan. 6–8, warning it will “respond accordingly” to violations (<a href="https://www.cbsnews.com/news/russia-ukraine-war-ceasefire-christmas-new-year-holidays/">CBS News</a>; <a href="https://www.dw.com/en/russia-confirms-three-christmas-and-new-year-ceasefires-in-ukraine/a-80222328">DW</a>). Zelenskyy said Ukraine is “ready to ensure” it and wants no return to war afterward. Belarus says a large prisoner swap is set for Tuesday and Wednesday (<a href="https://www.euronews.com/2026/12/15/large-russia-ukraine-prisoner-swap-set-for-tuesday-and-wednesday-belarus-says">Euronews</a>).</p>
+  <p>Why it matters to you: it is the first concrete result of Trump’s G20 diplomacy on Ukraine. We could not confirm the size of the swap or whether it has begun.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.cbsnews.com/news/russia-ukraine-war-ceasefire-christmas-new-year-holidays/">CBS News</a> &middot; <a href="https://www.dw.com/en/russia-confirms-three-christmas-and-new-year-ceasefires-in-ukraine/a-80222328">DW</a> &middot; <a href="https://www.euronews.com/2026/12/15/large-russia-ukraine-prisoner-swap-set-for-tuesday-and-wednesday-belarus-says">Euronews (headline)</a></p>
+</article>
+
+<article id="ten-commandments">
+  <h3>The Supreme Court lets Texas and Louisiana require the Ten Commandments in every classroom</h3>
+  <div class="meta"><span class="chip">Core: US politics &amp; policy</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 3 (ABC News read in full; SCOTUSblog and Fox News headlines).</p>
+  <p>The justices declined, without explanation, to hear challenges to the two states’ laws, leaving the mandates enforceable for now (<a href="https://abcnews.com/Politics/supreme-court-allows-ten-commandment-laws-texas-louisiana/story?id=138906368">ABC News</a>; <a href="https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/">SCOTUSblog</a>). Fox News notes the court struck down a nearly identical Kentucky law decades ago (<a href="https://www.foxnews.com/politics/supreme-court-leaves-ten-commandments-mandates-intact-decades-after-striking-down-nearly-identical-law">Fox News</a>). Opponents say they will keep fighting in lower courts.</p>
+  <p>Why it matters to you: other states, Florida potentially among them, can now copy the laws with less legal risk. We could not confirm whether any Florida lawmaker has filed a similar bill for 2027.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://abcnews.com/Politics/supreme-court-allows-ten-commandment-laws-texas-louisiana/story?id=138906368">ABC News</a> &middot; <a href="https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/">SCOTUSblog (headline)</a> &middot; <a href="https://www.foxnews.com/politics/supreme-court-leaves-ten-commandments-mandates-intact-decades-after-striking-down-nearly-identical-law">Fox News (headline)</a></p>
+</article>
+
+<article id="measles">
+  <h3>Ohio records its first measles death in decades, bringing this year’s U.S. toll to 18</h3>
+  <div class="meta"><span class="chip">Science &amp; public health</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 3 (NBC News read in full; STAT and Fox 13 headlines).</p>
+  <p>An unvaccinated 17-year-old in Wayne County died, Ohio officials said, as the state nears 500 cases, its most since 1990 (<a href="https://www.nbcnews.com/health/health-news/ohio-reports-first-measles-death-decades-bringing-us-toll-year-18-rcna614607">NBC News</a>; <a href="https://www.statnews.com/2026/12/14/ohio-measles-death-first-in-decades/">STAT</a>). NBC reports the U.S. is in its worst outbreak since 1991 and lost measles-elimination status last month; Fox 13 also reported the death (<a href="https://www.fox13news.com/news/ohio-reports-first-measles-death-decades-cases-near-500">Fox 13</a>).</p>
+  <p>Why it matters to you: holiday travel spreads outbreaks across state lines. We could not confirm current Florida case counts from today’s sources.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.nbcnews.com/health/health-news/ohio-reports-first-measles-death-decades-bringing-us-toll-year-18-rcna614607">NBC News</a> &middot; <a href="https://www.statnews.com/2026/12/14/ohio-measles-death-first-in-decades/">STAT (headline)</a> &middot; <a href="https://www.fox13news.com/news/ohio-reports-first-measles-death-decades-cases-near-500">Fox 13 (headline)</a></p>
+</article>
+
+<div class="fb" id="also-tier-fb">
+  <p><b>On the items below the line.</b></p>
+  <p>Which item below the line, if any, should become a lead next time?</p>
+  <label><input type="radio" name="fb-also-tier-dec15" value="fsoc"> The FSOC nonbank rewrite, if a named asset manager or insurer loses or escapes a designation</label>
+  <label><input type="radio" name="fb-also-tier-dec15" value="ndaa"> The Iran war-spending limit, if Trump vetoes the defense bill over it</label>
+  <label><input type="radio" name="fb-also-tier-dec15" value="hacks"> The AI-driven government hacks, if a Florida or financial regulator’s systems turn up among the targets</label>
+</div>
+
+<footer>
+  <h2 class="section">About this edition</h2>
+  <p><b>Provenance.</b> 74 sources checked, 59 of them in the first sweep before any weighting category was consulted. 5 leads and 9 items below the line (14 stories); the day had enough to clear the 10-story floor. Three leads carry over from Monday, each with a stated trigger: the Nvidia export story (new facts from Reuters and CBS), AI financing (Oracle results and the FT payment-terms report) and trade (deals signed, Xi dinner tonight). The fire-fee and prediction-market leads are new. Claims we could not confirm are said so in the text, including why Nvidia paused shipments, the Amazon and Meta payment terms, the India deal’s tariff lines, the truce extension and any New Port Richey fire-fee discussion.</p>
+  <p><b>Feedback.</b> Open a labelled <code>brief-feedback</code> issue on <a href="https://github.com/historiocity/News-Agent-v2/issues/new?labels=brief-feedback">News-Agent-v2</a>.</p>
+  <p>Published as <code>issues/2026-12-15-v2.html</code>. Audit gate: <code>scripts/audit.py</code>. Daily method: <code>NEWSBOT_2.0.md</code>.</p>
+</footer>
+<details id="also-noted">
+  <summary>Also noted</summary>
+  <h2 class="section">Also noted</h2>
+  <ul class="noted-list">
+    <li>Senate Democrats plan to push back on the White House hearing on removing Fed Governor Lisa Cook; her lawyer called it “an ambush.” (<a href="https://www.semafor.com/article/12/15/2026/democrats-to-push-back-on-trumps-probe-of-feds-cook">source</a>). Missed: no decision or written recommendation yet; it returns when one is issued or a court acts.</li>
+    <li>OpenAI is pitching new federal and global AI agencies (Axios exclusive). (<a href="https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies">source</a>). Missed: a proposal with no bill or sponsor attached; headline only.</li>
+    <li>Senators want the Commerce Department to decide which AI models can be released, Reason reports. (<a href="https://reason.com/2026/12/14/senators-want-the-commerce-department-to-decide-which-ai-models-get-released/">source</a>). Missed: one opinionated account and no bill number or vote date we could confirm.</li>
+    <li>The administration settled with federal worker unions over the DOGE cuts, including hiring preference for workers laid off last year. (<a href="https://www.nbcnews.com/politics/doge/trump-administration-federal-unions-reach-deal-doge-cuts-rcna614566">source</a>). Missed: settles a past fight; little new for your work or region.</li>
+    <li>Texas data centers could triple the state’s grid demand and take up land nearly the size of Austin (CNBC). (<a href="https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html">source</a>). Missed: a projection, not a decision, with no Florida power-bill link.</li>
+    <li>A National Archives release includes a 2006 email to a White House drug-policy official relaying a secondhand claim that the U.S. recovered an alien body near Minot, N.D., in the 1960s (Fox News). (<a href="https://www.foxnews.com/us/ufo-file-includes-2006-email-white-house-official-claiming-us-recovered-alien-body-near-canadian-border">source</a>). Missed: an informal, secondhand email that proves nothing; the disclosure paperwork itself is the thread to watch.</li>
+    <li>Hillsborough College approved a ground lease giving the Rays control of land for a new stadium at its Dale Mabry campus (Fox 13). (<a href="https://www.fox13news.com/news/hillsborough-college-approves-ground-lease-rays-stadium">source</a>). Missed: a step in a long project with no new public-money figure.</li>
+    <li>A 4-month-old died after a pet raccoon mauled her at a home daycare in Avon Park; two people, including a deputy, are charged (CBS News). (<a href="https://www.cbsnews.com/news/raccoon-kills-baby-girl-home-daycare-florida-deputy-wife-charged/">source</a>). Missed: a crime story without a policy change.</li>
+    <li>An El Al plane was pushed back into a Delta aircraft at JFK; three people were lightly hurt (CBS News). (<a href="https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/">source</a>). Missed: a disruption, not a development.</li>
+    <li>Warren Buffett’s will leaves 99% of his estate to charity and gifts to longtime Berkshire employees (BBC). (<a href="https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo">source</a>). Missed: human interest without market or policy consequence.</li>
+  </ul>
+</details>
+
+</div>
+</body>
+</html>
