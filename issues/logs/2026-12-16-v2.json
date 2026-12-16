@@ -1,0 +1,562 @@
+{
+ "date": "2026-12-16",
+ "edition": "morning",
+ "filename": "2026-12-16-v2.html",
+ "generated_at_et": "2026-12-16 ~08:40 ET",
+ "outside_watchlist_first": true,
+ "outside_watchlist_first_note": "Watchlist is empty by design. NEWSBOT_2.0.md, config.md and audit.py were read first for rules only. 78 RSS feeds were fetched fresh at ~07:33 ET and their last-20-hour headlines (1,089 items) read in full before any weighting category, the watchlist or yesterday's issue was consulted. Yesterday's issue was used for layout and to test carry-over triggers only. Another agent's same-day folder on the box (nb1216) was not opened.",
+ "independence_note": "No other edition for 2026-12-16 was opened. The Dec 15 v2 edition was read for layout and trigger checks only; no text reused.",
+ "broad_sweeps": [
+  "ABC News",
+  "ABC Australia",
+  "Al Jazeera",
+  "Ars Technica",
+  "Axios",
+  "Banking Dive",
+  "Bay News 9",
+  "BBC",
+  "Breaking Defense",
+  "Breitbart",
+  "CBC",
+  "CBS News",
+  "CISA",
+  "CNBC",
+  "Daily Wire",
+  "Defense One",
+  "Justice Department",
+  "DW",
+  "El País",
+  "Euronews",
+  "Washington Examiner",
+  "Federal Reserve",
+  "Federal Register",
+  "Fox 13 Tampa Bay",
+  "Fox News",
+  "France 24",
+  "Financial Times",
+  "Haaretz",
+  "The Hill",
+  "India Today",
+  "Japan Times",
+  "Kyiv Independent",
+  "Le Monde",
+  "MarketWatch/WSJ",
+  "NBC News",
+  "NHK",
+  "Nikkei Asia",
+  "New York Post",
+  "New York Times",
+  "OilPrice",
+  "PBS NewsHour",
+  "Politico",
+  "ProPublica",
+  "Reason",
+  "SCMP",
+  "SCOTUSblog",
+  "SEC",
+  "Semafor",
+  "Sky News",
+  "STAT",
+  "Straits Times",
+  "Tampa Bay Times",
+  "TechCrunch",
+  "The Register",
+  "Times of Israel",
+  "Utility Dive",
+  "The Verge",
+  "WFLA",
+  "WUSF"
+ ],
+ "sources_swept_before_categories": [
+  "ABC News",
+  "ABC Australia",
+  "Al Jazeera",
+  "Ars Technica",
+  "Axios",
+  "Banking Dive",
+  "Bay News 9",
+  "BBC",
+  "Breaking Defense",
+  "Breitbart",
+  "CBC",
+  "CBS News",
+  "CISA",
+  "CNBC",
+  "Daily Wire",
+  "Defense One",
+  "Justice Department",
+  "DW",
+  "El País",
+  "Euronews",
+  "Washington Examiner",
+  "Federal Reserve",
+  "Federal Register",
+  "Fox 13 Tampa Bay",
+  "Fox News",
+  "France 24",
+  "Financial Times",
+  "Haaretz",
+  "The Hill",
+  "India Today",
+  "Japan Times",
+  "Kyiv Independent",
+  "Le Monde",
+  "MarketWatch/WSJ",
+  "NBC News",
+  "NHK",
+  "Nikkei Asia",
+  "New York Post",
+  "New York Times",
+  "OilPrice",
+  "PBS NewsHour",
+  "Politico",
+  "ProPublica",
+  "Reason",
+  "SCMP",
+  "SCOTUSblog",
+  "SEC",
+  "Semafor",
+  "Sky News",
+  "STAT",
+  "Straits Times",
+  "Tampa Bay Times",
+  "TechCrunch",
+  "The Register",
+  "Times of Israel",
+  "Utility Dive",
+  "The Verge",
+  "WFLA",
+  "WUSF"
+ ],
+ "fetch_failures_not_counted": [
+  "Guardian feeds (403)",
+  "NPR text feed (403)",
+  "Lawfare (403)",
+  "Yahoo Finance (404)",
+  "American Banker, SpaceNews, EIA: no readable items",
+  "GDELT aggregator: not counted as an outlet",
+  "Page fetches refused: Axios, The Hill, WFLA, Banking Dive, NYT, FT, France 24 article, SEC EDGAR (403 'undeclared automated tool'), BLS (403), USA Today (402), Washington Post (no response); reached via feeds or search excerpts",
+  "Benzinga, Seeking Alpha, Crypto Briefing seen in search but headline/aggregator only; not counted"
+ ],
+ "candidate_list": [
+  {
+   "item": "Four state AGs (RI, KY, NM, NH; 2R/2D) sue OpenAI, Anthropic, Google, Meta, SpaceX + 4 Chinese labs; PI motion to halt frontier training",
+   "decision": "KEEP lead (new; moving court fight; direct AI/consulting consequence; bipartisan; framing divergence Axios vs CNBC)"
+  },
+  {
+   "item": "Huang admitted more affairs with foreign nationals (Taiwan, Slovenia) to House Intel; NY AG subpoena re board knowledge (WSJ via Reuters/NY Post); Senate Intel letter to DNI; Lutnick Dec 17",
+   "decision": "KEEP lead (carry-over; new verifiable facts; salacious + governance; perjury-risk dispute)"
+  },
+  {
+   "item": "Allstate 8-K: AI-driven cyberattacks behind Nov outage; Principal 401(k) 12-day outage; Athene, MetLife breaches; Burnham warns AI attack on banks",
+   "decision": "KEEP lead (new; financial-services/AI consequence; underreported as a pattern; materiality dispute)"
+  },
+  {
+   "item": "House NDAA rule fails 212-216; FISA 702 rule pulled; suspension votes today; Epstein Files Transparency Act II sign/veto deadline today; Sherrod Brown sworn in 52-48; Johnson final speech",
+   "decision": "KEEP lead (new; dated decisions today; Epstein Act II promoted per settled preference on material development)"
+  },
+  {
+   "item": "Trump-Xi Doral dinner: Xinhua says Trump offered more chip exports; truce extension unconfirmed by Beijing; Greer short extension possible",
+   "decision": "KEEP lead (carry-over; threshold event + new fact; US-China channel)"
+  },
+  {
+   "item": "Border Patrol agent Jesus Ochoa charged with murder in Alex Pretti killing; state vs federal jurisdiction",
+   "decision": "KEEP Also today (institutional test; heavy coverage; jurisdiction divergence)"
+  },
+  {
+   "item": "DeSantis/CFO Ingoglia warn cities on leaving 287(g) agreements",
+   "decision": "KEEP Also today (Florida state policy with local funding consequence)"
+  },
+  {
+   "item": "TECO Big Bend coal-to-gas by 2032 (>$2B per advocates); considering base-rate request hitting 2028 bills",
+   "decision": "KEEP Also today (Tampa Bay power bills; single-sourced; underreported)"
+  },
+  {
+   "item": "Warren/Blunt Rochester Tax AI Data Centers Act: 10c/20c per kWh, $440B/10yr (Yale Budget Lab)",
+   "decision": "KEEP Also today (data centers and household bills; primary document)"
+  },
+  {
+   "item": "Hillsborough $263M Rays bond validation (county up to $796M); Pinellas $85M Phillies",
+   "decision": "KEEP Also today (local public money; dated court step)"
+  },
+  {
+   "item": "PPI -0.1% Nov (+5.7% y/y); Williams sees further tightening; MBA mortgage 7.32%, market 'frozen'",
+   "decision": "KEEP Also today (actual print per Fed preference; borrowing costs)"
+  },
+  {
+   "item": "Trump amended JPMorgan debanking suit drops Dimon, adds defamation, cites OCC report",
+   "decision": "KEEP Also today (JPMorgan standing attention; court schedule set)"
+  },
+  {
+   "item": "FDA approves Grail Galleri multi-cancer blood test; experts skeptical",
+   "decision": "KEEP Also today (first-of-kind approval with evidence divergence)"
+  },
+  {
+   "item": "ProPublica: Martin Kao told FBI he illegally bankrolled Schatz 2014 campaign; Schatz denies",
+   "decision": "KEEP Also today (salacious, underreported; Schatz incoming No. 2 Democrat; single-sourced)"
+  },
+  {
+   "item": "Largest Ukraine-Russia POW swap (3,404); Witkoff/Kushner in Belarus; Kyiv strikes kill 7",
+   "decision": "KEEP Also today (US-brokered result; Ukraine balance kept per settled preference)"
+  },
+  {
+   "item": "Grand jury refused to indict Comey before dismissal",
+   "decision": "CUT to Also noted (coda to yesterday's item; no new path)"
+  },
+  {
+   "item": "Ossoff report on Alligator Alcatraz abuse",
+   "decision": "CUT to Also noted (minority report, no hearing or ruling)"
+  },
+  {
+   "item": "Florida science standards vote today",
+   "decision": "CUT to Also noted (lede only; content of changes unknown)"
+  },
+  {
+   "item": "State blasts Pasco teachers union over pay deal",
+   "decision": "CUT to Also noted (paywalled; no decision)"
+  },
+  {
+   "item": "ACA enrollment deadline extended to Dec 22",
+   "decision": "CUT to Also noted (date, not development)"
+  },
+  {
+   "item": "US troops to Guantanamo for exercises",
+   "decision": "CUT to Also noted (no policy change stated)"
+  },
+  {
+   "item": "Tankers attacked in Strait of Hormuz; Qatar LNG restart",
+   "decision": "CUT to Also noted (no new pump-price channel; gas at lowest since March)"
+  },
+  {
+   "item": "SEC no-action letter for WisdomTree tokenized index ETF; Coinbase stock perps",
+   "decision": "CUT to Also noted (single fund staff letter; slow-moving)"
+  },
+  {
+   "item": "$200M stolen Nvidia chips recovered in California",
+   "decision": "CUT to Also noted (no tie to export probes)"
+  },
+  {
+   "item": "Anthropic says humans can no longer keep pace with AI",
+   "decision": "CUT to Also noted (company claim; lawsuit carries thread)"
+  },
+  {
+   "item": "G20 Doral Declaration omits Ukraine; Trump rejects global AI rules; Burnham at back of photo",
+   "decision": "CUT (summit wrap; folded context into Trump-Xi; no new decision)"
+  },
+  {
+   "item": "Trump: Putin wants deal, Zelensky doesn't; Zelensky ready to step down if war ends",
+   "decision": "CUT (rhetoric; swap item carries Ukraine)"
+  },
+  {
+   "item": "Senate Intel chair Warner 60-day AI sprint (Axios exclusive)",
+   "decision": "CUT (plan, no action; headline only)"
+  },
+  {
+   "item": "OpenAI Altman/Brockman DC sweep; OpenAI pitches oversight agency",
+   "decision": "CUT (lobbying positioning; no bill)"
+  },
+  {
+   "item": "Trump family crypto wealth evaporating (CNBC)",
+   "decision": "CUT (market move for its own sake)"
+  },
+  {
+   "item": "Nvidia shares down 50% from peak",
+   "decision": "CUT (price move for its own sake; folded nothing)"
+  },
+  {
+   "item": "UK BBC licence fee replaced by GBP150 household fee",
+   "decision": "CUT (no US channel)"
+  },
+  {
+   "item": "Eisenkot government in Israel; Jerusalem violence",
+   "decision": "CUT (no new US channel today)"
+  },
+  {
+   "item": "Supreme Court declines Washington trans wrestler emergency request",
+   "decision": "CUT (emergency denial; no merits ruling)"
+  },
+  {
+   "item": "House passes Protect College Sports Act",
+   "decision": "CUT (sports-adjacent; Senate action pending)"
+  },
+  {
+   "item": "Permanent daylight saving time push fizzles in Senate",
+   "decision": "CUT (no change)"
+  },
+  {
+   "item": "Pet raccoon kills infant at Avon Park daycare",
+   "decision": "CUT (crime without policy consequence)"
+  },
+  {
+   "item": "MacDill bomb suspect arrested after expulsion from China",
+   "decision": "CUT (crime; no policy consequence)"
+  },
+  {
+   "item": "Medicaid work requirements explainer; student loan bills spike under new rules",
+   "decision": "CUT (explainers; no new decision today)"
+  },
+  {
+   "item": "Trump rollback of cross-state smog rule first step",
+   "decision": "CUT (early regulatory step; abstract only)"
+  },
+  {
+   "item": "Bank of Japan set to hike to 31-year high; yen near intervention",
+   "decision": "CUT (pending decision; US channel indirect)"
+  },
+  {
+   "item": "Meta data center push rocky start (Wired)",
+   "decision": "CUT (headline only; no Florida link)"
+  },
+  {
+   "item": "Pinellas $4M special-needs hurricane shelters",
+   "decision": "CUT (small local item below local bar today)"
+  },
+  {
+   "item": "Bootleggers sell Claude access in China (FT)",
+   "decision": "CUT (headline only)"
+  },
+  {
+   "item": "Inspur-linked firms shipped $4B servers to ByteDance (records)",
+   "decision": "CUT (not stood up beyond one headline; export thread already in Nvidia lead)"
+  }
+ ],
+ "candidate_count": 45,
+ "selected": {
+  "leads": [
+   "ai-suit",
+   "nvidia-huang",
+   "ai-cyber",
+   "lame-duck",
+   "trump-xi"
+  ],
+  "also_today": [
+   "pretti",
+   "fl-287g",
+   "teco",
+   "dc-tax",
+   "stadiums",
+   "ppi-fed",
+   "jpm",
+   "grail",
+   "schatz",
+   "pow-swap"
+  ]
+ },
+ "story_floor_note": "15 stories (5 leads, 10 Also today) clear the 10-story floor; no shortfall.",
+ "continuing_leads": [
+  {
+   "id": "nvidia-huang",
+   "trigger": "new verifiable facts: Huang's additional disclosures to House Intelligence (CNBC/NYT, Dec 15-16); WSJ report of NY AG November subpoena (via Reuters, Dec 15-16); Senate Intelligence letter to DNI dated Dec 15 (CBS); threshold event Dec 17 Lutnick hearing"
+  },
+  {
+   "id": "trump-xi",
+   "trigger": "threshold event: Trump-Xi dinner held Dec 15; new fact: Xinhua readout says Trump offered more chip exports; truce expiry Jan 10"
+  }
+ ],
+ "per_article_sources": {
+  "ai-suit": {
+   "independent": 3,
+   "list": [
+    "CNBC",
+    "Axios (search excerpt)",
+    "New York Times (headline)"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "nvidia-huang": {
+   "independent": 5,
+   "list": [
+    "CNBC",
+    "CBS News",
+    "Reuters via Straits Times",
+    "New York Post",
+    "New York Times (headline)"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "ai-cyber": {
+   "independent": 4,
+   "list": [
+    "TechCrunch",
+    "Insurance Journal",
+    "CNBC",
+    "BBC"
+   ],
+   "marker": "Independent corroboration",
+   "note": "Allstate 8-K linked on sec.gov but not read (403)"
+  },
+  "lame-duck": {
+   "independent": 7,
+   "list": [
+    "Breaking Defense",
+    "Roll Call (search excerpt)",
+    "NBC News",
+    "The Hill (search excerpt)",
+    "USA Today (search excerpt)",
+    "ABC News (AP wire)",
+    "CBS News"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "trump-xi": {
+   "independent": 4,
+   "list": [
+    "Nikkei Asia",
+    "CNBC",
+    "Semafor",
+    "Financial Times (headline)"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "pretti": {
+   "independent": 3,
+   "list": [
+    "BBC",
+    "Wired",
+    "Breitbart"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "fl-287g": {
+   "independent": 2,
+   "list": [
+    "News Service of Florida via WUSF",
+    "Fox 13"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "teco": {
+   "independent": 1,
+   "list": [
+    "WUSF"
+   ],
+   "marker": "Single-sourced"
+  },
+  "dc-tax": {
+   "independent": 3,
+   "list": [
+    "Sen. Warren's office (primary)",
+    "Time",
+    "The Hill (search excerpt)"
+   ],
+   "marker": "Primary source"
+  },
+  "stadiums": {
+   "independent": 2,
+   "list": [
+    "WUSF",
+    "Tampa Bay Times (ledes)"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "ppi-fed": {
+   "independent": 2,
+   "list": [
+    "AP via PBS NewsHour",
+    "CNBC"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "jpm": {
+   "independent": 3,
+   "list": [
+    "Banking Dive",
+    "The Hill",
+    "Washington Post"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "grail": {
+   "independent": 3,
+   "list": [
+    "FDA (primary)",
+    "CBS News",
+    "Ars Technica"
+   ],
+   "marker": "Primary source"
+  },
+  "schatz": {
+   "independent": 1,
+   "list": [
+    "ProPublica"
+   ],
+   "marker": "Single-sourced"
+  },
+  "pow-swap": {
+   "independent": 3,
+   "list": [
+    "BBC",
+    "ABC News",
+    "Al Jazeera"
+   ],
+   "marker": "Independent corroboration"
+  }
+ },
+ "negative_check": {
+  "method": "After drafting, re-read the full first-sweep headline list against the selections and searched it for Pasco, New Port Richey, Pinellas, Tampa, Hillsborough, Accenture, Lightning, Duke Energy, TECO, UAP/UFO, JPMorgan, Kalshi/prediction markets, Fed/FOMC, consulting and federal IT, cyber, and for documents that appeared in only one source.",
+  "result": "Tampa Bay: TECO rate case (kept, single-sourced), Rays/Phillies money (kept), Pasco teachers union and science standards (Also noted). No New Port Richey-specific item, no Accenture item, no Duke Energy Florida item, no UAP disclosure item, no new prediction-market development in today's sweep. JPMorgan only via the Trump suit (kept). Lightning: game coverage is an anti-topic; nothing structural.",
+  "underreported": "Judged underreported-but-significant and kept: the pattern of AI-driven attacks on insurers and retirement providers (Allstate, Principal, Athene, MetLife) which ran as separate small items; TECO's next rate case (one local outlet); the ProPublica Schatz report (no pickup in sweep).",
+  "single_source_documents": "Allstate 8-K (could not read; three outlets relay it); Warren bill text (read via release and search excerpt of text)."
+ },
+ "beat_coverage": {
+  "Core - AI & tech industry": "Strongest: state AG suit to halt frontier training (lead), Nvidia/Huang (lead). Anthropic pacing claim, OpenAI DC push, Goodfire raise cut.",
+  "Core - Macro & markets": "PPI print and Williams (Also today). Nvidia/S&P drawdown items cut as market moves for their own sake.",
+  "World economy": "Trump-Xi chip offer and truce (lead) through US policy lens; India/EU trade deal and BOJ cut.",
+  "Core - US debt & fiscal": "Nothing new: no CBO, Treasury refunding or auction news in sweep; Treasury curve not needed for any claim.",
+  "Core - US financials": "Allstate/Principal attacks (lead), Trump-JPMorgan suit (Also today). Fed final capital rules appeared in the Fed press feed without dates in window; not stood up today.",
+  "Core - US politics & policy": "Lame-duck NDAA/FISA/Epstein (lead), Schatz report (Also today).",
+  "Geopolitics": "POW swap (Also today); Hormuz tanker attacks to Also noted; Lebanon and Israel cut for no new US channel.",
+  "Science & public health": "Grail approval (Also today); measles and flu items cut as no new development.",
+  "Core - UAP disclosure": "No credible disclosure paperwork or releases in today's sweep; nothing ran.",
+  "Energy & grid": "TECO coal-to-gas and rate case (Also today); data-center tax (Also today).",
+  "Elections and electoral process": "Georgia election board fight (ProPublica headline) cut; Brown swearing-in folded into lame-duck lead.",
+  "Broader domestic institutions": "Pretti state-vs-federal prosecution (Also today); Comey grand jury to Also noted.",
+  "International with US channel": "Trump-Xi (lead), Ukraine swap (Also today).",
+  "Florida / Tampa Bay": "287(g) warnings, TECO, Rays/Phillies (Also today); Alligator Alcatraz report, science standards, Pasco union to Also noted.",
+  "Data centers / power / AI infrastructure": "Warren data-center tax (Also today); Meta data-center trouble cut (headline only).",
+  "AI and financial services": "AI-driven attacks on Allstate/Principal (lead); WisdomTree tokenization to Also noted."
+ },
+ "feedback_applied": "gh issue list --state all on News-Agent-v2: only #1 (brief-feedback: 2026-11-08c-v2, fb-krakow=charges), already applied to config.md on 9 Nov; no comments since. No new or recently closed brief-feedback issues, so config.md is unchanged. Settled preferences applied: Epstein Files Transparency Act II promoted on a material development (sign/veto deadline); Fed item limited to the PPI print plus a short note on Williams; Ukraine kept to one Also-today item; single-sourced items run with the label.",
+ "config_change": null,
+ "radio_format_reference": "Read original News-Agent issues 2026-09-05, 2026-09-20 and 2026-10-01 radio markup (condition-based, story-specific options) plus the Dec 15 v2 issue; applied v2 rules: one condition-based question ending in '?' per lead, story-unique names and option text, no stock options, one 'On the items below the line' block after Also today.",
+ "first_sweep_count": 59,
+ "sources_checked_list_note": "71 = 59 distinct outlets whose feeds returned readable items (multiple feeds from one outlet counted once; GDELT excluded) plus 12 read afterward for specific stories (pages or search excerpts).",
+ "after_sweep_sources": [
+  "Insurance Journal",
+  "Roll Call",
+  "Time",
+  "Washington Post (search excerpt)",
+  "USA Today (search excerpt)",
+  "NewsNation (search excerpt)",
+  "MS NOW (search excerpt)",
+  "Newsweek (search excerpt)",
+  "Bloomberg (search excerpt)",
+  "Wired",
+  "Sen. Warren's office (senate.gov)",
+  "FDA"
+ ],
+ "sources_checked_total": 71,
+ "unconfirmed_claims": [
+  "AI companies' responses to the state suit",
+  "Complaint's Hugging Face containment-escape example (CNBC summary only)",
+  "Identities and timing of Huang's additional relationships",
+  "WSJ/NYT content beyond relays and headlines",
+  "What makes Allstate's attacks 'AI-driven'",
+  "Links among Allstate/Principal/Athene/MetLife incidents",
+  "Trump's action on Epstein Act II",
+  "NDAA topline ($1.14T vs $1.15T)",
+  "Any US readout of the chip offer",
+  "Truce extension",
+  "DOJ removal of Pretti case",
+  "Tampa Bay city 287(g) withdrawals",
+  "TECO conversion cost from TECO; inclusion in rate case",
+  "Phillies funding source",
+  "PPI figures against BLS table (403)",
+  "JPMorgan current response",
+  "Kao allegations against Schatz",
+  "Final POW swap count"
+ ],
+ "link_check_note": "All 61 distinct links requested with curl after drafting: 50 returned 200; 9 returned 403 (The Hill x3, Axios, Banking Dive, FT, NYT x2, SEC), 1 returned 402 (USA Today) and 1 no response (Washington Post) to the automated fetch; each of those URLs was seen in a feed or search result today.",
+ "audit_note": "scripts/audit.py not modified. config.md unchanged.",
+ "audit_attempts": "Gate run on the final files exited 0 on the first attempt (earlier draft runs, HTML-only and HTML+log, also exited 0); re-run after adding this field."
+}
