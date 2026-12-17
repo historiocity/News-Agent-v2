@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief — Thursday, 17 December 2026 (News Bot 2.0)</title>
+<style>
+  :root { --bg:#fbfaf8; --fg:#1a1a18; --muted:#6b6a66; --rule:#e0ddd6; --link:#1c4f8a; --chip:#eeeae3; --box:#f4f1ea; --accent:#8a3324; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16161a; --fg:#e8e6e1; --muted:#96948d; --rule:#2e2e34; --link:#8ab4e8; --chip:#25252b; --box:#1e1e24; --accent:#d98b76; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif; }
+  .wrap { max-width:42rem; margin:0 auto; padding:2.25rem 1.25rem 4rem; }
+  header { border-bottom:2px solid var(--fg); padding-bottom:1rem; margin-bottom:1.5rem; }
+  h1 { margin:0; font-size:1.85rem; letter-spacing:-0.02em; line-height:1.15; }
+  .kicker { color:var(--muted); font-size:.9rem; margin-bottom:.35rem; }
+  .sub { color:var(--muted); margin-top:.45rem; font-size:.95rem; }
+  .summary { margin-top:.9rem; font-size:1rem; line-height:1.55; }
+  .prov { margin-top:.8rem; font-size:.84rem; color:var(--muted); line-height:1.55; border-left:2px solid var(--rule); padding-left:.75rem; }
+  nav { margin:0 0 2rem; padding:0 0 1rem; border-bottom:1px solid var(--rule); }
+  nav .nav-heading { margin:0 0 .55rem; font-size:1rem; }
+  nav ol { margin:0; padding-left:1.2rem; }
+  nav li { margin:.25rem 0; }
+  nav .also { margin:.6rem 0 0; padding-top:.5rem; border-top:1px solid var(--rule); font-size:.95rem; }
+  a { color:var(--link); }
+  article { margin:0 0 2.4rem; padding-bottom:1.6rem; border-bottom:1px solid var(--rule); }
+  article h3 { margin:0 0 .35rem; font-size:1.28rem; line-height:1.25; font-weight:bold; }
+  h2.section { margin:2.5rem 0 .5rem; padding-top:1rem; border-top:2px solid var(--fg); font-size:1.1rem; letter-spacing:.06em; text-transform:uppercase; }
+  .secnote { color:var(--muted); font-size:.9rem; margin:0 0 1.2rem; }
+  .meta { color:var(--muted); font-size:.86rem; margin-bottom:.7rem; }
+  .chip { display:inline-block; background:var(--chip); padding:.08rem .4rem; border-radius:3px; font-size:.78rem; margin-right:.25rem; white-space:nowrap; }
+  .chip.new { background:transparent; border:1px solid var(--link); color:var(--link); }
+  .chip.fu { background:transparent; border:1px solid var(--accent); color:var(--accent); }
+  .sources { font-size:.88rem; color:var(--muted); margin-top:.8rem; }
+  .div { background:var(--box); border-left:3px solid var(--rule); padding:.7rem .9rem; margin:1rem 0 0; font-size:.94rem; }
+  .div p { margin:.4rem 0; }
+  .div .t { font-weight:bold; font-size:.82rem; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); }
+  details { margin-top:.8rem; }
+  details summary { cursor:pointer; color:var(--link); }
+  footer { color:var(--muted); font-size:.88rem; }
+  .fb { margin-top:1rem; font-size:.9rem; }
+  .fb p { margin:.6rem 0 .2rem; }
+  .fb label { display:block; margin:.15rem 0; }
+  .src-count { font-size:.86rem; color:var(--muted); margin:.35rem 0 .6rem; }
+  .noted-list { margin:.6rem 0 0; padding-left:1.2rem; }
+  .noted-list li { margin:.45rem 0; font-size:.95rem; }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+<header>
+  <div class="kicker">The Brief &middot; News Bot 2.0 &middot; Thursday, 17 December 2026 &middot; morning edition</div>
+  <h1>Trump vetoes the Epstein files bill and the House votes to override this morning; Lutnick testifies at 9 on a State Department cable about chip smuggling; Accenture beats but trims its EPS guide; AI-run attacks reach the Justice Department; and an 11% bond shows what AI debt now costs</h1>
+  <p class="summary">Five leads, eight below the line. Trump vetoed the Epstein Files Transparency Act II twenty minutes before it would have become law, and the House votes to override at 10:15 a.m. ET; Commerce Secretary Lutnick faces the Senate Banking Committee at 9 a.m. ET as a leaked State Department cable describes “industrial-scale” Nvidia chip smuggling through Taiwan; Accenture beat on revenue and bookings but lowered its EPS range for currency, and financial-services revenue barely grew; hackers using AI tools breached a Justice Department alert system; and Anthropic is paying part of the interest on a 10.25% data-center bond. Below the line: the House’s six-month spy-powers extension and third defense-bill defeat, Google’s $1 billion FTC settlement, who pays for data-center power in Georgia and a proposed new gas pipeline into Florida, Florida’s OpenAI suit moving to Tampa, Tampa council’s vote today to override Mayor Castor, Dr. Oz’s ethics filing, Pirro’s debanking report on JPMorgan, and the Supreme Court’s magazine-ban and Alabama-map orders.</p>
+  <p class="sub">Thursday morning edition, under the binding Daily method in <code>NEWSBOT_2.0.md</code>: wide net first, categories used only for weighting. 13 stories cleared the bar. Filename: <code>2026-12-17-v2.html</code>. Several paywalled or fetch-refusing outlets (Reuters, Politico, The Hill, New York Times, Tampa Bay Times beyond the lede, WFLA, SEC EDGAR) were reached by headline, search excerpt or a syndicating outlet only, and each story says what we read.</p>
+  <p class="prov"><b>76 sources checked, 57 of them in the first sweep before any weighting category was consulted.</b> First sweep (RSS feeds, headlines from the last 20 hours read in full list): ABC News, ABC Australia, Al Jazeera, Ars Technica, Axios, Banking Dive, Bay News 9, BBC, Breaking Defense, Breitbart, CBC, CBS News, CNBC, Daily Wire, Defense One, DW, El País, Washington Examiner, Federal Reserve, Federal Register, Fox 13 Tampa Bay, Fox News, France 24, Financial Times, Haaretz, The Hill, India Today, Irish Times, Japan Times, Kyiv Independent, Le Monde, MarketWatch/WSJ, NBC News, Nikkei Asia, New York Post, New York Times, OilPrice, PBS NewsHour, Politico, ProPublica, Reason, Reuters, SCMP, SCOTUSblog, Semafor, Sky News, STAT, Straits Times, Tampa Bay Times, TechCrunch, The Register, Times of Israel, Utility Dive, The Verge, WFLA, White House, WUSF. Read afterward for specific stories (pages or search excerpts): Accenture newsroom, CNBC TV18, Moneycontrol, Investing.com (search excerpt), TeraWulf investor relations (search excerpt), TheEnergyMag (search excerpt), investingLive (search excerpt), DatacenterDynamics (search excerpt), BleepingComputer, The Hacker News (search excerpt), Georgia Recorder (search excerpt), Columbus Ledger-Enquirer (search excerpt), Southern Environmental Law Center (search excerpt), Sabal Trail Transmission, Miami Herald (search excerpt), Tampa Bay 28, Florida Attorney General's office, Justice Department, U.S. Attorney for D.C., Washington Post (search excerpt).</p>
+</header>
+
+<nav aria-label="In this issue">
+  <h2 class="nav-heading">In this issue</h2>
+  <ol>
+    <li><a href="#epstein-veto">Trump vetoes the second Epstein files bill minutes before the deadline; the House votes to override at 10:15 a.m.</a></li>
+    <li><a href="#lutnick">Lutnick testifies at 9 a.m. as a State Department cable says Commerce let Nvidia chips flow to China at “industrial scale”</a></li>
+    <li><a href="#accenture">Accenture beats on revenue and bookings, trims its EPS range for currency, and financial services barely grows</a></li>
+    <li><a href="#doj-hack">AI-run attacks on a Microsoft flaw reach a Justice Department alert system, and Principal says AI was involved in its outage</a></li>
+    <li><a href="#ai-debt">Investors demand nearly 11% to fund an Anthropic data center, and Anthropic agrees to pay part of the interest</a></li>
+  </ol>
+  <div class="also">Below the line:
+  <ol>
+    <li><a href="#fisa-ndaa">The House extends spy powers for six months and rejects the defense bill a third time</a></li>
+    <li><a href="#google-ftc">Google pays $1 billion and lets schools switch off AI in Search</a></li>
+    <li><a href="#dc-power">Georgia makes data centers carry more fuel costs, and a second gas pipeline is proposed into Florida</a></li>
+    <li><a href="#fl-openai">A judge moves Florida’s lawsuit against OpenAI and Sam Altman to Hillsborough County</a></li>
+    <li><a href="#tampa-charter">Tampa City Council votes today on overriding Mayor Castor’s four charter-amendment vetoes</a></li>
+    <li><a href="#oz">Dr. Oz kept JPMorgan shares 15 months past his ethics deadline and sold hospital bonds on a funding-announcement day</a></li>
+    <li><a href="#debanking">Pirro’s office says JPMorgan and Capital One cut off Trump for political reasons but broke no federal law</a></li>
+    <li><a href="#scotus">The Supreme Court takes up magazine bans and the Carroll judgment and wipes out a ruling against Alabama’s map</a></li>
+  </ol>
+  <a href="#also-noted">Also noted (near-misses)</a>
+  </div>
+</nav>
+
+<article id="epstein-veto">
+  <h3>Trump vetoes the second Epstein files bill minutes before the deadline; the House votes to override at 10:15 a.m.</h3>
+  <div class="meta"><span class="chip">Core: US politics &amp; policy</span> <span class="chip fu">Continuing</span> <span class="chip">Primary source</span></div>
+  <p class="src-count">Independent accounts compared: 4 (the White House veto message read in full; CBS News and BBC read in full; Fox News headline only). Trigger for carrying this forward from Wednesday: a threshold event, the veto itself, and a dated override vote today.</p>
+  <p>Trump returned H.R. 185, the Epstein Files Transparency Act II, to the House without his signature late Wednesday, about 20 minutes before it would have become law without him (<a href="https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/">White House veto message</a>; <a href="https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o">BBC</a>). The bill passed the House 419–4 on Dec. 1 and the Senate unanimously a day later. It would let members of Congress, state attorneys general and Epstein survivors sue the Justice Department for withholding records under the 2025 law (<a href="https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/">CBS News</a>).</p>
+  <p>The veto message says the department has released “more than 3.5 million pages” and “every permissible Epstein document,” and that the bill would expose victims and let “State, and even local, officials … attack Federal Officers in Federal Court.” Fox News headlines Trump calling the bill “unconstitutional” (<a href="https://www.foxnews.com/politics/trump-vetoes-epstein-files-bill-calls-legislation-unconstitutional">Fox News</a>). Republicans broke quickly: Rep. Brian Fitzpatrick called it a “disgusting decision” that “will be overridden first thing tomorrow morning,” and Rep. Nancy Mace said she would not let the GOP “go down as a party of paedophile protectors.” The BBC says the House vote starts at 10:15 a.m. ET; a Senate date is not set. An override needs two-thirds of both chambers.</p>
+  <p>Why it matters to you: this is the first big test of whether the lame-duck Republican majority will override Trump, two weeks before Democrats take both chambers. A clean override would make the Justice Department’s withholding decisions reviewable in court by state attorneys general, including Florida’s. We could not confirm when the Senate will vote; neither CBS nor the BBC had a date.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A factual dispute over how much has been released. The White House says 3.5 million pages and “every permissible” document; CBS reports the department has said only about half of the roughly 6 million pages it holds would be made public, many of them redacted.</p>
+    <p><b>Vantage, interests, access and timing:</b> The veto message is the president’s own case, written to win Republican votes before the override; he also writes that he was “never even a subject” of the investigation. CBS and the BBC relay the department’s earlier statements and lawmakers’ reactions from Wednesday night. Neither side has published an index of what remains withheld.</p>
+    <p><b>What this means for you:</b> The vote count today tells you how much Republican loyalty is left in this Congress; the lawsuits the bill allows would be where the page count is finally tested.</p>
+  </div>
+  <div class="fb">
+    <p>Under what conditions should we keep following the Epstein files veto fight?</p>
+    <label><input type="radio" name="fb-epstein-1217" value="senate"> If the Senate schedules its override vote and Republican senators split</label>
+    <label><input type="radio" name="fb-epstein-1217" value="names"> If newly forced records name officials, donors or Florida figures not seen before</label>
+    <label><input type="radio" name="fb-epstein-1217" value="fail"> Only if the House override falls short of two-thirds today</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/">White House</a> &middot; <a href="https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/">CBS News</a> &middot; <a href="https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o">BBC</a> &middot; <a href="https://www.foxnews.com/politics/trump-vetoes-epstein-files-bill-calls-legislation-unconstitutional">Fox News (headline)</a></p>
+</article>
+
+<article id="lutnick">
+  <h3>Lutnick testifies at 9 a.m. as a State Department cable says Commerce let Nvidia chips flow to China at “industrial scale”</h3>
+  <div class="meta"><span class="chip">Core: AI &amp; tech</span> <span class="chip">Broader domestic institutions</span> <span class="chip fu">Continuing</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 6 (CBS News, CNBC, NBC News, Semafor and Straits Times read in full; New York Times headline only). Trigger for carrying this forward: a new verifiable fact (the June State Department cable, reported Wednesday night) and a threshold event (the first sworn Cabinet testimony on the Nvidia affair, today).</p>
+  <p>A six-page State Department cable from June, excerpts of which CBS News reviewed, says Taiwan had become “the epicenter of a systemic, industrial-scale diversion network” for advanced chips and that “at least $1.2 billion” of smuggled hardware had reached China in 18 months, under a section titled “No U.S. Export Control Enforcement, No Fear” (<a href="https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/">CBS News</a>). Commerce answered that it has “the toughest export enforcement record in its history,” with 18 people charged in six cases. The New York Times headlines a report that Lutnick “stalled chip smuggling crackdowns” before the Huang scandal broke (<a href="https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html">New York Times</a>).</p>
+  <p>The Senate Banking hearing starts at 9 a.m. ET. Chairman Tim Scott will ask whether Commerce moved fast enough on Megaspeed, the Singapore company at the center of the diversion case; his committee authorized a subpoena on Dec. 3 before Lutnick agreed to appear (<a href="https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html">CNBC</a>). Sen. John Kennedy, asked if Lutnick should keep his job: “I don’t know yet. That’s why God made hearings” (<a href="https://www.nbcnews.com/business/economy/lutnick-senate-hearing-commerce-nvidia-scandal-rcna615008">NBC News</a>). Semafor reports the White House told Lutnick to “focus on the good sh*t,” and quotes an official saying “the knives are out” amid his feud with Treasury Secretary Bessent over who owns export policy (<a href="https://www.semafor.com/article/12/17/2026/white-house-tells-lutnick-to-control-chaos">Semafor</a>). Bessent said in Miami that the H200 is the most advanced Nvidia chip China may buy, a ceiling that will rise with newer generations (<a href="https://www.straitstimes.com/world/united-states/us-caps-chip-exports-to-china-at-nvidias-h200-for-now-bessent-says">Straits Times</a>).</p>
+  <p>Why it matters to you: if the hearing goes badly, the likely fixes are license suspensions and in-person end-user checks for AI servers bound for Southeast Asia, which four senators already asked for on Monday. That would slow the hardware supply your clients’ AI programs depend on. We could not confirm the full text of the cable; CBS saw excerpts only.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A factual dispute over enforcement. The State Department cable says there was “no” enforcement fear; Commerce says its record is the strongest ever.</p>
+    <p><b>Vantage, interests, access and timing:</b> The cable was written by diplomats in Taiwan in June, before the Huang scandal, so it was not shaped by it; it reached CBS through a source who chose the excerpts. Commerce speaks for Lutnick on the eve of his testimony. Semafor’s sources inside the administration are openly hostile to him, which colors their account.</p>
+    <p><b>What this means for you:</b> Watch whether senators of Lutnick’s own party ask for the cable on the record. That, not the tone of the hearing, decides whether the export rules change.</p>
+  </div>
+  <div class="fb">
+    <p>Under what conditions should we keep following the Lutnick and Nvidia export fight?</p>
+    <label><input type="radio" name="fb-lutnick-1217" value="resign"> If any Republican senator calls for Lutnick to resign after today’s hearing</label>
+    <label><input type="radio" name="fb-lutnick-1217" value="cable"> If the full State Department cable or the Megaspeed records are made public</label>
+    <label><input type="radio" name="fb-lutnick-1217" value="lobby"> If the probes show what Nvidia’s Washington lobbying bought from the White House</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/">CBS News</a> &middot; <a href="https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html">CNBC</a> &middot; <a href="https://www.nbcnews.com/business/economy/lutnick-senate-hearing-commerce-nvidia-scandal-rcna615008">NBC News</a> &middot; <a href="https://www.semafor.com/article/12/17/2026/white-house-tells-lutnick-to-control-chaos">Semafor</a> &middot; <a href="https://www.straitstimes.com/world/united-states/us-caps-chip-exports-to-china-at-nvidias-h200-for-now-bessent-says">Straits Times</a> &middot; <a href="https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html">New York Times (headline)</a></p>
+</article>
+
+<article id="accenture">
+  <h3>Accenture beats on revenue and bookings, trims its EPS range for currency, and financial services barely grows</h3>
+  <div class="meta"><span class="chip">Core: AI &amp; tech</span> <span class="chip">AI and financial services</span> <span class="chip new">New</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 4 (Accenture’s release, read through its newsroom page and a search excerpt of the 8-K exhibit; CNBC TV18 and Moneycontrol read in full; Investing.com search excerpt).</p>
+  <p>Accenture reported fiscal first-quarter revenue of $19.44 billion, up 4% in dollars and 5% in local currency, and new bookings of $21.45 billion, including 32 client deals of $100 million or more. GAAP diluted EPS was $4.06 and operating margin 17.2% (<a href="https://newsroom.accenture.com/news/2026/accenture-reports-first-quarter-fiscal-2027-results">Accenture</a>). That beat the consensus of $3.95 a share and $19.33 billion in revenue (<a href="https://www.investing.com/news/earnings/accenture-tops-q1-estimates-shares-rise-on-strong-results-5092229">Investing.com</a>). Julie Sweet said the company is “capturing new opportunities created by AI.” Full-year revenue guidance stays at 3% to 6% in local currency, but the EPS range moves down to $14.11–$14.53, which Accenture attributes entirely to a roughly 2% currency hit.</p>
+  <p>Under the headline: Financial Services revenue grew 1% in dollars to $3.62 billion, missing estimates, while Health &amp; Public Service grew 9% and Products was flat. Consulting bookings rose about 9% but managed-services bookings fell about 4%, and free cash flow fell 48% to $780 million. Second-quarter revenue guidance of $17.85–$18.50 billion sits below the $18.69 billion analysts expected; shares rose nearly 5% before the open anyway (<a href="https://www.cnbctv18.com/market/earnings/accenture-shares-gain-q1-results-revenue-grows-4-pc-eps-guidance-cut-for-fy27-20056539.htm">CNBC TV18</a>). Headcount rose by 1,086 in the quarter to 815,477 (<a href="https://www.moneycontrol.com/news/business/information-technology/accenture-posts-stronger-than-expected-q1-revenue-retains-fy27-growth-forecast-at-3-6-14106311.html">Moneycontrol</a>).</p>
+  <p>Why it matters to you: it is your employer’s first print of the fiscal year. The soft spot is the financial-services practice, at a moment when bank stocks are in a bear market and banks are spending on cyber defense (see the AI-debt lead). We could not confirm what management said on the 8 a.m. ET call; it had not happened when this was written, and we could not open the PDF exhibit directly.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A framing dispute. CNBC TV18 says Accenture “lowered its FY27 EPS guidance”; Accenture says the outlook is “unchanged” at $14.39–$14.81 once currency is excluded.</p>
+    <p><b>Vantage, interests, access and timing:</b> Accenture writes for investors and leads with the constant-currency number. CNBC TV18 and Moneycontrol write for Indian IT investors who use Accenture as a read on TCS, Infosys and Wipro, so they stress the reported number and the weaker second-quarter guide. All read the same release within hours.</p>
+    <p><b>What this means for you:</b> Both are accurate. Underlying demand guidance did not change; reported earnings per share will come in lower if the dollar stays where it is.</p>
+  </div>
+  <details>
+    <summary>Dig deeper</summary>
+    <p>By industry: Communications, Media &amp; Technology $3.31 billion (+7%); Financial Services $3.62 billion (+1%); Health &amp; Public Service $4.15 billion (+9%); Products $5.74 billion (0%); Resources $2.61 billion (+4%). By market, Asia Pacific was flat in dollars while the Americas grew 5%. Accenture returned $2.8 billion to shareholders in the quarter and raised the quarterly dividend 5% to $1.71.</p>
+  </details>
+  <div class="fb">
+    <p>Under what conditions should we keep following Accenture’s results beyond today?</p>
+    <label><input type="radio" name="fb-acn-1217" value="fs"> If financial-services revenue misses again in the March quarter</label>
+    <label><input type="radio" name="fb-acn-1217" value="cuts"> If Accenture announces a new business-optimization charge or job cuts</label>
+    <label><input type="radio" name="fb-acn-1217" value="federal"> If Accenture Federal Services wins or loses a named AI or cyber contract</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://newsroom.accenture.com/news/2026/accenture-reports-first-quarter-fiscal-2027-results">Accenture newsroom</a> &middot; <a href="https://www.cnbctv18.com/market/earnings/accenture-shares-gain-q1-results-revenue-grows-4-pc-eps-guidance-cut-for-fy27-20056539.htm">CNBC TV18</a> &middot; <a href="https://www.moneycontrol.com/news/business/information-technology/accenture-posts-stronger-than-expected-q1-revenue-retains-fy27-growth-forecast-at-3-6-14106311.html">Moneycontrol</a> &middot; <a href="https://www.investing.com/news/earnings/accenture-tops-q1-estimates-shares-rise-on-strong-results-5092229">Investing.com (search excerpt)</a></p>
+</article>
+
+<article id="doj-hack">
+  <h3>AI-run attacks on a Microsoft flaw reach a Justice Department alert system, and Principal says AI was involved in its outage</h3>
+  <div class="meta"><span class="chip">Core: AI &amp; tech</span> <span class="chip">AI and financial services</span> <span class="chip fu">Continuing</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 5 (BleepingComputer and CNBC read in full; Reuters, Politico and The Hacker News through search excerpts because their pages refused our fetch). Trigger for carrying this forward from Wednesday: new verifiable facts (the Justice Department’s confirmation and Principal’s chief executive’s statement).</p>
+  <p>The Justice Department confirmed that hackers broke into a legacy emergency-alert system used to message federal personnel. A spokesperson said it “was being decommissioned,” has been taken offline and caused “no significant service disruptions” (<a href="https://www.reuters.com/world/us-justice-department-targeted-ai-powered-cyberattacks-forbes-reports-2026-12-16/">Reuters</a>). Gambit Security, an Israeli firm, found the intrusion because the attackers left logs from ARTEX, a tool that uses several AI models to run attacks. Gambit says files were copied on Dec. 10 and “we believe the data includes phone numbers as well as textual communication” (<a href="https://www.politico.com/news/2026/12/16/doj-cyberattack-legacy-system-ai-microsoft-01216051">Politico</a>).</p>
+  <p>The entry point was NemesIIS (CVE-2026-142748), a flaw in Microsoft’s IIS web server patched on Dec. 8 that lets an attacker run code with a single web request. SOCRadar found logs of successful exploitation at 96 organizations, mostly federal, state and local government, and Huntress counted at least 3,395 affected servers across 3,066 organizations by Dec. 12 (<a href="https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/">BleepingComputer</a>). Microsoft says it saw ARTEX in many of the attacks (<a href="https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html">The Hacker News</a>). Separately, Principal Financial’s chief executive told CNBC there are “signs that AI was involved” in the attack behind its 12-day 401(k) outage, that some customer data was likely compromised, and that the Labor Department has an open investigation, per a person familiar (<a href="https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html">CNBC</a>).</p>
+  <p>Why it matters to you: patching does not evict an attacker who already planted a web shell, so any client running older Microsoft web servers needs a compromise check, not just an update. We could not confirm how many people’s data was taken from the Justice Department system; the department has not said.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A dispute over severity. The department says a retiring system with no significant disruption; Gambit says data on federal law-enforcement personnel was copied; SOCRadar told Forbes it has seen no successful breach of any department system in the activity it tracks.</p>
+    <p><b>Vantage, interests, access and timing:</b> The department has the system and an interest in calming alarm. Gambit found the logs and sells the defense against this kind of attack. SOCRadar watches a different set of attackers. None has published the full logs.</p>
+    <p><b>What this means for you:</b> Treat the department’s statement as a floor, not a ceiling. The count of affected organizations is still rising, and more agencies and companies are likely to confirm breaches.</p>
+  </div>
+  <div class="fb">
+    <p>Under what conditions should we keep following the AI-driven hacking wave?</p>
+    <label><input type="radio" name="fb-aihack-1217" value="scope"> If the Justice Department or CISA says what was taken and how many people are affected</label>
+    <label><input type="radio" name="fb-aihack-1217" value="florida"> If a Florida bank, insurer or state agency discloses a NemesIIS breach</label>
+    <label><input type="radio" name="fb-aihack-1217" value="rules"> If regulators move to require financial firms to disclose AI-driven attacks</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.reuters.com/world/us-justice-department-targeted-ai-powered-cyberattacks-forbes-reports-2026-12-16/">Reuters (search excerpt)</a> &middot; <a href="https://www.politico.com/news/2026/12/16/doj-cyberattack-legacy-system-ai-microsoft-01216051">Politico (search excerpt)</a> &middot; <a href="https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/">BleepingComputer</a> &middot; <a href="https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html">The Hacker News (search excerpt)</a> &middot; <a href="https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html">CNBC</a></p>
+</article>
+
+<article id="ai-debt">
+  <h3>Investors demand nearly 11% to fund an Anthropic data center, and Anthropic agrees to pay part of the interest</h3>
+  <div class="meta"><span class="chip">Core: US financials</span> <span class="chip">Data centers / power / AI infrastructure</span> <span class="chip new">New</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 5 (CNBC read in full, twice; Semafor read in full; TeraWulf’s pricing release, investingLive and DatacenterDynamics through search excerpts).</p>
+  <p>TeraWulf priced $5.25 billion of 10.25% secured notes due 2031 at 97.5 cents on the dollar to build a three-building campus in Hawesville, Kentucky, leased to Anthropic for 20 years. Under a letter agreement, TeraWulf pays 8.5625 points of the coupon and Anthropic pays 1.6875 points (<a href="https://investors.terawulf.com/news-events/press-releases/detail/152/terawulf-inc-announces-pricing-of-5-25-billion-of-senior-secured-notes-to-finance-justified-data-campus">TeraWulf</a>), about $89 million a year. The yield works out near 10.9%, roughly 3.7 points above similarly rated bonds, and Bloomberg called it the first known case of an AI tenant carrying its landlord’s borrowing costs (<a href="https://investinglive.com/stocks/anthropic-to-help-pay-interest-on-5-25-billion-data-centre-bond-as-yield-nears-11/">investingLive</a>; <a href="https://www.datacenterdynamics.com/en/news/anthropic-to-subsidize-interest-on-525bn-terawulf-loan-for-kentucky-ai-campus/">DatacenterDynamics</a>).</p>
+  <p>It fits a wider squeeze. Morgan Stanley expects credit markets to fund more than half of about $3.8 trillion in hyperscaler spending through 2028. Single-A data-center asset-backed bonds now price about 257 basis points over Treasurys, up from 195 in the first quarter, and Blackstone-backed QTS cut a private debt sale to $300 million from $800 million rather than pay up (<a href="https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html">CNBC</a>). Semafor, citing Bloomberg, says Anthropic is trying to raise about $17 billion to buy Nvidia chips while OpenAI faces resistance from U.S. banks (<a href="https://www.semafor.com/article/12/16/2026/ai-cash-crunch-intensifies-as-anthropic-openai-seek-new-funds">Semafor</a>). Bank stocks fell for a record 12th straight session on Tuesday and are in a bear market; Goldman’s Rich Privorotsky pointed to a flat yield curve and cyber risk (<a href="https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html">CNBC</a>).</p>
+  <p>Why it matters to you: you asked to weight AI debt and credit risk up when there is a new development, and this is one. The cost of AI capacity is moving from equity holders to bond buyers and, through deals like this, to the AI labs themselves, which tightens the budgets behind client AI projects. We could not confirm Anthropic’s $17 billion talks beyond Bloomberg’s report as relayed by Semafor.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> An interpretive dispute over whether this is stress or normal pricing. S&amp;P’s Naveen Sarma told CNBC that deals are “more expensive and more difficult” but “we haven’t reached the point where transactions are unable to move forward”; investingLive stresses that TeraWulf’s interest bill alone would exceed its past-year revenue.</p>
+    <p><b>Vantage, interests, access and timing:</b> TeraWulf’s release states terms but not risk. Rating agencies earn fees from these deals. Semafor and investingLive write for skeptical market readers. All published within a day of pricing; the deal closes Dec. 28.</p>
+    <p><b>What this means for you:</b> Money is still available, but at junk-bond prices with the tenant chipping in. Watch who absorbs the next increase: the lab, the landlord, or the banks that lend to both.</p>
+  </div>
+  <div class="fb">
+    <p>Under what conditions should we keep following the AI debt squeeze?</p>
+    <label><input type="radio" name="fb-aidebt-1217" value="bank"> If a large U.S. bank books reserves or losses tied to data-center lending</label>
+    <label><input type="radio" name="fb-aidebt-1217" value="fl"> If a Florida county or utility signs a data-center deal financed on these terms</label>
+    <label><input type="radio" name="fb-aidebt-1217" value="raise"> If Anthropic’s chip-financing raise or OpenAI’s bank talks collapse</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://investors.terawulf.com/news-events/press-releases/detail/152/terawulf-inc-announces-pricing-of-5-25-billion-of-senior-secured-notes-to-finance-justified-data-campus">TeraWulf (search excerpt)</a> &middot; <a href="https://investinglive.com/stocks/anthropic-to-help-pay-interest-on-5-25-billion-data-centre-bond-as-yield-nears-11/">investingLive (search excerpt)</a> &middot; <a href="https://www.datacenterdynamics.com/en/news/anthropic-to-subsidize-interest-on-525bn-terawulf-loan-for-kentucky-ai-campus/">DatacenterDynamics (search excerpt)</a> &middot; <a href="https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html">CNBC</a> &middot; <a href="https://www.semafor.com/article/12/16/2026/ai-cash-crunch-intensifies-as-anthropic-openai-seek-new-funds">Semafor</a> &middot; <a href="https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html">CNBC (banks)</a></p>
+</article>
+
+<h2 class="section" id="also-today">Also today</h2>
+<p class="secnote">Short items. No per-item questions; one question for the whole tier follows.</p>
+
+<article id="fisa-ndaa">
+  <h3>The House extends spy powers for six months and rejects the defense bill a third time</h3>
+  <div class="meta"><span class="chip">Core: US politics &amp; policy</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 3 (CBS News and Al Jazeera read in full; New York Times headline only).</p>
+  <p>The House voted 333–88 to extend Section 702 of the Foreign Intelligence Surveillance Act to June 17, 2027, far short of the three years leadership wanted; the Senate’s timing is unclear, though a court has certified the program until March 16 (<a href="https://www.cbsnews.com/news/house-fisa-section-702-reauthorization-vote-surveillance-warrant-senate/">CBS News</a>). The same night the House rejected the $1.15 trillion defense authorization 216–205, its third failure in under a week; Democrats want limits on Iran war spending, and 15 Republicans also voted no (<a href="https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time">Al Jazeera</a>; <a href="https://www.nytimes.com/2026/12/16/us/politics/house-defense-bill-senate-iran.html">New York Times</a>). The defense bill has passed every year since 1961. Why it matters to you: a short 702 extension means a warrant fight in a Democratic Congress by June. A lapsed defense bill delays military pay raises and new construction projects. We could not confirm whether leaders will try a fourth vote before the recess.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.cbsnews.com/news/house-fisa-section-702-reauthorization-vote-surveillance-warrant-senate/">CBS News</a> &middot; <a href="https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time">Al Jazeera</a> &middot; <a href="https://www.nytimes.com/2026/12/16/us/politics/house-defense-bill-senate-iran.html">New York Times (headline)</a></p>
+</article>
+
+<article id="google-ftc">
+  <h3>Google pays $1 billion and lets schools switch off AI in Search</h3>
+  <div class="meta"><span class="chip">Core: AI &amp; tech</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 2 (TechCrunch and Ars Technica read in full).</p>
+  <p>Google agreed to pay $1 billion, the largest penalty ever under the children’s privacy rule, to settle FTC claims that it rolled out Gemini to users under 13 without parental consent. It will let K-12 administrators, and later parents, choose a Search with no AI Overviews, AI Mode or Lens (<a href="https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/">TechCrunch</a>). In November Google had called the AI features “non-negotiable”; the FTC also requires it to delete children’s data collected through Gemini without consent (<a href="https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/">Ars Technica</a>). Why it matters to you: it is a federal precedent that an AI feature can be required to be switchable, which every enterprise AI rollout that touches minors will now have to plan for.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/">TechCrunch</a> &middot; <a href="https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/">Ars Technica</a></p>
+</article>
+
+<article id="dc-power">
+  <h3>Georgia makes data centers carry more fuel costs, and a second gas pipeline is proposed into Florida</h3>
+  <div class="meta"><span class="chip">Energy &amp; grid</span> <span class="chip">Florida / Tampa Bay</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 5 (Utility Dive, Georgia Recorder and the Columbus Ledger-Enquirer through search excerpts; Tampa Bay Times lede; Sabal Trail’s project page read in full).</p>
+  <p>Georgia’s Public Service Commission voted unanimously Tuesday to make Georgia Power book more of what data centers and other real-time-pricing customers pay toward fuel costs such as gas pipeline reservations, storage and coal rail cars, starting Jan. 1 (<a href="https://www.utilitydive.com/news/georgia-psc-orders-large-load-customers-to-cover-additional-fuel-costs/886040/">Utility Dive</a>). Commission staff found a $329 million gap from 2023 to 2025 that other customers covered; they will not be refunded, and who pays the resulting IOU is left to the 2028 rate case (<a href="https://www.ledger-enquirer.com/news/politics-government/article318585817.html">Ledger-Enquirer</a>; <a href="https://georgiarecorder.com/2026/12/16/georgia-power-deal-shifts-more-energy-costs-onto-data-centers/">Georgia Recorder</a>). In Florida, Sabal Trail wants to build a second line alongside its 2017 pipeline (<a href="https://www.tampabay.com/news/environment/2026/12/16/florida-pipeline-natural-gas-sabal-trail-duke-energy-fpl/">Tampa Bay Times</a>). Its own timeline shows a federal application in early 2028 and first gas in 2030, and it says the project serves “new high-volume customers” (<a href="https://www.sabaltrailtransmission.com/Project">Sabal Trail</a>). Why it matters to you: this underreported pairing is how data centers reach your power bill. Gas capacity is built for big new loads, and regulators decide later who pays. We could not confirm that data centers are the pipeline’s customers; the company has not named them.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A dispute over whether ordinary customers were subsidizing data centers. The Southern Environmental Law Center calls the order “a tremendous win for customers”; Georgia Power says the case was only about “how certain revenues are allocated” and that large-load growth benefits everyone.</p>
+    <p><b>Vantage, interests, access and timing:</b> The utility has a frozen base rate through 2028 and wants to protect it; the environmental lawyers brought the challenge and claim the result; commission staff did the $329 million estimate. All spoke on the day of the vote.</p>
+    <p><b>What this means for you:</b> Florida’s regulators have not run this exercise for Duke or TECO. Georgia’s method is a template Florida consumer advocates can cite.</p>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.utilitydive.com/news/georgia-psc-orders-large-load-customers-to-cover-additional-fuel-costs/886040/">Utility Dive (search excerpt)</a> &middot; <a href="https://www.ledger-enquirer.com/news/politics-government/article318585817.html">Ledger-Enquirer (search excerpt)</a> &middot; <a href="https://georgiarecorder.com/2026/12/16/georgia-power-deal-shifts-more-energy-costs-onto-data-centers/">Georgia Recorder (search excerpt)</a> &middot; <a href="https://www.tampabay.com/news/environment/2026/12/16/florida-pipeline-natural-gas-sabal-trail-duke-energy-fpl/">Tampa Bay Times (lede)</a> &middot; <a href="https://www.sabaltrailtransmission.com/Project">Sabal Trail</a></p>
+</article>
+
+<article id="fl-openai">
+  <h3>A judge moves Florida’s lawsuit against OpenAI and Sam Altman to Hillsborough County</h3>
+  <div class="meta"><span class="chip">Florida / Tampa Bay</span> <span class="chip">Core: AI &amp; tech</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 3 (Tampa Bay Times lede; Miami Herald through a search excerpt; WFLA headline, its page refused our fetch), plus the state’s complaint as filed.</p>
+  <p>Highlands County Circuit Judge Heather Beato granted OpenAI’s request to move Attorney General James Uthmeier’s suit to Hillsborough, finding no particular link to Highlands and citing travel for California witnesses (<a href="https://www.miamiherald.com/news/politics-government/state-politics/article318585344.html">Miami Herald</a>; <a href="https://www.tampabay.com/news/florida-politics/2026/12/16/florida-open-ai-chat-gpt-lawsuit-hillsborough-uthmeier-highlands-venue/">Tampa Bay Times</a>; <a href="https://www.wfla.com/news/hillsborough-county/highlands-county-judge-rules-to-move-florida-lawsuit-against-openai-to-hillsborough-county/">WFLA</a>). The state’s complaint alleges ChatGPT was released without adequate safety testing, endangered children and is a public nuisance, and it seeks to hold Altman personally liable (<a href="https://www.myfloridalegal.com/sites/default/files/openai-filed-stamped-complaint.pdf">complaint</a>). Why it matters to you: the first state-led suit against OpenAI will now be heard in Tampa, by a Hillsborough judge and potentially a Tampa jury. We could not confirm whether the state will appeal the transfer.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.miamiherald.com/news/politics-government/state-politics/article318585344.html">Miami Herald (search excerpt)</a> &middot; <a href="https://www.tampabay.com/news/florida-politics/2026/12/16/florida-open-ai-chat-gpt-lawsuit-hillsborough-uthmeier-highlands-venue/">Tampa Bay Times (lede)</a> &middot; <a href="https://www.wfla.com/news/hillsborough-county/highlands-county-judge-rules-to-move-florida-lawsuit-against-openai-to-hillsborough-county/">WFLA (headline)</a> &middot; <a href="https://www.myfloridalegal.com/sites/default/files/openai-filed-stamped-complaint.pdf">Florida Attorney General (complaint, not read in full)</a></p>
+</article>
+
+<article id="tampa-charter">
+  <h3>Tampa City Council votes today on overriding Mayor Castor’s four charter-amendment vetoes</h3>
+  <div class="meta"><span class="chip">Florida / Tampa Bay</span> <span class="chip">Broader domestic institutions</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 2 (Bay News 9 and Tampa Bay 28 read in full).</p>
+  <p>Council needs five of seven votes on each of four amendments Castor vetoed on Dec. 3: an independent inspector general, council power to override mayoral executive orders, council control over its own staff, and council-initiated midyear budget changes. Overrides would put them on the March 2, 2027 ballot (<a href="https://www.tampabay28.com/news/local-news/tampa-metro-west-hillsborough-county/tampa-city-council-moves-to-override-mayor-jane-castors-vetoes-of-four-charter-amendments-in-power-struggle">Tampa Bay 28</a>). City documents put the inspector general’s office at $5.1 million over five years. Chair Alan Clendenin notes the city budget has grown from $90 million when the charter was written to $2 billion; Castor says the citizen charter review commission rejected the ideas and vows to “continue to fight” (<a href="https://baynews9.com/fl/tampa/news/2026/12/16/tampa-council-to-consider-overriding-vetoes-on-charter-amendments">Bay News 9</a>). Why it matters to you: it decides who controls the $2 billion budget of the region’s largest city, which shapes Tampa’s share of regional projects such as transit and the Rays site; Pasco residents do not vote on it.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A cost and power dispute. Castor says the changes add costs and slow decisions; Clendenin says he does not know where her cost figures come from and that the changes only add checks.</p>
+    <p><b>Vantage, interests, access and timing:</b> Each side would gain or lose power. The mayor has the administration’s cost estimates; council has a supplemental legal opinion. Castor leaves office in 2027, and candidates are already lining up.</p>
+    <p><b>What this means for you:</b> If council overrides, the fight moves to a March campaign where the cost numbers will be contested.</p>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.tampabay28.com/news/local-news/tampa-metro-west-hillsborough-county/tampa-city-council-moves-to-override-mayor-jane-castors-vetoes-of-four-charter-amendments-in-power-struggle">Tampa Bay 28</a> &middot; <a href="https://baynews9.com/fl/tampa/news/2026/12/16/tampa-council-to-consider-overriding-vetoes-on-charter-amendments">Bay News 9</a></p>
+</article>
+
+<article id="oz">
+  <h3>Dr. Oz kept JPMorgan shares 15 months past his ethics deadline and sold hospital bonds on a funding-announcement day</h3>
+  <div class="meta"><span class="chip">Broader domestic institutions</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts compared: 1 (CNBC, read in full; it obtained the 74-page disclosure).</p>
+  <p>The Medicare and Medicaid chief certified in July 2025 that he had divested on time, but still held $100,001–$250,000 of JPMorgan preferred stock at the end of 2025 and sold it only on Oct. 9, 2026; an HHS ethics official wrote it was “inadvertently retained” by his adviser. On Oct. 16, 2025, he sold Ohio hospital revenue bonds the same day he and Gov. Mike DeWine announced $92 million in federal rural health funding. The bonds match a Cleveland Clinic issue, and a Cleveland Clinic affiliate was among the recipients (<a href="https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html">CNBC</a>). Why it matters to you: it is underreported, and it goes to the integrity of the agency that sets payment rates for the hospitals and insurers in your region. We could not confirm whether Oz had any role in choosing the grant recipients; CMS did not respond to CNBC.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html">CNBC</a></p>
+</article>
+
+<article id="debanking">
+  <h3>Pirro’s office says JPMorgan and Capital One cut off Trump for political reasons but broke no federal law</h3>
+  <div class="meta"><span class="chip">Core: US financials</span> <span class="chip">Primary source</span></div>
+  <p class="src-count">Independent accounts compared: 3 (the U.S. Attorney’s release, located by search, and the report as described by CNBC and the Washington Examiner, both read in full). We did not read the 38-page report itself.</p>
+  <p>D.C. U.S. Attorney Jeanine Pirro released a 38-page report finding that JPMorgan, Capital One, Bank of America, Wells Fargo and TD Bank denied services over political or religious views (<a href="https://www.justice.gov/usao-dc/pr/us-attorneys-office-releases-debanking-report-finding-president-trump-and-other">Justice Department</a>). She said “no” federal law was violated and sent the report to House Financial Services, which Maxine Waters will chair in January (<a href="https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html">CNBC</a>). The report says 11 JPMorgan executives met on Jan. 21, 2021, the day after Trump left office, and decided to close his accounts, and that the bank referred to him internally as “Nineteenth Hole Eleven” (<a href="https://www.washingtonexaminer.com/news/justice/4836083/five-banks-trump-conservatives-christian-pirro/">Washington Examiner</a>). JPMorgan says its policies bar political discrimination and that it has “learned from it”; Capital One declined to comment. Why it matters to you: no charges means the fight shifts to Trump’s private suits and to Congress. The report also hands bank compliance teams a public record of how “reputational risk” reviews read in hindsight.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.justice.gov/usao-dc/pr/us-attorneys-office-releases-debanking-report-finding-president-trump-and-other">Justice Department</a> &middot; <a href="https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html">CNBC</a> &middot; <a href="https://www.washingtonexaminer.com/news/justice/4836083/five-banks-trump-conservatives-christian-pirro/">Washington Examiner</a></p>
+</article>
+
+<article id="scotus">
+  <h3>The Supreme Court takes up magazine bans and the Carroll judgment and wipes out a ruling against Alabama’s map</h3>
+  <div class="meta"><span class="chip">Elections and electoral process</span> <span class="chip">Core: US politics &amp; policy</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 2 (SCOTUSblog, two pieces, and ABC News read in full).</p>
+  <p>In Wednesday’s orders the Court agreed to decide whether bans on magazines holding more than 10 rounds violate the Second Amendment, in New Jersey’s appeal of a 10–5 Third Circuit ruling (<a href="https://www.scotusblog.com/2026/12/supreme-court-to-decide-constitutionality-of-large-capacity-magazines/">SCOTUSblog</a>). It vacated the lower-court finding that Alabama’s 2023 congressional map is racially discriminatory, over Justice Jackson’s dissent, following its April ruling in Louisiana v. Callais that made Voting Rights Act claims harder to win (<a href="https://www.scotusblog.com/2026/12/supreme-court-vacates-lower-court-ruling-finding-alabama-congressional-map-to-be-racially-discri/">SCOTUSblog</a>). It also took the administration’s bid to substitute the government for Trump in the $83.3 million E. Jean Carroll defamation judgment (<a href="https://abcnews.com/US/supreme-court-hear-trumps-appeal-83-million-jean/story?id=138974069">ABC News</a>). Why it matters to you: the Alabama order is one more step toward Southern states, including Florida, redrawing maps under a weaker Voting Rights Act before 2028.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.scotusblog.com/2026/12/supreme-court-to-decide-constitutionality-of-large-capacity-magazines/">SCOTUSblog (magazines)</a> &middot; <a href="https://www.scotusblog.com/2026/12/supreme-court-vacates-lower-court-ruling-finding-alabama-congressional-map-to-be-racially-discri/">SCOTUSblog (Alabama)</a> &middot; <a href="https://abcnews.com/US/supreme-court-hear-trumps-appeal-83-million-jean/story?id=138974069">ABC News</a></p>
+</article>
+
+<div class="fb" id="also-tier-fb">
+  <p><b>On the items below the line.</b></p>
+  <p>Which item below the line, if any, should become a lead next time?</p>
+  <label><input type="radio" name="fb-also-tier-dec17" value="tampa"> The Tampa charter fight, if council sends the amendments to the March 2 ballot</label>
+  <label><input type="radio" name="fb-also-tier-dec17" value="dcpower"> Data-center fuel costs, if Florida regulators open the same question for Duke Energy or TECO</label>
+  <label><input type="radio" name="fb-also-tier-dec17" value="oz"> Dr. Oz’s disclosures, if an inspector general or Senate committee opens an inquiry</label>
+</div>
+
+<footer>
+  <h2 class="section">About this edition</h2>
+  <p><b>Provenance.</b> 76 sources checked, 57 of them in the first sweep before any weighting category was consulted. 5 leads and 8 items below the line (13 stories); the day had enough to clear the 10-story floor. Three leads carry over from Wednesday, each with a stated trigger: the Epstein files bill (the veto and today’s override vote), the Nvidia export affair (the State Department cable and today’s hearing) and the AI-driven hacking wave (the Justice Department’s confirmation and Principal’s statement). Accenture’s results and the AI debt squeeze are new. Claims we could not confirm are said so in the text, including the Senate’s override date, the full cable, what Accenture said on its call, the data taken from the Justice Department, Anthropic’s $17 billion talks, the pipeline’s customers, an appeal of the OpenAI venue ruling, and Dr. Oz’s role in the Ohio grants.</p>
+  <p><b>Feedback.</b> Open a labelled <code>brief-feedback</code> issue on <a href="https://github.com/historiocity/News-Agent-v2/issues/new?labels=brief-feedback">News-Agent-v2</a>.</p>
+  <p>Published as <code>issues/2026-12-17-v2.html</code>. Audit gate: <code>scripts/audit.py</code>. Daily method: <code>NEWSBOT_2.0.md</code>.</p>
+</footer>
+<details id="also-noted">
+  <summary>Also noted</summary>
+  <h2 class="section">Also noted</h2>
+  <ul class="noted-list">
+    <li>Beijing says the U.S. and China will extend their trade truce while chip and rare-earth disputes linger (<a href="https://www.scmp.com/economy/global-economy/article/3378449/beijing-confirms-further-extension-us-china-trade-truce">SCMP</a>). Missed: no text or date for the extension yet; Bessent’s chip ceiling is in the Lutnick lead.</li>
+    <li>The Senate passed a ban on Chinese automakers in the U.S. through at least 2042 (<a href="https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html">CNBC</a>). Missed: the House has not acted, and nothing changes for buyers until it does.</li>
+    <li>Microsoft and Amazon joined Trump’s voluntary AI safety pact (<a href="https://www.bbc.co.uk/news/articles/cq98xxl48wy6o">BBC</a>). Missed: voluntary terms with no enforcement; the state lawsuits remain the binding fight.</li>
+    <li>An accused fraudster served as a go-between in U.S.–Iran talks and met Vance and Bessent (<a href="https://www.axios.com/2026/12/16/iran-srivastava-negotiations-vance-bessent-trump">Axios</a>; <a href="https://www.aljazeera.com/news/2026/12/17/how-did-an-alleged-conman-become-a-go-between-in-us-iran-talks">Al Jazeera</a>). Missed: salacious, but no policy consequence shown yet.</li>
+    <li>Lawmakers introduced a bill to bar prediction-market bets on clinical trials and FDA approvals (<a href="https://www.statnews.com/pharmalot/2026/12/16/lawmakers-introduce-bill-aimed-at-blocking-betting-on-clinical-trials-fda-approvals/">STAT</a>). Missed: an introduction only; your standing rule promotes prediction markets on a floor vote or enforcement action.</li>
+    <li>The EU fined TikTok €1.9 billion over addictive design (<a href="https://www.bbc.co.uk/news/articles/cqe8770kw60go">BBC</a>). Missed: no U.S. rule or market channel today.</li>
+    <li>Florida adopted its first major rewrite of school science standards in 18 years (<a href="https://www.wusf.org/education/2026-12-17/florida-adopts-first-major-rewrite-of-science-standards-in-18-years">WUSF</a>). Missed: we could not see what changed beyond the headline.</li>
+    <li>The man accused of planting a bomb at MacDill pleaded not guilty after China expelled him (<a href="https://www.wusf.org/courts-law/2026-12-16/man-accused-planting-bomb-macdill-air-force-base-tampa-pleads-not-guilty">WUSF</a>). Missed: a court step with no new facts.</li>
+    <li>The incoming Senate intelligence chair vowed to investigate Kushner and Witkoff’s “trail of deals” (<a href="https://www.straitstimes.com/world/united-states/incoming-us-senate-intel-chair-vows-probe-of-kushner-witkoffs-trail-of-deals">Straits Times</a>). Missed: a January plan, nothing filed.</li>
+    <li>DHS ended Temporary Protected Status for Sudanese nationals (<a href="https://www.federalregister.gov/documents/2026/12/17/2026-25758/termination-of-the-designation-of-sudan-for-temporary-protected-status">Federal Register</a>). Missed: no Florida-specific effect identified.</li>
+    <li>The Sentinel ICBM’s estimated cost rose again, to as much as $185 billion (<a href="https://breakingdefense.com/2026/12/new-us-icbm-costs-rise-again-in-newest-estimate-up-to-185-billion/">Breaking Defense</a>). Missed: a cost estimate with no decision attached.</li>
+  </ul>
+</details>
+
+</div>
+</body>
+</html>
