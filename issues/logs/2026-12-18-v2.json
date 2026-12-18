@@ -1,0 +1,535 @@
+{
+ "date": "2026-12-18",
+ "edition": "morning",
+ "filename": "issues/2026-12-18-v2.html",
+ "generated_at_et": "2026-12-18 morning ET",
+ "outside_watchlist_first": true,
+ "outside_watchlist_first_note": "RSS feeds and headline lists from 66 distinct outlets were pulled and read before config.md categories, the watchlist (empty) or Thursday's issue were consulted. Thursday's issue was used only as a layout reference.",
+ "independence_note": "No comparison edition from the original News-Agent was opened. Original News-Agent issues 2026-09-08 and 2026-09-15 were read only as radio-question format references.",
+ "broad_sweeps": [
+  "ABC News",
+  "ABC Australia",
+  "Al Jazeera",
+  "American Banker",
+  "AP (via Google News RSS)",
+  "Ars Technica",
+  "Axios",
+  "Banking Dive",
+  "Bay News 9",
+  "BBC",
+  "Breaking Defense",
+  "Breitbart",
+  "CBC",
+  "CBS News",
+  "CNBC",
+  "Daily Wire",
+  "DatacenterDynamics",
+  "Defense One",
+  "EIA",
+  "El País",
+  "Washington Examiner",
+  "Federal Reserve",
+  "Federal Register public inspection",
+  "Florida Phoenix",
+  "Fox 13 Tampa Bay",
+  "Fox News",
+  "France 24",
+  "Financial Times",
+  "The Guardian",
+  "Haaretz",
+  "Handelsblatt",
+  "India Today",
+  "Irish Times",
+  "Japan Times",
+  "Kyiv Independent",
+  "Le Monde",
+  "MarketWatch",
+  "Wall Street Journal",
+  "NBC News",
+  "Newsweek",
+  "NPR",
+  "New York Post",
+  "New York Times",
+  "OilPrice",
+  "PBS NewsHour",
+  "Politico",
+  "ProPublica",
+  "Reason",
+  "Reuters (via Google News RSS)",
+  "SCMP",
+  "SCOTUSblog",
+  "SEC press releases",
+  "Semafor",
+  "Sky News",
+  "STAT",
+  "Straits Times",
+  "Tampa Bay Times",
+  "TechCrunch",
+  "The Block",
+  "The Register",
+  "Utility Dive",
+  "The Verge",
+  "Washington Post",
+  "Washington Times",
+  "WFLA",
+  "White House"
+ ],
+ "sources_swept_before_categories": [
+  "ABC News",
+  "ABC Australia",
+  "Al Jazeera",
+  "American Banker",
+  "AP (via Google News RSS)",
+  "Ars Technica",
+  "Axios",
+  "Banking Dive",
+  "Bay News 9",
+  "BBC",
+  "Breaking Defense",
+  "Breitbart",
+  "CBC",
+  "CBS News",
+  "CNBC",
+  "Daily Wire",
+  "DatacenterDynamics",
+  "Defense One",
+  "EIA",
+  "El País",
+  "Washington Examiner",
+  "Federal Reserve",
+  "Federal Register public inspection",
+  "Florida Phoenix",
+  "Fox 13 Tampa Bay",
+  "Fox News",
+  "France 24",
+  "Financial Times",
+  "The Guardian",
+  "Haaretz",
+  "Handelsblatt",
+  "India Today",
+  "Irish Times",
+  "Japan Times",
+  "Kyiv Independent",
+  "Le Monde",
+  "MarketWatch",
+  "Wall Street Journal",
+  "NBC News",
+  "Newsweek",
+  "NPR",
+  "New York Post",
+  "New York Times",
+  "OilPrice",
+  "PBS NewsHour",
+  "Politico",
+  "ProPublica",
+  "Reason",
+  "Reuters (via Google News RSS)",
+  "SCMP",
+  "SCOTUSblog",
+  "SEC press releases",
+  "Semafor",
+  "Sky News",
+  "STAT",
+  "Straits Times",
+  "Tampa Bay Times",
+  "TechCrunch",
+  "The Block",
+  "The Register",
+  "Utility Dive",
+  "The Verge",
+  "Washington Post",
+  "Washington Times",
+  "WFLA",
+  "White House"
+ ],
+ "fetch_failures_not_counted": [
+  "The Hill (IncompleteRead)",
+  "DW (0 items)",
+  "Nikkei Asia (0 items)",
+  "WUSF (404)",
+  "Florida Politics (403)",
+  "Sun Sentinel (403)",
+  "Orlando Sentinel (403)",
+  "Tampa Bay Business Journal (403)",
+  "BLS (403)",
+  "CoinDesk (429)",
+  "Miami Herald (timeout)",
+  "Times of Israel (403)",
+  "Tampa Bay 28 (404)"
+ ],
+ "candidate_list": [
+  {
+   "item": "Congress overrides Trump veto of Epstein Files Transparency Act II, 415-5 and 98-1",
+   "decision": "lead",
+   "reason": "Threshold event; law enacted; DOJ signals court fight; new suits filed"
+  },
+  {
+   "item": "Lutnick Senate Banking hearing on Nvidia chip smuggling; blames Bessent; senators unconvinced",
+   "decision": "lead",
+   "reason": "New facts from the hearing; bipartisan criticism; Cabinet split"
+  },
+  {
+   "item": "Tampa City Council overrides 3 of 4 Castor charter vetoes; March 2 ballot",
+   "decision": "lead",
+   "reason": "Local threshold event; changes Tampa governance question"
+  },
+  {
+   "item": "Census: slowest US population growth on record; net migration negative; Florida +0.3%",
+   "decision": "lead",
+   "reason": "New official data with direct Florida relevance"
+  },
+  {
+   "item": "Block/Cash App $964M DOJ AML penalty",
+   "decision": "lead",
+   "reason": "Large financial-services enforcement action; primary document"
+  },
+  {
+   "item": "Cuba: reports of Pentagon planning for possible operation; Cuban officials seek exit; embassy protest warning",
+   "decision": "also",
+   "reason": "Florida proximity and US military channel; single-network sourcing keeps it below the line"
+  },
+  {
+   "item": "State Department takes systems offline after potential security incident",
+   "decision": "also",
+   "reason": "New federal cyber incident; cause unconfirmed"
+  },
+  {
+   "item": "Judge bars tying FEMA/DHS security grants to election-rule changes",
+   "decision": "also",
+   "reason": "Election-administration ruling; district court, appeal possible"
+  },
+  {
+   "item": "Florida hemp businesses sue state over enforcement of federal THC ban",
+   "decision": "also",
+   "reason": "Florida legal fight over products on shelves"
+  },
+  {
+   "item": "Ossoff says DeSantis may have to testify on Alligator Alcatraz",
+   "decision": "also",
+   "reason": "Florida politics; January congressional angle"
+  },
+  {
+   "item": "Congress passes Chinese vehicle ban to 2042, sends to Trump",
+   "decision": "also",
+   "reason": "Trade and security; awaiting signature"
+  },
+  {
+   "item": "Iran hits at least eight tankers in a day; oil weekly gain >5%",
+   "decision": "also",
+   "reason": "Energy and pump-price channel"
+  },
+  {
+   "item": "House Ethics refers Rep. Andy Ogles to DOJ",
+   "decision": "also",
+   "reason": "Rare criminal referral"
+  },
+  {
+   "item": "Sabal Trail second Florida gas pipeline; data-center suspicion; activist town hall",
+   "decision": "also-noted",
+   "reason": "No new filing or route since Thursday"
+  },
+  {
+   "item": "Tampa 9% water rate increase proposal",
+   "decision": "also-noted",
+   "reason": "Vote outcome not readable"
+  },
+  {
+   "item": "UnitedHealthcare-AdventHealth contract expiring Dec 31",
+   "decision": "also-noted",
+   "reason": "Unresolved contract dispute"
+  },
+  {
+   "item": "Ipreo outage stalled municipal bond sales",
+   "decision": "also-noted",
+   "reason": "Restored; cause unknown"
+  },
+  {
+   "item": "Micron earnings beat; shares fall after hours",
+   "decision": "also-noted",
+   "reason": "Market reaction"
+  },
+  {
+   "item": "Five charged in security-clearance sales scheme",
+   "decision": "also-noted",
+   "reason": "Criminal case, no policy change yet"
+  },
+  {
+   "item": "Microsoft and Amazon join voluntary White House AI accord",
+   "decision": "also-noted",
+   "reason": "Voluntary, no enforcement"
+  },
+  {
+   "item": "Loudoun County rejects data-center substation",
+   "decision": "also-noted",
+   "reason": "Virginia local dispute"
+  },
+  {
+   "item": "Jobless claims 181,000",
+   "decision": "also-noted",
+   "reason": "Single weekly reading"
+  },
+  {
+   "item": "Schwab Thinkorswim outage restored",
+   "decision": "also-noted",
+   "reason": "Cause unclear"
+  },
+  {
+   "item": "Donalds keeps Florida education commissioner and university chancellor",
+   "decision": "also-noted",
+   "reason": "Continuity appointments"
+  },
+  {
+   "item": "Luigi Mangione federal sentencing today",
+   "decision": "cut",
+   "reason": "Criminal sentencing; crime without policy consequence"
+  },
+  {
+   "item": "S&P 500 up 3.2% Thursday on AI rally",
+   "decision": "cut",
+   "reason": "Market move for its own sake"
+  },
+  {
+   "item": "Bank of England holds rates; BOJ raises to 31-year high",
+   "decision": "cut",
+   "reason": "No direct US channel today"
+  },
+  {
+   "item": "Philippines Senate removes VP Sara Duterte",
+   "decision": "cut",
+   "reason": "Foreign election/politics, no US channel"
+  },
+  {
+   "item": "UK PM Burnham proposes abolishing House of Lords",
+   "decision": "cut",
+   "reason": "No US channel"
+  },
+  {
+   "item": "TikTok EU fine",
+   "decision": "cut",
+   "reason": "No US rule or market channel today"
+  },
+  {
+   "item": "Florida Learjet crash NTSB findings",
+   "decision": "cut",
+   "reason": "Accident investigation; disaster without policy development"
+  },
+  {
+   "item": "Ukraine strikes Kerch/Crimea bridge",
+   "decision": "cut",
+   "reason": "No new US policy channel today"
+  },
+  {
+   "item": "Trump fires Tammy Bruce as deputy UN ambassador",
+   "decision": "cut",
+   "reason": "Personnel change with no policy effect"
+  },
+  {
+   "item": "Supreme Court magazine bans and Carroll case (orders from Wednesday)",
+   "decision": "cut",
+   "reason": "Already covered; no new development"
+  },
+  {
+   "item": "Georgia PSC data-center fuel cost order",
+   "decision": "cut",
+   "reason": "Ran Thursday; nothing new"
+  },
+  {
+   "item": "Pinellas pauses fire fees amid Amendment 3 fallout",
+   "decision": "cut",
+   "reason": "Ran earlier; pause, no decision"
+  },
+  {
+   "item": "Florida GOP leaders threaten funding for cities leaving 287(g)",
+   "decision": "cut",
+   "reason": "Older (Dec 15) and no city has withdrawn"
+  },
+  {
+   "item": "Congress retirement rules / SECURE fix bill",
+   "decision": "cut",
+   "reason": "Technical; limited reader consequence"
+  },
+  {
+   "item": "DNC picks Philadelphia for 2028 convention",
+   "decision": "cut",
+   "reason": "Horse-race/party logistics"
+  },
+  {
+   "item": "NY AG Letitia James opens investigation of Nvidia",
+   "decision": "cut",
+   "reason": "Reported earlier in the week; no new step"
+  },
+  {
+   "item": "Accenture results",
+   "decision": "cut",
+   "reason": "Reported Thursday; no new development"
+  },
+  {
+   "item": "Dengue/mosquitoes in Hillsborough as temperatures drop",
+   "decision": "cut",
+   "reason": "Watch topic; no emergency declaration or new case data seen"
+  },
+  {
+   "item": "Maduro immunity claim in US court",
+   "decision": "cut",
+   "reason": "Procedural court step"
+  },
+  {
+   "item": "Dimon post-quantum encryption target July",
+   "decision": "cut",
+   "reason": "Single exclusive; noted as signal only"
+  },
+  {
+   "item": "OUC backs away from coal deadline",
+   "decision": "cut",
+   "reason": "Orlando utility; limited Tampa Bay effect"
+  }
+ ],
+ "candidate_count": 45,
+ "selected": {
+  "leads": [
+   "epstein-override",
+   "lutnick-hearing",
+   "tampa-charter",
+   "census",
+   "block"
+  ],
+  "also_today": [
+   "cuba",
+   "state-cyber",
+   "fema-elections",
+   "hemp",
+   "ossoff",
+   "china-cars",
+   "iran-tankers",
+   "ogles"
+  ],
+  "total": 13
+ },
+ "story_floor_note": "13 stories cleared the bar, above the 10-story floor.",
+ "continuing_leads": [
+  {
+   "id": "epstein-override",
+   "trigger": "threshold event: House 415-5 and Senate 98-1 overrode the veto on Dec 17 and the bill became law"
+  },
+  {
+   "id": "lutnick-hearing",
+   "trigger": "new verifiable fact: Lutnick's Dec 17 testimony blaming Bessent and Greer, and bipartisan criticism afterward"
+  },
+  {
+   "id": "tampa-charter",
+   "trigger": "threshold event: council override votes on Dec 17 sending three amendments to the March 2 ballot"
+  }
+ ],
+ "per_article_sources": {
+  "epstein-override": {
+   "independent_accounts": 4,
+   "marker": "Independent corroboration"
+  },
+  "lutnick-hearing": {
+   "independent_accounts": 3,
+   "marker": "Independent corroboration"
+  },
+  "tampa-charter": {
+   "independent_accounts": 2,
+   "marker": "Independent corroboration"
+  },
+  "census": {
+   "independent_accounts": 2,
+   "marker": "Primary source"
+  },
+  "block": {
+   "independent_accounts": 2,
+   "marker": "Primary source"
+  },
+  "cuba": {
+   "independent_accounts": 2,
+   "marker": "Independent corroboration"
+  },
+  "state-cyber": {
+   "independent_accounts": 2,
+   "marker": "Independent corroboration"
+  },
+  "fema-elections": {
+   "independent_accounts": 1,
+   "marker": "Single-sourced"
+  },
+  "hemp": {
+   "independent_accounts": 2,
+   "marker": "Independent corroboration"
+  },
+  "ossoff": {
+   "independent_accounts": 2,
+   "marker": "Independent corroboration"
+  },
+  "china-cars": {
+   "independent_accounts": 2,
+   "marker": "Independent corroboration"
+  },
+  "iran-tankers": {
+   "independent_accounts": 2,
+   "marker": "Independent corroboration"
+  },
+  "ogles": {
+   "independent_accounts": 2,
+   "marker": "Independent corroboration"
+  }
+ },
+ "negative_check": {
+  "method": "After drafting, re-read the full first-sweep headline lists and the Wikipedia current-events portal for Dec 16-18 against the selections, looking for Tampa Bay, Pasco, Florida, Accenture, data centers, AI, banks, Fed, cyber and election items and for items that appeared in only one source.",
+  "result": "Kept Tampa charter vote, Census/Florida slowdown, hemp suit, Ossoff/DeSantis. No Accenture development since Thursday's results. No UAP items. No Fed decision today. Pipeline had no new filing.",
+  "underreported": "Judged underreported and included below the line: the Rhode Island judge's ruling on FEMA grant election conditions (Defense One; little pickup in the national headline lists) and the Florida hemp lawsuit (trade and state press). Also underreported but cut to Also noted: the Ipreo municipal-bond platform outage (trade and one column)."
+ },
+ "beat_coverage": {
+  "Core - AI & tech industry": "Strongest: Lutnick hearing on Nvidia exports (lead). Microsoft/Amazon AI pact and Micron earnings to Also noted.",
+  "Core - Macro & markets": "Census population slowdown (lead) as labor-supply context; jobless claims to Also noted; no Fed decision today.",
+  "World economy": "Chinese vehicle ban (Also today); BOE/BOJ decisions cut, no US channel today.",
+  "Core - US debt & fiscal": "Nothing new from Treasury or CBO; 10-year at 4.99% on Treasury curve noted in footer only.",
+  "Core - US financials": "Block $964M AML settlement (lead); Ipreo muni outage and Schwab outage to Also noted.",
+  "Core - US politics & policy": "Epstein override (lead); Lutnick hearing (lead); Ogles referral (Also today).",
+  "Geopolitics": "Iran tanker attacks (Also today) via fuel-price channel.",
+  "Science & public health": "UHC-AdventHealth contract to Also noted; dengue watch, no new data.",
+  "Core - UAP disclosure": "No UAP items in the sweep; nothing cleared.",
+  "Energy & grid": "Sabal Trail pipeline to Also noted (no new filing); Loudoun substation to Also noted.",
+  "Elections and electoral process": "FEMA grant election-conditions ruling (Also today).",
+  "Broader domestic institutions": "Tampa charter fight (lead); Ogles referral (Also today); security-clearance scheme to Also noted.",
+  "International with US channel": "Cuba planning (Also today); Chinese vehicle ban (Also today).",
+  "Florida / Tampa Bay": "Tampa charter (lead); Census Florida slowdown (lead); hemp suit and Ossoff/DeSantis (Also today).",
+  "Data centers / power / AI infrastructure": "Sabal Trail pipeline question to Also noted; Loudoun substation rejection to Also noted.",
+  "AI and financial services": "Block AML settlement tagged; State Department cyber incident (Also today)."
+ },
+ "feedback_applied": "Checked brief-feedback issues: only #1 (2026-11-08c-v2, fb-krakow=charges), already applied to config.md on Nov 9. No new feedback; config.md unchanged.",
+ "config_change": false,
+ "radio_format_reference": "Original News-Agent issues 2026-09-08 and 2026-09-15 read for format; Nov 8 rule applied (one condition question per lead, story-specific options, one below-the-line block).",
+ "first_sweep_count": 66,
+ "after_sweep_sources": [
+  "Census Bureau",
+  "Justice Department (Block release)",
+  "Justice Department (security-clearance charges, via CBS)",
+  "We Are Tampa Bay",
+  "Bay News 9 story pages",
+  "Tampa Monitor",
+  "City of Tampa",
+  "Marijuana Moment",
+  "NBC News story page",
+  "Florida Phoenix story pages",
+  "The Globe and Mail (Reuters)",
+  "Bond Buyer",
+  "New York Post story page",
+  "Florida Trend",
+  "Boca Raton Tribune",
+  "Treasury Daily Par Yield Curve",
+  "Wikipedia current events portal (negative check)"
+ ],
+ "sources_checked_total": 83,
+ "unconfirmed_claims": [
+  "which Epstein law provisions DOJ will challenge",
+  "whether Alice Huang will be charged",
+  "Tampa override vote counts",
+  "Block agreement monitoring terms",
+  "Cuba planning beyond CNN's sources",
+  "cause of State Department incident",
+  "injunction request in hemp suit",
+  "DOJ case against Ogles"
+ ],
+ "audit_note": "Candidate-list and 10-story floor enforcement proposed, not yet in audit.py."
+}
