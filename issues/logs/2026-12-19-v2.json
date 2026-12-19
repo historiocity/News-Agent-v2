@@ -1,0 +1,600 @@
+{
+ "date": "2026-12-19",
+ "edition": "morning",
+ "filename": "issues/2026-12-19-v2.html",
+ "generated_at_et": "2026-12-19 morning ET",
+ "outside_watchlist_first": true,
+ "outside_watchlist_first_note": "RSS feeds and headline lists from 61 distinct outlets/feeds were pulled and read before config.md categories, the watchlist (empty) or Friday's issue were consulted. Friday's issue was used only as a layout reference and to identify which leads could continue.",
+ "independence_note": "No comparison edition from the original News-Agent was opened.",
+ "broad_sweeps": [
+  "ABC News",
+  "ABC Australia",
+  "Al Jazeera",
+  "American Banker",
+  "AP (via Google News RSS)",
+  "Ars Technica",
+  "Axios",
+  "Banking Dive",
+  "BBC",
+  "BBC US & Canada",
+  "Breaking Defense",
+  "Breitbart",
+  "CBC",
+  "CBS News",
+  "CNBC",
+  "Daily Wire",
+  "DatacenterDynamics",
+  "Defense One",
+  "El País",
+  "Washington Examiner",
+  "Federal Reserve",
+  "Federal Register public inspection",
+  "Florida Phoenix",
+  "Fox News",
+  "France 24",
+  "Financial Times",
+  "Handelsblatt",
+  "India Today",
+  "Irish Times",
+  "Japan Times",
+  "Kyiv Independent",
+  "Le Monde",
+  "MarketWatch",
+  "Wall Street Journal",
+  "NBC News",
+  "NPR",
+  "New York Post",
+  "New York Times",
+  "OilPrice",
+  "PBS NewsHour",
+  "Politico",
+  "ProPublica",
+  "Reason",
+  "Reuters (via Google News RSS)",
+  "SCMP",
+  "SCOTUSblog",
+  "SEC press releases",
+  "Semafor",
+  "Sky News",
+  "STAT",
+  "Straits Times",
+  "Tampa Bay Times",
+  "TechCrunch",
+  "The Block",
+  "The Hill",
+  "The Register",
+  "Utility Dive",
+  "The Verge",
+  "Washington Post",
+  "Washington Times",
+  "WFLA"
+ ],
+ "sources_swept_before_categories": [
+  "ABC News",
+  "ABC Australia",
+  "Al Jazeera",
+  "American Banker",
+  "AP (via Google News RSS)",
+  "Ars Technica",
+  "Axios",
+  "Banking Dive",
+  "BBC",
+  "BBC US & Canada",
+  "Breaking Defense",
+  "Breitbart",
+  "CBC",
+  "CBS News",
+  "CNBC",
+  "Daily Wire",
+  "DatacenterDynamics",
+  "Defense One",
+  "El País",
+  "Washington Examiner",
+  "Federal Reserve",
+  "Federal Register public inspection",
+  "Florida Phoenix",
+  "Fox News",
+  "France 24",
+  "Financial Times",
+  "Handelsblatt",
+  "India Today",
+  "Irish Times",
+  "Japan Times",
+  "Kyiv Independent",
+  "Le Monde",
+  "MarketWatch",
+  "Wall Street Journal",
+  "NBC News",
+  "NPR",
+  "New York Post",
+  "New York Times",
+  "OilPrice",
+  "PBS NewsHour",
+  "Politico",
+  "ProPublica",
+  "Reason",
+  "Reuters (via Google News RSS)",
+  "SCMP",
+  "SCOTUSblog",
+  "SEC press releases",
+  "Semafor",
+  "Sky News",
+  "STAT",
+  "Straits Times",
+  "Tampa Bay Times",
+  "TechCrunch",
+  "The Block",
+  "The Hill",
+  "The Register",
+  "Utility Dive",
+  "The Verge",
+  "Washington Post",
+  "Washington Times",
+  "WFLA"
+ ],
+ "first_sweep_count": 61,
+ "after_sweep_sources": [
+  "Google News search results (Tampa Bay, Florida, Accenture and story searches)",
+  "Bay News 9",
+  "The Maritime Executive",
+  "Treasury Daily Par Yield Curve",
+  "Federal Register Entity List rule text",
+  "KOSU (blocked page, headline only)",
+  "FOX 13 Tampa Bay",
+  "Outbreak News Today",
+  "Marijuana Moment",
+  "Wikipedia current events portal (negative check)"
+ ],
+ "sources_checked_total": 71,
+ "fetch_failures_not_counted": [
+  "The Guardian (403)",
+  "Haaretz (404)",
+  "Newsweek (404)",
+  "Fox 13 RSS endpoint (404; story page reachable)",
+  "White House feed (404)",
+  "Bay News 9 old feed endpoint (not found; section feeds worked)",
+  "text.npr.org (403)",
+  "Axios, The Hill, WFLA story pages (403)",
+  "SEC press release page (rate threshold; RSS summary read)",
+  "MarketWatch story page (401)"
+ ],
+ "candidate_list": [
+  {
+   "item": "Cuba: new sanctions, Pentagon planning confirmed by ABC, troops to Guantanamo, Trump remarks",
+   "decision": "lead",
+   "reason": "New verifiable facts since Friday's below-the-line item; Florida proximity; moving"
+  },
+  {
+   "item": "Oklahoma AG Drummond sues DOJ for withheld Epstein files; first state suit",
+   "decision": "lead",
+   "reason": "New verifiable fact after the override; Republican state AG suing; sets up state-standing fight"
+  },
+  {
+   "item": "Commerce adds 47 entities to Entity List incl. Megaspeed Indonesia, day after Lutnick hearing; Nvidia board letter on Huang reinstatement",
+   "decision": "lead",
+   "reason": "New verifiable facts; primary rule text; AI chip policy"
+  },
+  {
+   "item": "House Ethics refers Florida Rep. Cory Mills to DOJ over $450,000 cash",
+   "decision": "lead",
+   "reason": "Florida member; criminal referral; scandal detail"
+  },
+  {
+   "item": "Rheinmetall and Port Tampa Bay MOU for frigate shipyard, 1,700 jobs",
+   "decision": "lead",
+   "reason": "Local economic development; contingent on Navy selection"
+  },
+  {
+   "item": "Senate passes farm bill 88-9; SNAP cost shift delayed two years; Florida senators Scott and Moody vote no",
+   "decision": "also",
+   "reason": "Legislation with state budget effect"
+  },
+  {
+   "item": "Rubio clears way to deport Somali refugees without green cards",
+   "decision": "also",
+   "reason": "Policy change; scope wording differs between State and White House"
+  },
+  {
+   "item": "Trump threatens to pull troops from South Korea over trade",
+   "decision": "also",
+   "reason": "Alliance and trade; threat repeated before"
+  },
+  {
+   "item": "Soldier convicted of wire fraud over Polymarket bets on Maduro, acquitted on four counts",
+   "decision": "also",
+   "reason": "Prediction-market watch topic; material verdict but split"
+  },
+  {
+   "item": "Trump says he would like to fire Fed governor Lisa Cook; Hassett report pending",
+   "decision": "also",
+   "reason": "Fed independence; recommendation not yet delivered"
+  },
+  {
+   "item": "FAA leaders push AI toward directing aircraft; whistleblower warns rollout unsafe",
+   "decision": "also",
+   "reason": "AI in safety-critical systems; differing accounts"
+  },
+  {
+   "item": "Democrats accuse administration of bypassing Congress on nearly $7bn Israel arms",
+   "decision": "also",
+   "reason": "Congressional oversight fight; single full account read"
+  },
+  {
+   "item": "Judge orders Energy Department to restore $1.2B+ in University of California grants",
+   "decision": "also",
+   "reason": "Court limits political use of grants"
+  },
+  {
+   "item": "Judge blocks holding immigration detainees at Guantanamo",
+   "decision": "also-noted",
+   "reason": "Court ruling; no immediate Florida effect"
+  },
+  {
+   "item": "SEC rescinds Reg NMS Rules 611 and 610(e)",
+   "decision": "also-noted",
+   "reason": "Market-structure plumbing; only release summary readable"
+  },
+  {
+   "item": "Tampa water rates up ~9% July 1, county down ~16%",
+   "decision": "also-noted",
+   "reason": "Approved earlier in week; no new decision"
+  },
+  {
+   "item": "Dragos Turntag ICS malware in water-system attacks",
+   "decision": "also-noted",
+   "reason": "Underreported but attacks date to July"
+  },
+  {
+   "item": "DEA judge recommends against rescheduling recreational marijuana",
+   "decision": "also-noted",
+   "reason": "Recommendation, not final decision"
+  },
+  {
+   "item": "Houthis claim attacks on Saudi refineries",
+   "decision": "also-noted",
+   "reason": "Damage unverified; no pump-price link today"
+  },
+  {
+   "item": "Florida dengue cases reach 740",
+   "decision": "also-noted",
+   "reason": "Watch topic; no emergency declaration"
+  },
+  {
+   "item": "Pasco schools to seek restitution from parents for false threats",
+   "decision": "also-noted",
+   "reason": "Local and narrow"
+  },
+  {
+   "item": "Luigi Mangione sentenced to 35+ years",
+   "decision": "also-noted",
+   "reason": "End of criminal case; no policy change"
+  },
+  {
+   "item": "Tampa Bay home sales down nearly 11% in November",
+   "decision": "also-noted",
+   "reason": "Market reading, not policy"
+  },
+  {
+   "item": "Accenture earnings aftermath and analyst notes",
+   "decision": "cut",
+   "reason": "Results reported Dec 17; no new company development"
+  },
+  {
+   "item": "Mangione sentencing (lead consideration)",
+   "decision": "cut",
+   "reason": "Crime story without policy consequence"
+  },
+  {
+   "item": "Population: 17 states shrink amid immigration crackdown (Axios)",
+   "decision": "cut",
+   "reason": "Follow-on to Friday's Census lead; no new release"
+  },
+  {
+   "item": "Senate Iran war probe (Reuters exclusive)",
+   "decision": "cut",
+   "reason": "Announced intent to probe; headline only, no hearings scheduled in what we saw"
+  },
+  {
+   "item": "Defense bill / skinny NDAA fight",
+   "decision": "cut",
+   "reason": "Procedural; outcome pending"
+  },
+  {
+   "item": "Senate last-ditch chip export bills",
+   "decision": "cut",
+   "reason": "Pending; overlapped chip lead"
+  },
+  {
+   "item": "Rolling blackouts possible in DC region from data center demand",
+   "decision": "cut",
+   "reason": "Regional; page blocked; no Florida bill effect"
+  },
+  {
+   "item": "Hassan targets Burgum over data centers on public lands",
+   "decision": "cut",
+   "reason": "Oversight letter; early stage"
+  },
+  {
+   "item": "Florida hemp lawsuit",
+   "decision": "cut",
+   "reason": "Ran Friday below the line; no new ruling seen"
+  },
+  {
+   "item": "Sabal Trail pipeline and data centers",
+   "decision": "cut",
+   "reason": "Dec 16 story; nothing new"
+  },
+  {
+   "item": "Tampa charter amendments / Shatner leaves mayoral race",
+   "decision": "cut",
+   "reason": "Charter ran Friday; mayoral dropout is local politics"
+  },
+  {
+   "item": "UnitedHealthcare ends contract with AdventHealth",
+   "decision": "cut",
+   "reason": "Page blocked; contract dispute, details unavailable"
+  },
+  {
+   "item": "Airline passenger data lawsuit",
+   "decision": "cut",
+   "reason": "Headline only"
+  },
+  {
+   "item": "Comey grand jury irregularities",
+   "decision": "cut",
+   "reason": "Legal process story; limited reader consequence"
+  },
+  {
+   "item": "Guantanamo migrant ruling (lead consideration)",
+   "decision": "cut",
+   "reason": "Covered as Also noted"
+  },
+  {
+   "item": "Japan earthquake / megaquake advisory",
+   "decision": "cut",
+   "reason": "No US channel"
+  },
+  {
+   "item": "France budget and protests",
+   "decision": "cut",
+   "reason": "No US channel"
+  },
+  {
+   "item": "UK House of Lords abolition",
+   "decision": "cut",
+   "reason": "No US channel"
+  },
+  {
+   "item": "West Bank operation",
+   "decision": "cut",
+   "reason": "No direct US policy decision today"
+  },
+  {
+   "item": "Israel arms sale to Also today instead of lead",
+   "decision": "cut",
+   "reason": "Duplicate entry; ran below the line"
+  },
+  {
+   "item": "Anthropic valuation above $2T and Claude safeguards",
+   "decision": "cut",
+   "reason": "Valuation is a market move; safeguards incremental"
+  },
+  {
+   "item": "Micron earnings reaction",
+   "decision": "cut",
+   "reason": "Market reaction"
+  },
+  {
+   "item": "China cancels Dune screenings",
+   "decision": "cut",
+   "reason": "Entertainment"
+  },
+  {
+   "item": "State Department systems offline",
+   "decision": "cut",
+   "reason": "Ran Friday; no new disclosure seen"
+  },
+  {
+   "item": "New Florida building code effective Dec 31",
+   "decision": "cut",
+   "reason": "Technical; noted for later"
+  },
+  {
+   "item": "Ukraine strikes and Black Sea drones",
+   "decision": "cut",
+   "reason": "No new US policy channel today"
+  },
+  {
+   "item": "D.C. lawsuit over Trump development projects",
+   "decision": "cut",
+   "reason": "Local DC dispute"
+  }
+ ],
+ "candidate_count": 50,
+ "selected": {
+  "leads": [
+   "cuba",
+   "epstein-oklahoma",
+   "chips",
+   "mills",
+   "shipyard"
+  ],
+  "also_today": [
+   "farmbill",
+   "somali",
+   "korea",
+   "polymarket",
+   "cook",
+   "faa-ai",
+   "israel-arms",
+   "grants"
+  ],
+  "total": 13
+ },
+ "story_floor_note": "13 stories cleared the bar, above the 10-story floor.",
+ "continuing_leads": [
+  {
+   "id": "cuba",
+   "trigger": "new verifiable facts: Friday Cuba sanctions on 5 individuals and 11 entities, ABC's own confirmation from two U.S. officials of the Pentagon planning meeting, and Trump's Mar-a-Lago remarks; ran below the line Friday"
+  },
+  {
+   "id": "epstein-oklahoma",
+   "trigger": "new verifiable fact: Oklahoma Attorney General Drummond filed the first state lawsuit under the new Epstein law on Friday"
+  },
+  {
+   "id": "chips",
+   "trigger": "new verifiable facts: Entity List additions effective Dec 18 including Megaspeed Indonesia, and the Nvidia board letter to Sen. Booker"
+  }
+ ],
+ "per_article_sources": {
+  "cuba": {
+   "independent_accounts_compared": 4,
+   "accounts": [
+    "ABC News",
+    "CBS News",
+    "Fox News",
+    "Washington Times"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "epstein-oklahoma": {
+   "independent_accounts_compared": 2,
+   "accounts": [
+    "CBS News",
+    "ABC News"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "chips": {
+   "independent_accounts_compared": 3,
+   "accounts": [
+    "Federal Register BIS rule text",
+    "CNBC",
+    "CBS News/NBC News on board letter"
+   ],
+   "marker": "Primary source"
+  },
+  "mills": {
+   "independent_accounts_compared": 2,
+   "accounts": [
+    "ABC News",
+    "Florida Phoenix"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "shipyard": {
+   "independent_accounts_compared": 2,
+   "accounts": [
+    "Bay News 9",
+    "The Maritime Executive"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "farmbill": {
+   "independent_accounts_compared": 2,
+   "accounts": [
+    "NPR",
+    "Florida Phoenix"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "somali": {
+   "independent_accounts_compared": 1,
+   "accounts": [
+    "CBS News"
+   ],
+   "marker": "Single-sourced"
+  },
+  "korea": {
+   "independent_accounts_compared": 2,
+   "accounts": [
+    "PBS NewsHour (AP)",
+    "Fox News"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "polymarket": {
+   "independent_accounts_compared": 2,
+   "accounts": [
+    "CBS News",
+    "NBC News"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "cook": {
+   "independent_accounts_compared": 1,
+   "accounts": [
+    "CNBC"
+   ],
+   "marker": "Single-sourced"
+  },
+  "faa-ai": {
+   "independent_accounts_compared": 2,
+   "accounts": [
+    "NPR (whistleblower)",
+    "New York Post relaying NYT/Reuters"
+   ],
+   "marker": "Independent corroboration"
+  },
+  "israel-arms": {
+   "independent_accounts_compared": 1,
+   "accounts": [
+    "Al Jazeera relaying NYT"
+   ],
+   "marker": "Single-sourced"
+  },
+  "grants": {
+   "independent_accounts_compared": 1,
+   "accounts": [
+    "NBC News"
+   ],
+   "marker": "Single-sourced"
+  }
+ },
+ "divergence_boxes": [
+  "cuba (significance: how close to military action)",
+  "epstein-oklahoma (facts: what withheld records show, plus state standing)",
+  "chips (significance: pressure campaign vs national-security consultations)",
+  "polymarket (facts: inside information)",
+  "faa-ai (significance: aid vs replacement)"
+ ],
+ "negative_check": {
+  "method": "After drafting, re-read the first-sweep headline lists, Google News local/Florida searches, Bay News 9 feeds and the Wikipedia current-events portal for Dec 18 (Dec 19 page empty) against the selections, looking for Tampa Bay, Pasco, Florida, Accenture, data center, AI, bank, Fed, cyber and election items and items seen in only one source.",
+  "result": "Kept Mills referral and Port Tampa Bay shipyard as Florida leads. No new Accenture development since the Dec 17 results. No UAP items. No Fed decision. Dengue had no emergency declaration.",
+  "underreported": "Judged underreported: the Dragos Turntag industrial-malware disclosure (trade press only) and the SEC's rescission of Reg NMS Rules 611 and 610(e) (seen mainly in market-data feeds); both went to Also noted. Also judged underreported but included below the line: the FAA whistleblower warning paired with the NYT report on AI directing aircraft."
+ },
+ "beat_coverage": {
+  "Core - AI & tech industry": "Strongest: Entity List additions and Nvidia board letter (lead); FAA AI (Also today); Anthropic items cut.",
+  "Core - Macro & markets": "Cook removal report (Also today); 10-year at 4.98% on Dec 18 per Treasury curve, footer only.",
+  "World economy": "South Korea troop/trade threat (Also today) through US alliance channel.",
+  "Core - US debt & fiscal": "Nothing new from Treasury or CBO.",
+  "Core - US financials": "SEC Reg NMS rescission to Also noted; Polymarket verdict tagged.",
+  "Core - US politics & policy": "Oklahoma Epstein suit (lead); farm bill, Somali refugees, grants ruling (Also today).",
+  "Geopolitics": "Israel arms sale (Also today); Houthis/Saudi to Also noted.",
+  "Science & public health": "Dengue to Also noted; marijuana recommendation to Also noted.",
+  "Core - UAP disclosure": "No UAP items in the sweep.",
+  "Energy & grid": "Sabal Trail pipeline nothing new; DC blackout warning cut.",
+  "Elections and electoral process": "Nothing material today.",
+  "Broader domestic institutions": "Mills referral (lead); Guantanamo detention ruling to Also noted.",
+  "International with US channel": "Cuba (lead); South Korea (Also today).",
+  "Florida / Tampa Bay": "Mills referral and Port Tampa Bay shipyard (leads); farm bill Florida senators no votes (Also today); water rates, Pasco threats, home sales to Also noted.",
+  "Data centers / power / AI infrastructure": "Hassan/Burgum and DC blackouts cut; nothing cleared.",
+  "AI and financial services": "Polymarket insider verdict (Also today)."
+ },
+ "feedback_applied": "Checked brief-feedback issues: only #1 (2026-11-08c-v2, fb-krakow=charges), already applied to config.md on Nov 9. No new feedback; config.md unchanged.",
+ "config_change": false,
+ "radio_format_reference": "Nov 8 rule applied: one condition question per lead, story-specific options, one below-the-line block.",
+ "unconfirmed_claims": [
+  "any decision to use force against Cuba",
+  "DOJ response to Oklahoma suit",
+  "whether blacklist answers senators' criticism",
+  "any DOJ case against Mills",
+  "shipyard timeline and funding",
+  "why Scott and Moody voted no",
+  "number of Somali refugees targeted",
+  "timing of Hassett report on Cook",
+  "administration explanation for Israel arms notice",
+  "whether DOE will appeal grants ruling"
+ ],
+ "audit_note": "Candidate-list and 10-story floor enforcement proposed, not yet in audit.py."
+}

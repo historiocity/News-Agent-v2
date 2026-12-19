@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief — Saturday, 19 December 2026 (News Bot 2.0)</title>
+<style>
+  :root { --bg:#fbfaf8; --fg:#1a1a18; --muted:#6b6a66; --rule:#e0ddd6; --link:#1c4f8a; --chip:#eeeae3; --box:#f4f1ea; --accent:#8a3324; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16161a; --fg:#e8e6e1; --muted:#96948d; --rule:#2e2e34; --link:#8ab4e8; --chip:#25252b; --box:#1e1e24; --accent:#d98b76; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif; }
+  .wrap { max-width:42rem; margin:0 auto; padding:2.25rem 1.25rem 4rem; }
+  header { border-bottom:2px solid var(--fg); padding-bottom:1rem; margin-bottom:1.5rem; }
+  h1 { margin:0; font-size:1.85rem; letter-spacing:-0.02em; line-height:1.15; }
+  .kicker { color:var(--muted); font-size:.9rem; margin-bottom:.35rem; }
+  .sub { color:var(--muted); margin-top:.45rem; font-size:.95rem; }
+  .summary { margin-top:.9rem; font-size:1rem; line-height:1.55; }
+  .prov { margin-top:.8rem; font-size:.84rem; color:var(--muted); line-height:1.55; border-left:2px solid var(--rule); padding-left:.75rem; }
+  nav { margin:0 0 2rem; padding:0 0 1rem; border-bottom:1px solid var(--rule); }
+  nav .nav-heading { margin:0 0 .55rem; font-size:1rem; }
+  nav ol { margin:0; padding-left:1.2rem; }
+  nav li { margin:.25rem 0; }
+  nav .also { margin:.6rem 0 0; padding-top:.5rem; border-top:1px solid var(--rule); font-size:.95rem; }
+  a { color:var(--link); }
+  article { margin:0 0 2.4rem; padding-bottom:1.6rem; border-bottom:1px solid var(--rule); }
+  article h3 { margin:0 0 .35rem; font-size:1.28rem; line-height:1.25; font-weight:bold; }
+  h2.section { margin:2.5rem 0 .5rem; padding-top:1rem; border-top:2px solid var(--fg); font-size:1.1rem; letter-spacing:.06em; text-transform:uppercase; }
+  .secnote { color:var(--muted); font-size:.9rem; margin:0 0 1.2rem; }
+  .meta { color:var(--muted); font-size:.86rem; margin-bottom:.7rem; }
+  .chip { display:inline-block; background:var(--chip); padding:.08rem .4rem; border-radius:3px; font-size:.78rem; margin-right:.25rem; white-space:nowrap; }
+  .chip.new { background:transparent; border:1px solid var(--link); color:var(--link); }
+  .chip.fu { background:transparent; border:1px solid var(--accent); color:var(--accent); }
+  .sources { font-size:.88rem; color:var(--muted); margin-top:.8rem; }
+  .div { background:var(--box); border-left:3px solid var(--rule); padding:.7rem .9rem; margin:1rem 0 0; font-size:.94rem; }
+  .div p { margin:.4rem 0; }
+  .div .t { font-weight:bold; font-size:.82rem; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); }
+  details { margin-top:.8rem; }
+  details summary { cursor:pointer; color:var(--link); }
+  footer { color:var(--muted); font-size:.88rem; }
+  .fb { margin-top:1rem; font-size:.9rem; }
+  .fb p { margin:.6rem 0 .2rem; }
+  .fb label { display:block; margin:.15rem 0; }
+  .src-count { font-size:.86rem; color:var(--muted); margin:.35rem 0 .6rem; }
+  .noted-list { margin:.6rem 0 0; padding-left:1.2rem; }
+  .noted-list li { margin:.45rem 0; font-size:.95rem; }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+<header>
+  <div class="kicker">The Brief &middot; News Bot 2.0 &middot; Saturday, 19 December 2026 &middot; morning edition</div>
+  <h1>Cuba pressure builds with new sanctions and troops headed to Guant&aacute;namo; Oklahoma becomes the first state to sue for withheld Epstein files; Commerce blacklists 47 companies after Lutnick&rsquo;s hearing; House Ethics refers Florida Rep. Cory Mills to the Justice Department; and Rheinmetall plans a frigate shipyard at Port Tampa Bay</h1>
+  <p class="summary">Five leads, eight below the line. The U.S. added sanctions on Cuba, officials confirmed Pentagon planning for a possible operation and plans to send troops to Guant&aacute;namo, and Trump said some regimes are &ldquo;going to topple&rdquo;; Oklahoma&rsquo;s Republican attorney general became the first state to sue the Justice Department for withheld Epstein files; a day after Lutnick&rsquo;s hearing, Commerce blacklisted 47 companies including Megaspeed&rsquo;s Indonesia unit; House Ethics referred Florida Rep. Cory Mills to the Justice Department over $450,000 in unexplained cash; and Rheinmetall and Port Tampa Bay signed a deal for a frigate shipyard that could bring 1,700 jobs. Below the line: the farm bill and SNAP delay, Somali refugee deportations, Trump&rsquo;s threat to pull troops from South Korea, the Polymarket soldier&rsquo;s split verdict, Lisa Cook and the Fed, AI in air traffic control, arms for Israel, and restored University of California grants.</p>
+  <p class="sub">Saturday morning edition, under the binding Daily method in <code>NEWSBOT_2.0.md</code>: wide net first, categories used only for weighting. 13 stories cleared the bar. Filename: <code>2026-12-19-v2.html</code>. Several paywalled or fetch-refusing outlets (Reuters and AP direct, Axios, The Hill, WFLA, WSJ, Guardian) were reached by headline, search result or a syndicating outlet only, and each story says what we read.</p>
+  <p class="prov"><b>71 sources checked, 61 of them in the first sweep before any weighting category was consulted.</b> First sweep (RSS feeds and headline lists read before any weighting category was consulted): ABC News, ABC Australia, Al Jazeera, American Banker, AP (via Google News RSS), Ars Technica, Axios, Banking Dive, BBC, BBC US & Canada, Breaking Defense, Breitbart, CBC, CBS News, CNBC, Daily Wire, DatacenterDynamics, Defense One, El País, Washington Examiner, Federal Reserve, Federal Register public inspection, Florida Phoenix, Fox News, France 24, Financial Times, Handelsblatt, India Today, Irish Times, Japan Times, Kyiv Independent, Le Monde, MarketWatch, Wall Street Journal, NBC News, NPR, New York Post, New York Times, OilPrice, PBS NewsHour, Politico, ProPublica, Reason, Reuters (via Google News RSS), SCMP, SCOTUSblog, SEC press releases, Semafor, Sky News, STAT, Straits Times, Tampa Bay Times, TechCrunch, The Block, The Hill, The Register, Utility Dive, The Verge, Washington Post, Washington Times, WFLA. Read afterward for specific stories (pages, search results or the primary document): Google News search results (Tampa Bay, Florida, Accenture and story searches), Bay News 9, The Maritime Executive, Treasury Daily Par Yield Curve, Federal Register Entity List rule text, KOSU (blocked page, headline only), FOX 13 Tampa Bay, Outbreak News Today, Marijuana Moment, Wikipedia current events portal (negative check).</p>
+</header>
+
+<nav aria-label="In this issue">
+  <h2 class="nav-heading">In this issue</h2>
+  <ol>
+    <li><a href="#cuba">Cuba pressure builds: new sanctions, troops headed to Guant&aacute;namo, and Trump says some regimes are &ldquo;going to topple&rdquo;</a></li>
+    <li><a href="#epstein-oklahoma">Oklahoma&rsquo;s Republican attorney general becomes the first state to sue the Justice Department for withheld Epstein files</a></li>
+    <li><a href="#chips">A day after Lutnick&rsquo;s hearing, Commerce blacklists 47 companies, including Megaspeed&rsquo;s Indonesia unit</a></li>
+    <li><a href="#mills">House Ethics refers Florida Rep. Cory Mills to the Justice Department over $450,000 in unexplained cash</a></li>
+    <li><a href="#shipyard">Rheinmetall and Port Tampa Bay sign a deal for a frigate shipyard that could bring 1,700 jobs</a></li>
+  </ol>
+  <div class="also">Below the line:
+  <ol>
+    <li><a href="#farmbill">Senate passes the farm bill 88&ndash;9, delaying SNAP cost shifts to states; Florida&rsquo;s two senators vote no</a></li>
+    <li><a href="#somali">Rubio clears the way to deport Somali refugees without green cards</a></li>
+    <li><a href="#korea">Trump threatens to pull U.S. troops from South Korea unless Seoul strikes a trade deal</a></li>
+    <li><a href="#polymarket">Soldier who bet on Maduro&rsquo;s capture is convicted of wire fraud but acquitted on four other counts</a></li>
+    <li><a href="#cook">Trump says he would like to fire Fed governor Lisa Cook as Hassett&rsquo;s report nears</a></li>
+    <li><a href="#faa-ai">FAA leaders push AI toward directing aircraft, and a whistleblower warns the rollout is unsafe</a></li>
+    <li><a href="#israel-arms">Democrats accuse the administration of bypassing Congress on nearly $7 billion in arms for Israel</a></li>
+    <li><a href="#grants">Judge orders Energy Department to restore more than $1.2 billion in grants to the University of California</a></li>
+  </ol>
+  <a href="#also-noted">Also noted (near-misses)</a>
+  </div>
+</nav>
+
+<article id="cuba">
+  <h3>Cuba pressure builds: new sanctions, troops headed to Guant&aacute;namo, and Trump says some regimes are &ldquo;going to topple&rdquo;</h3>
+  <div class="meta"><span class="chip">International with US channel</span> <span class="chip">Florida / Tampa Bay</span> <span class="chip fu">Continuing</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 4 (ABC News, CBS News, Fox News and The Washington Times, all read in full). Trigger for carrying this forward from Friday, when it ran below the line: new verifiable facts, a new round of Cuba sanctions on Friday, ABC&rsquo;s own confirmation from two U.S. officials of the Pentagon planning meeting, and Trump&rsquo;s remarks on Cuba at Mar-a-Lago.</p>
+  <p>Secretary of State Marco Rubio announced sanctions Friday on five individuals and 11 entities in Cuba&rsquo;s financial, manufacturing and energy sectors, including Havin Bank, a U.K.-based bank majority-owned by Cuba&rsquo;s central bank, and companies tied to Chinese solar panels and Russian energy investment (<a href="https://www.foxnews.com/world/trump-administration-ramps-pressure-cuban-regime-new-round-sanctions">Fox News</a>; <a href="https://www.washingtontimes.com/news/2026/dec/18/state-department-expands-cuba-sanctions-entities-individuals/">The Washington Times</a>). Two U.S. officials confirmed to <a href="https://abcnews.com/International/pentagon-ramps-military-planning-potential-operation-targeting-cuba/story?id=139050930">ABC News</a> that senior Pentagon officials met this week, led by Defense Secretary Pete Hegseth&rsquo;s chief of staff, to review plans for a potential military operation targeting Cuba; one official cautioned the meeting was not a sign of imminent action. ABC and CBS both reported earlier plans to send additional troops, possibly hundreds, to the U.S. base at Guant&aacute;namo Bay for training exercises in the coming weeks (<a href="https://www.cbsnews.com/news/mike-waltz-cuba-venezuela/">CBS News</a>).</p>
+  <p>At Mar-a-Lago on Friday, Trump said, &ldquo;I don&rsquo;t want to be talking about toppling a regime or anybody else right now, but there are some that are going to topple,&rdquo; and added that &ldquo;something very dramatic and positive will happen with Cuba before two years&rdquo; (<a href="https://abcnews.com/International/pentagon-ramps-military-planning-potential-operation-targeting-cuba/story?id=139050930">ABC News</a>). Incoming White House press secretary Mike Waltz told CBS that action against Cuba is &ldquo;not just military action,&rdquo; pointed to the U.S. indictment of Ra&uacute;l Castro, and said that if the president decides to act, &ldquo;the Cuban people will be far better for it&rdquo; (<a href="https://www.cbsnews.com/news/mike-waltz-cuba-venezuela/">CBS News</a>). Cuban Foreign Minister Bruno Rodr&iacute;guez said the island &ldquo;is prepared to seek a resolution&rdquo; through dialogue, while denouncing &ldquo;persistent aggression&rdquo; (<a href="https://abcnews.com/International/pentagon-ramps-military-planning-potential-operation-targeting-cuba/story?id=139050930">ABC News</a>). Why it matters to you: Cuba is 90 miles from Florida, and any operation or collapse would land first on Florida&rsquo;s shores, politics and migration. We could not confirm any decision to use force; officials have said no military operation has been ordered.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A significance dispute over how close the pressure campaign is to military action. One U.S. official told ABC the planning meeting was not a sign of imminent action, and a U.S. official told Fox that moving forces for training is routine. Waltz framed Cuba policy as &ldquo;not just military action,&rdquo; while Trump&rsquo;s remarks pointed to regimes that will &ldquo;topple.&rdquo;</p>
+    <p><b>Vantage, interests, access and timing:</b> The anonymous officials speak for parts of the government that plan operations but have an interest in not telegraphing them. Waltz is about to become the White House press secretary and speaks for the administration&rsquo;s public line. Cuban exile leader Jos&eacute; Daniel Ferrer told Fox that a Venezuela-style operation might be welcomed by most Cubans, but said his estimate rests on contacts and informal surveys, not a representative poll (<a href="https://www.foxnews.com/world/desperate-cubans-look-trump-topple-communist-regime-us-military-pressure-grows">Fox News</a>). The Cuban government wants talks and has an interest in portraying U.S. pressure as aggression.</p>
+    <p><b>What this means for you:</b> Treat the military talk as pressure, not a announced operation. The observations that would settle it are the arrival and size of the Guant&aacute;namo deployment, any formal notification to Congress, and whether Havana and Washington resume talks.</p>
+  </div>
+  <div class="fb">
+    <p>Under what conditions should we keep following the U.S. pressure campaign on Cuba?</p>
+    <label><input type="radio" name="fb-cuba-1219" value="gitmo"> If hundreds of U.S. troops actually arrive at Guant&aacute;namo Bay</label>
+    <label><input type="radio" name="fb-cuba-1219" value="flpol"> If Florida Cuban-American lawmakers publicly split over military action</label>
+    <label><input type="radio" name="fb-cuba-1219" value="talks"> Only if Havana and Washington announce formal talks or a deal</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://abcnews.com/International/pentagon-ramps-military-planning-potential-operation-targeting-cuba/story?id=139050930">ABC News</a> &middot; <a href="https://www.cbsnews.com/news/mike-waltz-cuba-venezuela/">CBS News</a> &middot; <a href="https://www.foxnews.com/world/trump-administration-ramps-pressure-cuban-regime-new-round-sanctions">Fox News</a> &middot; <a href="https://www.washingtontimes.com/news/2026/dec/18/state-department-expands-cuba-sanctions-entities-individuals/">The Washington Times</a> &middot; <a href="https://www.foxnews.com/world/desperate-cubans-look-trump-topple-communist-regime-us-military-pressure-grows">Fox News (Cuban views)</a></p>
+</article>
+
+<article id="epstein-oklahoma">
+  <h3>Oklahoma&rsquo;s Republican attorney general becomes the first state to sue the Justice Department for withheld Epstein files</h3>
+  <div class="meta"><span class="chip">Core: US politics &amp; policy</span> <span class="chip fu">Continuing</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 2 (CBS News and ABC News, both read in full; Reuters, Guardian and Oklahoma TV headlines as signal only). Trigger for carrying this forward from Friday: a new verifiable fact, Oklahoma Attorney General Gentner Drummond&rsquo;s Friday lawsuit, the first by a state under the new law.</p>
+  <p>Oklahoma Attorney General Gentner Drummond, a Republican, sued the Justice Department in federal court in Tulsa on Friday, seeking records withheld under the first Epstein disclosure law (<a href="https://www.cbsnews.com/news/epstein-files-law-trump-veto-lawsuits/">CBS News</a>). It follows suits filed Thursday by Epstein survivor Lara Blume McGee in Washington and by three survivors in a New York class action (<a href="https://abcnews.com/Politics/epstein-victims-sue-new-law-rep-garcia-demands/story?id=139040339">ABC News</a>). The New York plaintiffs, unlike McGee, asked a judge to block further releases until a special master oversees redactions, because the earlier release exposed dozens of victims&rsquo; names.</p>
+  <p>Drummond said Oklahoma has a &ldquo;direct stake&rdquo;: a released 2020 FBI tip describes a woman who told police she was sexually assaulted by Epstein and was found dead of a gunshot wound in Kiefer, Oklahoma, in January 2000, a death ruled a suicide. The tip, which also mentions Trump, is heavily redacted, and the suit says the redactions stop the state from identifying the caller, the decedent and witnesses (<a href="https://www.cbsnews.com/news/epstein-files-law-trump-veto-lawsuits/">CBS News</a>). The Justice Department has called claims about the president in the files &ldquo;unfounded and false.&rdquo; In a letter to Republican congressional leaders, Attorney General Todd Blanche and White House counsel Will Scharf argued the new law is unconstitutional, including because it gives state officials standing to sue. Why it matters to you: a Republican state attorney general suing a Republican administration tests whether the law&rsquo;s state-lawsuit provision survives, and Florida&rsquo;s attorney general has the same tool. We could not confirm when the Justice Department will respond or whether it will move to dismiss on constitutional grounds.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A facts dispute over what the withheld records show, wrapped in a legal dispute over whether states may sue. Oklahoma says the redactions hide information it needs to investigate; the Justice Department says claims about Trump in the files are false and that it withheld pages to protect victims, avoid duplicates or honor privileges.</p>
+    <p><b>Vantage, interests, access and timing:</b> The Justice Department holds the files and faces the suits. Drummond, a Republican running in Oklahoma politics, says his state needs the records for its own investigation. Survivors are divided: one suit demands disclosure, another seeks privacy protections first. CBS and ABC reported the filings within a day; neither has seen the unredacted tip.</p>
+    <p><b>What this means for you:</b> The lawsuits are now the path to any new release. The observations that would settle it are a Justice Department motion challenging states&rsquo; standing, a court order on the Oklahoma redactions, and the department&rsquo;s answer to Rep. Garcia&rsquo;s Dec. 24 request.</p>
+  </div>
+  <div class="fb">
+    <p>Under what conditions should we keep following the Epstein files lawsuits?</p>
+    <label><input type="radio" name="fb-epstein-1219" value="fl"> If Florida Attorney General Uthmeier joins Oklahoma in suing for withheld records</label>
+    <label><input type="radio" name="fb-epstein-1219" value="kiefer"> If unredacted records identify the people in the Oklahoma tip</label>
+    <label><input type="radio" name="fb-epstein-1219" value="standing"> Only if a judge rules on whether states have standing to sue under the law</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.cbsnews.com/news/epstein-files-law-trump-veto-lawsuits/">CBS News</a> &middot; <a href="https://abcnews.com/Politics/epstein-victims-sue-new-law-rep-garcia-demands/story?id=139040339">ABC News</a></p>
+</article>
+
+<article id="chips">
+  <h3>A day after Lutnick&rsquo;s hearing, Commerce blacklists 47 companies, including Megaspeed&rsquo;s Indonesia unit</h3>
+  <div class="meta"><span class="chip">Core: AI &amp; tech</span> <span class="chip">Core: US politics &amp; policy</span> <span class="chip fu">Continuing</span> <span class="chip">Primary source</span></div>
+  <p class="src-count">Independent accounts compared: 3 (the Commerce rule text on public inspection, read in full; CNBC read in full; CBS News and NBC News read in full on the Nvidia board letter). Trigger for carrying the Lutnick story forward from Friday: new verifiable facts, the Entity List additions effective Dec. 18 and the Nvidia board&rsquo;s letter to Sen. Booker.</p>
+  <p>The Commerce Department&rsquo;s Bureau of Industry and Security added 47 entities in 12 countries to the Entity List, effective Dec. 18, and modified three existing entries (<a href="https://www.federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list">Federal Register public inspection</a>). The rule cites the &ldquo;significant risk&rdquo; of diversion of advanced computing commodities in listing Megaspeed International Indonesia, along with cloud firms in Malaysia and Singapore. The additions came a day after Commerce Secretary Howard Lutnick faced Senate Banking Committee questions over diverted Nvidia chips; Sen. Chris Van Hollen said only seven companies had been added to the list in 2026, against 494 in 2024 (<a href="https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html">CNBC</a>).</p>
+  <p>Separately, a letter from Nvidia&rsquo;s board to Sen. Cory Booker said board members and their representatives spoke with Director of National Intelligence Jay Clayton and Treasury Secretary Scott Bessent in the days after CEO Jensen Huang resigned on Nov. 12, and that a day before Huang&rsquo;s Nov. 23 reinstatement, Cliff Sims, national security adviser to Vice President JD Vance, indicated reinstating Huang &ldquo;did not pose a national security risk&rdquo; (<a href="https://www.cbsnews.com/news/nvidia-board-jensen-huang-rehired-talks-trump-administration/">CBS News</a>). Nvidia said the contacts with Clayton and Bessent &ldquo;occurred at their request&rdquo; and that the board had no discussions with either about reinstating Huang (<a href="https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421">NBC News</a>). Why it matters to you: export enforcement decides who gets AI computing power, and the pace of blacklisting is now a test Congress is applying to the Commerce Department. We could not confirm whether the 47 additions answer the senators&rsquo; criticism or were already planned.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A significance dispute over what the administration&rsquo;s contacts with Nvidia&rsquo;s board amounted to. NBC News described a &ldquo;highly unusual pressure campaign&rdquo; to reinstate Huang; Nvidia says the Bessent and Clayton contacts were at the officials&rsquo; request, about national security, and not about reinstatement.</p>
+    <p><b>Vantage, interests, access and timing:</b> Nvidia&rsquo;s board wrote to a senator and has an interest in showing an independent decision. NBC and CBS both obtained the letter; NBC&rsquo;s framing goes further than the letter&rsquo;s wording as quoted. The officials involved have not given their own account in what we read. The blacklist rule is a government document and is not in dispute.</p>
+    <p><b>What this means for you:</b> The blacklist is a concrete enforcement step; the question of who pushed for Huang&rsquo;s return is not settled. The observations that would settle it are testimony from Bessent, Clayton or Sims, or the board&rsquo;s minutes if Congress obtains them.</p>
+  </div>
+  <div class="fb">
+    <p>Under what conditions should we keep following the Nvidia chip-smuggling fight and the Commerce blacklist?</p>
+    <label><input type="radio" name="fb-chips-1219" value="huang"> If prosecutors charge Alice Huang or others in the Megaspeed diversion case</label>
+    <label><input type="radio" name="fb-chips-1219" value="vanhollen"> If Van Hollen or other senators call Lutnick back for another hearing on the blacklist pace</label>
+    <label><input type="radio" name="fb-chips-1219" value="sims"> Only if Bessent, Clayton or Sims testify about their talks with Nvidia&rsquo;s board</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list">Federal Register public inspection (BIS rule)</a> &middot; <a href="https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html">CNBC</a> &middot; <a href="https://www.cbsnews.com/news/nvidia-board-jensen-huang-rehired-talks-trump-administration/">CBS News</a> &middot; <a href="https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421">NBC News</a></p>
+</article>
+
+<article id="mills">
+  <h3>House Ethics refers Florida Rep. Cory Mills to the Justice Department over $450,000 in unexplained cash</h3>
+  <div class="meta"><span class="chip">Florida / Tampa Bay</span> <span class="chip">Broader domestic institutions</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 2 (ABC News and Florida Phoenix, both read in full; AP and CBS headlines as signal).</p>
+  <p>The House Ethics Committee on Friday referred outgoing Florida Republican Rep. Cory Mills to the Justice Department &ldquo;for investigation of potential criminal activity&rdquo; tied to more than $450,000 in cash the panel says he received from &ldquo;an unknown source&rdquo; while in Congress (<a href="https://abcnews.com/Politics/house-ethics-refers-gop-rep-cory-mills-doj/story?id=139039242">ABC News</a>). The committee&rsquo;s 98-page report said the deposits were made in increments under $10,000, &ldquo;suggesting an intent to evade federal money laundering safeguards,&rdquo; and said Mills gave only limited information (<a href="https://floridaphoenix.com/2026/12/18/ethics-committee-refers-cory-mills-to-doj-for-potential-criminal-prosecution/">Florida Phoenix</a>). The report also raised concerns about his &ldquo;repeated&rdquo; trips to Syria and meetings with Syrian officials, and found evidence of &ldquo;a disturbing pattern of behavior towards women,&rdquo; though it did not substantiate an allegation that he assaulted a partner.</p>
+  <p>Mills said on X that Ethics never asked him or his lawyers about the cash and that the referral rests on &ldquo;opinion&rdquo; without proof (<a href="https://abcnews.com/Politics/house-ethics-refers-gop-rep-cory-mills-doj/story?id=139039242">ABC News</a>). He lost his August primary and leaves Congress in January. Why it matters to you: Mills represents a Florida district, and this is the second criminal referral from House Ethics in two days, after Rep. Andy Ogles. We could not confirm whether the Justice Department will open an investigation.</p>
+  <div class="fb">
+    <p>Under what conditions should we keep following the Cory Mills referral?</p>
+    <label><input type="radio" name="fb-mills-1219" value="doj"> If the Justice Department opens a criminal investigation or charges Mills</label>
+    <label><input type="radio" name="fb-mills-1219" value="cash"> If records show where the $450,000 in cash deposits came from</label>
+    <label><input type="radio" name="fb-mills-1219" value="syria"> If the Syria trips turn into a foreign-influence inquiry</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://abcnews.com/Politics/house-ethics-refers-gop-rep-cory-mills-doj/story?id=139039242">ABC News</a> &middot; <a href="https://floridaphoenix.com/2026/12/18/ethics-committee-refers-cory-mills-to-doj-for-potential-criminal-prosecution/">Florida Phoenix</a></p>
+</article>
+
+<article id="shipyard">
+  <h3>Rheinmetall and Port Tampa Bay sign a deal for a frigate shipyard that could bring 1,700 jobs</h3>
+  <div class="meta"><span class="chip">Florida / Tampa Bay</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 2 (Bay News 9 and The Maritime Executive, both read in full).</p>
+  <p>Port Tampa Bay and American Rheinmetall signed a memorandum of understanding to develop a shipyard for serial production of Rheinmetall&rsquo;s GMF140 frigate, which the company has pitched to the U.S. Navy (<a href="http://www.baynews9.com/fl/tampa/news/2026/12/18/proposed-shipyard-to-build-warships-at-port-tampa-bay-">Bay News 9</a>). The facility would handle final assembly, systems integration, testing and delivery, and is expected to generate at least 1,700 permanent technical and maritime jobs (<a href="https://www.maritime-executive.com/article/rheinmetall-and-port-tampa-bay-plan-shipyard-as-part-of-usn-frigate-pitch">The Maritime Executive</a>). The plan is contingent on Navy procurement; the two sides will jointly advance site planning, permitting, investment and workforce development. Why it matters to you: it is a large industrial bet on Tampa&rsquo;s waterfront, but nothing is committed until the Navy picks a frigate. We could not confirm a timeline, the site, or any public money involved, because the memorandum itself was not published in what we read.</p>
+  <div class="fb">
+    <p>Under what conditions should we keep following the proposed Rheinmetall shipyard at Port Tampa Bay?</p>
+    <label><input type="radio" name="fb-shipyard-1219" value="navy"> If the Navy selects Rheinmetall&rsquo;s GMF140 frigate</label>
+    <label><input type="radio" name="fb-shipyard-1219" value="incentives"> If Tampa or Florida offers tax breaks or land for the yard</label>
+    <label><input type="radio" name="fb-shipyard-1219" value="local"> If nearby residents or port tenants object to the site plans</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="http://www.baynews9.com/fl/tampa/news/2026/12/18/proposed-shipyard-to-build-warships-at-port-tampa-bay-">Bay News 9</a> &middot; <a href="https://www.maritime-executive.com/article/rheinmetall-and-port-tampa-bay-plan-shipyard-as-part-of-usn-frigate-pitch">The Maritime Executive</a></p>
+</article>
+
+<h2 class="section" id="also-today">Also today</h2>
+<p class="secnote">Shorter items that cleared the bar but not the lead slots.</p>
+
+<article id="farmbill">
+  <h3>Senate passes the farm bill 88&ndash;9, delaying SNAP cost shifts to states; Florida&rsquo;s two senators vote no</h3>
+  <div class="meta"><span class="chip">Core: US politics &amp; policy</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 2 (NPR and Florida Phoenix, both read in full).</p>
+  <p>The Senate passed a five-year farm bill 88&ndash;9 on Friday, sending it to Trump, who said he will sign it; it would be the first full farm bill since 2018 (<a href="https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts">NPR</a>). It delays for two years a shift of part of SNAP&rsquo;s cost to states, allows year-round E15 gasoline and adds origin labeling for some foods (<a href="https://floridaphoenix.com/2026/12/18/repub/us-senate-clears-5-year-farm-bill-with-delay-to-snap-funding-changes/">Florida Phoenix</a>). Florida Sens. Rick Scott and Ashley Moody were among the nine Republicans voting no. Why it matters to you: the delay pushes back a cost Florida&rsquo;s budget would otherwise absorb. We could not confirm why Scott and Moody voted no.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts">NPR</a> &middot; <a href="https://floridaphoenix.com/2026/12/18/repub/us-senate-clears-5-year-farm-bill-with-delay-to-snap-funding-changes/">Florida Phoenix</a></p>
+</article>
+
+<article id="somali">
+  <h3>Rubio clears the way to deport Somali refugees without green cards</h3>
+  <div class="meta"><span class="chip">Core: US politics &amp; policy</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts compared: 1 (CBS News read in full; BBC, AP and PBS headlines as signal only).</p>
+  <p>Secretary of State Marco Rubio determined Friday that Somalis admitted as refugees who have not become permanent residents may be deported, citing terrorism risks and vetting problems in Somalia (<a href="https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/">CBS News</a>). The State Department did not say how many people are affected but noted roughly 4,400 of more than 150,000 Somali refugees admitted since 1991 have not qualified for green cards. CBS reported that a White House fact sheet said the action sets the stage for removing &ldquo;ALL remaining Somali nationals currently in the United States with refugee status,&rdquo; wording broader than the department&rsquo;s. Why it matters to you: it widens who can be removed on a foreign-policy finding. We could not confirm how many people the administration intends to target, because we read only CBS&rsquo;s account of the fact sheet.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/">CBS News</a></p>
+</article>
+
+<article id="korea">
+  <h3>Trump threatens to pull U.S. troops from South Korea unless Seoul strikes a trade deal</h3>
+  <div class="meta"><span class="chip">International with US channel</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 2 (PBS NewsHour, carrying AP, read in full; Fox News and Al Jazeera headlines as signal).</p>
+  <p>Meeting South Korean President Lee Jae Myung at Mar-a-Lago on Friday, Trump said, &ldquo;Hopefully we can work something out. And if we can&rsquo;t, we&rsquo;ll have to leave,&rdquo; tying the U.S. troop presence to trade deficits and defense costs (<a href="https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached">PBS NewsHour</a>). Lee said Seoul is moving toward spending 3.5% of GDP on defense. Trump also said he expects to meet North Korean leader Kim Jong Un next year. Why it matters to you: a threat to the alliance affects U.S. commitments in Asia and trade talks. The threat has been made before, and no withdrawal has been ordered.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached">PBS NewsHour (AP)</a> &middot; <a href="https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs">Fox News</a></p>
+</article>
+
+<article id="polymarket">
+  <h3>Soldier who bet on Maduro&rsquo;s capture is convicted of wire fraud but acquitted on four other counts</h3>
+  <div class="meta"><span class="chip">AI and financial services</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 2 (CBS News and NBC News, both read in full).</p>
+  <p>A Manhattan federal jury on Friday convicted special forces soldier Gannon Ken Van Dyke, 38, of wire fraud over Polymarket bets that made him more than $400,000 around the January capture of Nicol&aacute;s Maduro, but acquitted him of four other counts, including unlawful use of confidential information and commodities fraud (<a href="https://www.cbsnews.com/news/gannon-ken-van-dyke-maduro-polymarket-wire-fraud/">CBS News</a>). Prosecutors said he used sensitive government information; he testified the bets were based on public reports. He is set to be sentenced June 25 (<a href="https://www.nbcnews.com/news/us-news/soldier-bet-maduros-capture-found-guilty-wire-fraud-acquitted-charges-rcna615171">NBC News</a>). Why it matters to you: it is a test of how insider trading rules apply to prediction markets, a standing watch topic for this brief. We could not confirm whether prosecutors will appeal or retry anything.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A facts dispute over whether Van Dyke used inside information. Prosecutors said he &ldquo;misappropriated sensitive government information&rdquo;; his lawyer said jurors told him afterward that &ldquo;he just made a mistake.&rdquo;</p>
+    <p><b>Vantage, interests, access and timing:</b> Prosecutors brought five counts and won one. The defense stressed the acquittals and his 18 years of service. Both CBS and NBC reported the verdict Friday; neither published the jury&rsquo;s reasoning, and the jurors&rsquo; comments come secondhand from the defense lawyer.</p>
+    <p><b>What this means for you:</b> The split verdict leaves open how far the law reaches into prediction-market bets by insiders. Sentencing on June 25 and any appeal are the observations to watch.</p>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.cbsnews.com/news/gannon-ken-van-dyke-maduro-polymarket-wire-fraud/">CBS News</a> &middot; <a href="https://www.nbcnews.com/news/us-news/soldier-bet-maduros-capture-found-guilty-wire-fraud-acquitted-charges-rcna615171">NBC News</a></p>
+</article>
+
+<article id="cook">
+  <h3>Trump says he would like to fire Fed governor Lisa Cook as Hassett&rsquo;s report nears</h3>
+  <div class="meta"><span class="chip">Core: Macro &amp; markets</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts compared: 1 full account (CNBC read in full; Washington Post and Reuters headlines as signal).</p>
+  <p>Asked Friday whether he wants to fire Federal Reserve Governor Lisa Cook, Trump said, &ldquo;I&rsquo;d like to,&rdquo; calling her incompetent and not honorable (<a href="https://www.cnbc.com/2026/12/18/trump-says-he-wants-feds-lisa-cook-out-as-hassett-prepares-report.html">CNBC</a>). Economic adviser Kevin Hassett said a committee of inquiry will give Trump a report &ldquo;sometime soon&rdquo; recommending whether he should remove her. The Supreme Court ruled in June that a president cannot fire a Fed governor over policy differences but can for cause meeting a &ldquo;substantial threshold.&rdquo; Why it matters to you: a removal attempt would test the Fed&rsquo;s independence again. We could not confirm when the report will arrive or what it recommends.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.cnbc.com/2026/12/18/trump-says-he-wants-feds-lisa-cook-out-as-hassett-prepares-report.html">CNBC</a></p>
+</article>
+
+<article id="faa-ai">
+  <h3>FAA leaders push AI toward directing aircraft, and a whistleblower warns the rollout is unsafe</h3>
+  <div class="meta"><span class="chip">Core: AI &amp; tech</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 2 (NPR read in full; New York Post, relaying the New York Times report and Reuters, read in full).</p>
+  <p>FAA Administrator Bryan Bedford is pushing for artificial intelligence to take over some duties of human air traffic controllers, with no clear timeline, the New York Times reported; a deputy chief of the FAA&rsquo;s air traffic division told staff in November the agency intended to let AI direct aircraft at high altitudes with humans supervising by &ldquo;control by exception&rdquo; (<a href="https://nypost.com/2026/12/19/us-news/faa-officials-push-for-ai-to-take-some-air-traffic-control-duties-report/">New York Post</a>). The FAA said reports of plans to replace controllers with AI are false. Separately, longtime controller Michael Rejent told Congress in a whistleblower letter that the &ldquo;hasty integration&rdquo; of the FAA&rsquo;s AI-enhanced SMART system leaves controllers &ldquo;confused and frustrated&rdquo; and poses a &ldquo;danger to the safety of the flying public&rdquo; (<a href="https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk">NPR</a>). Why it matters to you: Tampa International is heading into holiday peak travel, and this is a live argument over AI taking safety-critical work.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A significance dispute over whether AI is a controller aid or a step toward replacing controllers. The FAA says it will expand AI only if safe and denies plans to replace controllers; the whistleblower says the current rollout already endangers travelers.</p>
+    <p><b>Vantage, interests, access and timing:</b> The FAA defends its modernization program. The whistleblower is a working controller represented by the Government Accountability Project, which advocates for whistleblowers. The Times account relies on officials describing a private meeting. All reports came within two days; none includes a safety evaluation of SMART.</p>
+    <p><b>What this means for you:</b> Nothing has changed for travelers yet. Watch for a congressional response to the whistleblower letter and any FAA safety assessment of SMART.</p>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://nypost.com/2026/12/19/us-news/faa-officials-push-for-ai-to-take-some-air-traffic-control-duties-report/">New York Post (NYT/Reuters report)</a> &middot; <a href="https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk">NPR</a></p>
+</article>
+
+<article id="israel-arms">
+  <h3>Democrats accuse the administration of bypassing Congress on nearly $7 billion in arms for Israel</h3>
+  <div class="meta"><span class="chip">Geopolitics</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts compared: 1 full account (Al Jazeera read in full, relaying the New York Times report; Reuters and SCMP headlines as signal).</p>
+  <p>The State Department formally notified Congress of proposed arms transfers to Israel worth nearly $7 billion, the New York Times reported, citing documents it obtained (<a href="https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel">Al Jazeera</a>). Sen. Jeanne Shaheen said the decision to send &ldquo;offensive weapons&rdquo; was premature, and incoming House Foreign Affairs Committee chair Gregory Meeks said the administration was &ldquo;again bypassing Congressional review&rdquo; during the holiday season. The notice comes before Trump hosts new Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago on Tuesday. Why it matters to you: it is a fight over Congress&rsquo;s role in arms sales. We could not confirm the administration&rsquo;s explanation, which was not included in what we read.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel">Al Jazeera</a></p>
+</article>
+
+<article id="grants">
+  <h3>Judge orders Energy Department to restore more than $1.2 billion in grants to the University of California</h3>
+  <div class="meta"><span class="chip">Core: US politics &amp; policy</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts compared: 1 full account (NBC News read in full; New York Times and The Hill headlines as signal).</p>
+  <p>U.S. District Judge Rita Lin ordered the administration to reinstate more than $1.2 billion in grants awarded to the University of California, part of some $7 billion targeted for termination in states that voted against Trump in 2024, writing that &ldquo;playing politics&rdquo; is not a legitimate government interest (<a href="https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437">NBC News</a>). The Energy Department said it made an &ldquo;objective, individualized review&rdquo; and is assessing an appeal. Why it matters to you: the ruling limits using federal grants as political leverage, including in research funding. We could not confirm whether the department will appeal.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437">NBC News</a></p>
+</article>
+
+<div class="fb" id="also-tier-fb">
+  <p><b>On the items below the line.</b></p>
+  <p>Which item below the line, if any, should become a lead next time?</p>
+  <label><input type="radio" name="fb-also-tier-dec19" value="farm"> The farm bill, if Trump signs it and Florida officials spell out what the SNAP delay saves the state</label>
+  <label><input type="radio" name="fb-also-tier-dec19" value="faa"> The FAA AI push, if Congress opens an inquiry into the whistleblower&rsquo;s safety warning</label>
+  <label><input type="radio" name="fb-also-tier-dec19" value="cook"> Lisa Cook, if Hassett&rsquo;s report recommends that Trump try to remove her</label>
+</div>
+
+<footer>
+  <h2 class="section">About this edition</h2>
+  <p><b>Provenance.</b> 71 sources checked, 61 of them in the first sweep before any weighting category was consulted. 5 leads and 8 items below the line (13 stories); the day had enough to clear the 10-story floor. Three leads carry forward from Friday, each with a stated trigger: Cuba (new sanctions, ABC&rsquo;s confirmation of the planning meeting and Trump&rsquo;s remarks), the Epstein files (Oklahoma&rsquo;s lawsuit) and the chip-smuggling fight (the Entity List additions and the Nvidia board letter). The Cory Mills referral and the Port Tampa Bay shipyard are new. Claims we could not confirm are said so in the text, including any decision to use force against Cuba, the Justice Department&rsquo;s response to Oklahoma, whether the blacklist answers senators&rsquo; criticism, any Justice Department case against Mills, the shipyard timeline and funding, why Scott and Moody voted no on the farm bill, how many Somali refugees are targeted, and the timing of Hassett&rsquo;s report on Cook. Treasury&rsquo;s daily par yield curve showed the 10-year at 4.98% on Dec. 18.</p>
+  <p><b>Feedback.</b> Open a labelled <code>brief-feedback</code> issue on <a href="https://github.com/historiocity/News-Agent-v2/issues/new?labels=brief-feedback">News-Agent-v2</a>.</p>
+  <p>Published as <code>issues/2026-12-19-v2.html</code>. Audit gate: <code>scripts/audit.py</code>. Daily method: <code>NEWSBOT_2.0.md</code>.</p>
+</footer>
+
+<details id="also-noted">
+  <summary>Also noted</summary>
+  <h2 class="section">Also noted</h2>
+  <ul class="noted-list">
+    <li>A judge ruled the administration violated federal law by holding immigration detainees at Guant&aacute;namo Bay (<a href="https://www.straitstimes.com/world/us-judge-strikes-down-trump-policy-of-holding-migrants-at-guantanamo-bay">The Straits Times</a>). Missed: a court ruling on a policy that held 227 people, with no immediate Florida effect.</li>
+    <li>The SEC rescinded Regulation NMS Rules 611 and 610(e), the trade-through rule and locked-market ban (<a href="https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e">SEC</a>). Missed: market-structure plumbing; we could read only the release summary because the SEC site limited access.</li>
+    <li>Tampa water rates are set to rise about 9% on July 1 while Hillsborough County rates fall about 16%, to equalize rates under a state law (<a href="http://www.baynews9.com/fl/tampa/news/2026/12/18/utility-balance--water-rates-going-up-in-tampa">Bay News 9</a>). Missed: approved earlier in the week, with no new decision.</li>
+    <li>Dragos disclosed Turntag, a new industrial-control malware used in Iran-linked attacks on internet-exposed controllers, with up to 100 water utilities affected (<a href="https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848">The Register</a>). Missed: the attacks date to July; judged underreported but not new today.</li>
+    <li>A DEA judge recommended against moving recreational marijuana to Schedule III (<a href="https://www.marijuanamoment.net/dea-judge-rejects-trump-administration-proposal-to-reschedule-non-medical-marijuana-saying-it-should-stay-in-schedule-i/">Marijuana Moment</a>). Missed: a recommendation, not a final agency decision.</li>
+    <li>The Houthis claimed attacks on two Saudi refineries, two power stations and a gas plant; Saudi Arabia confirmed only a strike on a Jazan power station (<a href="https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html">OilPrice</a>). Missed: damage claims unverified, and no pump-price move tied to it today.</li>
+    <li>Florida officials reported 33 more locally acquired dengue cases, bringing the 2026 total to 740 (<a href="https://outbreaknewstoday.substack.com/p/florida-officials-report-33-additional">Outbreak News Today</a>). Missed: a watch topic with rising counts but no emergency declaration.</li>
+    <li>Pasco County schools plan to seek repayment from families for false school threats (<a href="https://www.fox13news.com/news/pasco-county-schools-will-bill-parents-false-threats-starting-january-2027">FOX 13 Tampa Bay</a>). Missed: local and narrow; the plan starts in January 2027 and asks courts to order restitution.</li>
+    <li>Luigi Mangione was sentenced to more than 35 years in prison for killing UnitedHealthcare CEO Brian Thompson (<a href="https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090">ABC News</a>). Missed: the end of a criminal case, with no policy change.</li>
+    <li>Tampa Bay home sales fell nearly 11% as homes spent longer on the market (<a href="http://www.baynews9.com/fl/tampa/news/2026/12/18/tampa-bay-home-sales-fall-nearly-11-as-homes-spend-more-time-on-the-market">Bay News 9</a>). Missed: November data showing closed single-family sales down 10.8% and homes averaging 78 days on the market; a market reading, not a policy change.</li>
+  </ul>
+</details>
+
+</div>
+</body>
+</html>
