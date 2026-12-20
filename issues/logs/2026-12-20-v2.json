@@ -1,0 +1,520 @@
+{
+ "date": "2026-12-20",
+ "edition": "morning",
+ "filename": "issues/2026-12-20-v2.html",
+ "generated_at_et": "2026-12-20 morning ET",
+ "outside_watchlist_first": true,
+ "outside_watchlist_first_note": "RSS feeds and headline lists from 59 distinct outlets/feeds were pulled and read before config.md categories, the watchlist (empty) or Saturday's issue were consulted. Saturday's issue was used only as a layout reference and to identify which leads could continue.",
+ "independence_note": "No comparison edition from the original News-Agent was opened. Early original-repo issues were not needed; the Nov 8 radio format is already embodied in recent v2 issues.",
+ "broad_sweeps": [
+  "ABC News",
+  "ABC Australia",
+  "Al Jazeera",
+  "Ars Technica",
+  "Axios",
+  "Banking Dive",
+  "BBC",
+  "BBC US & Canada",
+  "Breaking Defense",
+  "Breitbart",
+  "CBC",
+  "CBS News",
+  "CNBC",
+  "DatacenterDynamics",
+  "Defense One",
+  "El País",
+  "Washington Examiner",
+  "Federal Reserve",
+  "Federal Register public inspection",
+  "Florida Phoenix",
+  "Fox News",
+  "France 24",
+  "Financial Times",
+  "Handelsblatt",
+  "India Today",
+  "Irish Times",
+  "Japan Times",
+  "Kyiv Independent",
+  "Le Monde",
+  "MarketWatch",
+  "Wall Street Journal",
+  "NBC News",
+  "NPR",
+  "New York Post",
+  "New York Times",
+  "OilPrice",
+  "PBS NewsHour",
+  "Politico",
+  "ProPublica",
+  "Reason",
+  "Reuters (via Google News RSS)",
+  "SCMP",
+  "SCOTUSblog",
+  "SEC press releases",
+  "Semafor",
+  "Sky News",
+  "STAT",
+  "Straits Times",
+  "Tampa Bay Times",
+  "TechCrunch",
+  "The Block",
+  "The Hill",
+  "The Register",
+  "Utility Dive",
+  "The Verge",
+  "Washington Post",
+  "Washington Times",
+  "WFLA",
+  "FOX 13 Tampa Bay"
+ ],
+ "sources_swept_before_categories": [
+  "ABC News",
+  "ABC Australia",
+  "Al Jazeera",
+  "Ars Technica",
+  "Axios",
+  "Banking Dive",
+  "BBC",
+  "BBC US & Canada",
+  "Breaking Defense",
+  "Breitbart",
+  "CBC",
+  "CBS News",
+  "CNBC",
+  "DatacenterDynamics",
+  "Defense One",
+  "El País",
+  "Washington Examiner",
+  "Federal Reserve",
+  "Federal Register public inspection",
+  "Florida Phoenix",
+  "Fox News",
+  "France 24",
+  "Financial Times",
+  "Handelsblatt",
+  "India Today",
+  "Irish Times",
+  "Japan Times",
+  "Kyiv Independent",
+  "Le Monde",
+  "MarketWatch",
+  "Wall Street Journal",
+  "NBC News",
+  "NPR",
+  "New York Post",
+  "New York Times",
+  "OilPrice",
+  "PBS NewsHour",
+  "Politico",
+  "ProPublica",
+  "Reason",
+  "Reuters (via Google News RSS)",
+  "SCMP",
+  "SCOTUSblog",
+  "SEC press releases",
+  "Semafor",
+  "Sky News",
+  "STAT",
+  "Straits Times",
+  "Tampa Bay Times",
+  "TechCrunch",
+  "The Block",
+  "The Hill",
+  "The Register",
+  "Utility Dive",
+  "The Verge",
+  "Washington Post",
+  "Washington Times",
+  "WFLA",
+  "FOX 13 Tampa Bay"
+ ],
+ "first_sweep_count": 59,
+ "after_sweep_sources": [
+  "Google News search results (Tampa Bay, Pasco, Pinellas, New Port Richey, Florida, Cuba, Epstein, Accenture and story searches)",
+  "WFTV",
+  "UnitedHealthcare's AdventHealth negotiations page",
+  "OpenAI math repository and history on GitHub",
+  "Unite.AI",
+  "Startup Fortune",
+  "Clay Mathematics Institute",
+  "Sen. Kevin Cramer press releases",
+  "CVS Health release via PR Newswire",
+  "WABI",
+  "Treasury Daily Par Yield Curve",
+  "Vatican News",
+  "Wikipedia current events portal (negative check)"
+ ],
+ "sources_checked_total": 72,
+ "fetch_failures_not_counted": [
+  "The Guardian (403)",
+  "Daily Wire (404)",
+  "AP via Google News RSS (503)",
+  "text.npr.org (403)",
+  "WUSF feed (empty)",
+  "Bay News 9 feed (not found)",
+  "The Hill story pages (403)",
+  "WFLA story page (403)",
+  "USA Today (402)",
+  "Le Monde (402)",
+  "AdventHealth updates page (403)",
+  "Tampa Bay Times article pages (subscription wall)",
+  "American Banker feed (no items parsed)"
+ ],
+ "candidate_list": [
+  {
+   "item": "Senate blocks $1.15T NDAA 56-42 early Sunday, ending streak since 1961; FISA 702 renewed 73-25; 103 nominees confirmed",
+   "decision": "lead",
+   "reason": "Overnight threshold event; defense policy, military pay and construction; institutional significance"
+  },
+  {
+   "item": "Cuba: Diaz-Canel warns 'hell on Earth' for any invader, repeats dialogue offer (Saturday)",
+   "decision": "lead",
+   "reason": "New verifiable fact after Saturday's brief; Florida proximity; continuing lead with trigger"
+  },
+  {
+   "item": "OpenAI claims proof of Birch and Swinnerton-Dyer rank conjecture, unverified",
+   "decision": "lead",
+   "reason": "Major AI capability claim; unverified; credible caveats on scope"
+  },
+  {
+   "item": "AdventHealth to go out of network for UnitedHealthcare in Florida Jan. 1 unless deal",
+   "decision": "lead",
+   "reason": "Florida household health costs and access; dated deadline"
+  },
+  {
+   "item": "Senate passes Protect College Sports Act 71-27, to Trump",
+   "decision": "also",
+   "reason": "Legislation passed; anti-topic sports partly, but federal policy framework; kept below the line"
+  },
+  {
+   "item": "Senate passes Health Care Extenders and Improvement Act (PBM spread pricing, pharmacist services)",
+   "decision": "also",
+   "reason": "Health policy with cost implications; vote tally not readable"
+  },
+  {
+   "item": "Melania Trump tells Massie to 'learn to tell the truth' over Epstein remark",
+   "decision": "also",
+   "reason": "Salacious detail in Epstein thread; unproven allegation; no new legal development"
+  },
+  {
+   "item": "Vance booed at TPUSA AmericaFest",
+   "decision": "also",
+   "reason": "Notable public reaction inside GOP; political theater, not policy"
+  },
+  {
+   "item": "CBS: State Department cable flagged Long Wins six months before blacklist",
+   "decision": "also",
+   "reason": "New detail on chip enforcement; single-sourced; chip thread below the line"
+  },
+  {
+   "item": "Senate unanimously bans sexual relations between senators and staff",
+   "decision": "also",
+   "reason": "Institutional rule; modest consequence"
+  },
+  {
+   "item": "Grand jury refused to indict Comey; judge rebukes DOJ",
+   "decision": "also",
+   "reason": "Institutional; opinion Friday"
+  },
+  {
+   "item": "Top two US posts at UN to be vacant; harassment allegations against Negrea",
+   "decision": "also",
+   "reason": "Institutional turmoil; single-sourced"
+  },
+  {
+   "item": "Oklahoma AG Drummond opens investigation into Epstein-related crimes against Oklahoma women",
+   "decision": "also noted",
+   "reason": "Headline only; follows Friday lawsuit"
+  },
+  {
+   "item": "Coons says Senate Foreign Relations will probe origins of Iran war",
+   "decision": "also noted",
+   "reason": "Intention for January; no hearing set"
+  },
+  {
+   "item": "Hochul vetoes New York surveillance pricing ban",
+   "decision": "also noted",
+   "reason": "State-level; no Florida channel"
+  },
+  {
+   "item": "Christmas week storm threatens eastern US travel",
+   "decision": "also noted",
+   "reason": "Forecast disruption; event not development"
+  },
+  {
+   "item": "US strike kills four on alleged drug boat; third strike in three days",
+   "decision": "also noted",
+   "reason": "Continuation of established campaign"
+  },
+  {
+   "item": "Romania blames Russia for drone attacks on three ships",
+   "decision": "also noted",
+   "reason": "No US policy response reported"
+  },
+  {
+   "item": "Houthi drone hits Jeddah gas facility",
+   "decision": "also noted",
+   "reason": "Damage not described; no pump-price effect reported"
+  },
+  {
+   "item": "Serbia seeks help on factory blasts; NYT reports US intelligence suspects Russia",
+   "decision": "also noted",
+   "reason": "Anonymously sourced attribution"
+  },
+  {
+   "item": "Pasco approves $9M disaster funding for sheriff drones",
+   "decision": "also noted",
+   "reason": "Local; paywalled details"
+  },
+  {
+   "item": "Florida AG sues YouTube over children's access",
+   "decision": "also noted",
+   "reason": "Filed Thursday; outside window"
+  },
+  {
+   "item": "Booking.com third-party vendor breach",
+   "decision": "also noted",
+   "reason": "Vendor unnamed; scale undisclosed"
+  },
+  {
+   "item": "IEEPA tariff refunds: about $28B unpaid (Reason commentary)",
+   "decision": "also noted",
+   "reason": "Commentary; no new ruling"
+  },
+  {
+   "item": "Oldsmar residents weigh what to protect from Amendment 3 cuts",
+   "decision": "cut",
+   "reason": "Local budget conversation; no decision"
+  },
+  {
+   "item": "Pinellas schools seek fix for health insurance shortfall",
+   "decision": "cut",
+   "reason": "Local and narrow"
+  },
+  {
+   "item": "Pinellas to pay $85M for Phillies Clearwater stadium renovations",
+   "decision": "cut",
+   "reason": "Local spending; sports facility"
+  },
+  {
+   "item": "United Way of Pasco County item",
+   "decision": "cut",
+   "reason": "Community item, no policy change"
+  },
+  {
+   "item": "Florida hemp businesses sue state over federal ban enforcement",
+   "decision": "cut",
+   "reason": "Filed earlier in the week; no new ruling seen"
+  },
+  {
+   "item": "Accenture earnings aftermath and analyst notes",
+   "decision": "cut",
+   "reason": "No new Accenture development since Dec 17-18 results"
+  },
+  {
+   "item": "France cost-of-living protests, 662 arrests",
+   "decision": "cut",
+   "reason": "Foreign, no US channel"
+  },
+  {
+   "item": "Israel protests against Eisenkot government turn violent",
+   "decision": "cut",
+   "reason": "Foreign, limited US channel today"
+  },
+  {
+   "item": "Hezbollah rally in Beirut",
+   "decision": "cut",
+   "reason": "Foreign, no US channel"
+  },
+  {
+   "item": "Ukraine attacks Crimea bridge again",
+   "decision": "cut",
+   "reason": "No new US policy angle"
+  },
+  {
+   "item": "Cuba announces pardon for 709 prisoners",
+   "decision": "cut",
+   "reason": "Announced Dec 15; not new"
+  },
+  {
+   "item": "Waltz shouting match with Cuban delegation at UN (ABC headline dated Dec 20)",
+   "decision": "cut",
+   "reason": "Old story from October 2026 resurfaced in Google News"
+  },
+  {
+   "item": "Florida legislature congressional map (ABC headline dated Dec 19)",
+   "decision": "cut",
+   "reason": "Old story from April 2026 resurfaced in Google News"
+  },
+  {
+   "item": "Senate passes 2nd Epstein files bill (ABC headline dated Dec 20)",
+   "decision": "cut",
+   "reason": "Old story from early December resurfaced in Google News"
+  },
+  {
+   "item": "Fed raises rates (ABC headlines dated Dec 20)",
+   "decision": "cut",
+   "reason": "Old stories resurfaced; no Fed action this weekend"
+  },
+  {
+   "item": "Automatic draft registration explainer",
+   "decision": "cut",
+   "reason": "Explainer, no new decision"
+  },
+  {
+   "item": "9/11 mastermind trial scheduled for 2028",
+   "decision": "cut",
+   "reason": "Scheduling; narrow"
+  },
+  {
+   "item": "FT: OpenAI faces harsher demands from lenders",
+   "decision": "cut",
+   "reason": "Paywalled headline only; could not stand up details"
+  },
+  {
+   "item": "OpenAI/Anthropic safety brain drain (Axios)",
+   "decision": "cut",
+   "reason": "Feature; no new decision"
+  },
+  {
+   "item": "Auburndale considers one-year pause on new data centers",
+   "decision": "cut",
+   "reason": "Small Florida city; headline only"
+  },
+  {
+   "item": "Florida Superfund site could house AI data center",
+   "decision": "cut",
+   "reason": "Proposal; headline only"
+  },
+  {
+   "item": "DeSantis says AI companies won't get compute due to data center hostility",
+   "decision": "cut",
+   "reason": "Comment, no decision"
+  },
+  {
+   "item": "Dengue cases up in Pinellas",
+   "decision": "cut",
+   "reason": "Watch topic; no emergency declaration"
+  },
+  {
+   "item": "Minnesota prosecution of Pretti killing",
+   "decision": "cut",
+   "reason": "Legal process story; limited reader consequence"
+  },
+  {
+   "item": "Travel agency/identity breach wave; Coinbase vendor breach",
+   "decision": "cut",
+   "reason": "Covered via Booking.com in Also noted"
+  },
+  {
+   "item": "Dominion contractor indicted on immigration fraud",
+   "decision": "cut",
+   "reason": "Individual case"
+  }
+ ],
+ "candidate_count": 50,
+ "selected": {
+  "leads": [
+   "ndaa",
+   "cuba",
+   "bsd",
+   "adventhealth"
+  ],
+  "also_today": [
+   "college-sports",
+   "health-package",
+   "melania",
+   "vance",
+   "long-wins",
+   "senate-staff",
+   "comey",
+   "usun"
+  ],
+  "total": 12
+ },
+ "story_floor_note": "12 stories selected (4 leads, 8 Also today); above the 10-story floor.",
+ "continuing_leads": [
+  {
+   "id": "cuba",
+   "trigger": "new verifiable fact: President Diaz-Canel's Saturday speech to Cuba's National Assembly warning any invader would face 'hell on Earth' while repeating the offer of dialogue; delivered after Saturday's brief"
+  }
+ ],
+ "not_continued": {
+  "epstein-oklahoma": "No new legal development strong enough for a lead; Melania Trump/Massie exchange ran below the line.",
+  "chips": "CBS Long Wins cable report ran below the line as single-sourced.",
+  "mills": "No new development since Friday's referral.",
+  "shipyard": "No new development since Friday's MOU."
+ },
+ "per_article_sources": {
+  "ndaa": 3,
+  "cuba": 2,
+  "bsd": 3,
+  "adventhealth": 1,
+  "college-sports": 2,
+  "health-package": 1,
+  "melania": 2,
+  "vance": 2,
+  "long-wins": 1,
+  "senate-staff": 1,
+  "comey": 1,
+  "usun": 1
+ },
+ "per_article_independent_sources": {
+  "ndaa": 3,
+  "cuba": 2,
+  "bsd": 3,
+  "adventhealth": 1,
+  "college-sports": 2,
+  "health-package": 1,
+  "melania": 2,
+  "vance": 2,
+  "long-wins": 1,
+  "senate-staff": 1,
+  "comey": 1,
+  "usun": 1
+ },
+ "divergence_boxes": [
+  "ndaa",
+  "cuba",
+  "bsd",
+  "adventhealth",
+  "melania"
+ ],
+ "negative_check": {
+  "method": "After drafting, re-read the first-sweep headline lists, Google News local/Florida/Cuba/Epstein/Accenture searches, and the Wikipedia current-events portal for Dec 19-20 against the selections, looking for Tampa Bay, Pasco, Florida, Accenture, data center, AI, bank, Fed, cyber and election items and items seen in only one source. Checked Google News headline dates against article dates because several ABC headlines dated Dec 19-20 were old stories resurfaced.",
+  "result": "No new Accenture development. No UAP disclosure. No Fed action. Florida local items were small (Pasco drones, Oldsmar Amendment 3 survey). AdventHealth/UnitedHealthcare kept as the Florida lead.",
+  "underreported": "Judged underreported: the CBS report that a State Department cable flagged Long Wins six months before the Entity List addition (single newsroom; included below the line), and the State Department harassment inquiry at the U.S. mission to the UN (single newsroom; included below the line). Also judged underreported but left in Also noted: the Oklahoma attorney general's investigation into Epstein-related crimes (headline only)."
+ },
+ "beat_coverage": {
+  "Core - AI & tech industry": "Strongest: OpenAI BSD rank claim (lead); Long Wins cable (Also today); FT OpenAI lenders headline cut as paywalled.",
+  "Core - Macro & markets": "No Fed action; Treasury curve 10-year 4.98% on Dec 18, footer only.",
+  "World economy": "France protests cut (no US channel); tariff refunds commentary to Also noted.",
+  "Core - US debt & fiscal": "Nothing new from Treasury or CBO.",
+  "Core - US financials": "CFPB head and two SEC members among 103 nominees confirmed (lead context); AdventHealth/UnitedHealthcare dispute (lead).",
+  "Core - US politics & policy": "NDAA blocked (lead); college sports act, health package, Melania/Massie (Also today).",
+  "Geopolitics": "Romania/Russia drones, Houthis/Jeddah, Serbia blasts to Also noted.",
+  "Science & public health": "OpenAI math claim tagged AI; dengue cut.",
+  "Core - UAP disclosure": "Only a Fox listicle of old Pentagon UFO reports; nothing new.",
+  "Energy & grid": "Houthi/Jeddah to Also noted; no Florida utility decision.",
+  "Elections and electoral process": "Nothing material; Florida map headline was an old April story.",
+  "Broader domestic institutions": "NDAA failure (lead); Senate staff rule, Comey rebuke, UN mission turmoil (Also today).",
+  "International with US channel": "Cuba (lead).",
+  "Florida / Tampa Bay": "AdventHealth/UnitedHealthcare (lead); Pasco drones and Florida YouTube suit to Also noted; Oldsmar cut.",
+  "Data centers / power / AI infrastructure": "Auburndale pause and Superfund data center headlines only; nothing cleared.",
+  "AI and financial services": "Nothing new cleared; AI debt headline only."
+ },
+ "feedback_applied": "Checked brief-feedback issues: only #1 (2026-11-08c-v2, fb-krakow=charges), already applied to config.md on Nov 9. No new feedback; config.md unchanged.",
+ "config_change": false,
+ "radio_format_reference": "Nov 8 rule applied: one condition question per lead, story-specific options, one below-the-line block.",
+ "unconfirmed_claims": [
+  "another Senate vote on the defense bill",
+  "any US decision to use force against Cuba",
+  "reported US pressure on Cuban leaders to go into exile",
+  "whether OpenAI's proof is correct or its Lean files compile",
+  "whether AdventHealth and UnitedHealthcare are close to a deal",
+  "health package vote tally",
+  "any Massie response",
+  "why Tammy Bruce was fired"
+ ],
+ "audit_note": "Candidate-list and 10-story floor enforcement proposed, not yet in audit.py."
+}

@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief — Sunday, 20 December 2026 (News Bot 2.0)</title>
+<style>
+  :root { --bg:#fbfaf8; --fg:#1a1a18; --muted:#6b6a66; --rule:#e0ddd6; --link:#1c4f8a; --chip:#eeeae3; --box:#f4f1ea; --accent:#8a3324; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16161a; --fg:#e8e6e1; --muted:#96948d; --rule:#2e2e34; --link:#8ab4e8; --chip:#25252b; --box:#1e1e24; --accent:#d98b76; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif; }
+  .wrap { max-width:42rem; margin:0 auto; padding:2.25rem 1.25rem 4rem; }
+  header { border-bottom:2px solid var(--fg); padding-bottom:1rem; margin-bottom:1.5rem; }
+  h1 { margin:0; font-size:1.85rem; letter-spacing:-0.02em; line-height:1.15; }
+  .kicker { color:var(--muted); font-size:.9rem; margin-bottom:.35rem; }
+  .sub { color:var(--muted); margin-top:.45rem; font-size:.95rem; }
+  .summary { margin-top:.9rem; font-size:1rem; line-height:1.55; }
+  .prov { margin-top:.8rem; font-size:.84rem; color:var(--muted); line-height:1.55; border-left:2px solid var(--rule); padding-left:.75rem; }
+  nav { margin:0 0 2rem; padding:0 0 1rem; border-bottom:1px solid var(--rule); }
+  nav .nav-heading { margin:0 0 .55rem; font-size:1rem; }
+  nav ol { margin:0; padding-left:1.2rem; }
+  nav li { margin:.25rem 0; }
+  nav .also { margin:.6rem 0 0; padding-top:.5rem; border-top:1px solid var(--rule); font-size:.95rem; }
+  a { color:var(--link); }
+  article { margin:0 0 2.4rem; padding-bottom:1.6rem; border-bottom:1px solid var(--rule); }
+  article h3 { margin:0 0 .35rem; font-size:1.28rem; line-height:1.25; font-weight:bold; }
+  h2.section { margin:2.5rem 0 .5rem; padding-top:1rem; border-top:2px solid var(--fg); font-size:1.1rem; letter-spacing:.06em; text-transform:uppercase; }
+  .secnote { color:var(--muted); font-size:.9rem; margin:0 0 1.2rem; }
+  .meta { color:var(--muted); font-size:.86rem; margin-bottom:.7rem; }
+  .chip { display:inline-block; background:var(--chip); padding:.08rem .4rem; border-radius:3px; font-size:.78rem; margin-right:.25rem; white-space:nowrap; }
+  .chip.new { background:transparent; border:1px solid var(--link); color:var(--link); }
+  .chip.fu { background:transparent; border:1px solid var(--accent); color:var(--accent); }
+  .sources { font-size:.88rem; color:var(--muted); margin-top:.8rem; }
+  .div { background:var(--box); border-left:3px solid var(--rule); padding:.7rem .9rem; margin:1rem 0 0; font-size:.94rem; }
+  .div p { margin:.4rem 0; }
+  .div .t { font-weight:bold; font-size:.82rem; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); }
+  details { margin-top:.8rem; }
+  details summary { cursor:pointer; color:var(--link); }
+  footer { color:var(--muted); font-size:.88rem; }
+  .fb { margin-top:1rem; font-size:.9rem; }
+  .fb p { margin:.6rem 0 .2rem; }
+  .fb label { display:block; margin:.15rem 0; }
+  .src-count { font-size:.86rem; color:var(--muted); margin:.35rem 0 .6rem; }
+  .noted-list { margin:.6rem 0 0; padding-left:1.2rem; }
+  .noted-list li { margin:.45rem 0; font-size:.95rem; }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+<header>
+  <div class="kicker">The Brief &middot; News Bot 2.0 &middot; Sunday, 20 December 2026 &middot; morning edition</div>
+  <h1>Senate blocks the defense bill and ends a 65-year streak; Cuba&rsquo;s president warns an invader would face &ldquo;hell on Earth&rdquo;; OpenAI claims a proof of the Birch and Swinnerton-Dyer rank conjecture; and AdventHealth could go out of network for UnitedHealthcare in Florida on Jan. 1</h1>
+  <p class="summary">Four leads, eight below the line. In an overnight session the Senate voted 56&ndash;42 to block the $1.15 trillion defense policy bill, ending a streak of annual passage since 1961, while passing a six-month renewal of FISA Section 702 and confirming 103 nominees; Cuba&rsquo;s President Miguel D&iacute;az-Canel said any invader would face &ldquo;hell on Earth&rdquo; but repeated that Havana wants dialogue; OpenAI posted a claimed proof of the rank case of the Birch and Swinnerton-Dyer conjecture, which no outside mathematician has checked; and AdventHealth hospitals and doctors across Florida will be out of network for UnitedHealthcare members from Jan. 1 unless the two reach a deal. Below the line: the college sports overhaul, a bipartisan health package, Melania Trump&rsquo;s clash with Rep. Massie over the Epstein files, Vance being booed at AmericaFest, the State Department cable on Long Wins, a new Senate rule on senators and staff, the Comey grand jury rebuke, and turmoil at the U.S. mission to the United Nations.</p>
+  <p class="sub">Sunday morning edition, under the binding Daily method in <code>NEWSBOT_2.0.md</code>: wide net first, categories used only for weighting. 12 stories cleared the bar. Filename: <code>2026-12-20-v2.html</code>. Several outlets (The Hill, WFLA, USA Today, Le Monde, the Guardian, Tampa Bay Times article pages) refused fetches or required a subscription, and were reached by headline, search result or a syndicating outlet only; each story says what we read.</p>
+  <p class="prov"><b>72 sources checked, 59 of them in the first sweep before any weighting category was consulted.</b> First sweep (RSS feeds and headline lists read before any weighting category was consulted): ABC News, ABC Australia, Al Jazeera, Ars Technica, Axios, Banking Dive, BBC, BBC US &amp; Canada, Breaking Defense, Breitbart, CBC, CBS News, CNBC, DatacenterDynamics, Defense One, El Pa&iacute;s, Washington Examiner, Federal Reserve, Federal Register public inspection, Florida Phoenix, Fox News, France 24, Financial Times, Handelsblatt, India Today, Irish Times, Japan Times, Kyiv Independent, Le Monde, MarketWatch, Wall Street Journal, NBC News, NPR, New York Post, New York Times, OilPrice, PBS NewsHour, Politico, ProPublica, Reason, Reuters (via Google News RSS), SCMP, SCOTUSblog, SEC press releases, Semafor, Sky News, STAT, Straits Times, Tampa Bay Times, TechCrunch, The Block, The Hill, The Register, Utility Dive, The Verge, Washington Post, Washington Times, WFLA, FOX 13 Tampa Bay. Read afterward for specific stories (pages, search results or the primary document): Google News search results (Tampa Bay, Pasco, Pinellas, New Port Richey, Florida, Cuba, Epstein, Accenture and story searches), WFTV, UnitedHealthcare&rsquo;s AdventHealth negotiations page, OpenAI&rsquo;s math repository and history on GitHub, Unite.AI, Startup Fortune, Clay Mathematics Institute, Sen. Kevin Cramer press releases, CVS Health release via PR Newswire, WABI, Treasury Daily Par Yield Curve, Vatican News, Wikipedia current events portal (negative check).</p>
+</header>
+
+<nav aria-label="In this issue">
+  <h2 class="nav-heading">In this issue</h2>
+  <ol>
+    <li><a href="#ndaa">Senate blocks the $1.15 trillion defense bill, ending a 65-year streak, while renewing FISA surveillance powers</a></li>
+    <li><a href="#cuba">Cuba&rsquo;s president warns any invader would face &ldquo;hell on Earth,&rdquo; while repeating Havana&rsquo;s offer of dialogue</a></li>
+    <li><a href="#bsd">OpenAI claims a proof of the Birch and Swinnerton-Dyer rank conjecture, and no outside mathematician has checked it</a></li>
+    <li><a href="#adventhealth">AdventHealth could go out of network for UnitedHealthcare members across Florida on Jan. 1</a></li>
+  </ol>
+  <div class="also">Below the line:
+  <ol>
+    <li><a href="#college-sports">Senate passes the Protect College Sports Act 71&ndash;27, sending it to Trump</a></li>
+    <li><a href="#health-package">Senate passes a bipartisan health package that ends PBM spread pricing in Medicaid and pays pharmacists for testing</a></li>
+    <li><a href="#melania">Melania Trump tells Rep. Massie to &ldquo;learn to tell the truth&rdquo; over his Epstein files remark</a></li>
+    <li><a href="#vance">Vance is booed at AmericaFest as he challenges hecklers and tells Republicans to stop being &ldquo;cheap dates&rdquo; to corporate America</a></li>
+    <li><a href="#long-wins">CBS reports diplomats flagged Long Wins six months before Commerce blacklisted it</a></li>
+    <li><a href="#senate-staff">Senate unanimously bans sexual relationships between senators and staff</a></li>
+    <li><a href="#comey">Judge rebukes Justice Department after a grand jury refused to indict James Comey</a></li>
+    <li><a href="#usun">Top two U.S. posts at the United Nations are about to be vacant amid harassment allegations</a></li>
+  </ol>
+  <a href="#also-noted">Also noted (near-misses)</a>
+  </div>
+</nav>
+
+<article id="ndaa">
+  <h3>Senate blocks the $1.15 trillion defense bill, ending a 65-year streak, while renewing FISA surveillance powers</h3>
+  <div class="meta"><span class="chip">Core: US politics &amp; policy</span> <span class="chip">Broader domestic institutions</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 3 (Fox News and CNBC, both read in full; The Straits Times, carrying Reuters, read in full). New story.</p>
+  <p>Early Sunday, the Senate voted 56&ndash;42 to block consideration of the National Defense Authorization Act, four votes short of the 60 needed to advance the $1.15 trillion bill (<a href="https://www.cnbc.com/2026/12/20/senate-blocks-defense-policy-bill-approves-fisa-renewal.html">CNBC</a>; <a href="https://www.straitstimes.com/world/united-states/us-senate-blocks-defence-policy-bill-approves-renewal-of-key-surveillance-law">The Straits Times, carrying Reuters</a>). The bill has passed every year since 1961, and the House had already failed three times this month to pass it (<a href="https://www.foxnews.com/politics/senate-overnight-scramble-ends-historic-pentagon-setback-last-minute-wins-trump">Fox News</a>). Fox reported that the failure delays several Pentagon funding streams until at least next year, including a pay raise of up to 6% for service members and numerous military construction contracts.</p>
+  <p>In the same overnight session, the Senate voted 73&ndash;25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act, which the House approved last week (<a href="https://www.cnbc.com/2026/12/20/senate-blocks-defense-policy-bill-approves-fisa-renewal.html">CNBC</a>). Fox reported the renewal runs six months and that the authority had lapsed more than six months ago, and that Sen. Mike Lee let it move forward after assurances from Director of National Intelligence Jay Clayton and FBI Director Kash Patel about drafting new legislation (<a href="https://www.foxnews.com/politics/senate-overnight-scramble-ends-historic-pentagon-setback-last-minute-wins-trump">Fox News</a>). Republicans also confirmed a package of 103 nominees, 50&ndash;47, just after midnight, including a new head of the Consumer Financial Protection Bureau and two SEC members (<a href="https://www.straitstimes.com/world/united-states/us-senate-confirms-103-trump-nominees-in-one-of-republican-majoritys-final-acts">The Straits Times, carrying AP</a>). Democrats take control of Congress on Jan. 3.</p>
+  <p>Why it matters to you: the defense bill carries military pay and construction money, and Fox reported the Democratic version could put funding for Trump priorities such as the Golden Dome missile defense system in question. Florida&rsquo;s bases and defense contractors depend on that money. We could not confirm whether the Senate will try again before the end of the year; CNBC said it was unclear.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A significance dispute over who is responsible for the bill&rsquo;s failure and what happens next. Fox News framed the outcome as Senate Democrats standing firm and said they wanted restrictions on future offensive action in Iran, paired with emergency war spending and equal non-defense spending. Senate Majority Leader John Thune told Fox there was &ldquo;no cooperation&rdquo; and that Democrats had people &ldquo;adamantly opposed to doing anything on defense.&rdquo; Sen. Tim Kaine, a Democratic negotiator, described Iran restrictions, supplemental war spending and non-defense money as &ldquo;the three ingredients of the deal.&rdquo;</p>
+    <p><b>Vantage, interests, access and timing:</b> Fox News is a conservative outlet covering the Republican majority&rsquo;s final days, and it leaned on Republican leaders&rsquo; account. CNBC and Reuters, via The Straits Times, reported the vote totals and the Iran dispute in more neutral terms. All three accounts were published within hours of the vote; none reported a roll call breakdown by senator in what we read.</p>
+    <p><b>What this means for you:</b> The bill is stalled, not dead. The observations that would settle who holds the leverage are whether leaders bring back a pared-down bill before year&rsquo;s end, and what defense bill the incoming Democratic majorities write after Jan. 3.</p>
+  </div>
+  <div class="fb">
+    <p>Under what conditions should we keep following the stalled defense bill?</p>
+    <label><input type="radio" name="fb-ndaa-1220" value="iran"> If Democrats write Iran war limits into the version they control after Jan. 3</label>
+    <label><input type="radio" name="fb-ndaa-1220" value="pay"> If the delay holds up the military pay raise or construction money at Florida bases</label>
+    <label><input type="radio" name="fb-ndaa-1220" value="retry"> Only if Senate leaders schedule another vote on the bill before year&rsquo;s end</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.foxnews.com/politics/senate-overnight-scramble-ends-historic-pentagon-setback-last-minute-wins-trump">Fox News</a> &middot; <a href="https://www.cnbc.com/2026/12/20/senate-blocks-defense-policy-bill-approves-fisa-renewal.html">CNBC</a> &middot; <a href="https://www.straitstimes.com/world/united-states/us-senate-blocks-defence-policy-bill-approves-renewal-of-key-surveillance-law">The Straits Times (Reuters)</a> &middot; <a href="https://www.straitstimes.com/world/united-states/us-senate-confirms-103-trump-nominees-in-one-of-republican-majoritys-final-acts">The Straits Times (AP)</a></p>
+</article>
+
+<article id="cuba">
+  <h3>Cuba&rsquo;s president warns any invader would face &ldquo;hell on Earth,&rdquo; while repeating Havana&rsquo;s offer of dialogue</h3>
+  <div class="meta"><span class="chip">International with US channel</span> <span class="chip">Florida / Tampa Bay</span> <span class="chip fu">Continuing</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 2 (Al Jazeera, with AFP, and The Straits Times, carrying AFP, both read in full). Trigger for carrying this forward from Saturday: a new verifiable fact, President Miguel D&iacute;az-Canel&rsquo;s Saturday speech to Cuba&rsquo;s National Assembly warning of &ldquo;hell on Earth&rdquo; for any invader, delivered after Saturday&rsquo;s brief.</p>
+  <p>In a speech on the final day of Cuba&rsquo;s legislative session on Saturday, President Miguel D&iacute;az-Canel said he did not want a military confrontation with the United States, but that Havana had prepared &ldquo;the theatre of operations&rdquo; so that it would become &ldquo;hell on earth for any invader&rdquo; (<a href="https://www.straitstimes.com/world/cuba-leader-vows-hell-on-earth-if-attacked-after-trump-comments">The Straits Times, carrying AFP</a>). He also said Havana remains &ldquo;genuinely willing to seek solutions to some of our differences through serious and responsible dialogue&rdquo; (<a href="https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise">Al Jazeera</a>). The remarks answered Trump, who said Friday that &ldquo;something very dramatic and positive&rdquo; would happen in Cuba and that some regimes are &ldquo;going to topple.&rdquo;</p>
+  <p>Cuba&rsquo;s economy minister said Friday that GDP is expected to shrink by about 12% in 2026, and Al Jazeera reported that the infant mortality rate has doubled and life expectancy has dropped for the first time in 75 years, as the government describes the effects of U.S. pressure. AFP reported that media reports say the administration is pressuring Cuba&rsquo;s leaders to go into exile and plans to send U.S. Marines to Guant&aacute;namo Bay for an exercise (<a href="https://www.straitstimes.com/world/cuba-leader-vows-hell-on-earth-if-attacked-after-trump-comments">The Straits Times, carrying AFP</a>). Why it matters to you: Cuba is 90 miles from Florida, and a military clash or collapse would reach Florida first through migration, politics and the Coast Guard. We could not confirm any U.S. decision to use force, or the reported exile pressure, which rests on media reports that officials have not confirmed in what we read.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A significance dispute over whether D&iacute;az-Canel&rsquo;s speech signals defiance or an opening. The same speech promised &ldquo;hell on earth&rdquo; for invaders and said Havana is &ldquo;genuinely willing&rdquo; to seek solutions through dialogue.</p>
+    <p><b>Vantage, interests, access and timing:</b> D&iacute;az-Canel spoke to Cuba&rsquo;s legislature, where he has an interest in showing resolve to domestic audiences while keeping a negotiating channel open. AFP&rsquo;s account, carried by The Straits Times, stressed the economic collapse and the reports of exile pressure. Al Jazeera added the health effects Cuba attributes to U.S. sanctions and included critics who call the policy neocolonial. Both were published Saturday; neither reports a U.S. response to the speech.</p>
+    <p><b>What this means for you:</b> Havana is pairing deterrence talk with a public offer of talks, while Washington has not said whether it will accept. Watch for any U.S. answer to the dialogue offer, the arrival of Marines at Guant&aacute;namo, and whether the economic slide accelerates migration toward Florida.</p>
+  </div>
+  <div class="fb">
+    <p>Under what conditions should we keep following the U.S.-Cuba standoff?</p>
+    <label><input type="radio" name="fb-cuba-1220" value="dialogue"> If Washington responds to D&iacute;az-Canel&rsquo;s offer of &ldquo;serious and responsible dialogue&rdquo;</label>
+    <label><input type="radio" name="fb-cuba-1220" value="exile"> If the reported U.S. pressure on Cuba&rsquo;s leaders to go into exile is confirmed by officials</label>
+    <label><input type="radio" name="fb-cuba-1220" value="migrants"> If the economic collapse starts sending more Cuban migrants toward Florida by sea</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise">Al Jazeera</a> &middot; <a href="https://www.straitstimes.com/world/cuba-leader-vows-hell-on-earth-if-attacked-after-trump-comments">The Straits Times (AFP)</a></p>
+</article>
+
+<article id="bsd">
+  <h3>OpenAI claims a proof of the Birch and Swinnerton-Dyer rank conjecture, and no outside mathematician has checked it</h3>
+  <div class="meta"><span class="chip">Core: AI &amp; tech</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 3 (The Verge, Unite.AI and Startup Fortune, all read in full), plus OpenAI&rsquo;s own repository history on GitHub as the primary record of what was posted. New story.</p>
+  <p>On Dec. 19, OpenAI added four manuscripts to its public math repository, saying they prove &ldquo;the rank conjecture for every elliptic curve over&rdquo; the rational numbers, part of the Birch and Swinnerton-Dyer conjecture, one of the seven Millennium Prize problems (<a href="https://github.com/openai/math/blob/main/history.md">OpenAI math repository history</a>). The Verge reported that an OpenAI scientist announced the result in a casually worded post on X, that the main manuscript runs about 900 pages and credits an unnamed internal model, and that the claim &ldquo;has yet to be independently verified&rdquo; (<a href="https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem">The Verge</a>).</p>
+  <p>The claim is narrower than the full conjecture. OpenAI&rsquo;s own note says the rank result &ldquo;leaves the leading coefficient undetermined in general,&rdquo; and Unite.AI reported that the paper does not determine the full arithmetic formula that the prize formulation includes (<a href="https://www.unite.ai/openai-releases-model-generated-proof-of-bsd-rank-conjecture/">Unite.AI</a>). Startup Fortune reported that the package ships thousands of Lean proof files but that OpenAI did not announce a successful proof-checker run, and that the Clay Mathematics Institute still lists the problem as unsolved (<a href="https://startupfortune.com/openai-says-its-model-proved-the-bsd-rank-conjecture-and-no-one-has-checked-it-yet/">Startup Fortune</a>). The Verge noted the claim comes weeks after Anthropic claimed to crack the Riemann hypothesis, and that mathematicians it spoke to think the earlier results appear to hold up.</p>
+  <p>Why it matters to you: AI labs are now making claims about the hardest problems in mathematics, and those claims are being used to argue about how capable frontier models are, which feeds into AI investment and policy debates. We could not confirm that the proof is correct, and we could not confirm that the Lean files compile.</p>
+  <details>
+    <summary>Dig deeper</summary>
+    <p>OpenAI&rsquo;s repository history shows a run of claimed results this month: a generalized set of transcendence manuscripts on Dec. 12, a claimed proof of Beal&rsquo;s conjecture on Dec. 14, and the Birch and Swinnerton-Dyer manuscripts on Dec. 19 (<a href="https://github.com/openai/math/blob/main/history.md">OpenAI math repository history</a>). The Verge reported that the Clay Institute requires a proposed solution to be published and to withstand at least two years of scrutiny, and that its president has said it is unclear whether AI-assisted solutions would qualify for the prize (<a href="https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem">The Verge</a>).</p>
+  </details>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A significance dispute over what OpenAI has claimed. The Verge&rsquo;s headline and opening describe a solution to a Millennium Prize problem, while OpenAI&rsquo;s own history and Unite.AI describe the narrower rank conjecture, with the leading coefficient left undetermined. Startup Fortune says the rank result alone would not be a prize-winning answer even if every page holds up.</p>
+    <p><b>Vantage, interests, access and timing:</b> OpenAI chose a quiet release with no press release, according to The Verge, and has an interest in being seen as a leader in AI reasoning. The Verge is a general technology outlet reporting the claim and mathematicians&rsquo; caution. Unite.AI summarized the mathematics in technical detail. Startup Fortune is a business-focused site that stressed what remains unchecked. All accounts appeared within about a day of the posting; none reports an independent verification.</p>
+    <p><b>What this means for you:</b> Treat this as a claimed result, not a solved problem. The observations that would settle it are a successful check of the Lean files by outside researchers, published assessments by number theorists, and any statement from the Clay Institute.</p>
+  </div>
+  <div class="fb">
+    <p>Under what conditions should we keep following OpenAI&rsquo;s Birch and Swinnerton-Dyer claim?</p>
+    <label><input type="radio" name="fb-bsd-1220" value="lean"> If outside researchers report whether the Lean proof files actually compile</label>
+    <label><input type="radio" name="fb-bsd-1220" value="referees"> If number theorists publish a flaw or a confirmation in the 900-page manuscript</label>
+    <label><input type="radio" name="fb-bsd-1220" value="credit"> If the question turns to who gets credit, including the mathematicians whose earlier work the proof builds on</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://github.com/openai/math/blob/main/history.md">OpenAI math repository history (GitHub)</a> &middot; <a href="https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem">The Verge</a> &middot; <a href="https://www.unite.ai/openai-releases-model-generated-proof-of-bsd-rank-conjecture/">Unite.AI</a> &middot; <a href="https://startupfortune.com/openai-says-its-model-proved-the-bsd-rank-conjecture-and-no-one-has-checked-it-yet/">Startup Fortune</a></p>
+</article>
+
+<article id="adventhealth">
+  <h3>AdventHealth could go out of network for UnitedHealthcare members across Florida on Jan. 1</h3>
+  <div class="meta"><span class="chip">Florida / Tampa Bay</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts compared: 1 full news account (WFTV, read in full), plus UnitedHealthcare&rsquo;s own negotiations page. AdventHealth&rsquo;s updates page refused our fetch, so its position is taken from WFTV&rsquo;s account of its letter to patients. New story.</p>
+  <p>Starting Jan. 1, 2027, AdventHealth hospitals, physicians, laboratories and imaging services across Florida will be out of network for affected UnitedHealthcare members unless the two companies reach a deal, <a href="https://www.wftv.com/news/local/florida-patients-face-rising-costs-if-adventhealth-unitedhealthcare-contracts-expire/QCPLASUMWRGA3BCVH4J2CITZMY/">WFTV</a> reported Saturday night. UnitedHealthcare says the change would affect employer-sponsored commercial plans, individual plans, Medicare Advantage plans and its Florida Medicaid plan, and that AdventHealth remains in network through Dec. 31 (<a href="https://www.uhc.com/adventhealthfl">UnitedHealthcare</a>).</p>
+  <p>The two sides disagree on price. In a letter to patients, AdventHealth said it is not seeking rate increases but wants UnitedHealthcare to maintain its existing contract, according to WFTV. UnitedHealthcare said in a Dec. 17 update that AdventHealth&rsquo;s prices are about 25% higher than those of competing health systems in the Orlando market, and that maintaining the current contract would increase health care costs by $356 million over five years (<a href="https://www.wftv.com/news/local/florida-patients-face-rising-costs-if-adventhealth-unitedhealthcare-contracts-expire/QCPLASUMWRGA3BCVH4J2CITZMY/">WFTV</a>). On its own page, UnitedHealthcare calls AdventHealth the most expensive health system in Florida and says costs for its commercial plans would have been nearly $550 million lower since 2023 had AdventHealth been paid at the average rate of other systems in its Orlando and Tampa Bay networks (<a href="https://www.uhc.com/adventhealthfl">UnitedHealthcare</a>). Why it matters to you: AdventHealth runs hospitals and clinics across Florida, and a lapse would hit Florida members&rsquo; access and bills at the start of the year. Patients who are pregnant or in ongoing treatment for serious conditions may qualify for continuity of care. We could not confirm whether the companies are close to an agreement.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A facts dispute over AdventHealth&rsquo;s prices and who is driving the standoff. UnitedHealthcare says AdventHealth is the most expensive system in Florida and blames its acquisitions; AdventHealth says it is not seeking rate increases and wants the existing contract maintained.</p>
+    <p><b>Vantage, interests, access and timing:</b> UnitedHealthcare issued the termination notice earlier this year and has an interest in presenting AdventHealth as overpriced to employers and members. AdventHealth has an interest in presenting itself as defending current terms. WFTV interviewed a Kissimmee patient caught in the middle and reported both companies&rsquo; statements on Saturday night. Neither side has published the contract terms themselves.</p>
+    <p><b>What this means for you:</b> If you or your employer use UnitedHealthcare and AdventHealth, check your plan before Jan. 1. The observation that settles it is whether a deal is announced before Dec. 31.</p>
+  </div>
+  <div class="fb">
+    <p>Under what conditions should we keep following the AdventHealth and UnitedHealthcare contract fight?</p>
+    <label><input type="radio" name="fb-adventhealth-1220" value="lapse"> If Jan. 1 arrives with no deal and Tampa Bay patients start getting out-of-network bills</label>
+    <label><input type="radio" name="fb-adventhealth-1220" value="employers"> If Florida employers or state insurance regulators step in publicly on the price dispute</label>
+    <label><input type="radio" name="fb-adventhealth-1220" value="rates"> Only if the final contract terms show whose price claims were right</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.wftv.com/news/local/florida-patients-face-rising-costs-if-adventhealth-unitedhealthcare-contracts-expire/QCPLASUMWRGA3BCVH4J2CITZMY/">WFTV</a> &middot; <a href="https://www.uhc.com/adventhealthfl">UnitedHealthcare</a></p>
+</article>
+
+<h2 class="section" id="also-today">Also today</h2>
+<p class="secnote">Eight shorter items.</p>
+
+<article id="college-sports">
+  <h3>Senate passes the Protect College Sports Act 71&ndash;27, sending it to Trump</h3>
+  <div class="meta"><span class="chip">Core: US politics &amp; policy</span> <span class="chip">Primary source</span></div>
+  <p class="src-count">Independent accounts compared: 2 (CBS News, carrying AP, read in full; Sen. Kevin Cramer&rsquo;s office statement).</p>
+  <p>The Senate voted 71&ndash;27 early Sunday to give final approval to the Protect College Sports Act, which sets national rules on athlete compensation and new limits on transfers, and sent it to President Trump (<a href="https://www.cbsnews.com/news/college-sports-overhaul-trump-protect-act/">CBS News</a>). Late House changes cap international athletes at 20% of a team&rsquo;s roster and limit coaches&rsquo; contract buyouts. Sen. Kevin Cramer&rsquo;s office said the international-athlete cap starts in the 2029 school year (<a href="https://www.cramer.senate.gov/news/press-releases/senate-passes-amended-protect-college-sports-act-sends-bill-to-president-trump">Sen. Cramer</a>). Critics say the bill comes at the expense of athletes who only recently gained the ability to profit from playing, and it leaves unresolved whether athletes are employees. Why it matters to you: it is the first federal framework for paying college athletes, including at Florida&rsquo;s universities.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.cbsnews.com/news/college-sports-overhaul-trump-protect-act/">CBS News</a> &middot; <a href="https://www.cramer.senate.gov/news/press-releases/senate-passes-amended-protect-college-sports-act-sends-bill-to-president-trump">Sen. Kevin Cramer</a></p>
+</article>
+
+<article id="health-package">
+  <h3>Senate passes a bipartisan health package that ends PBM spread pricing in Medicaid and pays pharmacists for testing</h3>
+  <div class="meta"><span class="chip">Core: US politics &amp; policy</span> <span class="chip">Primary source</span></div>
+  <p class="src-count">Independent accounts compared: 1 Senate office statement (Sen. Kevin Cramer, dated Dec. 20), plus CVS Health&rsquo;s release confirming passage; The Hill&rsquo;s report was seen as a headline only because the page refused our fetch.</p>
+  <p>The Senate passed the Health Care Extenders and Improvement Act, which now heads to Trump, Sen. Kevin Cramer&rsquo;s office said (<a href="https://www.cramer.senate.gov/news/press-releases/senate-passes-healthcare-package-to-expand-access-to-care-support-rural-hospitals">Sen. Cramer</a>). The package ends pharmacy benefit manager spread pricing in Medicaid, codifies hospital price transparency requirements, streamlines prior authorization for Medicare Advantage patients and provides Medicare payment for pharmacist testing and treatment of strep throat, flu, RSV and COVID-19. CVS Health said the pharmacist provisions are part of H.R. 11321 and that the bill awaits Trump&rsquo;s signature (<a href="https://www.prnewswire.com/news-releases/cvs-health-celebrates-passage-of-legislation-expanding-access-to-pharmacist-provided-care-302972315.html">CVS Health via PR Newswire</a>). Florida Sen. Rick Scott had placed a hold on the package, according to headlines we saw. Why it matters to you: the PBM and price transparency provisions touch what patients and employers pay for drugs and hospital care. We could not confirm the final vote tally.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.cramer.senate.gov/news/press-releases/senate-passes-healthcare-package-to-expand-access-to-care-support-rural-hospitals">Sen. Kevin Cramer</a> &middot; <a href="https://www.prnewswire.com/news-releases/cvs-health-celebrates-passage-of-legislation-expanding-access-to-pharmacist-provided-care-302972315.html">CVS Health (PR Newswire)</a></p>
+</article>
+
+<article id="melania">
+  <h3>Melania Trump tells Rep. Massie to &ldquo;learn to tell the truth&rdquo; over his Epstein files remark</h3>
+  <div class="meta"><span class="chip">Core: US politics &amp; policy</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 2 (CBC News, carrying AP, read in full; BBC headline as signal).</p>
+  <p>First lady Melania Trump wrote on X that Rep. Thomas Massie should &ldquo;Learn to tell the truth,&rdquo; and challenged him: &ldquo;Quote a single passage that proves your point about me if you actually stand behind your baseless lies&rdquo; (<a href="https://www.cbc.ca/news/world/melania-trump-epstein-files-9.7468957">CBC News</a>). In an interview released Friday, Massie, who is retiring after losing to a Trump-backed primary challenger, told podcaster Theo Von, &ldquo;I think there&rsquo;s something really embarrassing to Melania in there, and Trump doesn&rsquo;t want that out,&rdquo; without presenting evidence. Massie&rsquo;s office did not immediately respond. Why it matters to you: the exchange keeps the Epstein files fight in public view after Congress overrode Trump&rsquo;s veto of the new disclosure law. The remark is an unproven allegation, and we could not confirm any response from Massie.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A facts dispute over whether unreleased Epstein records contain anything embarrassing about the first lady. Massie suggested they do; Melania Trump called that &ldquo;baseless lies&rdquo; and pointed to her April statement denying ties to Epstein.</p>
+    <p><b>Vantage, interests, access and timing:</b> Massie co-led the push for the disclosure law and is leaving Congress after a primary defeat backed by Trump. The first lady has denied any relationship with Epstein since April. Neither side has pointed to a specific document, and the withheld pages have not been released.</p>
+    <p><b>What this means for you:</b> Nothing in the public record settles the claim. Watch for any release of withheld pages and for any legal response from the first lady.</p>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.cbc.ca/news/world/melania-trump-epstein-files-9.7468957">CBC News (AP)</a> &middot; <a href="https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo">BBC</a></p>
+</article>
+
+<article id="vance">
+  <h3>Vance is booed at AmericaFest as he challenges hecklers and tells Republicans to stop being &ldquo;cheap dates&rdquo; to corporate America</h3>
+  <div class="meta"><span class="chip">Core: US politics &amp; policy</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 2 (NBC News and CBS News, both read in full; SCMP read in part).</p>
+  <p>Vice President JD Vance was booed and heckled at Turning Point USA&rsquo;s AmericaFest in Phoenix on Saturday, and challenged critics to &ldquo;get your ass on up here and speak for yourself&rdquo; (<a href="https://www.nbcnews.com/politics/jd-vance/vance-urges-conservatives-keep-faith-facing-boos-phoenix-speech-rcna615506">NBC News</a>). Some in the crowd chanted &ldquo;End the war!&rdquo; and &ldquo;Never Vance.&rdquo; Vance said Republicans have &ldquo;got to stop being such cheap dates with corporate America,&rdquo; and acknowledged the midterms &ldquo;did not go as I wanted.&rdquo; A Vance spokesperson called the heckling a coordinated effort; far-right commentator Nick Fuentes had urged listeners to attend and boo. CBS reported that Vance says he will decide next year whether to run for president, and that Erika Kirk endorsed him at last year&rsquo;s event (<a href="https://www.cbsnews.com/news/jd-vance-turning-point-usa-americafest/">CBS News</a>). Why it matters to you: the reception shows open division inside the Republican coalition after the midterms. This is a political reaction story, not a policy decision.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.nbcnews.com/politics/jd-vance/vance-urges-conservatives-keep-faith-facing-boos-phoenix-speech-rcna615506">NBC News</a> &middot; <a href="https://www.cbsnews.com/news/jd-vance-turning-point-usa-americafest/">CBS News</a> &middot; <a href="https://www.scmp.com/news/world/united-states-canada/article/3378736/vance-confronts-hecklers-americafest-republican-rift-deepens-over-iran-war">SCMP</a></p>
+</article>
+
+<article id="long-wins">
+  <h3>CBS reports diplomats flagged Long Wins six months before Commerce blacklisted it</h3>
+  <div class="meta"><span class="chip">Core: AI &amp; tech</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts compared: 1 (CBS News, read in full).</p>
+  <p>A Taiwanese company that Commerce added to its Entity List on Friday, Long Wins Ltd., had been identified six months earlier in a State Department cable as the hub of an alleged $200 million Nvidia chip smuggling network, <a href="https://www.cbsnews.com/news/long-wins-ltd-commerce-state-department-chip-smuggling-blacklist/">CBS News</a> reported Saturday. The cable described &ldquo;systemic, industrial scale&rdquo; smuggling and said Long Wins was allegedly responsible for over $200 million of diversions, including newer Nvidia Blackwell Ultra products. Commerce Secretary Howard Lutnick told senators Thursday that the cable&rsquo;s information was developed by Commerce investigators. CBS also reported that Commerce went more than 13 months without adding a company to the list, the longest gap since 2008, and that Friday&rsquo;s rule added 47. Why it matters to you: it adds a timeline to the enforcement fight over AI chips that Congress pressed Lutnick on last week. We could not confirm the cable&rsquo;s contents independently; CBS says it viewed the cable.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.cbsnews.com/news/long-wins-ltd-commerce-state-department-chip-smuggling-blacklist/">CBS News</a></p>
+</article>
+
+<article id="senate-staff">
+  <h3>Senate unanimously bans sexual relationships between senators and staff</h3>
+  <div class="meta"><span class="chip">Broader domestic institutions</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts compared: 1 (The Straits Times, carrying AP, read in full).</p>
+  <p>The Senate early Sunday unanimously approved, without objection, a rules change proposed by Sen. Katie Britt and Sen. Adam Schiff that prohibits sexual relations between senators and Senate employees (<a href="https://www.straitstimes.com/world/united-states/a-new-rule-bans-sexual-relations-between-us-senators-and-staff">The Straits Times, carrying AP</a>). Britt said &ldquo;nothing in the Senate rules stops a senator from dating staff, interns or other Senate employees.&rdquo; House Democrats recently unveiled a similar ban in their proposed rules for the new Congress. Why it matters to you: it is a workplace-conduct rule adopted as Congress closed its session.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.straitstimes.com/world/united-states/a-new-rule-bans-sexual-relations-between-us-senators-and-staff">The Straits Times (AP)</a></p>
+</article>
+
+<article id="comey">
+  <h3>Judge rebukes Justice Department after a grand jury refused to indict James Comey</h3>
+  <div class="meta"><span class="chip">Broader domestic institutions</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts compared: 1 (The Washington Times, read in full; Reason headline as signal).</p>
+  <p>A grand jury refused on Dec. 11 to indict former FBI Director James Comey on charges of leaking classified information, and the Justice Department did not tell the court until three days later, after court officials asked, Magistrate Judge Zia M. Faruqui said in an opinion Friday (<a href="https://www.washingtontimes.com/news/2026/dec/19/grand-jury-refused-indict-james-comey-judge-tells-doj-spend-less-time/">The Washington Times</a>). He told the government to &ldquo;spend less time on chasing headlines and more time on constructing viable cases,&rdquo; but declined to impose sanctions, warning that future lapses could bring contempt or bar discipline. Why it matters to you: it is another failed attempt to prosecute a prominent Trump critic, and a judge&rsquo;s finding on the department&rsquo;s candor.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.washingtontimes.com/news/2026/dec/19/grand-jury-refused-indict-james-comey-judge-tells-doj-spend-less-time/">The Washington Times</a></p>
+</article>
+
+<article id="usun">
+  <h3>Top two U.S. posts at the United Nations are about to be vacant amid harassment allegations</h3>
+  <div class="meta"><span class="chip">Broader domestic institutions</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts compared: 1 (CBS News, read in full).</p>
+  <p>The top two U.S. posts at the United Nations are about to be vacant after deputy ambassador Tammy Bruce was fired and Ambassador Mike Waltz was reassigned to be White House press secretary, <a href="https://www.cbsnews.com/news/us-posts-united-nations-vacant-turmoil-racist-sexist-harassment-diplomat/">CBS News</a> reported Sunday. CBS viewed a Sept. 21 State Department memo describing an inquiry into Ambassador Daniel Negrea over allegations of racist and sexist comments; investigators found the allegations were not sufficiently pervasive to constitute harassment under the statute and referred the matter to management. A White House official confirmed Bruce was fired but gave no reason. The State Department declined to comment. Why it matters to you: the U.S. mission will be without its two top officials as Waltz moves to the White House on Jan. 1. We could not confirm why Bruce was fired or Negrea&rsquo;s response; the allegations are unproven.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.cbsnews.com/news/us-posts-united-nations-vacant-turmoil-racist-sexist-harassment-diplomat/">CBS News</a></p>
+</article>
+
+<div class="fb" id="also-tier-fb">
+  <p><b>On the items below the line.</b></p>
+  <p>Which item below the line, if any, should become a lead next time?</p>
+  <label><input type="radio" name="fb-also-tier-dec20" value="health"> The health package, if Trump signs it and the Medicaid PBM changes reach Florida drug costs</label>
+  <label><input type="radio" name="fb-also-tier-dec20" value="melania"> Melania Trump and Massie, if withheld Epstein pages are released or a lawsuit is filed</label>
+  <label><input type="radio" name="fb-also-tier-dec20" value="longwins"> The Long Wins cable, if Congress demands Commerce explain the six-month delay</label>
+</div>
+
+<footer>
+  <h2 class="section">About this edition</h2>
+  <p><b>Provenance.</b> 72 sources checked, 59 of them in the first sweep before any weighting category was consulted. 4 leads and 8 items below the line (12 stories); the day had enough to clear the 10-story floor. One lead carries forward from Saturday, with a stated trigger: Cuba (President D&iacute;az-Canel&rsquo;s Saturday warning of &ldquo;hell on Earth&rdquo;). The defense bill vote, the OpenAI math claim and the AdventHealth contract deadline are new. The Epstein files and chip-smuggling threads did not produce a new development strong enough for a lead, and appear below the line or in Also noted. Claims we could not confirm are said so in the text, including another Senate vote on the defense bill, any U.S. decision to use force against Cuba, whether OpenAI&rsquo;s proof is correct or its Lean files compile, whether AdventHealth and UnitedHealthcare are close to a deal, the health package vote tally, any response from Massie, and why Tammy Bruce was fired. Treasury&rsquo;s daily par yield curve showed the 10-year at 4.98% on Dec. 18, the latest posted.</p>
+  <p><b>Feedback.</b> Open a labelled <code>brief-feedback</code> issue on <a href="https://github.com/historiocity/News-Agent-v2/issues/new?labels=brief-feedback">News-Agent-v2</a>.</p>
+  <p>Published as <code>issues/2026-12-20-v2.html</code>. Audit gate: <code>scripts/audit.py</code>. Daily method: <code>NEWSBOT_2.0.md</code>.</p>
+</footer>
+
+<details id="also-noted">
+  <summary>Also noted</summary>
+  <h2 class="section">Also noted</h2>
+  <ul class="noted-list">
+    <li>Oklahoma Attorney General Gentner Drummond opened an investigation into Epstein-related crimes against Oklahoma women, according to a KTEN headline. Missed: a headline only; we could not read the details, and it follows Friday&rsquo;s lawsuit, which led Saturday&rsquo;s brief.</li>
+    <li>Sen. Chris Coons said the Senate Foreign Relations Committee will examine how Trump took the U.S. to war with Iran once Democrats take over (<a href="https://www.cnbc.com/2026/12/19/trump-senate-iran-war-investigation.html">CNBC</a>). Missed: a stated intention for January, with no hearing scheduled.</li>
+    <li>New York Gov. Kathy Hochul vetoed a statewide ban on surveillance pricing, leaving New York City&rsquo;s own ban in place (<a href="https://www.straitstimes.com/world/united-states/governor-hochul-vetoes-ban-on-surveillance-pricing-in-new-york">The Straits Times</a>). Missed: a state decision with no Florida equivalent pending.</li>
+    <li>A major storm is forecast to hit the eastern half of the U.S. early Christmas week, threatening holiday travel (<a href="https://www.pbs.org/newshour/nation/massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-u-s">PBS NewsHour</a>). Missed: a forecast of travel disruption, which the brief treats as an event rather than a development.</li>
+    <li>Four people were killed Saturday in the third U.S. strike in three days on an alleged drug boat, and CBS counted at least 78 strikes and at least 260 deaths since September 2025 (<a href="https://www.cbsnews.com/news/4-killed-u-s-strike-alleged-drug-boat-caribbean-pentagon/">CBS News</a>). Missed: another strike in an established campaign, with no new policy.</li>
+    <li>Romania&rsquo;s president blamed Russia for drone attacks on three commercial ships in the Black Sea (<a href="https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/">CBS News</a>). Missed: a NATO security incident with no direct U.S. policy response reported.</li>
+    <li>The Saudi-led coalition said a Houthi drone hit a gas facility in Jeddah (<a href="https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility">Al Jazeera</a>). Missed: damage not described, and no effect on U.S. fuel prices reported.</li>
+    <li>Serbia is seeking international help to investigate blasts at an explosives factory that killed 16 people, and the New York Times reported U.S. intelligence believes Russia was behind them (<a href="https://www.cbsnews.com/news/serbia-explosion-factory-tnt-sabotage/">CBS News</a>). Missed: attribution rests on an anonymously sourced report.</li>
+    <li>Pasco County approved $9 million in disaster funding for sheriff&rsquo;s office drones, which drew privacy concerns from residents, according to the Tampa Bay Times headline and summary (<a href="https://www.tampabay.com/news/pasco/2026/12/19/sheriffs-office-drones-county-commission-budget/">Tampa Bay Times</a>). Missed: local, and the article is behind a subscription wall, so we could not read the details.</li>
+    <li>Florida Attorney General James Uthmeier&rsquo;s office sued YouTube over features it says are addictive for children (<a href="https://www.fox13news.com/news/florida-attorney-general-sues-youtube-over-algorithm-kids-access">FOX 13 Tampa Bay</a>). Missed: filed Thursday, before this edition&rsquo;s window, with no next step scheduled.</li>
+    <li>Booking.com warned that a third-party vendor breach may have exposed passport images and ID data (<a href="https://www.foxnews.com/travel/major-online-travel-agency-warns-holiday-travelers-third-party-breach-exposing-passport-id-data">Fox News</a>). Missed: the vendor is unnamed and the scale is undisclosed.</li>
+    <li>Ilya Somin wrote that about $28 billion in invalidated tariff payments remains unpaid (<a href="https://reason.com/volokh/2026/12/19/tis-the-season-for-ieepa-tariff-refunds/">Reason</a>). Missed: a legal commentary on refund litigation, with no new ruling dated this weekend.</li>
+  </ul>
+</details>
+
+</div>
+</body>
+</html>
