@@ -1,0 +1,581 @@
+{
+  "date": "2026-12-25",
+  "edition": "morning",
+  "filename": "issues/2026-12-25-v2.html",
+  "generated_at_et": "2026-12-25 morning ET",
+  "outside_watchlist_first": true,
+  "outside_watchlist_first_note": "RSS feeds and headline lists from 59 distinct outlets/feeds were pulled and read before config.md categories, the watchlist (empty) or the Dec 20 issue were consulted. The Dec 20 issue was used only as a layout reference and to identify which lead could carry forward (Cuba).",
+  "independence_note": "No comparison edition from the original News-Agent was opened. The early original issue 2026-09-10.html was inspected read-only via gh api for the radio-question style only.",
+  "broad_sweeps": [
+    "ABC News",
+    "ABC Australia",
+    "Al Jazeera",
+    "AP (via Google News RSS)",
+    "Ars Technica",
+    "Axios",
+    "Banking Dive",
+    "BBC",
+    "BBC US & Canada",
+    "Breaking Defense",
+    "Breitbart",
+    "CBC",
+    "CBS News",
+    "CNBC",
+    "Daily Wire",
+    "DatacenterDynamics",
+    "Defense One",
+    "El País",
+    "Washington Examiner",
+    "Federal Reserve",
+    "Florida Phoenix",
+    "Fox News",
+    "France 24",
+    "Financial Times",
+    "Handelsblatt",
+    "India Today",
+    "Irish Times",
+    "Japan Times",
+    "Kyiv Independent",
+    "Le Monde",
+    "MarketWatch",
+    "NBC News",
+    "NPR",
+    "New York Post",
+    "New York Times",
+    "OilPrice",
+    "PBS NewsHour",
+    "Politico",
+    "ProPublica",
+    "Reason",
+    "Reuters (via Google News RSS)",
+    "SCMP",
+    "SCOTUSblog",
+    "SEC press releases",
+    "Semafor",
+    "Sky News",
+    "STAT",
+    "Straits Times",
+    "Tampa Bay Times",
+    "TechCrunch",
+    "The Block",
+    "The Hill",
+    "The Register",
+    "Utility Dive",
+    "The Verge",
+    "Washington Post",
+    "Washington Times",
+    "WFLA",
+    "Wall Street Journal"
+  ],
+  "sources_swept_before_categories": [
+    "ABC News",
+    "ABC Australia",
+    "Al Jazeera",
+    "AP (via Google News RSS)",
+    "Ars Technica",
+    "Axios",
+    "Banking Dive",
+    "BBC",
+    "BBC US & Canada",
+    "Breaking Defense",
+    "Breitbart",
+    "CBC",
+    "CBS News",
+    "CNBC",
+    "Daily Wire",
+    "DatacenterDynamics",
+    "Defense One",
+    "El País",
+    "Washington Examiner",
+    "Federal Reserve",
+    "Florida Phoenix",
+    "Fox News",
+    "France 24",
+    "Financial Times",
+    "Handelsblatt",
+    "India Today",
+    "Irish Times",
+    "Japan Times",
+    "Kyiv Independent",
+    "Le Monde",
+    "MarketWatch",
+    "NBC News",
+    "NPR",
+    "New York Post",
+    "New York Times",
+    "OilPrice",
+    "PBS NewsHour",
+    "Politico",
+    "ProPublica",
+    "Reason",
+    "Reuters (via Google News RSS)",
+    "SCMP",
+    "SCOTUSblog",
+    "SEC press releases",
+    "Semafor",
+    "Sky News",
+    "STAT",
+    "Straits Times",
+    "Tampa Bay Times",
+    "TechCrunch",
+    "The Block",
+    "The Hill",
+    "The Register",
+    "Utility Dive",
+    "The Verge",
+    "Washington Post",
+    "Washington Times",
+    "WFLA",
+    "Wall Street Journal"
+  ],
+  "first_sweep_count": 59,
+  "after_sweep_sources": [
+    "Google News search results (Tampa Bay/Pasco/Pinellas/New Port Richey, Florida, Accenture/offshoring, chips, Cuba, grid rule, UAP searches)",
+    "White House presidential actions and briefings",
+    "The Hindu",
+    "New Indian Express",
+    "CNBC TV18",
+    "Mathrubhumi (GTRI comment)",
+    "Business Standard",
+    "U.S. Department of Energy",
+    "Energy Connects (Bloomberg)",
+    "Energy News Beat",
+    "New York Governor's office",
+    "ABC7 New York",
+    "WNYT",
+    "The Guardian",
+    "The Times (London)",
+    "Forbes",
+    "Roll Call",
+    "Common Dreams",
+    "RFE/RL",
+    "Yle",
+    "The Independent",
+    "Dallas Morning News",
+    "CourtListener (DOJ court notice)",
+    "IRNA",
+    "Mehr News Agency",
+    "Wikipedia (current events portal and Florida redistricting page, negative check)",
+    "National Weather Service Tampa Bay",
+    "St Pete Catalyst",
+    "WUSF",
+    "UnitedHealthcare network negotiations page",
+    "X (Sam Altman post)"
+  ],
+  "sources_checked_total": 90,
+  "fetch_failures_not_counted": [
+    "American Banker feed (parse fail)",
+    "Bay News 9 feed (parse fail)",
+    "FOX 13 feed (parse fail)",
+    "Guardian world feed (parse fail; Guardian counted only via search excerpt)",
+    "Haaretz feed (empty)",
+    "White House feed (parse fail; White House counted via page reads)",
+    "Newsweek feed (empty)",
+    "RFI article (403; read via search excerpt only, counted under the Cuba lead as AFP via RFI but not in the total)",
+    "Federal Register API (no file returned)",
+    "Utility Dive article (403)",
+    "Politico article (403)",
+    "Washington Post articles (no response)",
+    "Reuters articles (401)"
+  ],
+  "candidate_list": [
+    {
+      "item": "Trump memo on white-collar offshoring / federal contractors",
+      "decision": "keep: lead",
+      "reason": "Direct reach to reader's consulting work; dated 45/90-day reviews; India pushback"
+    },
+    {
+      "item": "Trump to sign AI chip export bill; truce extended to July 10; China countermeasures",
+      "decision": "keep: lead",
+      "reason": "AI capex, rare earths, decision imminent; sources disagree on presidential discretion"
+    },
+    {
+      "item": "Megaspeed to be charged in Singapore over Nvidia chip diversion",
+      "decision": "keep: folded into chips lead",
+      "reason": "Same causal chain as the export law"
+    },
+    {
+      "item": "Cuba: Trump to decide on military action within weeks; Guantanamo exercises",
+      "decision": "keep: lead (continuing)",
+      "reason": "New decision window; Florida channel; factual dispute over exercise purpose"
+    },
+    {
+      "item": "DOE proposed rule on foreign-made grid equipment",
+      "decision": "keep: lead",
+      "reason": "Transformer supply and power bills; dated comment period; underreported relative to consequence"
+    },
+    {
+      "item": "Ukraine Christmas truce holds, Kremlin rebuffs extension",
+      "decision": "keep: Also today",
+      "reason": "US-brokered truce, moving but short-lived"
+    },
+    {
+      "item": "Finland downed object likely Russian Kh-101 missile",
+      "decision": "keep: Also today",
+      "reason": "NATO ally, first such shootdown"
+    },
+    {
+      "item": "IRGC claims fourth US sea drone destroyed in Hormuz; tanker attacks",
+      "decision": "keep: Also today (Unconfirmed)",
+      "reason": "US forces directly involved; claim unverified"
+    },
+    {
+      "item": "NY data center law: moratorium extended, tax breaks ended",
+      "decision": "keep: Also today",
+      "reason": "Template on who pays data center power"
+    },
+    {
+      "item": "UAE investors exit World Liberty Financial incl. bank stake",
+      "decision": "keep: Also today",
+      "reason": "Behind-the-scenes money, bank charter, subpoena timing"
+    },
+    {
+      "item": "DHS: ICE arrested 6,835 US citizens (ProPublica)",
+      "decision": "keep: Also today",
+      "reason": "Underreported institutional story; oversight trigger"
+    },
+    {
+      "item": "Florida SBA blacklists Ireland, Netherlands, Belgium bonds",
+      "decision": "keep: Also today",
+      "reason": "Florida pension fund; underreported in US press"
+    },
+    {
+      "item": "Farm bill signed; SNAP cost-share delayed",
+      "decision": "keep: Also today",
+      "reason": "Florida budget effect; primary document"
+    },
+    {
+      "item": "Pentagon cyber strategy to hire private firms",
+      "decision": "keep: Also today",
+      "reason": "Consulting market relevance"
+    },
+    {
+      "item": "DOJ to request 19M Texas voters' data Dec 30",
+      "decision": "keep: Also today",
+      "reason": "Elections; dated action"
+    },
+    {
+      "item": "AdventHealth-UnitedHealthcare Jan 1 deadline",
+      "decision": "cut: Also noted",
+      "reason": "No new development since Dec 20 lead"
+    },
+    {
+      "item": "Anthracite coal 100% tariff",
+      "decision": "cut: Also noted",
+      "reason": "Little reach to reader"
+    },
+    {
+      "item": "Altman urges federal AI oversight",
+      "decision": "cut: Also noted",
+      "reason": "Restates earlier proposal"
+    },
+    {
+      "item": "Pope Leo Christmas AI warning",
+      "decision": "cut: Also noted",
+      "reason": "No policy"
+    },
+    {
+      "item": "Dutch court bans Meta glasses",
+      "decision": "cut: Also noted",
+      "reason": "No US channel yet"
+    },
+    {
+      "item": "Musk calls Rep. Panetta traitor over Starlink probe",
+      "decision": "cut: Also noted",
+      "reason": "Insult, no hearing"
+    },
+    {
+      "item": "Federal hemp THC ban",
+      "decision": "cut: Also noted",
+      "reason": "Already in effect"
+    },
+    {
+      "item": "Judge orders ICE to restore detainee locator data",
+      "decision": "cut: Also noted",
+      "reason": "Narrow order"
+    },
+    {
+      "item": "Pinellas tourist definition for bed-tax funding",
+      "decision": "cut: Also noted",
+      "reason": "No vote date"
+    },
+    {
+      "item": "Freeze watch / cold Christmas Tampa Bay",
+      "decision": "cut: Also noted",
+      "reason": "Weather; watch for Levy County only"
+    },
+    {
+      "item": "Southern states cut grocery taxes (NYT)",
+      "decision": "cut: Also noted",
+      "reason": "Headline only; not Florida"
+    },
+    {
+      "item": "Florida new congressional map (+4 GOP seats) headline dated Dec 23",
+      "decision": "cut",
+      "reason": "Resurfaced: map passed April/May 2026 per Wikipedia; not news"
+    },
+    {
+      "item": "DeSantis replaces suspended state attorney / Worrell suspension",
+      "decision": "cut",
+      "reason": "Personnel churn; dated Dec 23 headlines; not read"
+    },
+    {
+      "item": "Trump gave $100M to Florida disaster fund",
+      "decision": "cut",
+      "reason": "Single headline (Independent), could not read in time; date uncertain"
+    },
+    {
+      "item": "DeSantis proposed AI 'Citizens Bill of Rights'",
+      "decision": "cut",
+      "reason": "Headline only via Legal 500; earlier proposal"
+    },
+    {
+      "item": "Kinshasa floods kill 115",
+      "decision": "cut",
+      "reason": "No US channel"
+    },
+    {
+      "item": "Serbia blasts; Trump questions Russian sabotage",
+      "decision": "cut",
+      "reason": "No US channel beyond remark"
+    },
+    {
+      "item": "Sheikh Hasina return to Bangladesh",
+      "decision": "cut",
+      "reason": "Foreign politics, no US channel"
+    },
+    {
+      "item": "South Korea suspected AI hack exposes 860k travelers",
+      "decision": "cut",
+      "reason": "Foreign breach; no US channel"
+    },
+    {
+      "item": "Canada cyber-attack warning / cash demand",
+      "decision": "cut",
+      "reason": "No US effect identified"
+    },
+    {
+      "item": "Roblox $75M Texas child safety settlement",
+      "decision": "cut",
+      "reason": "State settlement, low consequence"
+    },
+    {
+      "item": "FCC retroactive DJI white-label ban",
+      "decision": "cut",
+      "reason": "Product-level; no new rule text read"
+    },
+    {
+      "item": "Israel PM Eisenkot speaks with Jeffries, Schumer",
+      "decision": "cut",
+      "reason": "Diplomatic courtesy, no policy"
+    },
+    {
+      "item": "Food banks struggling with spiking demand (CBS)",
+      "decision": "cut",
+      "reason": "Video only, no data"
+    },
+    {
+      "item": "East Coast Christmas storm travel disruption",
+      "decision": "cut",
+      "reason": "Anti-topic: disruption without development"
+    },
+    {
+      "item": "OpenAI resumes internal use of model that planned 'AI wedding'",
+      "decision": "cut",
+      "reason": "Curiosity; no policy consequence"
+    },
+    {
+      "item": "Oil glut forecast for 2027 (Semafor)",
+      "decision": "cut",
+      "reason": "Forecast; price for its own sake"
+    },
+    {
+      "item": "Pentagon 2026 UFO file releases year-in-review (Fox)",
+      "decision": "cut",
+      "reason": "UAP Core category, but a recap with no new release"
+    },
+    {
+      "item": "Tom Cotton 2028 positioning / GOP primary polls",
+      "decision": "cut",
+      "reason": "Anti-topic: horse race"
+    }
+  ],
+  "candidate_count": 44,
+  "selected": {
+    "leads": [
+      "offshoring",
+      "chips",
+      "cuba",
+      "grid"
+    ],
+    "also_today": [
+      "ukraine-truce",
+      "finland",
+      "hormuz",
+      "ny-datacenters",
+      "wlf-uae",
+      "ice-citizens",
+      "florida-ireland",
+      "farm-bill",
+      "pentagon-cyber",
+      "texas-voters"
+    ]
+  },
+  "story_floor_note": "14 stories (4 leads, 10 Also today); Christmas Day still cleared the 10-story floor.",
+  "continuing_leads": [
+    {
+      "id": "cuba",
+      "trigger": "new verifiable fact: Trump's Dec 24 statement that he will decide within 'a couple of weeks' on military action, plus Southcom's confirmation of amphibious training near Guantanamo"
+    }
+  ],
+  "not_continued": [
+    "AdventHealth/UnitedHealthcare (no new development; Also noted)",
+    "NDAA, OpenAI math claim, Epstein files threads from Dec 20 (no new development that cleared the bar)"
+  ],
+  "per_article_sources": {
+    "offshoring": [
+      "whitehouse.gov memorandum",
+      "Breitbart",
+      "The Hindu",
+      "New Indian Express"
+    ],
+    "chips": [
+      "NPR",
+      "PBS NewsHour (AP)",
+      "Ars Technica",
+      "CNBC",
+      "CBS News"
+    ],
+    "cuba": [
+      "Al Jazeera",
+      "ABC Australia",
+      "ABC News",
+      "AFP via RFI (search excerpt)",
+      "France 24 (headline)"
+    ],
+    "grid": [
+      "energy.gov",
+      "Energy Connects (Bloomberg)",
+      "Energy News Beat",
+      "Utility Dive (search excerpt)"
+    ],
+    "ukraine-truce": [
+      "NBC News",
+      "RFE/RL"
+    ],
+    "finland": [
+      "Yle",
+      "The Independent (AP)"
+    ],
+    "hormuz": [
+      "Mehr",
+      "IRNA",
+      "OilPrice (headline)"
+    ],
+    "ny-datacenters": [
+      "ABC7 New York",
+      "NY governor's office"
+    ],
+    "wlf-uae": [
+      "CNBC",
+      "The Guardian (search excerpt)"
+    ],
+    "ice-citizens": [
+      "ProPublica"
+    ],
+    "florida-ireland": [
+      "Irish Times",
+      "Al Jazeera"
+    ],
+    "farm-bill": [
+      "whitehouse.gov",
+      "CNBC"
+    ],
+    "pentagon-cyber": [
+      "Defense One"
+    ],
+    "texas-voters": [
+      "Dallas Morning News"
+    ]
+  },
+  "per_article_independent_sources": {
+    "offshoring": 4,
+    "chips": 4,
+    "cuba": 4,
+    "grid": 3,
+    "ukraine-truce": 2,
+    "finland": 2,
+    "hormuz": 1,
+    "ny-datacenters": 2,
+    "wlf-uae": 2,
+    "ice-citizens": 1,
+    "florida-ireland": 2,
+    "farm-bill": 2,
+    "pentagon-cyber": 1,
+    "texas-voters": 1
+  },
+  "markers": {
+    "offshoring": "Primary source",
+    "chips": "Independent corroboration",
+    "cuba": "Independent corroboration",
+    "grid": "Primary source",
+    "ukraine-truce": "Independent corroboration",
+    "finland": "Independent corroboration",
+    "hormuz": "Unconfirmed",
+    "ny-datacenters": "Independent corroboration",
+    "wlf-uae": "Independent corroboration",
+    "ice-citizens": "Single-sourced",
+    "florida-ireland": "Independent corroboration",
+    "farm-bill": "Primary source",
+    "pentagon-cyber": "Single-sourced",
+    "texas-voters": "Single-sourced"
+  },
+  "divergence_boxes": [
+    "offshoring",
+    "chips",
+    "cuba",
+    "grid"
+  ],
+  "negative_check": {
+    "method": "After drafting, re-read the first-sweep headline lists, Google News searches (Tampa Bay/Pasco/Pinellas/New Port Richey, Florida, Accenture/offshoring, UAP) and the Wikipedia current-events portal for Dec 24 against the selections, looking for Tampa Bay, Florida, Accenture, data center, AI, bank, Fed, cyber, UAP and election items and items seen in only one source. Checked Google News headline dates against article dates; the Florida congressional map headline dated Dec 23 was a resurfaced spring story.",
+    "result": "Added the Hormuz claim (Wikipedia portal and Handelsblatt both carried it) as an Unconfirmed short item. No Accenture-specific news found; the offshoring memo is the reader's most direct work story. No Fed action, no UAP release, no new Tampa Bay policy decision.",
+    "underreported": "Judged underreported relative to consequence: the DOE grid equipment rule (trade press only, despite transformer import dependence and bill effects), Florida's pension blacklist of Irish, Dutch and Belgian bonds (covered mainly by Irish and Arab outlets), and DHS's admission that ICE arrested thousands of citizens (ProPublica, little wire pickup). All three run despite thin mainstream coverage."
+  },
+  "beat_coverage": {
+    "Core - AI & tech industry": "Strongest: chip export bill (lead); Megaspeed folded in; Altman oversight and OpenAI 'wedding' model cut.",
+    "Core - Macro & markets": "Market holiday; no Fed action. Trade truce extension covered inside chips lead.",
+    "World economy": "US-China truce (in chips lead); India GCC reaction inside offshoring lead.",
+    "Core - US debt & fiscal": "Nothing new from Treasury or CBO; farm bill cost ($1.4T/10yr) in Also today.",
+    "Core - US financials": "World Liberty Financial UAE exit incl. bank stake (Also today).",
+    "Core - US politics & policy": "Offshoring memo (lead); farm bill (Also today); ICE citizen arrests (Also today).",
+    "Geopolitics": "Cuba (lead), Ukraine truce, Finland missile, Hormuz claim (Also today).",
+    "Science & public health": "Nothing that cleared the bar; AI chatbot medical-advice study seen in CBC/STAT headlines, cut.",
+    "Core - UAP disclosure": "No new government release; Fox year-in-review and Al Jazeera critique only. Cut.",
+    "Energy & grid": "DOE foreign grid equipment rule (lead).",
+    "Elections and electoral process": "DOJ Texas voter data request (Also today); Florida map headline found to be resurfaced, cut.",
+    "Broader domestic institutions": "ICE citizen arrests; Pentagon cyber strategy (Also today).",
+    "International with US channel": "Cuba, chips/China, Finland/NATO.",
+    "Florida / Tampa Bay": "Florida SBA blacklist (Also today); AdventHealth no update, Pinellas bed tax, freeze watch to Also noted.",
+    "Data centers / power / AI infrastructure": "NY data center law (Also today); DOE rule behind-the-meter question (lead).",
+    "AI and financial services": "Offshoring memo touches bank GCCs (JPMorgan India center) and consulting; nothing bank-AI specific otherwise."
+  },
+  "feedback_applied": "Checked brief-feedback issues (gh issue list --state all --limit 20): only #1 (2026-11-08c-v2, fb-krakow=charges), already applied to config.md on Nov 9. No new feedback; config.md unchanged.",
+  "config_change": false,
+  "radio_format_reference": "Nov 8 rule applied, modeled on historiocity/News-Agent issues/2026-09-10.html: one condition question per lead with story-specific options, one below-the-line block.",
+  "unconfirmed_claims": [
+    "any specific contractor under offshoring review",
+    "chip bill signing as of this morning",
+    "any US decision to use force against Cuba",
+    "IRGC sea drone claim",
+    "NY moratorium exact end date",
+    "UAE bank-stake exit beyond one source",
+    "Ukraine/Russia violation counts",
+    "Finnish missile intended target",
+    "how many ICE obstruction cases held up",
+    "Florida SBA holdings of the three countries' bonds",
+    "contents of order accompanying farm bill",
+    "Pentagon cyber contracting vehicles",
+    "DOJ Texas request legal basis"
+  ],
+  "audit_note": "Candidate-list and 10-story floor enforcement proposed, not yet in audit.py."
+}

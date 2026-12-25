@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief — Friday, 25 December 2026 (News Bot 2.0)</title>
+<style>
+  :root { --bg:#fbfaf8; --fg:#1a1a18; --muted:#6b6a66; --rule:#e0ddd6; --link:#1c4f8a; --chip:#eeeae3; --box:#f4f1ea; --accent:#8a3324; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16161a; --fg:#e8e6e1; --muted:#96948d; --rule:#2e2e34; --link:#8ab4e8; --chip:#25252b; --box:#1e1e24; --accent:#d98b76; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif; }
+  .wrap { max-width:42rem; margin:0 auto; padding:2.25rem 1.25rem 4rem; }
+  header { border-bottom:2px solid var(--fg); padding-bottom:1rem; margin-bottom:1.5rem; }
+  h1 { margin:0; font-size:1.85rem; letter-spacing:-0.02em; line-height:1.15; }
+  .kicker { color:var(--muted); font-size:.9rem; margin-bottom:.35rem; }
+  .sub { color:var(--muted); margin-top:.45rem; font-size:.95rem; }
+  .summary { margin-top:.9rem; font-size:1rem; line-height:1.55; }
+  .prov { margin-top:.8rem; font-size:.84rem; color:var(--muted); line-height:1.55; border-left:2px solid var(--rule); padding-left:.75rem; }
+  nav { margin:0 0 2rem; padding:0 0 1rem; border-bottom:1px solid var(--rule); }
+  nav .nav-heading { margin:0 0 .55rem; font-size:1rem; }
+  nav ol { margin:0; padding-left:1.2rem; }
+  nav li { margin:.25rem 0; }
+  nav .also { margin:.6rem 0 0; padding-top:.5rem; border-top:1px solid var(--rule); font-size:.95rem; }
+  a { color:var(--link); }
+  article { margin:0 0 2.4rem; padding-bottom:1.6rem; border-bottom:1px solid var(--rule); }
+  article h3 { margin:0 0 .35rem; font-size:1.28rem; line-height:1.25; font-weight:bold; }
+  h2.section { margin:2.5rem 0 .5rem; padding-top:1rem; border-top:2px solid var(--fg); font-size:1.1rem; letter-spacing:.06em; text-transform:uppercase; }
+  .secnote { color:var(--muted); font-size:.9rem; margin:0 0 1.2rem; }
+  .meta { color:var(--muted); font-size:.86rem; margin-bottom:.7rem; }
+  .chip { display:inline-block; background:var(--chip); padding:.08rem .4rem; border-radius:3px; font-size:.78rem; margin-right:.25rem; white-space:nowrap; }
+  .chip.new { background:transparent; border:1px solid var(--link); color:var(--link); }
+  .chip.fu { background:transparent; border:1px solid var(--accent); color:var(--accent); }
+  .sources { font-size:.88rem; color:var(--muted); margin-top:.8rem; }
+  .div { background:var(--box); border-left:3px solid var(--rule); padding:.7rem .9rem; margin:1rem 0 0; font-size:.94rem; }
+  .div p { margin:.4rem 0; }
+  .div .t { font-weight:bold; font-size:.82rem; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); }
+  details { margin-top:.8rem; }
+  details summary { cursor:pointer; color:var(--link); }
+  footer { color:var(--muted); font-size:.88rem; }
+  .fb { margin-top:1rem; font-size:.9rem; }
+  .fb p { margin:.6rem 0 .2rem; }
+  .fb label { display:block; margin:.15rem 0; }
+  .src-count { font-size:.86rem; color:var(--muted); margin:.35rem 0 .6rem; }
+  .noted-list { margin:.6rem 0 0; padding-left:1.2rem; }
+  .noted-list li { margin:.45rem 0; font-size:.95rem; }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+<header>
+  <div class="kicker">The Brief &middot; News Bot 2.0 &middot; Friday, 25 December 2026 &middot; Christmas Day morning edition</div>
+  <h1>Trump orders a review of white-collar offshoring that could reach federal contractors; he says he will sign the AI chip export bill; Cuba decision put at &ldquo;a couple of weeks&rdquo;; and the Energy Department moves to screen foreign grid equipment</h1>
+  <p class="summary">Four leads, ten below the line. Trump signed a memorandum ordering a 45-day assessment of white-collar offshoring and a 90-day review of whether federal contractors can be barred from it, naming Kroger&rsquo;s overseas center, while India&rsquo;s tech lobby pushed back; Trump said he will sign Congress&rsquo;s chip export bill but keep discretion over which chips are sold, as Beijing threatened countermeasures and the trade truce was extended to July 10; he said he will decide in the next couple of weeks whether military action against Cuba is needed, as Marines train near Guant&aacute;namo; and the Energy Department proposed a review process that could block foreign-made transformers and other grid gear in a market that imports about 80% of large transformers. Below the line: the Ukraine Christmas truce, Finland&rsquo;s downed Russian missile, an Iranian claim in the Strait of Hormuz, New York&rsquo;s data center law, the UAE exit from Trump&rsquo;s crypto firm, ICE arrests of U.S. citizens, Florida&rsquo;s pension blacklist of Ireland, the farm bill, the Pentagon&rsquo;s cyber contracting plan and a Justice Department request for Texas voter data.</p>
+  <p class="sub">Christmas Day edition, under the binding Daily method in <code>NEWSBOT_2.0.md</code>: wide net first, categories used only for weighting. 14 stories cleared the bar. Filename: <code>2026-12-25-v2.html</code>. Several pages (Reuters, Politico, the Guardian, Utility Dive, the Washington Post, RFI) refused fetches and were reached by headline or search excerpt only; each story says what we read. The Federal Register API call failed this morning, so the grid rule was read from the Energy Department&rsquo;s own posting.</p>
+  <p class="prov"><b>90 sources checked, 59 of them in the first sweep before any weighting category was consulted.</b> First sweep (RSS feeds and headline lists read before any weighting category was consulted): ABC News, ABC Australia, Al Jazeera, AP (via Google News RSS), Ars Technica, Axios, Banking Dive, BBC, BBC US &amp; Canada, Breaking Defense, Breitbart, CBC, CBS News, CNBC, Daily Wire, DatacenterDynamics, Defense One, El País, Washington Examiner, Federal Reserve, Florida Phoenix, Fox News, France 24, Financial Times, Handelsblatt, India Today, Irish Times, Japan Times, Kyiv Independent, Le Monde, MarketWatch, NBC News, NPR, New York Post, New York Times, OilPrice, PBS NewsHour, Politico, ProPublica, Reason, Reuters (via Google News RSS), SCMP, SCOTUSblog, SEC press releases, Semafor, Sky News, STAT, Straits Times, Tampa Bay Times, TechCrunch, The Block, The Hill, The Register, Utility Dive, The Verge, Washington Post, Washington Times, WFLA, Wall Street Journal. Read afterward for specific stories (pages, search results or the primary document): Google News search results (Tampa Bay/Pasco/Pinellas/New Port Richey, Florida, Accenture/offshoring, chips, Cuba, grid rule, UAP searches), White House presidential actions and briefings, The Hindu, New Indian Express, CNBC TV18, Mathrubhumi (GTRI comment), Business Standard, U.S. Department of Energy, Energy Connects (Bloomberg), Energy News Beat, New York Governor's office, ABC7 New York, WNYT, The Guardian, The Times (London), Forbes, Roll Call, Common Dreams, RFE/RL, Yle, The Independent, Dallas Morning News, CourtListener (DOJ court notice), IRNA, Mehr News Agency, Wikipedia (current events portal and Florida redistricting page, negative check), National Weather Service Tampa Bay, St Pete Catalyst, WUSF, UnitedHealthcare network negotiations page, X (Sam Altman post).</p>
+</header>
+
+<nav aria-label="In this issue">
+  <h2 class="nav-heading">In this issue</h2>
+  <ol>
+    <li><a href="#offshoring">Trump orders reviews that could curb white-collar offshoring, including by federal contractors</a></li>
+    <li><a href="#chips">Trump says he will sign the AI chip export bill, but &ldquo;a lot of the details are up to the president&rdquo;</a></li>
+    <li><a href="#cuba">Trump says he will decide within &ldquo;a couple of weeks&rdquo; whether to use force against Cuba</a></li>
+    <li><a href="#grid">Energy Department proposes a review process that could block foreign-made transformers and grid gear</a></li>
+  </ol>
+  <div class="also">Below the line:
+  <ol>
+    <li><a href="#ukraine-truce">Ukraine&rsquo;s Christmas truce mostly holds, but the Kremlin rebuffs an extension</a></li>
+    <li><a href="#finland">Finland says the object it shot down was very likely a Russian cruise missile</a></li>
+    <li><a href="#hormuz">Iran&rsquo;s Guards claim a fourth U.S. sea drone destroyed in the Strait of Hormuz</a></li>
+    <li><a href="#ny-datacenters">New York ends data center tax breaks and extends its hyperscale moratorium</a></li>
+    <li><a href="#wlf-uae">UAE-backed investors exit Trump family&rsquo;s World Liberty Financial, bank stake included</a></li>
+    <li><a href="#ice-citizens">DHS tells Congress ICE arrested thousands of U.S. citizens</a></li>
+    <li><a href="#florida-ireland">Florida&rsquo;s pension fund blacklists Irish, Dutch and Belgian government bonds</a></li>
+    <li><a href="#farm-bill">Trump signs the farm bill, delaying SNAP cost-sharing for two years</a></li>
+    <li><a href="#pentagon-cyber">Pentagon cyber strategy says it will pay private firms to help run cyber operations</a></li>
+    <li><a href="#texas-voters">Justice Department plans to request data on 19 million Texas voters on Dec. 30</a></li>
+  </ol>
+  <a href="#also-noted">Also noted (near-misses)</a>
+  </div>
+</nav>
+
+<article id="offshoring">
+  <h3>Trump orders reviews that could curb white-collar offshoring, including by federal contractors</h3>
+  <div class="meta"><span class="chip">Core: US politics &amp; policy</span> <span class="chip">AI and financial services</span> <span class="chip new">New</span> <span class="chip">Primary source</span></div>
+  <p class="src-count">Independent accounts compared: 4 (the White House memorandum, read in full; Breitbart&rsquo;s White House-sourced exclusive, read in full; The Hindu&rsquo;s account of Nasscom&rsquo;s statement, read in full; the New Indian Express, read in full). Reuters and Bloomberg Law headlines were seen but their pages refused our fetch. New story.</p>
+  <p>President Trump signed a memorandum titled &ldquo;Protecting American Workers from the Corporate Offshoring of White-Collar Jobs,&rdquo; addressed to the secretaries of Commerce and Labor, the budget director and his domestic policy adviser (<a href="https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/">White House</a>). It says offshoring that began with call centers and routine IT services &ldquo;has expanded to encompass entire corporate departments responsible for accounting, finance, engineering,&rdquo; and singles out Kroger&rsquo;s plan to cut 3,000 corporate positions, 37% of its corporate workforce, and open an overseas Global Capability Center. The memo puts the number of such centers run by American companies at nearly 1,800, up about 27% in four years, employing an estimated 2 million people.</p>
+  <p>It orders two things. Within 45 days, the Council of Economic Advisers must assess the extent, causes and costs of white-collar offshoring &ldquo;whether through third-party contractors, foreign subsidiaries, or other arrangements,&rdquo; and identify the most affected industries and occupations. Within 90 days, the domestic policy adviser and the budget office must report whether the Federal Property and Administrative Services Act of 1949 can be used &ldquo;to discourage or prohibit offshoring by Federal contractors and subcontractors.&rdquo; Nothing is banned today (<a href="https://www.newindianexpress.com/business/2026/Dec/25/trump-review-puts-india-gcc-expansion-at-risk">New Indian Express</a>). The White House gave the story first to <a href="https://www.breitbart.com/politics/2026/12/24/exclusive-trump-launches-investigation-into-offshoring-of-american-white-collar-jobs/">Breitbart</a>, whose spokesman quote called it &ldquo;a thorough investigation.&rdquo;</p>
+  <p>Why it matters to you: the procurement review is aimed squarely at contractors and subcontractors that deliver federal work with offshore staff, the model large consulting and IT services firms use. A finding that the 1949 procurement law can be used would turn a study into contract terms. The White House page is dated Dec. 24; the Indian outlets describe it as a Dec. 23 memorandum, so the 45-day mark falls around Feb. 6&ndash;7 and the 90-day mark around March 23&ndash;24. We could not confirm whether any specific contractor, beyond Kroger as an example, is under review.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> Mainly a significance dispute, over whether overseas capability centers take American jobs or support them, plus one factual gap over how many people they employ. The memo says the centers perform &ldquo;work with foreign labor that was previously entrusted to skilled American workers&rdquo; and put their headcount at about 2 million; the White House official quoted by Breitbart said &ldquo;more than one million.&rdquo; India&rsquo;s tech industry body Nasscom said global operations &ldquo;are not a zero-sum employment proposition&rdquo; and warned that procurement limits could undermine U.S. leadership in AI and cybersecurity (<a href="https://www.thehindu.com/business/Industry/nasscom-urges-us-to-consider-wider-benefits-of-global-technology-operations/article71852917.ece">The Hindu</a>). A GCC adviser quoted by the New Indian Express said the rules, if carried out, could stop 60 to 70 new centers and more than 100 expansions in India in 2027, and put the cost of moving the work back at $600 billion to $900 billion.</p>
+    <p><b>Vantage, interests, access and timing:</b> The White House is making a political case ahead of a 45-day study and chose a friendly outlet for the first account. Nasscom represents India&rsquo;s $300 billion tech industry, which stands to lose work. The cost estimate comes from the founder of a firm that advises GCCs, and we could not check its method. All accounts were published Dec. 24&ndash;25, before any agency has produced numbers.</p>
+    <p><b>What this means for you:</b> The study&rsquo;s headcount and wage-loss estimate, due in early February, will settle the factual gap. What would settle the larger fight is whether the 90-day procurement report recommends contract clauses, and whether agencies start writing them into solicitations.</p>
+  </div>
+  <details>
+    <summary>Dig deeper</summary>
+    <p>The memo&rsquo;s legal hook is the Federal Property and Administrative Services Act, 40 U.S.C. 101 et seq., the same procurement statute presidents have used to set contractor wage and workplace rules by executive order. The New Indian Express reports India had 2,117 capability centers with $98.4 billion in revenue at the end of its 2026 fiscal year, per Nasscom and Zinnov, and that JPMorgan Chase&rsquo;s India center alone has more than 62,000 workers (<a href="https://www.newindianexpress.com/business/2026/Dec/25/trump-review-puts-india-gcc-expansion-at-risk">New Indian Express</a>). India&rsquo;s IT minister told CNBC TV18 that India would explain to Washington that the centers are &ldquo;not really offshoring&rdquo;; we saw that in a search excerpt only.</p>
+  </details>
+  <div class="fb">
+    <p>Under what conditions should we keep following the offshoring review?</p>
+    <label><input type="radio" name="fb-offshoring-1225" value="contracts"> If the 90-day report proposes contract clauses barring federal contractors and subcontractors from offshore delivery</label>
+    <label><input type="radio" name="fb-offshoring-1225" value="named-firm"> If the White House names a consulting or IT services firm the way it named Kroger</label>
+    <label><input type="radio" name="fb-offshoring-1225" value="india-lobby"> If India&rsquo;s government or Nasscom wins a carve-out before the February assessment</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/">White House memorandum</a> &middot; <a href="https://www.breitbart.com/politics/2026/12/24/exclusive-trump-launches-investigation-into-offshoring-of-american-white-collar-jobs/">Breitbart</a> &middot; <a href="https://www.thehindu.com/business/Industry/nasscom-urges-us-to-consider-wider-benefits-of-global-technology-operations/article71852917.ece">The Hindu</a> &middot; <a href="https://www.newindianexpress.com/business/2026/Dec/25/trump-review-puts-india-gcc-expansion-at-risk">New Indian Express</a></p>
+</article>
+
+<article id="chips">
+  <h3>Trump says he will sign the AI chip export bill, but &ldquo;a lot of the details are up to the president&rdquo;</h3>
+  <div class="meta"><span class="chip">Core: AI &amp; tech industry</span> <span class="chip">International with US channel</span> <span class="chip new">New</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 4 (NPR, CNBC and Ars Technica, each read in full; PBS NewsHour carrying AP, read in full), plus CBS News on the Megaspeed case. New story for this brief.</p>
+  <p>Trump said Thursday he will sign the Export Controls Modernization Act, which Congress passed without opposition, but will use the discretion the bill allows to decide which chips are sold: &ldquo;We want to guard our lead chips, but other chips we want to sell, we want to sell all over the world&rdquo; (<a href="https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips">NPR</a>). &ldquo;I&rsquo;m not going to do a veto,&rdquo; he told NBC, though &ldquo;I think it&rsquo;s a bill that can cause lots of problems&rdquo; (<a href="https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china">PBS NewsHour, carrying AP</a>). The House passed it 331&ndash;0. It folds in three laws: a license requirement for advanced AI chip exports to China, location tracking in advanced chips to stop smuggling, and a rule that allies such as the Netherlands and Japan align their controls or lose access to U.S. chips (<a href="https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/">Ars Technica</a>).</p>
+  <p>A day earlier, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer extended the U.S.-China trade truce, due to expire Jan. 10, to July 10. China&rsquo;s Commerce Ministry had threatened retaliation over the bill, and Reuters reported Beijing was weighing broader rare-earth export limits, possibly an outright ban (<a href="https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html">CNBC</a>). Separately, Singapore will charge Megaspeed, the cloud firm the Justice Department accuses of diverting Nvidia chips to China, on Monday (<a href="https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/">CBS News</a>). Why it matters to you: rare earths and chip supply feed straight into the AI build-out that drives consulting and bank technology budgets. We could not confirm that Trump had signed the bill by this morning.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A significance dispute over how much the law actually constrains the president. Trump says &ldquo;a lot of the details are up to the president&rdquo; and that &ldquo;more standard&rdquo; chips will still be sold (<a href="https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips">NPR</a>). Ars Technica&rsquo;s reading is that Congress built the bill to limit exactly that discretion, with licenses and congressional notification, and that it disrupts the truce&rsquo;s implied promise of no new tech restrictions. China&rsquo;s embassy calls it weaponizing trade.</p>
+    <p><b>Vantage, interests, access and timing:</b> Trump spoke on Christmas Eve after weeks of signaling reluctance, including a text to the Wall Street Journal warning of a &ldquo;large-scale trade war,&rdquo; per CNBC. Ars Technica analyzed the bill text and its sponsors&rsquo; statements before Trump committed. AP and NPR reported his remarks and Beijing&rsquo;s response directly. None of them had seen how the Commerce Department will write the licensing rules.</p>
+    <p><b>What this means for you:</b> Whether this is a real tightening depends on the implementing rules. What would settle it: the signing itself, the first licensing decisions on Nvidia sales to China, and whether Beijing actually restricts rare earths during the truce.</p>
+  </div>
+  <div class="fb">
+    <p>Under what conditions should we keep following the chip export law?</p>
+    <label><input type="radio" name="fb-chips-1225" value="rare-earths"> If Beijing announces rare-earth export limits in response to the signing</label>
+    <label><input type="radio" name="fb-chips-1225" value="licenses"> If Commerce uses the bill&rsquo;s discretion to license Nvidia sales lawmakers meant to block</label>
+    <label><input type="radio" name="fb-chips-1225" value="megaspeed"> Only if the Megaspeed case in Singapore names U.S. buyers or Nvidia staff</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips">NPR</a> &middot; <a href="https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china">PBS NewsHour (AP)</a> &middot; <a href="https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/">Ars Technica</a> &middot; <a href="https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html">CNBC</a> &middot; <a href="https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/">CBS News</a></p>
+</article>
+
+<article id="cuba">
+  <h3>Trump says he will decide within &ldquo;a couple of weeks&rdquo; whether to use force against Cuba</h3>
+  <div class="meta"><span class="chip">International with US channel</span> <span class="chip">Florida / Tampa Bay</span> <span class="chip fu">Continuing</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 4 (Al Jazeera, ABC Australia and ABC News, each read in full; AFP via RFI, read through a search excerpt because the page refused our fetch). Trigger for carrying this forward from Sunday&rsquo;s brief: a new verifiable fact, Trump&rsquo;s Christmas Eve statement setting a decision window, together with U.S. Southern Command&rsquo;s confirmation of amphibious training near Guant&aacute;namo.</p>
+  <p>Trump told NBC on Christmas Eve that &ldquo;over the next couple of weeks we&rsquo;ll figure it out&rdquo; whether military action against Cuba is needed, adding that &ldquo;nobody knows&rdquo; whether it would bring down the government (<a href="https://www.rfi.fr/en/international-news/20261224-trump-says-weighing-whether-cuba-military-action-necessary-nbc">AFP via RFI</a>). At Mar-a-Lago he said Secretary of State Marco Rubio &ldquo;has been speaking to Cuba a lot,&rdquo; called the island a &ldquo;failed nation&rdquo; in &ldquo;a very weakened state,&rdquo; and, asked about regime change, said &ldquo;We&rsquo;ll see what happens&rdquo; (<a href="https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation">Al Jazeera</a>). China told Washington to &ldquo;cease threats of force,&rdquo; according to <a href="https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action">a France 24 headline</a> we saw but did not read in full.</p>
+  <p>Southern Command confirmed to ABC Australia &ldquo;a series of maritime and amphibious training events&rdquo; near the Guant&aacute;namo naval base, and ABC News reported the main force is several hundred Marines (<a href="https://www.abc.net.au/news/2026-12-25/us-military-starts-training-off-cuba/107532338">ABC Australia</a>; <a href="https://abcnews.com/Politics/republican-senator-congress-authorize-military-action-cuba-amid/story?id=139148685">ABC News</a>). Republican Sen. Jerry Moran said Cuba poses no imminent threat and that action should not happen without congressional authorization. Why it matters to you: Florida is the front line for any migration wave, Coast Guard surge or retaliation, and Democrats take control of Congress on Jan. 3, which shifts the war-powers math. We could not confirm any decision to use force.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A factual dispute over what the Guant&aacute;namo exercises are for. U.S. officials told the AP, as quoted by ABC Australia, that they are tied to the counter-drug campaign in Latin America, not to Cuba. A source told ABC News the exercises are part of the pressure campaign to oust Cuba&rsquo;s leaders, and two officials confirmed a Pentagon meeting on military options.</p>
+    <p><b>Vantage, interests, access and timing:</b> Southern Command speaks for the military and has reason to keep its options unstated. ABC News relies on unnamed officials inside the deliberations. ABC Australia added an outside expert who said action before Jan. 3 was highly likely, an opinion, not reporting. Trump&rsquo;s own &ldquo;couple of weeks&rdquo; remark, made after those reports, suggests nothing is planned before year&rsquo;s end.</p>
+    <p><b>What this means for you:</b> Watch whether the Marines stay at Guant&aacute;namo after the training window, whether Rubio&rsquo;s talks produce anything public, and whether the new Congress moves a war-powers resolution.</p>
+  </div>
+  <div class="fb">
+    <p>Under what conditions should we keep following the Cuba standoff?</p>
+    <label><input type="radio" name="fb-cuba-1225" value="war-powers"> If the new Congress takes up a war-powers resolution after Jan. 3</label>
+    <label><input type="radio" name="fb-cuba-1225" value="migration"> If a migration surge or Coast Guard buildup reaches Florida&rsquo;s coast</label>
+    <label><input type="radio" name="fb-cuba-1225" value="rubio-deal"> Only if Rubio&rsquo;s talks with Havana produce a named deal or an exile offer</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.rfi.fr/en/international-news/20261224-trump-says-weighing-whether-cuba-military-action-necessary-nbc">AFP via RFI</a> &middot; <a href="https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation">Al Jazeera</a> &middot; <a href="https://www.abc.net.au/news/2026-12-25/us-military-starts-training-off-cuba/107532338">ABC Australia</a> &middot; <a href="https://abcnews.com/Politics/republican-senator-congress-authorize-military-action-cuba-amid/story?id=139148685">ABC News</a> &middot; <a href="https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action">France 24 (headline)</a></p>
+</article>
+
+<article id="grid">
+  <h3>Energy Department proposes a review process that could block foreign-made transformers and grid gear</h3>
+  <div class="meta"><span class="chip">Energy &amp; grid</span> <span class="chip">Data centers / power / AI infrastructure</span> <span class="chip new">New</span> <span class="chip">Primary source</span></div>
+  <p class="src-count">Independent accounts compared: 3 beyond the Energy Department&rsquo;s own posting (Energy Connects carrying Bloomberg, read in full; Energy News Beat, read in full; Utility Dive, read through a search excerpt because the page refused our fetch). New story.</p>
+  <p>The Energy Department posted a proposed rule on Dec. 23, due in the Federal Register on Dec. 29, setting up a process to review and, where warranted, prohibit or condition purchases of foreign-made bulk-power equipment (<a href="https://www.energy.gov/ceser/articles/proposed-rule-securing-united-states-bulk-power-system">Energy Department</a>). It carries out Trump&rsquo;s August emergency order on the grid and covers equipment linked to countries under U.S. arms embargoes, including China and Russia (<a href="https://www.energyconnects.com/news/renewables/2026/december/us-proposes-rule-to-bar-some-imports-of-power-grid-components/">Energy Connects, carrying Bloomberg</a>). It applies to systems of 69 kilovolts or more, not local distribution, and data center equipment behind the meter is &ldquo;not automatically included or excluded&rdquo; (<a href="https://energynewsbeat.co/grid/energy-department-proposes-reviews-that-could-bar-foreign-grid-equipment-while-about-80-of-large-transformers-are-imported/">Energy News Beat</a>). Comments run 60 days after publication, about Feb. 27, and the department will hold a webinar on Jan. 27.</p>
+  <p>Why it matters to you: about 80% of large power transformers came from imports in 2024 and 2025, lead times have stretched to 30 to 36 months, and prices are 50% to 70% above 2019, according to Energy News Beat&rsquo;s compilation of government and lab data. Utilities recover equipment costs through rates, so anything that slows or narrows supply shows up in Florida bills and in how fast new data centers get power. We could not confirm how many pending transactions would fall under review.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A significance dispute over whether this is a narrow security screen or a drag on the grid build-out. The department says the rule &ldquo;does not prohibit the purchase or use of any specific equipment&rdquo; or require removing anything already installed, and applies only to transactions after Aug. 26 (quoted by Energy News Beat). Utility Dive&rsquo;s headline reading is that it avoids blanket bans &ldquo;but lacks detail.&rdquo; Manufacturers and power groups, including NEMA, had asked for &ldquo;a measured, risk-based approach&rdquo; and transition periods (<a href="https://www.energyconnects.com/news/renewables/2026/december/us-proposes-rule-to-bar-some-imports-of-power-grid-components/">Energy Connects</a>).</p>
+    <p><b>Vantage, interests, access and timing:</b> The department is implementing a presidential order on a deadline. Trade groups want predictable supply for a demand boom and have not yet commented on the text. Energy News Beat leans toward energy-security concerns and supplied its own bill math. All accounts came within two days of the posting, before formal comments.</p>
+    <p><b>What this means for you:</b> The text names no country. What would settle its reach is the first &ldquo;Covered Foreign Entity&rdquo; determination and what utilities say in comments by late February about cost and delay.</p>
+  </div>
+  <details>
+    <summary>Dig deeper</summary>
+    <p>The proposal would create 10 CFR Part 964 under docket DOE-HQ-2026-1123 (<a href="https://www.energy.gov/documents/securingtheusbulk-powersystempdf">proposed rule text</a>). Energy News Beat reports the largest 2025 suppliers of large transformers were allies, South Korea (17%), Mexico (16%) and Brazil (16%), while U.S. imports of medium and large transformers from China topped 8,000 in 2025, up from about 1,500 in 2022 (<a href="https://energynewsbeat.co/grid/energy-department-proposes-reviews-that-could-bar-foreign-grid-equipment-while-about-80-of-large-transformers-are-imported/">Energy News Beat</a>). The China units are the ones most exposed.</p>
+  </details>
+  <div class="fb">
+    <p>Under what conditions should we keep following the grid equipment rule?</p>
+    <label><input type="radio" name="fb-grid-1225" value="fl-rates"> If Duke Energy Florida or Tampa Electric cites it in a rate case or a delayed project</label>
+    <label><input type="radio" name="fb-grid-1225" value="first-block"> If the department blocks or conditions a specific transformer purchase</label>
+    <label><input type="radio" name="fb-grid-1225" value="datacenter-carveout"> If data center developers win an exemption for behind-the-meter equipment</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.energy.gov/ceser/articles/proposed-rule-securing-united-states-bulk-power-system">Energy Department</a> &middot; <a href="https://www.energyconnects.com/news/renewables/2026/december/us-proposes-rule-to-bar-some-imports-of-power-grid-components/">Energy Connects (Bloomberg)</a> &middot; <a href="https://energynewsbeat.co/grid/energy-department-proposes-reviews-that-could-bar-foreign-grid-equipment-while-about-80-of-large-transformers-are-imported/">Energy News Beat</a> &middot; <a href="https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777/">Utility Dive</a></p>
+</article>
+
+<h2 class="section" id="also-today">Also today</h2>
+<p class="secnote">Ten shorter items.</p>
+
+<article id="ukraine-truce">
+  <h3>Ukraine&rsquo;s Christmas truce mostly holds, but the Kremlin rebuffs an extension</h3>
+  <div class="meta"><span class="chip">Geopolitics</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 2 (NBC News and RFE/RL, both read in full).</p>
+  <p>The 48-hour Christmas truce between Russia and Ukraine was largely holding Friday ahead of its expiration that evening, with no sign of an extension despite requests from Kyiv, France, Germany and Britain (<a href="https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385">NBC News</a>). Zelenskyy said no Russian missile strikes or massive drone attacks had been recorded since the start of the day but that violations continued; Putin called them &ldquo;minor,&rdquo; and Russia&rsquo;s Defense Ministry accused Ukraine of 3,556 violations (<a href="https://www.rferl.org/a/ukraine-russia--putin-zelenskyy-ceasefire-christmas-kyiv/33927380.html">RFE/RL</a>). Another 48-hour pause is planned for Orthodox Christmas on Jan. 7, and one for New Year&rsquo;s. Why it matters to you: NBC says the planned pauses would be the longest run of holiday truces since the full-scale invasion, and any path to a ceasefire bears on U.S. aid and energy prices. We could not confirm either side&rsquo;s violation counts.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385">NBC News</a> &middot; <a href="https://www.rferl.org/a/ukraine-russia--putin-zelenskyy-ceasefire-christmas-kyiv/33927380.html">RFE/RL</a></p>
+</article>
+
+<article id="finland">
+  <h3>Finland says the object it shot down was very likely a Russian cruise missile</h3>
+  <div class="meta"><span class="chip">Geopolitics</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 2 (Yle and The Independent, carrying AP, both read in full).</p>
+  <p>President Alexander Stubb said the object Finnish F-18s shot down over Ostrobothnia on Wednesday was very likely a Russian Kh-101 air-launched cruise missile carrying explosives, but that there is &ldquo;no reason to believe&rdquo; it was aimed at Finland (<a href="https://yle.fi/a/74-20264001">Yle</a>; <a href="https://www.independent.co.uk/news/helsinki-poland-ukraine-nato-moscow-b3108382.html">The Independent</a>). It is believed to be the first time Finland has fired on a hostile target inside its borders since World War II. Why it matters to you: a Russian missile inside a NATO member raises the stakes for U.S. alliance commitments even during a truce. We could not confirm the missile&rsquo;s intended target; the investigation is open.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://yle.fi/a/74-20264001">Yle</a> &middot; <a href="https://www.independent.co.uk/news/helsinki-poland-ukraine-nato-moscow-b3108382.html">The Independent (AP)</a></p>
+</article>
+
+<article id="hormuz">
+  <h3>Iran&rsquo;s Guards claim a fourth U.S. sea drone destroyed in the Strait of Hormuz</h3>
+  <div class="meta"><span class="chip">Geopolitics</span> <span class="chip">Unconfirmed</span></div>
+  <p class="src-count">Independent accounts compared: 2 Iranian state outlets (IRNA and Mehr), which carry the same Revolutionary Guards statement and so count as one claim; OilPrice for the tanker attacks and oil price context.</p>
+  <p>Iran&rsquo;s Revolutionary Guards Navy said it destroyed a U.S. Global Autonomous Reconnaissance Craft in the Strait of Hormuz on Thursday morning, the fourth U.S. unmanned vessel it says it has destroyed or captured, and claimed the U.S. Navy had pulled its manned ships out of the Gulf (<a href="https://en.mehrnews.com/news/250323/Iran-destroys-US-GARC-USV-in-Strait-of-Hormuz">Mehr</a>; <a href="https://en.irna.ir/news/86358012/IRGC-Fourth-US-unmanned-surface-vessel-destroyed-in-Strait-of">IRNA</a>). Tanker attacks in the strait this week sparked an oil rally that prices then gave back, according to an <a href="https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html">OilPrice</a> headline. Why it matters to you: the strait sets the war premium in gasoline prices. We could not confirm the claim; we found no U.S. Central Command statement on this specific claim.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://en.mehrnews.com/news/250323/Iran-destroys-US-GARC-USV-in-Strait-of-Hormuz">Mehr</a> &middot; <a href="https://en.irna.ir/news/86358012/IRGC-Fourth-US-unmanned-surface-vessel-destroyed-in-Strait-of">IRNA</a> &middot; <a href="https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html">OilPrice</a></p>
+</article>
+
+<article id="ny-datacenters">
+  <h3>New York ends data center tax breaks and extends its hyperscale moratorium</h3>
+  <div class="meta"><span class="chip">Data centers / power / AI infrastructure</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 2 (ABC7 New York, read in full; the governor&rsquo;s announcement, read through a search excerpt). Politico&rsquo;s report refused our fetch.</p>
+  <p>Gov. Kathy Hochul signed the Responsible Data Center Development Act, which ends state sales tax exemptions for large data centers, bars them from discounted hydropower, requires those of 20 megawatts or more to get 70% of their power from renewables by 2040, and makes developers pay at least $1 million per megawatt into a community fund (<a href="https://abc7ny.com/story/ny-gov-hochul-signs-new-data-center-protections-law/20193163/">ABC7 New York</a>). It extends the moratorium on new hyperscale data centers of 36 megawatts or more by six months, which the state describes as through 2027 (<a href="https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law">New York governor&rsquo;s office</a>). &ldquo;If Big Tech wants to do business in New York, these companies will have to pay their own electric bills,&rdquo; Hochul said. Why it matters to you: it is the toughest state template yet on who pays for data center power, and Florida is competing for the same projects. We could not confirm the exact end date of the moratorium, which depends on an environmental review.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://abc7ny.com/story/ny-gov-hochul-signs-new-data-center-protections-law/20193163/">ABC7 New York</a> &middot; <a href="https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law">New York governor&rsquo;s office</a></p>
+</article>
+
+<article id="wlf-uae">
+  <h3>UAE-backed investors exit Trump family&rsquo;s World Liberty Financial, bank stake included</h3>
+  <div class="meta"><span class="chip">Core: US financials</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 2 (CNBC, read in full; The Guardian, read through a search excerpt because the page refused our fetch). The Wall Street Journal first reported the donation.</p>
+  <p>An entity backed by Sheikh Tahnoon bin Zayed Al Nahyan, the UAE&rsquo;s national security adviser, donated its 49% stake in the Trump family&rsquo;s crypto firm World Liberty Financial to a charitable trust overseen by former Democratic Sen. Tom Harkin (<a href="https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial">The Guardian</a>). A person familiar with the deal told CNBC the investors also gave up their 49% stake in the holding company for World Liberty&rsquo;s proposed bank, which won conditional federal approval in August, and called the exit &ldquo;fully exited, bank included&rdquo; (<a href="https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html">CNBC</a>). CNBC noted it comes less than two weeks before Democrats gain subpoena power. Why it matters to you: a foreign government-linked owner leaving a presidential family&rsquo;s bank charter is a bank-regulation story as much as a political one. We could not confirm the bank-stake exit beyond CNBC&rsquo;s single source; neither World Liberty nor the UAE commented.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html">CNBC</a> &middot; <a href="https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial">The Guardian</a></p>
+</article>
+
+<article id="ice-citizens">
+  <h3>DHS tells Congress ICE arrested thousands of U.S. citizens</h3>
+  <div class="meta"><span class="chip">Broader domestic institutions</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts compared: 1 (ProPublica, read in full). A Roll Call report on the same figures was seen only as a search excerpt.</p>
+  <p>Figures the Department of Homeland Security gave Congress show ICE arrested at least 6,835 Americans in roughly the first 18 months of Trump&rsquo;s second term, including nearly 3,000 accused of obstructing or assaulting agents, far more than the few hundred cases ProPublica and others had found (<a href="https://www.propublica.org/article/american-citizens-ice-detention-update">ProPublica</a>). The agency also acknowledged 15 cases in which immigration operations mistakenly caught citizens. The disclosure came after lawmakers cited ProPublica&rsquo;s reporting and demanded numbers. Why it matters to you: it contradicts repeated administration denials and is a ready target for Democratic oversight after Jan. 3. We could not confirm how many of the obstruction cases led to charges that held up in court.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.propublica.org/article/american-citizens-ice-detention-update">ProPublica</a></p>
+</article>
+
+<article id="florida-ireland">
+  <h3>Florida&rsquo;s pension fund blacklists Irish, Dutch and Belgian government bonds</h3>
+  <div class="meta"><span class="chip">Florida / Tampa Bay</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 2 (The Irish Times and Al Jazeera, both read in full).</p>
+  <p>Florida&rsquo;s State Board of Administration, which runs the roughly $230 billion state pension fund, added Ireland, the Netherlands and Belgium to its list of &ldquo;scrutinized&rdquo; entities in a Dec. 15 quarterly report, barring the fund from buying or holding their government bonds, because each banned imports of goods from Israeli settlements in the West Bank (<a href="https://www.irishtimes.com/politics/2026/12/25/florida-places-sanctions-on-ireland-over-ban-on-goods-from-israeli-settlements/">The Irish Times</a>; <a href="https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs">Al Jazeera</a>). Florida expanded its anti-boycott law in 2025 to cover foreign governments. The Irish Times noted the decision came two days after Taoiseach Miche&aacute;l Martin opened a consulate in Miami. Why it matters to you: it is your state pension fund being used as a foreign-policy tool. We could not confirm how much, if any, of these countries&rsquo; debt the fund held.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.irishtimes.com/politics/2026/12/25/florida-places-sanctions-on-ireland-over-ban-on-goods-from-israeli-settlements/">The Irish Times</a> &middot; <a href="https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs">Al Jazeera</a></p>
+</article>
+
+<article id="farm-bill">
+  <h3>Trump signs the farm bill, delaying SNAP cost-sharing for two years</h3>
+  <div class="meta"><span class="chip">Core: US politics &amp; policy</span> <span class="chip">Primary source</span></div>
+  <p class="src-count">Independent accounts compared: 2 (the White House signing notice; CNBC, read in full).</p>
+  <p>Trump signed H.R. 11270, the Farm, Food, and National Security Act of 2026, on Wednesday (<a href="https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law/">White House</a>). It is the first new farm bill since 2018, projected to cost $1.4 trillion over 10 years by the Congressional Research Service, and it delays by two years a 2025 tax-law requirement that states begin sharing the cost of SNAP benefits; it also expands ethanol use and requires country-of-origin labels on imported beef (<a href="https://www.cnbc.com/2026/12/23/trump-farm-bill.html">CNBC</a>). Florida Phoenix reported he paired it with an order weakening a food assistance provision; we saw that headline only. Why it matters to you: the SNAP delay spares Florida&rsquo;s budget a new cost for now. We could not confirm what the accompanying order changes.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law/">White House</a> &middot; <a href="https://www.cnbc.com/2026/12/23/trump-farm-bill.html">CNBC</a></p>
+</article>
+
+<article id="pentagon-cyber">
+  <h3>Pentagon cyber strategy says it will pay private firms to help run cyber operations</h3>
+  <div class="meta"><span class="chip">Broader domestic institutions</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts compared: 1 (Defense One, read in full). A Breaking Defense headline on the same strategy was seen in the sweep.</p>
+  <p>The Pentagon&rsquo;s new cyber strategy, released in unclassified summary on Thursday, calls for tying cyber operations to other military functions, building the department&rsquo;s digital workforce and paying private companies for their technology and to help carry out parts of its cyber operations (<a href="https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/">Defense One</a>). Assistant Defense Secretary Katie Sutton called cyber &ldquo;a primary warfighting domain.&rdquo; Unlike the 2023 version, the summary does not name Russia, Iran or North Korea. Why it matters to you: it opens a new market for consulting and security firms with cleared staff. We could not confirm the contracting vehicles or timing.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/">Defense One</a></p>
+</article>
+
+<article id="texas-voters">
+  <h3>Justice Department plans to request data on 19 million Texas voters on Dec. 30</h3>
+  <div class="meta"><span class="chip">Elections and electoral process</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts compared: 1 (The Dallas Morning News, read in full). The Washington Post&rsquo;s report was seen as a headline only.</p>
+  <p>The Justice Department told a federal court it will request the personal information of more than 19 million registered Texas voters on Dec. 30, as it investigates whether a backlog of roughly 500,000 registration applications kept eligible Texans from voting on Nov. 3 (<a href="https://www.dallasnews.com/news/politics/article/state-officials-haven-t-said-doj-get-texas-22596659.php">Dallas Morning News</a>). The request lands days before newly elected Democrats take statewide offices, and the secretary of state&rsquo;s office has not said whether it will comply. Why it matters to you: it is another federal demand for full voter rolls, a fight that can reach Florida&rsquo;s. We could not confirm the department&rsquo;s legal basis beyond the court notice as described.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.dallasnews.com/news/politics/article/state-officials-haven-t-said-doj-get-texas-22596659.php">Dallas Morning News</a></p>
+</article>
+
+<div class="fb" id="also-tier-fb">
+  <p><b>On the items below the line.</b></p>
+  <p>Which item below the line, if any, should become a lead next time?</p>
+  <label><input type="radio" name="fb-also-tier-dec25" value="fl-pension"> Florida&rsquo;s pension blacklist, if the board adds more countries or Ireland answers against Florida companies</label>
+  <label><input type="radio" name="fb-also-tier-dec25" value="ice"> The ICE citizen arrests, if Democrats subpoena DHS officials after Jan. 3</label>
+  <label><input type="radio" name="fb-also-tier-dec25" value="cyber"> The Pentagon cyber plan, once the first solicitations to private firms are posted</label>
+</div>
+
+<footer>
+  <h2 class="section">About this edition</h2>
+  <p><b>Provenance.</b> 90 sources checked, 59 of them in the first sweep before any weighting category was consulted. 4 leads and 10 items below the line (14 stories); Christmas Day still had enough to clear the 10-story floor. One lead carries forward from Sunday&rsquo;s brief with a stated trigger: Cuba (Trump&rsquo;s Christmas Eve decision window and the confirmed Guant&aacute;namo exercises). The offshoring memo, the chip export bill and the grid equipment rule are new. A Google News headline dated Dec. 23 about Florida&rsquo;s new congressional map was checked and found to describe the map passed in the spring, so it was not run as news. Claims we could not confirm are said so in the text, including any specific contractor under the offshoring review, the chip bill&rsquo;s signing, any decision on Cuba, the Iranian drone claim, the New York moratorium end date, the UAE bank-stake exit beyond one source, and the Texas request&rsquo;s legal basis. No brief was published Dec. 21&ndash;24.</p>
+  <p><b>Feedback.</b> Open a labelled <code>brief-feedback</code> issue on <a href="https://github.com/historiocity/News-Agent-v2/issues/new?labels=brief-feedback">News-Agent-v2</a>.</p>
+  <p>Published as <code>issues/2026-12-25-v2.html</code>. Audit gate: <code>scripts/audit.py</code>. Daily method: <code>NEWSBOT_2.0.md</code>.</p>
+</footer>
+
+<details id="also-noted">
+  <summary>Also noted</summary>
+  <h2 class="section">Also noted</h2>
+  <ul class="noted-list">
+    <li>AdventHealth and UnitedHealthcare had still not announced a deal as of UnitedHealthcare&rsquo;s Dec. 22 update; AdventHealth care goes out of network for United members on Jan. 1 without one (<a href="https://www.uhc.com/adventhealthfl">UnitedHealthcare</a>). Missed: no new development since Sunday&rsquo;s lead; it returns if a deal or a lapse is announced.</li>
+    <li>Trump imposed a 100% tariff on anthracite coal imports from Jan. 11, with lower rates for the EU, Japan, Korea and others (<a href="https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-adjusts-imports-of-anthracite-coal-into-the-united-states/">White House fact sheet</a>). Missed: a niche fuel with little reach to Florida households.</li>
+    <li>Sam Altman said &ldquo;models are now smarter than people&rdquo; in some ways and urged stronger federal oversight (<a href="https://www.washingtontimes.com/news/2026/dec/24/sam-altman-openai-ceo-says-ai-hit-turning-point-urges-stronger/">Washington Times</a>). Missed: it restates OpenAI&rsquo;s federal-agency proposal from earlier this month.</li>
+    <li>Pope Leo used his Christmas message to warn about AI and global wars (<a href="https://www.straitstimes.com/world/europe/pope-leo-sounds-alarm-about-ai-in-christmas-sermon">Straits Times</a>). Missed: a moral appeal with no policy attached.</li>
+    <li>A Dutch court banned sales of Meta&rsquo;s smart glasses over privacy and barred training AI on Dutch residents&rsquo; recordings (<a href="https://www.breitbart.com/europe/2026/12/24/dutch-court-bans-sale-of-meta-glasses-over-privacy-concerns/">Breitbart</a>). Missed: no U.S. ruling or regulator has followed.</li>
+    <li>Elon Musk called Rep. Jimmy Panetta a &ldquo;traitor&rdquo; over an inquiry into Starlink disruptions in Ukraine (<a href="https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/">The Hill</a>). Missed: an insult, with no hearing scheduled.</li>
+    <li>The federal hemp THC ban is putting popular products and businesses at risk (<a href="https://www.pbs.org/newshour/show/hemp-banfederal-hemp-thc-ban-puts-popular-products-and-businesses-at-risk">PBS NewsHour</a>). Missed: the ban took effect earlier this month; no new decision.</li>
+    <li>A judge ordered ICE to restore detainee locations to its online tracker after immigrants vanished from it (<a href="https://www.pbs.org/newshour/nation/judge-orders-ice-to-restore-detainee-locations-after-immigrants-vanished-from-online-tracker">PBS NewsHour</a>). Missed: folded into the ICE item&rsquo;s oversight theme; a narrow order.</li>
+    <li>Pinellas officials are reconsidering who counts as a tourist for bed-tax event funding, now anyone living more than 20 miles away (<a href="https://www.tampabay.com/news/pinellas/2026/12/24/visit-st-pete-clearwater-tourism-tax-revenue-events-budget/">Tampa Bay Times</a>). Missed: a county discussion with no vote date in what we read.</li>
+    <li>The National Weather Service issued a freeze watch for Levy County for early Saturday after Thursday&rsquo;s cold front (<a href="https://www.weather.gov/tbw/">NWS Tampa Bay</a>). Missed: weather; the watch we read did not cover Pasco or Pinellas.</li>
+    <li>Several Southern states are moving to cut grocery taxes, with both parties on board (<a href="https://www.nytimes.com/2026/12/25/us/tennessee-alabama-mississippi-georgia-grocery-taxes.html">New York Times</a>). Missed: headline only, and the states named are outside Florida.</li>
+  </ul>
+</details>
+
+</div>
+</body>
+</html>
