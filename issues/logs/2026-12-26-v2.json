@@ -1,0 +1,570 @@
+{
+  "date": "2026-12-26",
+  "edition": "morning",
+  "filename": "issues/2026-12-26-v2.html",
+  "generated_at_et": "2026-12-26 morning ET",
+  "outside_watchlist_first": true,
+  "outside_watchlist_first_note": "RSS feeds and headline lists from 65 distinct outlets/feeds were pulled (items since Dec 24, 6 p.m. ET) and read before config.md weighting categories, the (empty) watchlist or the Dec 25 issue's story list were consulted. The Dec 25 issue was used as the layout reference and to check which lead could carry forward (Cuba).",
+  "independence_note": "No comparison edition was opened before the draft. Disclosure: while checking the box for leftover files, a directory /workspace/nb-2026-12-26 belonging to the original News-Agent run was listed and one small assembly script in it was displayed, which revealed a few of that edition's story labels (Cuba military buildup, Finland, Iraq/Kuwait, Japan defense budget). None of its sweep files or drafts were read or used; this edition ran its own sweep in /workspace/nbv2-2026-12-26. The original News-Agent issues 2026-09-05 and 2026-09-10 were read read-only via gh api for radio-question format only.",
+  "broad_sweeps": [
+    "ABC News",
+    "AP (Google News)",
+    "Al Jazeera",
+    "Ars Technica",
+    "Axios",
+    "BBC",
+    "Banking Dive",
+    "Bay News 9 (via Google News)",
+    "Bloomberg (Google News)",
+    "Breaking Defense",
+    "Breitbart",
+    "CBC",
+    "CBS News",
+    "CNBC",
+    "Daily Wire",
+    "DatacenterDynamics",
+    "Defense One",
+    "Deutsche Welle",
+    "El País",
+    "Euronews",
+    "FT",
+    "Federal Reserve",
+    "Florida Phoenix",
+    "Fox 13 (via Google News)",
+    "Fox News",
+    "France 24",
+    "Google News (top, business, tech)",
+    "Guardian US",
+    "Handelsblatt",
+    "India Today",
+    "Irish Times",
+    "Japan Times",
+    "Kyiv Independent",
+    "Le Monde",
+    "MarketWatch",
+    "NBC News",
+    "NHK",
+    "NPR",
+    "NYT",
+    "New York Post",
+    "OilPrice",
+    "PBS NewsHour",
+    "Politico",
+    "ProPublica",
+    "Reason",
+    "Reuters (Google News)",
+    "SCMP",
+    "SCOTUSblog",
+    "SEC",
+    "STAT",
+    "Semafor",
+    "Sky News",
+    "Suncoast/Pasco (via Google News)",
+    "Tampa Bay Times",
+    "TechCrunch",
+    "The Block",
+    "The Hill",
+    "The Verge",
+    "Utility Dive",
+    "WFLA",
+    "WUSF",
+    "Wall Street Journal",
+    "Washington Examiner",
+    "Washington Post",
+    "Washington Times"
+  ],
+  "sources_swept_before_categories": [
+    "ABC News",
+    "AP (Google News)",
+    "Al Jazeera",
+    "Ars Technica",
+    "Axios",
+    "BBC",
+    "Banking Dive",
+    "Bay News 9 (via Google News)",
+    "Bloomberg (Google News)",
+    "Breaking Defense",
+    "Breitbart",
+    "CBC",
+    "CBS News",
+    "CNBC",
+    "Daily Wire",
+    "DatacenterDynamics",
+    "Defense One",
+    "Deutsche Welle",
+    "El País",
+    "Euronews",
+    "FT",
+    "Federal Reserve",
+    "Florida Phoenix",
+    "Fox 13 (via Google News)",
+    "Fox News",
+    "France 24",
+    "Google News (top, business, tech)",
+    "Guardian US",
+    "Handelsblatt",
+    "India Today",
+    "Irish Times",
+    "Japan Times",
+    "Kyiv Independent",
+    "Le Monde",
+    "MarketWatch",
+    "NBC News",
+    "NHK",
+    "NPR",
+    "NYT",
+    "New York Post",
+    "OilPrice",
+    "PBS NewsHour",
+    "Politico",
+    "ProPublica",
+    "Reason",
+    "Reuters (Google News)",
+    "SCMP",
+    "SCOTUSblog",
+    "SEC",
+    "STAT",
+    "Semafor",
+    "Sky News",
+    "Suncoast/Pasco (via Google News)",
+    "Tampa Bay Times",
+    "TechCrunch",
+    "The Block",
+    "The Hill",
+    "The Verge",
+    "Utility Dive",
+    "WFLA",
+    "WUSF",
+    "Wall Street Journal",
+    "Washington Examiner",
+    "Washington Post",
+    "Washington Times"
+  ],
+  "first_sweep_count": 65,
+  "after_sweep_sources": [
+    "The National (Abu Dhabi)",
+    "Times of Israel (article; feed refused)",
+    "Newsweek",
+    "WESH 2 Orlando",
+    "The Star (Malaysia), carrying Reuters",
+    "Orlando Health cyber-event updates page",
+    "Star Tribune, carrying AP",
+    "Yonhap",
+    "Korea Herald (search excerpt)",
+    "Korea Times (search excerpt)",
+    "Jacksonville Today (via WUSF)",
+    "Florida Politics (search excerpt)",
+    "Healthcare IT News (search excerpt)",
+    "The Florida Press (search excerpt)",
+    "Türkiye Today (search excerpt)",
+    "DroneXL (search excerpt)",
+    "Kyiv Post (search excerpt)",
+    "CMS selected-drugs page (search excerpt)",
+    "Pinellas County Property Appraiser (search excerpt)",
+    "Wikipedia current-events portal, Dec. 25 (negative check)",
+    "X posts relaying the Kataib Hezbollah statement (search excerpts)"
+  ],
+  "sources_checked_total": 86,
+  "fetch_failures_not_counted": [
+    "Florida Politics feed (403)",
+    "Newsmax feed (timeout)",
+    "Times of Israel feed (403; article read later and counted under after-sweep)",
+    "The Register feed (0 items)",
+    "Reuters article pages (fetch error; used via headlines/search excerpts)",
+    "Politico AI-cyber article (empty fetch)",
+    "Washington Times Kuwait and AI-hacking articles (timeout; headline/summary only)",
+    "NPR Kyiv article (empty fetch; search excerpt only)",
+    "AAA Florida gas page (no state average in fetched text)"
+  ],
+  "candidate_list": [
+    {
+      "item": "AI-enabled hacking wave; Orlando Health Artex outage; Korea customs AI hack",
+      "decision": "keep: lead",
+      "reason": "Florida hospital, banks/consultants' core risk, moving fast, underreported relative to consequence"
+    },
+    {
+      "item": "Kataib Hezbollah drone attack on US base in Kuwait; Baghdad embassy warning",
+      "decision": "keep: lead",
+      "reason": "US troops and embassy named as targets; escalation after US strike; sources disagree on damage"
+    },
+    {
+      "item": "Donalds data center conditions; Jacksonville moratorium vote Jan 4-5; Auburndale fight",
+      "decision": "keep: lead",
+      "reason": "Florida power bills, local control, dated vote; cost-law gap reaches Pasco co-op territory"
+    },
+    {
+      "item": "Cuba: USS Hershel Woody Williams off north coast; Trinidad and Tobago recalls diplomats; Cuba drills",
+      "decision": "keep: lead (continuing)",
+      "reason": "New verifiable facts beyond Dec 25 lead; Florida proximity"
+    },
+    {
+      "item": "Trump vs Fed on rate hikes; Warsh confrontation risk",
+      "decision": "keep: Also today",
+      "reason": "Core macro; rates touch the reader; no new decision so not a lead"
+    },
+    {
+      "item": "Russia strikes Kyiv after truce; Trump Patriots remark",
+      "decision": "keep: Also today",
+      "reason": "Truce track test and US stockpile decision"
+    },
+    {
+      "item": "DOJ refuses Garcia Epstein request under new law",
+      "decision": "keep: Also today",
+      "reason": "First test of administration vs Democratic House oversight"
+    },
+    {
+      "item": "Outgoing CBO director Swagel interview on deficits",
+      "decision": "keep: Also today",
+      "reason": "Core US debt & fiscal; single AP account"
+    },
+    {
+      "item": "Amendment 3 local revenue hole; flat fees; DeSantis limits",
+      "decision": "keep: Also today",
+      "reason": "Florida household costs; Hillsborough bloodbath warning"
+    },
+    {
+      "item": "Japan host-nation support +57%; record defense budget",
+      "decision": "keep: Also today",
+      "reason": "Clear US channel: allies paying more"
+    },
+    {
+      "item": "Diesel below $5; Christmas gas record for the date",
+      "decision": "keep: Also today",
+      "reason": "Household fuel costs; one causal chain with Gulf risk"
+    },
+    {
+      "item": "South Korea nuclear-powered submarine, seeks US fuel",
+      "decision": "keep: Also today",
+      "reason": "US nonproliferation decision"
+    },
+    {
+      "item": "Medicare negotiated prices for 15 drugs Jan 1",
+      "decision": "cut: Also noted",
+      "reason": "Scheduled since 2025; no new decision"
+    },
+    {
+      "item": "Finland new suspected Russian plane violation",
+      "decision": "cut: Also noted",
+      "reason": "Investigation only; missile finding ran Dec 25"
+    },
+    {
+      "item": "DEA judge on marijuana rescheduling",
+      "decision": "cut: Also noted",
+      "reason": "Recommendation, not final"
+    },
+    {
+      "item": "Trump questions Russia role in Serbia blasts",
+      "decision": "cut: Also noted",
+      "reason": "Foreign election; anti-topic unless US relationship changes"
+    },
+    {
+      "item": "NYT: coal plant kept open, neighbors' wells",
+      "decision": "cut: Also noted",
+      "reason": "Headline only, paywalled"
+    },
+    {
+      "item": "Reid Hoffman cybersecurity apocalypse warning",
+      "decision": "cut: Also noted (folded)",
+      "reason": "Prediction; folded into hacking lead"
+    },
+    {
+      "item": "Congo Ebola deaths top 7,000",
+      "decision": "cut: Also noted",
+      "reason": "No US channel reported"
+    },
+    {
+      "item": "Pakistan shuts Al Jazeera bureau",
+      "decision": "cut: Also noted",
+      "reason": "No US channel"
+    },
+    {
+      "item": "Record US credit card balances",
+      "decision": "cut: Also noted",
+      "reason": "No new data release"
+    },
+    {
+      "item": "Treasure Island skyline fine print (WUSF)",
+      "decision": "cut: Also noted",
+      "reason": "No vote scheduled"
+    },
+    {
+      "item": "Reason: Chinese car ban protectionism",
+      "decision": "cut: Also noted",
+      "reason": "Opinion"
+    },
+    {
+      "item": "China warns of countermeasures over US chip law",
+      "decision": "cut",
+      "reason": "Ran as Dec 25 lead; no new development cleared the bar"
+    },
+    {
+      "item": "Singapore to charge Megaspeed over chip diversion (Semafor)",
+      "decision": "cut",
+      "reason": "Headline only; foreign enforcement step"
+    },
+    {
+      "item": "Italy Nexi card-data hack (Reuters headline)",
+      "decision": "cut",
+      "reason": "Foreign; folded into hacking theme"
+    },
+    {
+      "item": "Japan residents sue GLP over data center (Reuters headline)",
+      "decision": "cut",
+      "reason": "Foreign, headline only"
+    },
+    {
+      "item": "Trump Christmas message on crime and midterms",
+      "decision": "cut",
+      "reason": "Rhetoric, no policy"
+    },
+    {
+      "item": "Clayton/DNI: feds will step in on NYC crime",
+      "decision": "cut",
+      "reason": "Statement without action"
+    },
+    {
+      "item": "Pope Leo and King Charles Christmas warnings on AI",
+      "decision": "cut",
+      "reason": "Speeches, no policy"
+    },
+    {
+      "item": "Christmas storms, power outages, flight cancellations",
+      "decision": "cut",
+      "reason": "Anti-topic: weather disruption"
+    },
+    {
+      "item": "Boko Haram kills 56 Chadian soldiers",
+      "decision": "cut",
+      "reason": "No US channel"
+    },
+    {
+      "item": "Hasina return to Bangladesh",
+      "decision": "cut",
+      "reason": "No US channel"
+    },
+    {
+      "item": "Nigeria crowd crush; Brazil retirement home fire; Ecuador/Peru landslides",
+      "decision": "cut",
+      "reason": "Disasters with no US effect"
+    },
+    {
+      "item": "Japan defense minister and army death scandal",
+      "decision": "cut",
+      "reason": "Domestic Japanese politics"
+    },
+    {
+      "item": "Netanyahu ouster aftermath, Israeli rallies (NYT)",
+      "decision": "cut",
+      "reason": "No new US-policy development in what we read"
+    },
+    {
+      "item": "Vance populist push / Murdoch attacks",
+      "decision": "cut",
+      "reason": "Horse-race politics (anti-topic)"
+    },
+    {
+      "item": "Democrats eye Electoral College change",
+      "decision": "cut",
+      "reason": "No legislative action"
+    },
+    {
+      "item": "ICE detainee location ruling",
+      "decision": "cut",
+      "reason": "Narrow order; similar item ran Dec 25"
+    },
+    {
+      "item": "New York data center moratorium extension",
+      "decision": "cut",
+      "reason": "Ran Dec 25"
+    },
+    {
+      "item": "UAE stake exit from Trump family crypto bank (CNBC)",
+      "decision": "cut",
+      "reason": "Ran Dec 25"
+    },
+    {
+      "item": "Tampa Bay Christmas Day shootings (Plant City, Tampa, Wesley Chapel rest stop)",
+      "decision": "cut",
+      "reason": "Crime blotter without policy consequence"
+    },
+    {
+      "item": "Pinellas cold-night shelters",
+      "decision": "cut",
+      "reason": "Weather service item"
+    },
+    {
+      "item": "Florida pitch for Trump's Space Academy",
+      "decision": "cut",
+      "reason": "A pitch, no decision"
+    },
+    {
+      "item": "Donalds education policy continuity and agency picks (WUSF)",
+      "decision": "cut",
+      "reason": "Personnel/continuity, no policy change"
+    }
+  ],
+  "candidate_count": 45,
+  "selected": {
+    "leads": [
+      "ai-hacks",
+      "kuwait",
+      "fl-datacenters",
+      "cuba"
+    ],
+    "also_today": [
+      "fed",
+      "kyiv",
+      "epstein",
+      "cbo",
+      "amend3",
+      "japan",
+      "fuel",
+      "korea-sub"
+    ]
+  },
+  "story_floor_note": "12 stories (4 leads, 8 Also today); the day after Christmas still cleared the 10-story floor.",
+  "continuing_leads": [
+    {
+      "id": "cuba",
+      "trigger": "new verifiable fact: Dec 24 video of USS Hershel 'Woody' Williams off Cuba's north coast and Trinidad and Tobago's Dec 24 withdrawal of diplomats from Havana"
+    }
+  ],
+  "not_continued": [
+    "Chip export bill (no new development beyond China rhetoric)",
+    "Offshoring memo (no new development)",
+    "Energy Department grid-equipment rule (no new development)",
+    "Finland missile (new plane violation went to Also noted)"
+  ],
+  "per_article_sources": {
+    "ai-hacks": [
+      "WESH 2",
+      "Orlando Health updates page",
+      "Reuters via The Star",
+      "Yonhap",
+      "Washington Times (headline)",
+      "The Florida Press (search excerpt)"
+    ],
+    "kuwait": [
+      "The National",
+      "Times of Israel (AFP)",
+      "AP via Washington Times (headline/summary)",
+      "Reuters (headline)"
+    ],
+    "fl-datacenters": [
+      "FOX 13 Tampa Bay",
+      "Jacksonville Today via WUSF",
+      "Newsweek"
+    ],
+    "cuba": [
+      "Al Jazeera",
+      "CBS News",
+      "The Hill",
+      "Fox News (CiberCuba)",
+      "Al Jazeera video headline (China)"
+    ],
+    "fed": [
+      "The Hill",
+      "Washington Times"
+    ],
+    "kyiv": [
+      "Kyiv Independent",
+      "NPR (search excerpt)",
+      "Bloomberg via Kyiv Independent"
+    ],
+    "epstein": [
+      "NBC News",
+      "The Hill"
+    ],
+    "cbo": [
+      "AP via Star Tribune"
+    ],
+    "amend3": [
+      "FOX 13",
+      "WUSF"
+    ],
+    "japan": [
+      "Japan Times",
+      "PBS NewsHour (AP)"
+    ],
+    "fuel": [
+      "The Hill",
+      "Washington Examiner"
+    ],
+    "korea-sub": [
+      "Japan Times (Reuters)"
+    ]
+  },
+  "per_article_independent_sources": {
+    "ai-hacks": 3,
+    "kuwait": 3,
+    "fl-datacenters": 3,
+    "cuba": 4,
+    "fed": 2,
+    "kyiv": 2,
+    "epstein": 2,
+    "cbo": 1,
+    "amend3": 2,
+    "japan": 2,
+    "fuel": 2,
+    "korea-sub": 1
+  },
+  "markers": {
+    "ai-hacks": "Independent corroboration",
+    "kuwait": "Independent corroboration",
+    "fl-datacenters": "Independent corroboration",
+    "cuba": "Independent corroboration",
+    "fed": "Independent corroboration",
+    "kyiv": "Independent corroboration",
+    "epstein": "Independent corroboration",
+    "cbo": "Single-sourced",
+    "amend3": "Independent corroboration",
+    "japan": "Independent corroboration",
+    "fuel": "Independent corroboration",
+    "korea-sub": "Single-sourced"
+  },
+  "divergence_boxes": [
+    "ai-hacks",
+    "kuwait",
+    "fl-datacenters",
+    "cuba"
+  ],
+  "negative_check": {
+    "method": "After drafting, re-read the first-sweep headline lists, the Google News searches for Pasco/Pinellas/New Port Richey, Fox 13 and Bay News 9, and the Wikipedia current-events portal for Dec 25 against the selections, looking for Tampa Bay, Florida, Accenture/consulting, data center, AI, bank, Fed, cyber, UAP and election items and items seen in only one source.",
+    "result": "Nothing with a clear US channel was missing. The portal's Dec 25 entries were foreign disasters and conflicts plus the South Korea AI customs hack, already in the hacking lead. No UAP disclosure news was found. Local Pasco/Pinellas items were crime, weather and obituaries.",
+    "underreported": "Judged underreported: the AI-enabled hacking wave (responders at capacity, Orlando Health's Artex outage) got far less front-page play than its consequence for Florida hospitals and banks, and Kataib Hezbollah's claimed attack on a US base in Kuwait was absent from most US front pages on Christmas Day. Both run as leads. The cost-law gap for cooperative and municipal utilities in Florida's data center rules was also judged underreported and is drawn out in that lead."
+  },
+  "beat_coverage": {
+    "Core - AI & tech industry": "Strongest: AI-enabled hacking wave (lead). Altman/Pope/King AI remarks cut as speeches.",
+    "Core - Macro & markets": "Trump vs Fed (Also today); diesel and gasoline (Also today). No data releases on the holiday.",
+    "World economy": "Japan host-nation deal (Also today); China chip countermeasures cut as no new development.",
+    "Core - US debt & fiscal": "Outgoing CBO director interview (Also today, single-sourced). No Treasury release.",
+    "Core - US financials": "No bank-specific news; bank exposure to AI hacking covered inside the lead. Credit card balances to Also noted.",
+    "Core - US politics & policy": "Epstein records fight (Also today). Christmas messages cut as rhetoric.",
+    "Geopolitics": "Kuwait attacks (lead), Cuba (lead), Kyiv strikes (Also today). Finland and Serbia to Also noted.",
+    "Science & public health": "Orlando Health outage inside hacking lead; Ebola and Medicare prices to Also noted.",
+    "Core - UAP disclosure": "Nothing found in the sweep or targeted search headlines; nothing ran.",
+    "Energy & grid": "Data center cost rules (lead) and fuel prices (Also today).",
+    "Elections and electoral process": "Electoral College talk cut; no certification or voting-rule action.",
+    "Broader domestic institutions": "DOJ vs incoming Oversight chair (Also today); CBO leadership change.",
+    "International with US channel": "Japan troop-hosting deal and South Korea submarine fuel (Also today).",
+    "Florida / Tampa Bay": "Data center terms (lead), Amendment 3 fees (Also today), Orlando Health (in lead). Local crime cut.",
+    "Data centers / power / AI infrastructure": "Donalds terms and Jacksonville moratorium (lead); Japan GLP suit cut.",
+    "AI and financial services": "Bank and insurer exposure to AI-assisted intrusions in hacking lead; no new regulation found."
+  },
+  "feedback_applied": "Checked brief-feedback issues (gh issue list --state all --limit 15): only #1 (2026-11-08c-v2, fb-krakow=charges), already applied to config.md on Nov 9. No new feedback; config.md unchanged.",
+  "config_change": false,
+  "radio_format_reference": "Nov 8 rule applied, modeled on historiocity/News-Agent issues/2026-09-05.html and 2026-09-10.html (read-only): one condition question per lead with story-specific options, no per-item radios below the line, one below-the-line block.",
+  "unconfirmed_claims": [
+    "Orlando Health data loss and clinical delays",
+    "damage or casualties from the Kuwait attack and which base",
+    "Kataib Hezbollah embassy warning details",
+    "USS Hershel Woody Williams mission",
+    "pending hyperscale filings in Tampa Bay counties",
+    "next Fed hike timing",
+    "Patriot delivery schedule",
+    "Garcia lawsuit plans",
+    "CBO successor",
+    "US position on Korean submarine fuel"
+  ],
+  "audit_note": "Candidate-list and 10-story floor enforcement proposed, not yet in audit.py."
+}

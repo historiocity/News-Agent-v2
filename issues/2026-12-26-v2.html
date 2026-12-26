@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief — Saturday, 26 December 2026 (News Bot 2.0)</title>
+<style>
+  :root { --bg:#fbfaf8; --fg:#1a1a18; --muted:#6b6a66; --rule:#e0ddd6; --link:#1c4f8a; --chip:#eeeae3; --box:#f4f1ea; --accent:#8a3324; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16161a; --fg:#e8e6e1; --muted:#96948d; --rule:#2e2e34; --link:#8ab4e8; --chip:#25252b; --box:#1e1e24; --accent:#d98b76; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif; }
+  .wrap { max-width:42rem; margin:0 auto; padding:2.25rem 1.25rem 4rem; }
+  header { border-bottom:2px solid var(--fg); padding-bottom:1rem; margin-bottom:1.5rem; }
+  h1 { margin:0; font-size:1.85rem; letter-spacing:-0.02em; line-height:1.15; }
+  .kicker { color:var(--muted); font-size:.9rem; margin-bottom:.35rem; }
+  .sub { color:var(--muted); margin-top:.45rem; font-size:.95rem; }
+  .summary { margin-top:.9rem; font-size:1rem; line-height:1.55; }
+  .prov { margin-top:.8rem; font-size:.84rem; color:var(--muted); line-height:1.55; border-left:2px solid var(--rule); padding-left:.75rem; }
+  nav { margin:0 0 2rem; padding:0 0 1rem; border-bottom:1px solid var(--rule); }
+  nav .nav-heading { margin:0 0 .55rem; font-size:1rem; }
+  nav ol { margin:0; padding-left:1.2rem; }
+  nav li { margin:.25rem 0; }
+  nav .also { margin:.6rem 0 0; padding-top:.5rem; border-top:1px solid var(--rule); font-size:.95rem; }
+  a { color:var(--link); }
+  article { margin:0 0 2.4rem; padding-bottom:1.6rem; border-bottom:1px solid var(--rule); }
+  article h3 { margin:0 0 .35rem; font-size:1.28rem; line-height:1.25; font-weight:bold; }
+  h2.section { margin:2.5rem 0 .5rem; padding-top:1rem; border-top:2px solid var(--fg); font-size:1.1rem; letter-spacing:.06em; text-transform:uppercase; }
+  .secnote { color:var(--muted); font-size:.9rem; margin:0 0 1.2rem; }
+  .meta { color:var(--muted); font-size:.86rem; margin-bottom:.7rem; }
+  .chip { display:inline-block; background:var(--chip); padding:.08rem .4rem; border-radius:3px; font-size:.78rem; margin-right:.25rem; white-space:nowrap; }
+  .chip.new { background:transparent; border:1px solid var(--link); color:var(--link); }
+  .chip.fu { background:transparent; border:1px solid var(--accent); color:var(--accent); }
+  .sources { font-size:.88rem; color:var(--muted); margin-top:.8rem; }
+  .div { background:var(--box); border-left:3px solid var(--rule); padding:.7rem .9rem; margin:1rem 0 0; font-size:.94rem; }
+  .div p { margin:.4rem 0; }
+  .div .t { font-weight:bold; font-size:.82rem; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); }
+  details { margin-top:.8rem; }
+  details summary { cursor:pointer; color:var(--link); }
+  footer { color:var(--muted); font-size:.88rem; }
+  .fb { margin-top:1rem; font-size:.9rem; }
+  .fb p { margin:.6rem 0 .2rem; }
+  .fb label { display:block; margin:.15rem 0; }
+  .src-count { font-size:.86rem; color:var(--muted); margin:.35rem 0 .6rem; }
+  .noted-list { margin:.6rem 0 0; padding-left:1.2rem; }
+  .noted-list li { margin:.45rem 0; font-size:.95rem; }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+<header>
+  <div class="kicker">The Brief &middot; News Bot 2.0 &middot; Saturday, 26 December 2026 &middot; morning edition</div>
+  <h1>AI-driven hacking swamps responders and reaches a Florida hospital; an Iran-backed militia claims a strike on a U.S. base in Kuwait; Donalds sets data center terms; a U.S. sea base appears off Cuba</h1>
+  <p class="summary">Four leads, eight below the line. Security firms say AI-assisted intrusions are outrunning the people who fix them, and Orlando Health has pulled systems offline to fight an AI tool it calls Artex; Kataib Hezbollah claimed a drone attack on a U.S. base in Kuwait and warned residents near the U.S. Embassy in Baghdad to move; Gov.-elect Byron Donalds said data centers must pay their own utility costs and win local approval as Jacksonville prepares to vote on a moratorium; and a Navy sea base was filmed off Cuba’s north coast as Trinidad and Tobago withdrew its diplomats. Below the line: Trump against the Fed, Kyiv struck after the truce, the Epstein records fight, the outgoing CBO chief on deficits, Amendment 3’s local fee fight, Japan’s troop-hosting deal, falling diesel and South Korea’s nuclear submarine.</p>
+  <p class="sub">Day-after-Christmas edition, under the binding Daily method in <code>NEWSBOT_2.0.md</code>: wide net first, categories used only for weighting. 12 stories cleared the bar. Filename: <code>2026-12-26-v2.html</code>. Reuters, Politico and the Washington Post refused or timed out on fetches and were used by headline or search excerpt only; each story says what we read.</p>
+  <p class="prov"><b>86 sources checked, 65 of them in the first sweep before any weighting category was consulted.</b> First sweep (RSS feeds and headline lists): ABC News, AP (Google News), Al Jazeera, Ars Technica, Axios, BBC, Banking Dive, Bay News 9 (via Google News), Bloomberg (Google News), Breaking Defense, Breitbart, CBC, CBS News, CNBC, Daily Wire, DatacenterDynamics, Defense One, Deutsche Welle, El País, Euronews, FT, Federal Reserve, Florida Phoenix, Fox 13 (via Google News), Fox News, France 24, Google News (top, business, tech), Guardian US, Handelsblatt, India Today, Irish Times, Japan Times, Kyiv Independent, Le Monde, MarketWatch, NBC News, NHK, NPR, NYT, New York Post, OilPrice, PBS NewsHour, Politico, ProPublica, Reason, Reuters (Google News), SCMP, SCOTUSblog, SEC, STAT, Semafor, Sky News, Suncoast/Pasco (via Google News), Tampa Bay Times, TechCrunch, The Block, The Hill, The Verge, Utility Dive, WFLA, WUSF, Wall Street Journal, Washington Examiner, Washington Post, Washington Times. Read afterward for specific stories (pages, search results or primary pages): The National (Abu Dhabi), Times of Israel (article; feed refused), Newsweek, WESH 2 Orlando, The Star (Malaysia), carrying Reuters, Orlando Health cyber-event updates page, Star Tribune, carrying AP, Yonhap, Korea Herald (search excerpt), Korea Times (search excerpt), Jacksonville Today (via WUSF), Florida Politics (search excerpt), Healthcare IT News (search excerpt), The Florida Press (search excerpt), Türkiye Today (search excerpt), DroneXL (search excerpt), Kyiv Post (search excerpt), CMS selected-drugs page (search excerpt), Pinellas County Property Appraiser (search excerpt), Wikipedia current-events portal, Dec. 25 (negative check), X posts relaying the Kataib Hezbollah statement (search excerpts).</p>
+</header>
+
+<nav aria-label="In this issue">
+  <h2 class="nav-heading">In this issue</h2>
+  <ol>
+    <li><a href="#ai-hacks">AI-enabled hacking outruns the responders; Orlando Health fights an AI tool called Artex</a></li>
+    <li><a href="#kuwait">Kataib Hezbollah claims a drone attack on a U.S. base in Kuwait and warns Baghdad residents away from the U.S. Embassy</a></li>
+    <li><a href="#fl-datacenters">Donalds sets his data center terms; Jacksonville votes on a moratorium Jan. 4–5</a></li>
+    <li><a href="#cuba">A U.S. Navy sea base is filmed off Cuba as Trinidad and Tobago pulls its diplomats</a></li>
+  </ol>
+  <div class="also">Below the line:
+  <ol>
+    <li><a href="#fed">Trump says rate hikes are “another form of inflation”</a></li>
+    <li><a href="#kyiv">Russia hits Kyiv’s grid after the truce; Trump says Ukraine needs Patriots</a></li>
+    <li><a href="#epstein">Justice Department refuses the incoming Oversight chair’s Epstein request</a></li>
+    <li><a href="#cbo">Outgoing CBO chief: a structural $2 trillion deficit</a></li>
+    <li><a href="#amend3">Amendment 3’s $5 billion hole and the flat-fee fight</a></li>
+    <li><a href="#japan">Japan pays 57% more to host U.S. troops</a></li>
+    <li><a href="#fuel">Diesel below $5; Christmas gasoline a record for the date</a></li>
+    <li><a href="#korea-sub">South Korea starts a nuclear submarine and seeks U.S. fuel</a></li>
+  </ol>
+  </div>
+  <p><a href="#also-noted">Also noted: eleven near-misses</a></p>
+</nav>
+
+<article id="ai-hacks">
+  <h3>AI-enabled hacking outruns the responders; Orlando Health takes systems offline to fight an AI tool called Artex</h3>
+  <div class="meta"><span class="chip">Core: AI &amp; tech industry</span> <span class="chip">AI and financial services</span> <span class="chip">Florida / Tampa Bay</span> <span class="chip new">New</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 3 (WESH 2 on Orlando Health, read in full, checked against the hospital’s own updates page; a Reuters report carried by The Star, read in full; Yonhap on South Korea’s customs breach, read in full). The Washington Times piece on falling attack costs was seen as a headline only; a Politico account refused our fetch. New story.</p>
+  <p>Orlando Health said Thursday it was defending “select systems” against Artex, which it described as an AI-enabled hacking tool, and that it had chosen to take some IT systems offline “out of an abundance of caution” after a recent cyberattack. It was the first time the hospital system tied its ongoing outage to an attack; it says all its Florida emergency rooms are open (<a href="https://www.wesh.com/article/orlando-health-data-breach-ai-hacking-tool-lawsuits/74792304">WESH 2</a>; <a href="https://www.orlandohealth.com/updates">Orlando Health</a>). Lawsuits already filed claim hackers carried out a data breach in November.</p>
+  <p>The hospital is one case in a wider surge. A Reuters report says incident-response firms are at capacity and turning away clients: Palo Alto Networks’ response arm is getting more than 50 calls a day about AI-assisted hacks, and LevelBlue’s daily requests are up fivefold since September. CrowdStrike counted AI-assisted intrusions rising from 42 in September to 172 in October and 457 in November, and NIST has logged about 126,000 software vulnerabilities this year against about 48,150 in 2025. Recent named victims include the Canadian government, DoorDash and the European Commission (<a href="https://www.thestar.com.my/tech/tech-news/2026/12/26/surge-in-ai-enabled-hacks-overwhelms-cyber-firms-and-victims">Reuters via The Star</a>). On Friday South Korea’s customs service said a suspected AI-assisted attack may have exposed names, birth dates and partial passport numbers of about 860,000 travelers (<a href="https://en.yna.co.kr/view/AEN20261225002551320">Yonhap</a>).</p>
+  <p>Why it matters to you: this is the risk banks and their consultants are being paid to manage, and the Reuters account says the people who fix breaches are the bottleneck, with managed-service providers telling clients patches will take weeks. A Florida hospital system running on reduced systems over the holidays is the local face of it. We could not confirm reports, seen only in a search excerpt from The Florida Press, that Orlando Health staff are on paper charts and surgeries are delayed (<a href="https://www.thefloridapress.com/news/orlando-health-cyber-event-leaves-staff-on-paper-charts-and-delays-surgeries-wit">The Florida Press</a>). We also could not confirm what patient data, if any, was taken.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A facts dispute over what happened at Orlando Health and when. The hospital describes a “purposeful and proactive decision” to pull systems and says it is containing the threat; plaintiffs, as described by WESH, say a breach had already happened in November, weeks before the hospital called it an attack.</p>
+    <p><b>Vantage, interests, access and timing:</b> Orlando Health controls the information and faces lawsuits, so it has reasons to stress caution and control. Plaintiffs’ lawyers have an interest in an early breach date and broad harm. WESH reported both on Dec. 24–25; neither side has published a forensic finding. The industry-wide figures come from security vendors, which also sell the response services they describe as overwhelmed.</p>
+    <p><b>What this means for you:</b> Believe the narrow version for now: systems are down because of an attack, ERs are open, and the scope of data loss is unknown. What would settle it is a breach notice to patients or state regulators, which would have to say what was taken and when it was discovered.</p>
+  </div>
+  <details>
+    <summary>Dig deeper</summary>
+    <p>The same Reuters report says the Bank of Canada governor urged Canadians to keep some cash on hand in case of a cyberattack, and that Google’s threat-intelligence group predicted in November that AI-driven hacks would become fully autonomous within three to six months. LinkedIn co-founder Reid Hoffman warned of a “cybersecurity apocalypse” in 2027 (<a href="https://thehill.com/policy/technology/6302428-hoffman-warns-ai-cybersecurity-apocalypse/">The Hill</a>).</p>
+  </details>
+  <div class="fb">
+    <p>Under what conditions should we keep following the AI-enabled hacking wave?</p>
+    <label><input type="radio" name="fb-aihacks-1226" value="tb-outage"> If a Tampa Bay hospital, bank or utility takes systems offline the way Orlando Health did</label>
+    <label><input type="radio" name="fb-aihacks-1226" value="reg-deadline"> If federal or Florida regulators order banks and insurers to report AI-assisted intrusions on a deadline</label>
+    <label><input type="radio" name="fb-aihacks-1226" value="oh-lawsuits"> If the Orlando Health lawsuits or a breach notice show what patient data was taken and when the hospital knew</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.wesh.com/article/orlando-health-data-breach-ai-hacking-tool-lawsuits/74792304">WESH 2</a> &middot; <a href="https://www.orlandohealth.com/updates">Orlando Health</a> &middot; <a href="https://www.thestar.com.my/tech/tech-news/2026/12/26/surge-in-ai-enabled-hacks-overwhelms-cyber-firms-and-victims">Reuters via The Star</a> &middot; <a href="https://en.yna.co.kr/view/AEN20261225002551320">Yonhap</a> &middot; <a href="https://www.washingtontimes.com/news/2026/dec/25/costs-ai-driven-hacking-getting-cheaper-even-federal-cyberattacks/">Washington Times (headline)</a></p>
+</article>
+
+<article id="kuwait">
+  <h3>Iran-backed Kataib Hezbollah claims a drone attack on a U.S. base in Kuwait, then warns Baghdad residents away from the U.S. Embassy</h3>
+  <div class="meta"><span class="chip">Geopolitics</span> <span class="chip">International with US channel</span> <span class="chip new">New</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 3 (The National, read in full; the Times of Israel carrying AFP, read in full; the AP roundup via the Washington Times, headline and summary only). The Reuters report on the embassy warning was seen as a headline only. New story.</p>
+  <p>Kataib Hezbollah, the Iran-backed Iraqi militia, said Friday it carried out “an operation targeting a US base in Kuwait” on Thursday, calling it a response to “American aggression on Iraq that was launched from there” (<a href="https://www.timesofisrael.com/powerful-iran-backed-iraqi-militia-claims-thursday-drone-attack-on-kuwait/">Times of Israel/AFP</a>). Kuwait’s Foreign Ministry said the drones were launched from Iraqi territory and called the attacks “a dangerous escalation”; Kuwait’s military says it has repelled several attacks this week, including a missile and drone strike Tuesday on Ali Al Salem air base that Iran’s Revolutionary Guards claimed, saying they targeted a U.S. Patriot battery (<a href="https://www.thenationalnews.com/news/gulf/2026/12/26/iraqs-kataib-hezbollah-claims-responsibility-for-drone-attack-on-kuwait/">The National</a>).</p>
+  <p>The group says it was retaliating for a drone strike Monday in southern Iraq that killed one of its commanders and three Iranians; American media cited U.S. officials as saying the United States carried it out. AFP says it is the first attack the group has claimed since April, when an Iran-U.S. ceasefire was agreed before breaking down. Iraq’s prime minister, Ali al-Zaidi, has ordered the group to dissolve its brigades and give up its Jurf al-Sakhr stronghold. On Saturday, Reuters reported that the group told residents near the U.S. Embassy in Baghdad to move away (<a href="https://www.reuters.com/world/middle-east/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-move-away-2026-12-26/">Reuters headline</a>; <a href="https://www.washingtontimes.com/news/2026/dec/25/iran-backed-militia-iraq-asserts-targeted-us-base-kuwait-mideast-news/">AP via Washington Times</a>).</p>
+  <p>Why it matters to you: U.S. troops in Kuwait and the embassy in Baghdad are now named targets, which raises the odds of another round of U.S. strikes and keeps Gulf risk in the fuel prices that only this week started falling. We could not confirm which base was targeted, whether anything was hit, or any casualties; we found no U.S. military statement in the accounts we read. We could not confirm the details of the embassy warning beyond the headline and posts relaying it.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A facts dispute over what Thursday’s attack achieved and who started this round. Kataib Hezbollah says it struck a U.S. base; Kuwait says its air defenses were “responding to hostile drone threats” and does not describe damage. The group calls Monday’s strike in Iraq U.S. aggression; Washington has not, in what we read, acknowledged it on the record.</p>
+    <p><b>Vantage, interests, access and timing:</b> The militia has an interest in claiming a hit and casting itself as the injured party while Baghdad tries to disarm it. Kuwait wants to show its defenses work and to press Iraq to police its territory without a break. U.S. officials spoke anonymously to American media about Monday’s strike. All accounts date from Dec. 25–26.</p>
+    <p><b>What this means for you:</b> Treat the claim of a successful strike as unproven. The pattern, a U.S. strike followed by claimed retaliation and a threat to the embassy, is the part the evidence supports. A Pentagon or CENTCOM statement on damage, or a U.S. strike on the group in the coming days, would settle where this is heading.</p>
+  </div>
+  <div class="fb">
+    <p>Under what conditions should we keep following the militia attacks on U.S. sites in Kuwait and Iraq?</p>
+    <label><input type="radio" name="fb-kuwait-1226" value="us-casualties"> If U.S. troops are hurt or the Pentagon confirms damage at a base in Kuwait</label>
+    <label><input type="radio" name="fb-kuwait-1226" value="embassy-move"> If Kataib Hezbollah acts on its Baghdad embassy warning or al-Zaidi moves to disarm it by force</label>
+    <label><input type="radio" name="fb-kuwait-1226" value="war-powers"> Only if the new Democratic House forces a war-powers vote on the Iraq strikes after it is sworn in</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.thenationalnews.com/news/gulf/2026/12/26/iraqs-kataib-hezbollah-claims-responsibility-for-drone-attack-on-kuwait/">The National</a> &middot; <a href="https://www.timesofisrael.com/powerful-iran-backed-iraqi-militia-claims-thursday-drone-attack-on-kuwait/">Times of Israel (AFP)</a> &middot; <a href="https://www.washingtontimes.com/news/2026/dec/25/iran-backed-militia-iraq-asserts-targeted-us-base-kuwait-mideast-news/">Washington Times (AP)</a> &middot; <a href="https://www.reuters.com/world/middle-east/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-move-away-2026-12-26/">Reuters (headline)</a></p>
+</article>
+
+<article id="fl-datacenters">
+  <h3>Donalds sets his data center terms: local veto, no costs passed to ratepayers; Jacksonville votes on a moratorium Jan. 4–5</h3>
+  <div class="meta"><span class="chip">Florida / Tampa Bay</span> <span class="chip">Data centers / power / AI infrastructure</span> <span class="chip">Energy &amp; grid</span> <span class="chip new">New</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 3 (FOX 13 Tampa Bay, read in full; Jacksonville Today’s report carried by WUSF, read in full; Newsweek on the Polk County fight, read in full). New story.</p>
+  <p>Gov.-elect Byron Donalds told FOX 13 he will allow data centers in Florida only if they bear their full utility costs, do not make other customers pay for their infrastructure, and win local approval. “We’re not going to preempt local governments,” he said, a break with how the state has handled other land-use fights. He floated small modular reactors under the buildings and cooling with reclaimed wastewater (<a href="https://www.fox13news.com/news/florida-data-centers-gov-elect-byron-donalds-sets-conditions-construction">FOX 13</a>).</p>
+  <p>The catch FOX 13 identifies: the state law requiring large data centers to cover their full energy and water costs applies only in territory served by Florida’s four major power companies. Donalds said rural counties and cooperatives would have to strike their own deals, adding that cooperatives told him they do not plan to pass costs on. In Jacksonville, whose city-owned utility JEA says “we cannot support a hyperscaler at this time,” council members Jimmy Peluso and Mone Holder have filed a one-year moratorium on data center construction, with committee hearings and a first round of votes set for Jan. 4–5 (<a href="https://www.wusf.org/economy-business/2026-12-25/huge-data-centers-face-tough-road-ahead-in-jacksonville">Jacksonville Today via WUSF</a>). In Polk County, residents have objected to the proposed Auburndale Technology Center near Interstate 4, and former GOP candidate James Fishback has urged Donalds to block it (<a href="https://www.newsweek.com/ai-politics/byron-donalds-data-center-campaign-promise-set-to-face-first-major-test-12725234">Newsweek</a>).</p>
+  <p>Why it matters to you: Pasco is served partly by Duke Energy and partly by Withlacoochee River Electric Cooperative, so the gap in the cost-protection law runs through your own county. Donalds’ pledge decides whether a Tampa Bay data center would be fought at the county commission or in Tallahassee. We could not confirm any pending hyperscale filing in Pasco, Pinellas or Hillsborough.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A significance dispute over whether Donalds’ terms protect households. Donalds says local approval plus the cost law is enough (“Florida will protect water and the people’s electric bill,” he posted after the election, per Newsweek). FOX 13 points out the law does not reach municipal utilities or cooperatives; Fishback and Auburndale residents want the governor to stop projects outright rather than leave it to local boards.</p>
+    <p><b>Vantage, interests, access and timing:</b> Donalds is pitching data center tax revenue as a way to offset Amendment 3’s property-tax losses, so he has a reason to keep the door open. Fishback is a political rival. JEA, a municipal utility, says it lacks spare generation, which limits Jacksonville whatever the council does. The FOX 13 interview aired Dec. 24–25; the Jacksonville vote dates come from the bill’s sponsor.</p>
+    <p><b>What this means for you:</b> The evidence supports a narrower promise than the slogan: protection is strongest in investor-owned utility territory and weakest in cooperative and municipal areas. The Jan. 4–5 Jacksonville votes and any 2027 bill extending the cost rule to cooperatives would settle how far it reaches.</p>
+  </div>
+  <div class="fb">
+    <p>Under what conditions should we keep following Florida’s data center fight?</p>
+    <label><input type="radio" name="fb-fldc-1226" value="jax-vote"> If Jacksonville’s council passes the one-year moratorium in its Jan. 4–5 votes</label>
+    <label><input type="radio" name="fb-fldc-1226" value="tb-filing"> If a hyperscale project is filed in Pasco, Pinellas or Hillsborough</label>
+    <label><input type="radio" name="fb-fldc-1226" value="coop-bill"> If Duke Energy or Withlacoochee River customers are asked to pay for data center grid upgrades</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.fox13news.com/news/florida-data-centers-gov-elect-byron-donalds-sets-conditions-construction">FOX 13 Tampa Bay</a> &middot; <a href="https://www.wusf.org/economy-business/2026-12-25/huge-data-centers-face-tough-road-ahead-in-jacksonville">Jacksonville Today via WUSF</a> &middot; <a href="https://www.newsweek.com/ai-politics/byron-donalds-data-center-campaign-promise-set-to-face-first-major-test-12725234">Newsweek</a></p>
+</article>
+
+<article id="cuba">
+  <h3>A U.S. Navy sea base is filmed off Cuba’s north coast as Trinidad and Tobago pulls its diplomats from Havana</h3>
+  <div class="meta"><span class="chip">Geopolitics</span> <span class="chip">Florida / Tampa Bay</span> <span class="chip fu">Continuing</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 4 (Al Jazeera, read in full; CBS News, read in full; The Hill, read in full; Fox News citing CiberCuba, read in full). China’s statement was seen as an Al Jazeera video headline only. Continuing lead from yesterday’s brief; trigger: new verifiable facts, the video of a U.S. warship off Cuba and Trinidad and Tobago’s diplomatic recall.</p>
+  <p>Video shot Dec. 24 from the cruise ship MS Volendam shows the USS Hershel “Woody” Williams, a Navy expeditionary sea base, with helicopters on deck near Playa Covarrubias on the north coast of eastern Cuba (<a href="https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far">Al Jazeera</a>). The same day Trump said he would decide in the “next couple of weeks” whether military action is needed, telling NBC “we don’t know if they are making weapons or anything, but we’ll figure it out.” Later at Mar-a-Lago he predicted “something very dramatic and positive” within two years, adding, “It could happen sooner.”</p>
+  <p>Trinidad and Tobago, whose prime minister is a vocal Trump ally, withdrew its diplomatic staff from Havana Thursday night; the U.S. chargé in Port of Spain praised the move, and Cuba called it “complete submission” to U.S. policy (<a href="https://www.cbsnews.com/news/trinidad-tobago-recalls-diplomats-cuba/">CBS News</a>). Cuba’s UN ambassador, Ernesto Soberón Guzmán, said Friday that Havana is ready for dialogue and will defend itself (<a href="https://thehill.com/policy/international/6302438-cuba-ambassador-warns-us-invasion/">The Hill</a>); Cuban media report more than 1,000 civil-defense drills this year, including duck-and-cover exercises for schoolchildren in Guantánamo (<a href="https://www.foxnews.com/world/cuba-braces-possible-us-military-strike-air-raid-drills-school-exercises">Fox News</a>). China said the U.S. must “stop threatening Cuba” (<a href="https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening">Al Jazeera</a>).</p>
+  <p>Why it matters to you: Key West is about 90 miles from Cuba, and any U.S. operation would run through Florida bases, airspace and the Cuban-American politics of Miami. We could not confirm the sea base’s mission or orders; the U.S. military has not commented on the sighting in what we read. Nothing has been decided.</p>
+  <div class="div">
+    <p class="t">Divergence</p>
+    <p><b>Dispute type:</b> A significance dispute over how close action is. Trump gave two timeframes on the same day, a decision in “a couple of weeks” and a “dramatic” outcome within two years. Cuba’s UN ambassador told CBS he doubts U.S. soldiers will land in 2027; Trinidad and Tobago’s recall suggests at least one ally is preparing for something sooner.</p>
+    <p><b>Vantage, interests, access and timing:</b> Trump benefits from ambiguity that keeps pressure on Havana. The Cuban government has every reason to project calm abroad while drilling at home. Trinidad and Tobago is closely aligned with Washington and may have more information, or simply be signaling loyalty. The ship video came from a cruise passenger, not the Navy, and all accounts are from Dec. 24–26.</p>
+    <p><b>What this means for you:</b> The evidence supports rising pressure and positioning, not a decision. A formal notification to Congress, a NOTAM or maritime warning around Cuba, or a State Department ordered departure would show action is near; talks led by Secretary of State Rubio would point the other way.</p>
+  </div>
+  <div class="fb">
+    <p>Under what conditions should we keep following the Cuba standoff?</p>
+    <label><input type="radio" name="fb-cuba-1226" value="date-set"> If Trump sets a date or Congress is formally notified of military action against Cuba</label>
+    <label><input type="radio" name="fb-cuba-1226" value="rubio-talks"> If Rubio opens direct talks with Havana, as Cuba’s UN ambassador is asking</label>
+    <label><input type="radio" name="fb-cuba-1226" value="keys-migration"> If Cuban migration by sea toward the Florida Keys jumps</label>
+  </div>
+  <p class="sources"><b>Sources:</b> <a href="https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far">Al Jazeera</a> &middot; <a href="https://www.cbsnews.com/news/trinidad-tobago-recalls-diplomats-cuba/">CBS News</a> &middot; <a href="https://thehill.com/policy/international/6302438-cuba-ambassador-warns-us-invasion/">The Hill</a> &middot; <a href="https://www.foxnews.com/world/cuba-braces-possible-us-military-strike-air-raid-drills-school-exercises">Fox News</a> &middot; <a href="https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening">Al Jazeera video</a></p>
+</article>
+
+<h2 class="section" id="also-today">Also today</h2>
+<p class="secnote">Eight shorter items.</p>
+
+<article id="fed">
+  <h3>Trump says rate hikes are “another form of inflation” as the Fed signals more</h3>
+  <div class="meta"><span class="chip">Core: Macro &amp; markets</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 2 (The Hill and the Washington Times, both read in full).</p>
+  <p>The Fed has raised rates twice since September and is expected to keep hiking into 2027, setting up a clash with Trump, who wrote that “the housing market is ‘dead’ because of the Fed” and that “we need a giant” cut (<a href="https://www.washingtontimes.com/news/2026/dec/25/trump-drags-fed-affordability-debate-argues-rate-hikes-another-form/">Washington Times</a>). The Hill reports that Chair Kevin Warsh, Trump’s pick, who took office in May, has so far stayed out of the president’s crosshairs; a former Treasury official told it the risk rises if Trump decides Warsh, not other committee members, is the problem, while former Cleveland Fed president Loretta Mester said the Fed’s independence “held up quite well” this year (<a href="https://thehill.com/business/6297114-trump-fed-interest-rate-collision/">The Hill</a>). Why it matters to you: mortgage and card rates follow the Fed, and a public fight over its independence would hit the long end of the Treasury curve. We could not confirm the timing of the next hike.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://thehill.com/business/6297114-trump-fed-interest-rate-collision/">The Hill</a> &middot; <a href="https://www.washingtontimes.com/news/2026/dec/25/trump-drags-fed-affordability-debate-argues-rate-hikes-another-form/">Washington Times</a></p>
+</article>
+
+<article id="kyiv">
+  <h3>Russia hits Kyiv’s power grid within hours of the Christmas truce; Trump says Ukraine “desperately” needs Patriots</h3>
+  <div class="meta"><span class="chip">Geopolitics</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 2 (Kyiv Independent, read in full; NPR, search excerpt only). Trump’s Patriot remarks were reported by Bloomberg and read via the Kyiv Independent.</p>
+  <p>Russia fired ballistic missiles at Kyiv just after midnight Saturday, when the 48-hour Christmas ceasefire ended, killing at least one person, injuring 13 and knocking out power mainly on the city’s eastern bank (<a href="https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/">Kyiv Independent</a>; <a href="https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends">NPR</a>). On Christmas Day Trump told Bloomberg “we’re going to help get them some Patriot missiles. They need them desperately,” without saying how many or when, and said NATO allies would pay (<a href="https://kyivindependent.com/trump-says-ukraine-desperately-needs-patriot-missiles-bloomberg-reports-gives-no-details-on-delivery/">Kyiv Independent</a>). Why it matters to you: the next planned holiday pauses, for New Year’s and Orthodox Christmas on Jan. 7, are the test of whether the truce track means anything, and Patriot supply is a U.S. stockpile decision. We could not confirm any Patriot delivery schedule.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/">Kyiv Independent</a> &middot; <a href="https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends">NPR</a> &middot; <a href="https://kyivindependent.com/trump-says-ukraine-desperately-needs-patriot-missiles-bloomberg-reports-gives-no-details-on-delivery/">Kyiv Independent (Patriots)</a></p>
+</article>
+
+<article id="epstein">
+  <h3>Justice Department refuses incoming Oversight chair’s Epstein request, days after Congress overrode Trump’s veto</h3>
+  <div class="meta"><span class="chip">Core: US politics &amp; policy</span> <span class="chip">Broader domestic institutions</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 2 (The Hill and NBC News, both read in full).</p>
+  <p>Associate Attorney General Stanley Woodward rejected Rep. Robert Garcia’s request for Epstein-related witness summaries, charging memos and documents involving Trump, arguing the new Epstein Files Transparency Act II requires records to be made “publicly available,” not handed to committee staff, and calling the request “performative political theatre” (<a href="https://www.nbcnews.com/politics/congress/new-epstein-files-law-democrats-doj-robert-garcia-stanley-woodward-rcna616414">NBC News</a>). Garcia, who takes over the House Oversight Committee in January, accused the department of a “cover-up” (<a href="https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/">The Hill</a>). NBC notes the new law lets members of Congress, victims and state prosecutors sue the department for failing to comply. Why it matters to you: it is the first test of how the administration will answer a Democratic House’s subpoenas. We could not confirm whether Garcia plans to sue.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.nbcnews.com/politics/congress/new-epstein-files-law-democrats-doj-robert-garcia-stanley-woodward-rcna616414">NBC News</a> &middot; <a href="https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/">The Hill</a></p>
+</article>
+
+<article id="cbo">
+  <h3>Outgoing CBO chief: a $2 trillion deficit “as far as the eye can see,” with no coalition to fix it</h3>
+  <div class="meta"><span class="chip">Core: US debt &amp; fiscal</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts compared: 1 (AP interview, read in full via the Star Tribune).</p>
+  <p>Phillip Swagel, who leaves the Congressional Budget Office next month after more than seven years, told AP the deficit is “very large, and it’s structural”: $2 trillion in fiscal 2026, about 6% of GDP, with CBO forecasting an average of $2.4 trillion a year through 2037 and interest costs already above $1 trillion a year (<a href="https://www.startribune.com/congress-outgoing-budget-scorekeeper-expects-us-will-solve-fiscal-impasse-its-just-unclear-when/601954884">AP via Star Tribune</a>). He said Congress is too divided for “a coalition of the middle” to form; CBO’s new options list includes saving $575 billion through 2036 by raising Medicare Part B premiums. Why it matters to you: his successor will score the new Democratic House’s bills, and deficits of this size keep pressure on long-term rates. We could not confirm who will replace him.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.startribune.com/congress-outgoing-budget-scorekeeper-expects-us-will-solve-fiscal-impasse-its-just-unclear-when/601954884">AP via Star Tribune</a></p>
+</article>
+
+<article id="amend3">
+  <h3>Amendment 3’s $5 billion hole: Florida counties eye flat fees for fire and stormwater as DeSantis seeks limits</h3>
+  <div class="meta"><span class="chip">Florida / Tampa Bay</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 2 (FOX 13 and WUSF, both read in full).</p>
+  <p>The voter-approved amendment raises the non-school homestead exemption to $150,000 in 2027 and $250,000 in 2028; state economists project it will cost local governments nearly $5 billion next fiscal year and nearly $12 billion over five years (<a href="https://www.fox13news.com/news/amendment-3-tax-cut-local-fees-florida-homeowner-savings">FOX 13</a>). Officials are weighing higher millage where caps allow, or flat fees for fire, waste and stormwater that the exemption does not reduce. DeSantis wants to bar that “end runaround”; Senate President Jim Boyd says it can wait for the regular session. Hillsborough Commissioner Ken Hagan warned of a budget “bloodbath” and the county has discussed a special assessment district for fire and parks (<a href="https://www.wusf.org/politics-issues/2026-12-22/amendment-3-impact-could-be-bloodbath-cities-counties">WUSF</a>). Why it matters to you: flat fees fall on renters’ landlords too, and new residents who miss the Dec. 31 residency cutoff wait five years for the bigger exemption, a rule lawyers say may face an equal-protection challenge.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.fox13news.com/news/amendment-3-tax-cut-local-fees-florida-homeowner-savings">FOX 13</a> &middot; <a href="https://www.wusf.org/politics-issues/2026-12-22/amendment-3-impact-could-be-bloodbath-cities-counties">WUSF</a></p>
+</article>
+
+<article id="japan">
+  <h3>Japan agrees to pay 57% more to host U.S. troops and approves a record $82.8 billion defense budget</h3>
+  <div class="meta"><span class="chip">International with US channel</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 2 (The Japan Times and PBS NewsHour carrying AP, both read in full).</p>
+  <p>Tokyo will spend a record ¥1.66 trillion ($10.25 billion) over five years from fiscal 2027 on host-nation support for U.S. forces, up 57%, under pressure from Washington, and will help fund a new U.S. forces headquarters from 2030 (<a href="https://www.japantimes.co.jp/news/2026/12/26/japan/politics/us-japan-host-nation-support-troops/">Japan Times</a>). The cabinet also approved a defense budget of more than ¥13.4 trillion, up nearly 50%, focused on drones and stealth strike capability (<a href="https://www.pbs.org/newshour/world/japan-approves-a-record-82-8-billion-defense-budget-ramping-up-drones-and-stealth-capabilities">PBS/AP</a>). Why it matters to you: it is the clearest win yet for the administration’s push to make allies pay more, and a model it will press on Seoul and NATO.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.japantimes.co.jp/news/2026/12/26/japan/politics/us-japan-host-nation-support-troops/">Japan Times</a> &middot; <a href="https://www.pbs.org/newshour/world/japan-approves-a-record-82-8-billion-defense-budget-ramping-up-drones-and-stealth-capabilities">PBS NewsHour (AP)</a></p>
+</article>
+
+<article id="fuel">
+  <h3>Diesel drops below $5 for the first time in months, but Christmas gasoline was the priciest on record for the holiday</h3>
+  <div class="meta"><span class="chip">Energy &amp; grid</span> <span class="chip">Core: Macro &amp; markets</span> <span class="chip">Independent corroboration</span></div>
+  <p class="src-count">Independent accounts compared: 2 (The Hill and the Washington Examiner, both citing AAA, read in full).</p>
+  <p>AAA’s national diesel average fell below $5 on Thursday and was $4.97 on Friday, down nearly 80 cents in a month but about $1.40 above a year ago, after a September record of $6.52 (<a href="https://thehill.com/business/6302373-diesel-prices-fall-below-five-dollars/">The Hill</a>). Regular gasoline averaged $3.35 on Christmas Day, 24 cents lower than a month ago but 50 cents above last Christmas, a record for the date in nominal terms (<a href="https://www.washingtonexaminer.com/news/4844783/us-gas-prices-hit-a-record-high-for-christmas-day-pricing/">Washington Examiner</a>). Both outlets tie the elevated level to the Iran and Ukraine wars, the same chain the Kuwait attacks feed. Why it matters to you: freight costs flow into Florida grocery prices. These are AAA daily figures; we did not check them against EIA’s weekly series.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://thehill.com/business/6302373-diesel-prices-fall-below-five-dollars/">The Hill</a> &middot; <a href="https://www.washingtonexaminer.com/news/4844783/us-gas-prices-hit-a-record-high-for-christmas-day-pricing/">Washington Examiner</a></p>
+</article>
+
+<article id="korea-sub">
+  <h3>South Korea starts building a nuclear-powered submarine and needs U.S. uranium to fuel it</h3>
+  <div class="meta"><span class="chip">International with US channel</span> <span class="chip">Single-sourced</span></div>
+  <p class="src-count">Independent accounts compared: 1 (The Japan Times carrying Reuters, read in full).</p>
+  <p>President Lee Jae Myung said Saturday that construction “has already begun,” with budget and detailed design under way, and that under the bilateral nuclear agreement Seoul must get enriched uranium for the reactor from the United States; working-level talks resume after his Dec. 18 meeting with Trump at Mar-a-Lago (<a href="https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/south-korea-work-nuclear-submarine/">Japan Times/Reuters</a>). Why it matters to you: supplying naval reactor fuel would be a rare U.S. nonproliferation exception, a decision for Washington, not Seoul. We could not confirm the U.S. position on the fuel request.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/south-korea-work-nuclear-submarine/">Japan Times (Reuters)</a></p>
+</article>
+
+<div class="fb" id="also-tier-fb">
+  <p><b>On the items below the line.</b></p>
+  <p>Which item below the line, if any, should become a lead next time?</p>
+  <label><input type="radio" name="fb-also-tier-dec26" value="amend3-fees"> Amendment 3, if Pasco or Pinellas proposes new flat fees for fire or stormwater</label>
+  <label><input type="radio" name="fb-also-tier-dec26" value="fed-warsh"> Trump and the Fed, if he turns on Warsh or another governor after the next hike</label>
+  <label><input type="radio" name="fb-also-tier-dec26" value="epstein-suit"> The Epstein records, if Garcia’s committee sues the Justice Department under the new law</label>
+</div>
+
+<footer>
+  <h2 class="section">About this edition</h2>
+  <p><b>Provenance.</b> 86 sources checked, 65 of them in the first sweep before any weighting category was consulted. 4 leads and 8 items below the line (12 stories). One lead carries forward from yesterday with a stated trigger: Cuba (video of a U.S. Navy sea base off the north coast and Trinidad and Tobago’s diplomatic recall). The AI hacking wave, the Kuwait attacks and the Florida data center terms are new. Many feeds were thin on the day after Christmas; several trade and agency feeds (Utility Dive, Banking Dive, DatacenterDynamics, the Fed, the SEC, SCOTUSblog, STAT) had nothing new since Christmas Eve. Claims we could not confirm are said so in the text, including Orlando Health’s data loss and clinical delays, any damage from the Kuwait attack, the Baghdad embassy warning’s details, the Cuba sea base’s mission, the next Fed hike’s timing, any Patriot delivery schedule and the U.S. answer on Korean submarine fuel.</p>
+  <p><b>Feedback.</b> Open a labelled <code>brief-feedback</code> issue on <a href="https://github.com/historiocity/News-Agent-v2/issues/new?labels=brief-feedback">News-Agent-v2</a>.</p>
+  <p>Published as <code>issues/2026-12-26-v2.html</code>. Audit gate: <code>scripts/audit.py</code>. Daily method: <code>NEWSBOT_2.0.md</code>.</p>
+</footer>
+
+<details id="also-noted">
+  <summary>Also noted</summary>
+  <h2 class="section">Also noted</h2>
+  <ul class="noted-list">
+    <li>Fifteen drugs, including Ozempic and Wegovy, get Medicare-negotiated prices on Jan. 1; CMS puts beneficiaries’ out-of-pocket savings at about $685 million in 2027 (<a href="https://nypost.com/2026/12/26/us-news/ozempic-wegovy-among-15-prescription-drugs-getting-major-medicare-price-cuts-jan-1-heres-what-patients-need-to-know/">New York Post</a>). Missed: scheduled since last year, with no new decision.</li>
+    <li>Finland opened an investigation into a new suspected airspace violation by a Russian military plane near Porvoo, hours after saying the object it downed was likely a Russian missile (<a href="https://www.japantimes.co.jp/news/2026/12/26/world/finland-russian-plane-violation/">Japan Times</a>). Missed: an investigation only, and the missile finding ran yesterday.</li>
+    <li>A DEA administrative judge found the government failed to make its case for loosening federal marijuana restrictions (<a href="https://www.foxnews.com/politics/trumps-weed-push-dealt-blow-legal-fight-led-his-former-impeachment-lawyer">Fox News</a>). Missed: a recommendation; the administration can still proceed.</li>
+    <li>Trump questioned whether Russia was behind the deadly explosives-factory blasts in Serbia ahead of its presidential vote (<a href="https://www.nbcnews.com/world/europe/-russia-trump-questions-cause-deadly-serbia-blasts-rcna616391">NBC News</a>). Missed: a foreign election with no change in U.S. policy.</li>
+    <li>Neighbors of a coal plant the administration kept open fear for their wells (<a href="https://www.nytimes.com/2026/12/26/climate/trump-kept-a-coal-plant-open-now-its-neighbors-fear-for-their-wells.html">New York Times</a>). Missed: headline only behind a paywall.</li>
+    <li>Reid Hoffman warned of a “cybersecurity apocalypse” in 2027 (<a href="https://thehill.com/policy/technology/6302428-hoffman-warns-ai-cybersecurity-apocalypse/">The Hill</a>). Missed: a prediction, folded into the hacking lead.</li>
+    <li>Congo’s Ebola outbreak has killed more than 7,000 people (<a href="https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss">Al Jazeera</a>). Missed: no U.S. case or policy response reported in what we read.</li>
+    <li>Pakistan shut Al Jazeera’s Islamabad operations, which the network called a “serious escalation” against press freedom (<a href="https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban">France 24</a>). Missed: no U.S. channel.</li>
+    <li>U.S. credit card balances are at an all-time high as holiday spending lands (<a href="https://www.cbsnews.com/video/holiday-spending-puts-focus-on-all-time-high-us-credit-card-balances/">CBS News</a>). Missed: video segment with no new data release.</li>
+    <li>Fine print in Treasure Island’s rules is shaping how tall its beachfront can build (<a href="https://www.wusf.org/politics-issues/2026-12-26/how-fine-print-shaping-treasure-islands-skyline">WUSF</a>). Missed: no vote scheduled in what we read.</li>
+    <li>A Reason review argues the U.S. ban on Chinese cars is protectionism, not security (<a href="https://reason.com/2026/12/25/ban-on-chinese-cars-is-driven-by-protectionism-not-national-security/">Reason</a>). Missed: opinion, with no new rule.</li>
+  </ul>
+</details>
+
+</div>
+</body>
+</html>
